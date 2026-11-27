@@ -1,0 +1,47 @@
+---
+import { getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("posts");
+
+  return posts.map((post) => {
+    const cleanSlug = post.data.permalink.replace(/^\/|\/$/g, "");
+    return {
+      params: { permalink: cleanSlug },
+      props: { post },
+    };
+  });
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{post.data.seo?.title || post.data.title}</title>
+    {post.data.seo?.description && (
+      <meta name="description" content={post.data.seo.description} />
+    )}
+  </head>
+  <body>
+    <main>
+      <article>
+        <header>
+          <h1>{post.data.title}</h1>
+          <p>
+            公開日: {post.data.pubDate.toISOString().slice(0, 10)}
+            {post.data.updatedDate && (
+              <> / 更新日: {post.data.updatedDate.toISOString().slice(0, 10)}</>
+            )}
+          </p>
+        </header>
+        <div class="entry-content">
+          <Content />
+        </div>
+      </article>
+    </main>
+  </body>
+</html>

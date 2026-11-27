@@ -1,0 +1,45 @@
+---
+title: "ISTEXT｜値がテキストであるかを検証"
+slug: "istext"
+permalink: "/libreoffice/function/istext/"
+pubDate: "2010-11-17T09:00:41+09:00"
+updatedDate: "2021-10-17T18:28:28+09:00"
+firstImage: "/images/uploads/calc/calc-istext-qes.jpg"
+parentCategory:
+  name: "LibreOffice"
+  slug: "libreoffice"
+childCategory:
+  name: "カルク関数"
+  slug: "function"
+tags:
+  - name: "情報｜calc"
+    slug: "information-calc"
+seo:
+  title: "ISTEXT｜値がテキストであるかを検証【LibreOffice,OpenOffice】"
+  keywords: "ISTEXT,文字列,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+---
+
+## 構文
+
+### 値が文字列の場合、TRUEを返します
+
+#### ISTEXT(値)
+
+-   値：検査対象となる値。
+
+## 問題
+
+![](/images/uploads/calc/calc-istext-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsM2tUR0I5TU5FSEU/view?usp=sharing&resourcekey=0-WiwTECaBP2bZelcB4lnclw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 値が、テキストであるのか調べる。
+
+## 回答
+
+![](/images/uploads/calc/calc-istext-wzd.jpg)
+
+1.  セル「C3」を選択状態にする。
+2.  「挿入」-「関数」で関数ウィザードを表示させる。
+3.  分類項目「情報」、関数「ISTEXT」を選択し「次へ」。
+4.  値には、調べる対象となるセル<kbd>B3</kbd>と入力し「OK」。
+
+## 結果
+
+![](/images/uploads/calc/calc-istext-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span></span>
