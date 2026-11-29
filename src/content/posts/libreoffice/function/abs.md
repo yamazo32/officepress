@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-abs-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUVFJb0h0UHdVRE0/view?usp=sharing&resourcekey=0-FQnvFtj419xBK38WPCP93Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span> 各数値の絶対値を求める。
+![](/images/uploads/calc/calc-abs-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUVFJb0h0UHdVRE0/view?usp=sharing&resourcekey=0-FQnvFtj419xBK38WPCP93Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各数値の絶対値を求める。
 
 ## 回答
 

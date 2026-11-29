@@ -1,16 +1,101 @@
 ---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Pagination from "../components/Pagination.astro";
+
+const PAGE_SIZE = 10;
+
+const stripSlashes = (value: string) => {
+	let result = value.trim();
+	while (result.startsWith("/")) {
+		result = result.slice(1);
+	}
+	while (result.endsWith("/")) {
+		result = result.slice(0, -1);
+	}
+	return result;
+};
+
+const allPosts = await getCollection("posts");
+const sortedPosts = [...allPosts].sort(
+	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+
+const totalPages = Math.max(1, Math.ceil(sortedPosts.length / PAGE_SIZE));
+const currentPage = 1;
+const posts = sortedPosts.slice(0, PAGE_SIZE);
+
+const getPageUrl = (page: number) => (page === 1 ? "/" : `/page/${page}/`);
+
+const formatDate = (date: Date) =>
+	date.toISOString().slice(0, 10).split("-").join(".");
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+	title="OfficePress.net"
+	description="OfficePress.net 最新記事一覧"
+	bodyClass="home blog"
+>
+	<div class="entry-list">
+		{posts.map((post) => {
+			const thumb = post.data.firstImage ?? "/images/no-image.svg";
+			const childCat = post.data.childCategory;
+			const parentCatSlug = post.data.parentCategory?.slug
+				? stripSlashes(post.data.parentCategory.slug)
+				: undefined;
+			const catHref = childCat?.slug
+				? `/${parentCatSlug ? `${parentCatSlug}/` : ""}${stripSlashes(childCat.slug)}/`
+				: undefined;
+			const tag = post.data.tags?.[0];
+
+			return (
+				<dl class="media">
+					<dt>
+						<a href={post.data.permalink}>
+							<img class="img-thumbnail" src={thumb} alt={post.data.title} />
+						</a>
+					</dt>
+					<dd class="media-body">
+						<p class="entry-date">
+							<i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
+							{formatDate(post.data.pubDate)}
+							{post.data.updatedDate && (
+								<span>
+									&nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+									{formatDate(post.data.updatedDate)}
+								</span>
+							)}
+						</p>
+						<h2 class="entry-title">
+							<a href={post.data.permalink}>{post.data.title}</a>
+						</h2>
+						<div class="entry-meta">
+							{childCat && catHref && (
+								<>
+									<i class="fas fa-folder" aria-hidden="true"></i>{" "}
+									<a href={catHref} rel="category tag">
+										{childCat.name}
+									</a>
+								</>
+							)}
+							{tag && (
+								<>
+									&nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+									<a href={`/tag/${stripSlashes(tag.slug)}/`} rel="tag">
+										{tag.name}
+									</a>
+								</>
+							)}
+						</div>
+					</dd>
+				</dl>
+			);
+		})}
+	</div>
+
+	<Pagination
+		currentPage={currentPage}
+		totalPages={totalPages}
+		getPageUrl={getPageUrl}
+	/>
+</BaseLayout>

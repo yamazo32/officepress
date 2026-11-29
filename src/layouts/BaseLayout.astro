@@ -1,0 +1,155 @@
+---
+import Sidebar from "../components/Sidebar.astro";
+import CatchHero from "../components/CatchHero.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  bodyClass?: string;
+  parentCategorySlug?: string;
+}
+
+const { title, description, bodyClass = "", parentCategorySlug } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index,follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Roboto|Material+Icons|Suez+One"
+    />
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+    />
+  </head>
+  <body id="top" class={bodyClass}>
+    <div id="site-top">
+      <div class="container">
+        <header class="site-header">
+          <div class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand" href="/">
+              officepress.net
+            </a>
+
+            <button
+              class="navbar-toggler"
+              type="button"
+              aria-controls="site-header-menu"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="site-header-menu">
+              <ul id="menu-header-nav" class="navbar-nav">
+                <li>
+                  <a
+                    href="#"
+                    onclick="return false;"
+                    role="button"
+                    aria-haspopup="true"
+                  >
+                    LibreOffice
+                  </a>
+                  <ul class="sub-menu">
+                    <li>
+                      <a href="/libreoffice/function/">カルク関数</a>
+                    </li>
+                    <li>
+                      <a href="/libreoffice/calc/">カルク（calc）</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    onclick="return false;"
+                    role="button"
+                    aria-haspopup="true"
+                  >
+                    MicrosoftOffice
+                  </a>
+                  <ul class="sub-menu">
+                    <li>
+                      <a href="/msoffice/function-excel/">エクセル関数</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    onclick="return false;"
+                    role="button"
+                    aria-haspopup="true"
+                  >
+                    GoogleDocs
+                  </a>
+                  <ul class="sub-menu">
+                    <li>
+                      <a href="/googledocs/function-spread/">
+                        スプレッドシート関数
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+
+              <ul class="sns-block">
+                <li class="sns-block-rss">
+                  <a href="/rss.xml" title="RSSで更新情報をフォロー">
+                    <i class="fas fa-rss" aria-hidden="true"></i>
+                    <span>RSS</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </header>
+      </div>
+    </div>
+
+    <slot name="hero" />
+    <CatchHero parentCategorySlug={parentCategorySlug} />
+
+    <div class="sticky sticky-top">
+      <div class="breadcrumb-bg">
+        <div class="container">
+          <nav aria-label="パンくずリスト">
+            <slot name="breadcrumb" />
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div id="site-middle">
+      <div class="container">
+        <main id="content-area">
+          <slot />
+        </main>
+        <Sidebar />
+      </div>
+    </div>
+
+    <div id="site-bottom">
+      <div class="container">
+        <footer class="site-footer">
+          <dl class="manager">
+            <dt>管理人：@officepress32</dt>
+          </dl>
+        </footer>
+      </div>
+    </div>
+
+    <script src="/js/sticky-state.min.js" is:inline></script>
+    <script src="/js/myscript.js" is:inline></script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+---
+interface Props {
+  currentPage: number;
+  totalPages: number;
+  getPageUrl: (page: number) => string;
+}
+
+const { currentPage, totalPages, getPageUrl } = Astro.props;
+
+const endSize = 1;
+const midSize = 3;
+
+type PaginationItem =
+  { type: "page"; page: number } | { type: "dots"; key: string };
+
+const buildItems = (): PaginationItem[] => {
+  if (totalPages <= 1) return [];
+
+  const visiblePages = new Set<number>();
+
+  // 先頭と末尾のページ
+  for (let p = 1; p <= Math.min(endSize, totalPages); p++) {
+    visiblePages.add(p);
+  }
+  for (let p = Math.max(1, totalPages - endSize + 1); p <= totalPages; p++) {
+    visiblePages.add(p);
+  }
+
+  // 現在ページの前後
+  for (
+    let p = Math.max(1, currentPage - midSize);
+    p <= Math.min(totalPages, currentPage + midSize);
+    p++
+  ) {
+    visiblePages.add(p);
+  }
+
+  const sortedPages = Array.from(visiblePages).sort((a, b) => a - b);
+  const items: PaginationItem[] = [];
+
+  for (let i = 0; i < sortedPages.length; i++) {
+    const page = sortedPages[i];
+    if (i > 0) {
+      const prevPage = sortedPages[i - 1];
+      if (page - prevPage === 2) {
+        // 1ページだけ空く場合は省略記号ではなく数字を出す
+        items.push({ type: "page", page: prevPage + 1 });
+      } else if (page - prevPage > 2) {
+        items.push({ type: "dots", key: `dots-${prevPage}-${page}` });
+      }
+    }
+    items.push({ type: "page", page });
+  }
+
+  return items;
+};
+
+const items = buildItems();
+---
+
+{totalPages > 1 && (
+  <div class="pagination">
+    {currentPage > 1 && (
+      <a class="prev page-numbers" href={getPageUrl(currentPage - 1)}>
+        &laquo; 前へ
+      </a>
+    )}
+
+    {items.map((item) =>
+      item.type === "dots" ? (
+        <span class="page-numbers dots">&hellip;</span>
+      ) : item.page === currentPage ? (
+        <span aria-current="page" class="page-numbers current">
+          <span class="screen-reader-text">Page </span>
+          {item.page}
+        </span>
+      ) : (
+        <a class="page-numbers" href={getPageUrl(item.page)}>
+          <span class="screen-reader-text">Page </span>
+          {item.page}
+        </a>
+      ),
+    )}
+
+    {currentPage < totalPages && (
+      <a class="next page-numbers" href={getPageUrl(currentPage + 1)}>
+        次へ &raquo;
+      </a>
+    )}
+  </div>
+)}

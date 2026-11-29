@@ -1,0 +1,79 @@
+---
+interface Props {
+  parentCategorySlug?: string;
+}
+
+const { parentCategorySlug } = Astro.props;
+
+interface CatchConfig {
+  modifier: string;
+  heading: string;
+  subHeading: string;
+  image: string;
+  lead: string;
+  bodyLines: string[];
+}
+
+const CATCH_MAP: Record<string, CatchConfig> = {
+  msoffice: {
+    modifier: "msoffice",
+    heading: "MicroSoft Office",
+    subHeading: "言わずと知れたオフィスソフト",
+    image: "/images/msoffice.png",
+    lead: "最も親しまれているオフィスソフト。利用者が圧倒的に多いため書籍やWeb情報も豊富!",
+    bodyLines: [
+      "日本の書類作りはワードやエクセルでないと難しい・・・。でも、それはいいことなのか？",
+      "Googleドキュメントやスプレッドシートで作成できるように書類を簡略化し、無駄な労働時間をなくそう！",
+    ],
+  },
+  libreoffice: {
+    modifier: "libreoffice",
+    heading: "Libre Office",
+    subHeading: "無料で利用可能！オフラインでもOK!",
+    image: "/images/libreoffice.png",
+    lead: "LibreOfficeは信頼性も高く世界の公的機関でも利用されているらしい・・・",
+    bodyLines: [
+      "フランス政府、ブラジル政府、デンマーク運輸省、オランダ防衛省、イタリア防衛省、イギリス政府、台湾政府、",
+      "福島県会津若松市役所、埼玉県久喜市役所、滋賀県甲賀市役所、静岡県湖西市役所、愛知県豊明市役所、徳島県庁",
+    ],
+  },
+  googledocs: {
+    modifier: "googledocs",
+    heading: "Google Docs",
+    subHeading: "クラウドベースでインストール不要",
+    image: "/images/googledocs.png",
+    lead: "Googleドライブでは Google のオンライン ストレージを無料で 15 GB 利用可能。",
+    bodyLines: [
+      "ワードだぁって♪ パワポだぁって♪ エクセルだぁって♪ みんなみんな保管できるよ♪ Googleドライブ♪",
+      "※他にも、動画・画像・PDFなどさまざまなファイルを保管可能。",
+    ],
+  },
+};
+
+const config = parentCategorySlug ? CATCH_MAP[parentCategorySlug] : undefined;
+---
+
+{config && (
+  <div class={`catch-bg ${config.modifier}`}>
+    <div class="container">
+      <div class="catch">
+        <div class="catch-body">
+          <h1>{config.heading}</h1>
+          <h2>{config.subHeading}</h2>
+          <div>
+            <img src={config.image} alt={config.heading} />
+          </div>
+          <h3>{config.lead}</h3>
+          <p>
+            {config.bodyLines.map((line, index) => (
+              <>
+                {index > 0 && <br />}
+                {line}
+              </>
+            ))}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+)}

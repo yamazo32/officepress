@@ -1,47 +1,204 @@
 ---
 import { getCollection, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import RelatedPosts from "../components/RelatedPosts.astro";
+
+const stripSlashes = (value: string) => {
+  let result = value.trim();
+  while (result.startsWith("/")) {
+    result = result.slice(1);
+  }
+  while (result.endsWith("/")) {
+    result = result.slice(0, -1);
+  }
+  return result;
+};
 
 export async function getStaticPaths() {
-  const posts = await getCollection("posts");
+  const allPosts = await getCollection("posts");
+  const sortedPosts = [...allPosts].sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+  );
 
-  return posts.map((post) => {
-    const cleanSlug = post.data.permalink.replace(/^\/|\/$/g, "");
+  const normalizeSlug = (value: string) => {
+    let result = value.trim();
+    while (result.startsWith("/")) {
+      result = result.slice(1);
+    }
+    while (result.endsWith("/")) {
+      result = result.slice(0, -1);
+    }
+    return result;
+  };
+
+  return sortedPosts.map((post) => {
+    const cleanSlug = normalizeSlug(post.data.permalink);
+    const currentCatSlug = post.data.childCategory?.slug;
+    const currentTagSlugs = new Set((post.data.tags ?? []).map((t) => t.slug));
+
+    const relatedPosts = sortedPosts
+      .filter((p) => p.id !== post.id)
+      .map((p) => {
+        let score = 0;
+        if (currentCatSlug && p.data.childCategory?.slug === currentCatSlug) {
+          score += 2;
+        }
+        for (const t of p.data.tags ?? []) {
+          if (currentTagSlugs.has(t.slug)) score += 1;
+        }
+        return { post: p, score };
+      })
+      .filter((item) => item.score > 0)
+      .sort(
+        (a, b) =>
+          b.score - a.score ||
+          b.post.data.pubDate.valueOf() - a.post.data.pubDate.valueOf(),
+      )
+      .slice(0, 5)
+      .map((item) => item.post);
+
     return {
       params: { permalink: cleanSlug },
-      props: { post },
+      props: { post, relatedPosts },
     };
   });
 }
 
-const { post } = Astro.props;
+const { post, relatedPosts } = Astro.props;
+
+if (!post) {
+  throw new Error("Post entry is undefined");
+}
+
 const { Content } = await render(post);
+
+const formatDateDot = (date: Date) =>
+  date.toISOString().slice(0, 10).split("-").join(".");
+const formatDateSlash = (date: Date) =>
+  date.toISOString().slice(0, 10).split("-").join("/");
+
+const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
+  const relDate = rel.data.updatedDate ?? rel.data.pubDate;
+  const relCat = rel.data.childCategory;
+  const relParentCat = rel.data.parentCategory;
+  const relTag = rel.data.tags?.[0];
+
+  return {
+    title: rel.data.title,
+    permalink: rel.data.permalink,
+    thumbnail: rel.data.firstImage ?? "/images/no-image.svg",
+    dateLabel: formatDateDot(relDate),
+    description: rel.data.seo?.description ?? "",
+    category: relCat
+      ? {
+          name: relCat.name,
+          href: `/${
+            relParentCat ? `${stripSlashes(relParentCat.slug)}/` : ""
+          }${stripSlashes(relCat.slug)}/`,
+        }
+      : undefined,
+    tag: relTag
+      ? {
+          name: relTag.name,
+          href: `/tag/${stripSlashes(relTag.slug)}/`,
+        }
+      : undefined,
+  };
+};
+
+const parentCat = post.data.parentCategory;
+const parentCatSlug = parentCat?.slug
+  ? stripSlashes(parentCat.slug)
+  : undefined;
+const cat = post.data.childCategory;
+const catSlug = cat?.slug ? stripSlashes(cat.slug) : undefined;
+const tags = post.data.tags ?? [];
+
+const bodyClass = catSlug ? `category-${catSlug}` : "";
+const postClasses = catSlug
+  ? `clearfix post category-${catSlug}`
+  : "clearfix post";
+
+const formattedRelated = relatedPosts.map(toRelatedItem);
 ---
 
-<html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{post.data.seo?.title || post.data.title}</title>
-    {post.data.seo?.description && (
-      <meta name="description" content={post.data.seo.description} />
+<BaseLayout
+  title={post.data.seo?.title || post.data.title}
+  description={post.data.seo?.description || ""}
+  bodyClass={bodyClass}
+  parentCategorySlug={parentCatSlug}
+>
+  <ul class="breadcrumb" slot="breadcrumb">
+    <li>
+      <a href="/">
+        <i class="fas fa-home" aria-hidden="true"></i>
+      </a>
+    </li>
+    {parentCat && <li>{parentCat.name}</li>}
+    {cat && cat.slug !== parentCat?.slug && (
+      <li>
+        <a
+          href={`/${
+            parentCat ? `${stripSlashes(parentCat.slug)}/` : ""
+          }${stripSlashes(cat.slug)}/`}
+        >
+          {cat.name}
+        </a>
+      </li>
     )}
-  </head>
-  <body>
-    <main>
-      <article>
-        <header>
-          <h1>{post.data.title}</h1>
-          <p>
-            公開日: {post.data.pubDate.toISOString().slice(0, 10)}
-            {post.data.updatedDate && (
-              <> / 更新日: {post.data.updatedDate.toISOString().slice(0, 10)}</>
-            )}
-          </p>
-        </header>
-        <div class="entry-content">
-          <Content />
-        </div>
-      </article>
-    </main>
-  </body>
-</html>
+    <li>{post.data.title}</li>
+  </ul>
+
+  <div class={postClasses}>
+    <h1 class="entry-title">{post.data.title}</h1>
+
+    <div class="entry-date">
+      <span>
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
+        {formatDateDot(post.data.pubDate)}
+      </span>
+      {post.data.updatedDate && (
+        <span class="updated">
+          <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+          {formatDateSlash(post.data.updatedDate)}
+        </span>
+      )}
+      <span class="author">Written by yamazo</span>
+    </div>
+
+    <div class="entry-meta">
+      {cat && (
+        <span>
+          <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+          <a
+            href={`/${
+              parentCat ? `${stripSlashes(parentCat.slug)}/` : ""
+            }${stripSlashes(cat.slug)}/`}
+            rel="category tag"
+          >
+            {cat.name}
+          </a>
+        </span>
+      )}
+      {tags.length > 0 && (
+        <span>
+          <i class="fas fa-tags" aria-hidden="true"></i>{" "}
+          {tags.map((tag, i) => (
+            <>
+              {i > 0 && ", "}
+              <a href={`/tag/${stripSlashes(tag.slug)}/`} rel="tag">
+                {tag.name}
+              </a>
+            </>
+          ))}
+        </span>
+      )}
+    </div>
+
+    <div class="entry-content">
+      <Content />
+    </div>
+  </div>
+
+  <RelatedPosts posts={formattedRelated} />
+</BaseLayout>

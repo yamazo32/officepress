@@ -1,0 +1,67 @@
+---
+interface RelatedItem {
+  title: string;
+  permalink: string;
+  thumbnail?: string;
+  dateLabel: string;
+  description?: string;
+  category?: { name: string; href: string };
+  tag?: { name: string; href: string };
+}
+
+interface Props {
+  posts: RelatedItem[];
+  heading?: string;
+}
+
+const { posts, heading = "あわせてお読みください" } = Astro.props;
+---
+
+{posts.length > 0 && (
+  <aside class="yarpp">
+    <h2 class="yarpp-title">{heading}</h2>
+    <div class="yarpp yarpp-related yarpp-related-website yarpp-template-yarpp-template-yamazo">
+      {posts.map((rel) => (
+        <dl class="media">
+          <dt>
+            <a href={rel.permalink}>
+              <img
+                class="img-thumbnail"
+                src={rel.thumbnail || "/images/no-image.svg"}
+                alt={rel.title}
+              />
+            </a>
+          </dt>
+          <dd class="media-body">
+            <p class="entry-date">
+              <i class="fas fa-sync-alt" aria-hidden="true"></i> {rel.dateLabel}
+            </p>
+            <h3 class="entry-title">
+              <a href={rel.permalink}>{rel.title}</a>
+            </h3>
+            {rel.description && <p class="entry-summary">{rel.description}</p>}
+            <div class="entry-meta">
+              {rel.category && (
+                <>
+                  <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                  <a href={rel.category.href} rel="category tag">
+                    {rel.category.name}
+                  </a>
+                  <br />
+                </>
+              )}
+              {rel.tag && (
+                <>
+                  <i class="fas fa-tags" aria-hidden="true"></i>{" "}
+                  <a href={rel.tag.href} rel="tag">
+                    {rel.tag.name}
+                  </a>
+                </>
+              )}
+            </div>
+          </dd>
+        </dl>
+      ))}
+    </div>
+  </aside>
+)}
