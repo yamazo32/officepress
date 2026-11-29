@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-floor-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR043aXQ2Yi1ZZUU/view?usp=sharing&resourcekey=0-8RivKmO8PLvFujHb63Gp9w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 勤務の実働終了時間を求める。
+![](/images/uploads/calc/calc-floor-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR043aXQ2Yi1ZZUU/view?usp=sharing&resourcekey=0-8RivKmO8PLvFujHb63Gp9w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+勤務の実働終了時間を求める。
 
 ## 回答
 

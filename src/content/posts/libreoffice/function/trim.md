@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-trim-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVFVDRHJobVVRbEk/view?usp=sharing&resourcekey=0-m7chM2tm0O_TG3p39twhVQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 語頭の余分なスペースを削除する。
+![](/images/uploads/calc/calc-trim-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVFVDRHJobVVRbEk/view?usp=sharing&resourcekey=0-m7chM2tm0O_TG3p39twhVQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+語頭の余分なスペースを削除する。
 
 ## 回答
 

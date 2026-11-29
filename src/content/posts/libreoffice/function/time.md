@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-time-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWFExYktuQWRtOWc/view?usp=sharing&resourcekey=0-xRbuV5n_bKGRvqalSkm30g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 時・分・秒から時刻（time）を表示する。
+![](/images/uploads/calc/calc-time-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWFExYktuQWRtOWc/view?usp=sharing&resourcekey=0-xRbuV5n_bKGRvqalSkm30g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+時・分・秒から時刻（time）を表示する。
 
 ## 回答
 

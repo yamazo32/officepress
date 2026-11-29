@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-rept-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSUR1VzhiQzVYOFk/view?usp=sharing&resourcekey=0-fmxwnjE3yCrcglTE82eLlQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 洋菓子の評価を★で表す。
+![](/images/uploads/calc/calc-rept-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSUR1VzhiQzVYOFk/view?usp=sharing&resourcekey=0-fmxwnjE3yCrcglTE82eLlQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+洋菓子の評価を★で表す。
 
 ## 回答
 

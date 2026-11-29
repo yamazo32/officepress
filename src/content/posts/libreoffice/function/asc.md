@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-asc-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMlJKOXBSYUtUZDg/view?usp=sharing&resourcekey=0-GaINLLhHoRNKTD8gmc6veQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 全角文字を半角文字に変換する。
+![](/images/uploads/calc/calc-asc-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMlJKOXBSYUtUZDg/view?usp=sharing&resourcekey=0-GaINLLhHoRNKTD8gmc6veQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+全角文字を半角文字に変換する。
 
 ## 回答
 

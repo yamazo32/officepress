@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-lower-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseTJralVzQ3BIekE/view?usp=sharing&resourcekey=0-VqTmRivk61eM7KmHb4vQbg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各アルファベットをすべて小文字表示にする。
+![](/images/uploads/calc/calc-lower-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseTJralVzQ3BIekE/view?usp=sharing&resourcekey=0-VqTmRivk61eM7KmHb4vQbg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各アルファベットをすべて小文字表示にする。
 
 ## 回答
 

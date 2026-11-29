@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-min-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdlFicGFIR1R0NEU/view?usp=sharing&resourcekey=0-aDAGghH9eDfyTS40iNWA6w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 テスト結果から各教科の最低点（最小値）を求める
+![](/images/uploads/calc/calc-min-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdlFicGFIR1R0NEU/view?usp=sharing&resourcekey=0-aDAGghH9eDfyTS40iNWA6w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+テスト結果から各教科の最低点（最小値）を求める
 
 ## 回答
 

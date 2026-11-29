@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-right-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVGdmN2s4b3ZKdTQ/view?usp=sharing&resourcekey=0-xOD713en4i2Ou3DSO3c1DQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列の右端から、4文字を取り出す。
+![](/images/uploads/calc/calc-right-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVGdmN2s4b3ZKdTQ/view?usp=sharing&resourcekey=0-xOD713en4i2Ou3DSO3c1DQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+文字列の右端から、4文字を取り出す。
 
 ## 回答
 

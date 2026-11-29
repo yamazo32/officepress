@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-max-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNHhSb2ZKQVBONjA/view?usp=sharing&resourcekey=0-CL-FUpqlp61Kwae64CposQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 テスト結果から各教科の最高点（最大値）を求める。
+![](/images/uploads/calc/calc-max-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNHhSb2ZKQVBONjA/view?usp=sharing&resourcekey=0-CL-FUpqlp61Kwae64CposQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+テスト結果から各教科の最高点（最大値）を求める。
 
 ## 回答
 

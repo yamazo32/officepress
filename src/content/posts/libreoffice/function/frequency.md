@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-frequency-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZlViVDVKM2lIeFk/view?usp=sharing&resourcekey=0-3Va1507shMj6f47g8BPuBQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 仕入金額の度数分布を求める。
+![](/images/uploads/calc/calc-frequency-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZlViVDVKM2lIeFk/view?usp=sharing&resourcekey=0-3Va1507shMj6f47g8BPuBQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+仕入金額の度数分布を求める。
 
 ## 回答
 

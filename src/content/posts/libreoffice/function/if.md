@@ -31,7 +31,12 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-if-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseF9YZlZaT0ZocHc/view?usp=sharing&resourcekey=0-34uizCpKkFtauFfElJVR_g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 合計点が400点以上の場合は「合格」、それ以外は「不合格」の判定をする。
+![](/images/uploads/calc/calc-if-qes.jpg)
+
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseF9YZlZaT0ZocHc/view?usp=sharing&resourcekey=0-34uizCpKkFtauFfElJVR_g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+合計点が400点以上の場合は「合格」、それ以外は「不合格」の判定をする。
 
 ## 回答
 

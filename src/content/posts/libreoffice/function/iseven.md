@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-iseven-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbGs3blFZQlg4Y2s/view?usp=sharing&resourcekey=0-Z9MZAORFBRQ__yCwbDOI5g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 値が、偶数であるか調べる。
+![](/images/uploads/calc/calc-iseven-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbGs3blFZQlg4Y2s/view?usp=sharing&resourcekey=0-Z9MZAORFBRQ__yCwbDOI5g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+値が、偶数であるか調べる。
 
 ## 回答
 

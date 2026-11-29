@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-minute-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc2MtVXkzbnA2T3M/view?usp=sharing&resourcekey=0-UlXRKiyGQN3G7vgBXyrlYw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 時間から分（minute）を抽出する。
+![](/images/uploads/calc/calc-minute-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc2MtVXkzbnA2T3M/view?usp=sharing&resourcekey=0-UlXRKiyGQN3G7vgBXyrlYw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+時間から分（minute）を抽出する。
 
 ## 回答
 

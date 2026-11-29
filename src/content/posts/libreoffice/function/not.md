@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-not-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOHI4X196SXZBdFU/view?usp=sharing&resourcekey=0-b_crnhrLwCgFRA3hWoC0CA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 NOTによる値1の判定結果を調べる。
+![](/images/uploads/calc/calc-not-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOHI4X196SXZBdFU/view?usp=sharing&resourcekey=0-b_crnhrLwCgFRA3hWoC0CA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+NOTによる値1の判定結果を調べる。
 
 ## 回答
 

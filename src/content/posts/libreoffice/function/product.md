@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-product-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaUQ1cjkzaEJVQjg/view?usp=sharing&resourcekey=0-oirHhchgNL2wbmWkLkntXA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 3つの数値の積を求める。
+![](/images/uploads/calc/calc-product-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaUQ1cjkzaEJVQjg/view?usp=sharing&resourcekey=0-oirHhchgNL2wbmWkLkntXA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+3つの数値の積を求める。
 
 ## 回答
 

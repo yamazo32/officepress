@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-dmax-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaTF4WHV2dE5EMEU/view?usp=sharing&resourcekey=0-UVitqgi6RKW4ris-N0sNhA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 2組の各教科の最高点（最大値）を求める。
+![](/images/uploads/calc/calc-dmax-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaTF4WHV2dE5EMEU/view?usp=sharing&resourcekey=0-UVitqgi6RKW4ris-N0sNhA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+2組の各教科の最高点（最大値）を求める。
 
 ## 回答
 

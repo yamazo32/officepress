@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-hour-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0JkLTJ2RUNZeXc/view?usp=sharing&resourcekey=0-4BMfiRBOK0NB6dGxF76P8Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 時間から時（hour）を抽出する。
+![](/images/uploads/calc/calc-hour-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0JkLTJ2RUNZeXc/view?usp=sharing&resourcekey=0-4BMfiRBOK0NB6dGxF76P8Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+時間から時（hour）を抽出する。
 
 ## 回答
 

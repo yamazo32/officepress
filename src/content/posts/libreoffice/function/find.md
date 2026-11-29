@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-find-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS12SEFBOFVkNHM/view?usp=sharing&resourcekey=0-cJsm2J4yTbM9x2bCOPkXwA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 "客"は何番目に出現するか調べる。
+![](/images/uploads/calc/calc-find-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS12SEFBOFVkNHM/view?usp=sharing&resourcekey=0-cJsm2J4yTbM9x2bCOPkXwA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+"客"は何番目に出現するか調べる。
 
 ## 回答
 

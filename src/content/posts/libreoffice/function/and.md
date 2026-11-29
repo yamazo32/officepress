@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-and-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbUh4NUZhYmVGNTg/view?usp=sharing&resourcekey=0-ZY0DmSHxpCdXxjV0c494oA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 ANDによる値1と値2の判定結果を調べる。
+![](/images/uploads/calc/calc-and-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbUh4NUZhYmVGNTg/view?usp=sharing&resourcekey=0-ZY0DmSHxpCdXxjV0c494oA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+ANDによる値1と値2の判定結果を調べる。
 
 ## 回答
 

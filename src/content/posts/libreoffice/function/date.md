@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-date-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0J6cVBoQTNYWlE/view?usp=sharing&resourcekey=0-1DEZQ6qkiA0L28DTF5TR7Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 年・月・日データから年月日（date）を表示する。
+![](/images/uploads/calc/calc-date-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0J6cVBoQTNYWlE/view?usp=sharing&resourcekey=0-1DEZQ6qkiA0L28DTF5TR7Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+年・月・日データから年月日（date）を表示する。
 
 ## 回答
 

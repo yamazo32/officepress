@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-small-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSkVjNzEySHNGaTA/view?usp=sharing&resourcekey=0-73dwziDM_tX2uogQF3fGTA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 テスト結果から各教科の（小さい方から）2番目の点数を抜き出す。
+![](/images/uploads/calc/calc-small-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSkVjNzEySHNGaTA/view?usp=sharing&resourcekey=0-73dwziDM_tX2uogQF3fGTA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+テスト結果から各教科の（小さい方から）2番目の点数を抜き出す。
 
 ## 回答
 

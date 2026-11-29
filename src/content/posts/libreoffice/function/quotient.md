@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-quotient-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR0dDWlVib3VKckE/view?usp=sharing&resourcekey=0-UkNDiq7FNxWORQbpOFWlbA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 1,500円分のビール券で、336円のビールを何本買える？
+![](/images/uploads/calc/calc-quotient-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR0dDWlVib3VKckE/view?usp=sharing&resourcekey=0-UkNDiq7FNxWORQbpOFWlbA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+1,500円分のビール券で、336円のビールを何本買える？
 
 ## 回答
 

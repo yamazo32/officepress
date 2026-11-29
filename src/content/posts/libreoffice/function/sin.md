@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-sin-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQlZ5Qmh2c3FySVU/view?usp=sharing&resourcekey=0-4ptY5qptjkF1U07P7mXQZQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 0°/30°/45°/60°/90°の正弦値を求める。（角度をラジアンに変換後）
+![](/images/uploads/calc/calc-sin-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQlZ5Qmh2c3FySVU/view?usp=sharing&resourcekey=0-4ptY5qptjkF1U07P7mXQZQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+0°/30°/45°/60°/90°の正弦値を求める。（角度をラジアンに変換後）
 
 ## 回答
 

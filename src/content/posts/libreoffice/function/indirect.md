@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-indirect-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMUpWTEF1b1JMVDA/view?usp=sharing&resourcekey=0-wSKlId3Yrt5u5HkyvCTSmw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 セルC9からC11にある文字列を参照し、そのセルのデータを引き出す。
+![](/images/uploads/calc/calc-indirect-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMUpWTEF1b1JMVDA/view?usp=sharing&resourcekey=0-wSKlId3Yrt5u5HkyvCTSmw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+セルC9からC11にある文字列を参照し、そのセルのデータを引き出す。
 
 ## 回答
 

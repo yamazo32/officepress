@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-average-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR1luQ0JzdEdhNHc/view?usp=sharing&resourcekey=0-bM0sgnMlaY3e1qXsbQQ9fw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各科目の平均値を求める。
+![](/images/uploads/calc/calc-average-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR1luQ0JzdEdhNHc/view?usp=sharing&resourcekey=0-bM0sgnMlaY3e1qXsbQQ9fw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各科目の平均値を求める。
 
 ## 回答
 

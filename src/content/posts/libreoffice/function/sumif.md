@@ -34,7 +34,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-sumif-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdUxZeDhIVG1VNHM/view?usp=sharing&resourcekey=0-erw3Dly9q0upw0hlMxVXag)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 売り上げたステテコの合計を求める。
+![](/images/uploads/calc/calc-sumif-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdUxZeDhIVG1VNHM/view?usp=sharing&resourcekey=0-erw3Dly9q0upw0hlMxVXag)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+売り上げたステテコの合計を求める。
 
 ## 回答
 

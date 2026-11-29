@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-column-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVXpRR0N2eWZvSkU/view?usp=sharing&resourcekey=0-5TlgdVXdlLXPD2hzA91N7Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 セルの列番号を調べる。
+![](/images/uploads/calc/calc-column-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVXpRR0N2eWZvSkU/view?usp=sharing&resourcekey=0-5TlgdVXdlLXPD2hzA91N7Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+セルの列番号を調べる。
 
 ## 回答
 

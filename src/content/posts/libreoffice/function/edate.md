@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-edate-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseHBPMFlGUWxFTTQ/view?usp=sharing&resourcekey=0-MXSL4SyxUpAkr4vabfF1Yg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 請求日から2ヵ月後の支払日を求める。
+![](/images/uploads/calc/calc-edate-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseHBPMFlGUWxFTTQ/view?usp=sharing&resourcekey=0-MXSL4SyxUpAkr4vabfF1Yg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+請求日から2ヵ月後の支払日を求める。
 
 ## 回答
 

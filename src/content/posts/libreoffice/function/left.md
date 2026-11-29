@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-left-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMXQ3Vy16amZ0a2M/view?usp=sharing&resourcekey=0-pM_aT_SvOUTyNgT1mJA4Xg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列の左端から、3文字を取り出す。
+![](/images/uploads/calc/calc-left-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMXQ3Vy16amZ0a2M/view?usp=sharing&resourcekey=0-pM_aT_SvOUTyNgT1mJA4Xg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+文字列の左端から、3文字を取り出す。
 
 ## 回答
 

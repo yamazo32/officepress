@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-dsum-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVDRwYlh4UlBfUW8/view?usp=sharing&resourcekey=0-QrioY4HZPDKTZrvsPhqlEQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 表の中から「ジーンズ」と「ステテコ」の合計金額を求める。
+![](/images/uploads/calc/calc-dsum-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVDRwYlh4UlBfUW8/view?usp=sharing&resourcekey=0-QrioY4HZPDKTZrvsPhqlEQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+表の中から「ジーンズ」と「ステテコ」の合計金額を求める。
 
 ## 回答
 

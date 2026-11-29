@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-month-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUjR6VGYwaUdyU28/view?usp=sharing&resourcekey=0-HJjdt7QA9sghAuG_q1zHcA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 生年月日から月（month）を抽出する。
+![](/images/uploads/calc/calc-month-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUjR6VGYwaUdyU28/view?usp=sharing&resourcekey=0-HJjdt7QA9sghAuG_q1zHcA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+生年月日から月（month）を抽出する。
 
 ## 回答
 

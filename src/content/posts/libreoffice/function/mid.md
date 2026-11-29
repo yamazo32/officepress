@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-mid-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMWNQdFpJUHJJdDg/view?usp=sharing&resourcekey=0-XjC80MYDpGlrKGw7pniLrA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列の4番目から、3文字を取り出す。
+![](/images/uploads/calc/calc-mid-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMWNQdFpJUHJJdDg/view?usp=sharing&resourcekey=0-XjC80MYDpGlrKGw7pniLrA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+文字列の4番目から、3文字を取り出す。
 
 ## 回答
 

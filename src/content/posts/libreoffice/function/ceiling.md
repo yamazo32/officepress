@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-ceiling-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsODhQVndqbnpOYkU/view?usp=sharing&resourcekey=0-Qj3ihUVsUwnaF6xzRMBghw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 勤務の実働開始時間を求める。
+![](/images/uploads/calc/calc-ceiling-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsODhQVndqbnpOYkU/view?usp=sharing&resourcekey=0-Qj3ihUVsUwnaF6xzRMBghw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+勤務の実働開始時間を求める。
 
 ## 回答
 

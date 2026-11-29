@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-median-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMndGSk1fdkoxSjg/view?usp=sharing&resourcekey=0-sktmyTObtLf4sGmceutxPQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各教科の中央値を求める。
+![](/images/uploads/calc/calc-median-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMndGSk1fdkoxSjg/view?usp=sharing&resourcekey=0-sktmyTObtLf4sGmceutxPQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各教科の中央値を求める。
 
 ## 回答
 

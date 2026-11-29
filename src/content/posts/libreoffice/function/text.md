@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-text-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMlZ6WWw5bnBhUGM/view?usp=sharing&resourcekey=0-d-BUhZiPix_7OjbWEyrnBg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各数値を、文字列に変換する
+![](/images/uploads/calc/calc-text-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMlZ6WWw5bnBhUGM/view?usp=sharing&resourcekey=0-d-BUhZiPix_7OjbWEyrnBg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各数値を、文字列に変換する
 
 ## 回答
 

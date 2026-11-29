@@ -33,7 +33,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-weekday-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsS0xlTVV3NmVDd28/view?usp=sharing&resourcekey=0-MTHvBaoxNn2WC6z9_7jNIA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 日付から曜日に対応する数値を表示する。
+![](/images/uploads/calc/calc-weekday-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsS0xlTVV3NmVDd28/view?usp=sharing&resourcekey=0-MTHvBaoxNn2WC6z9_7jNIA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+日付から曜日に対応する数値を表示する。
 
 ## 回答
 

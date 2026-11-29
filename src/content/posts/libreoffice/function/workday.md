@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-workday-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzZTLVJhTlY3QkU/view?usp=sharing&resourcekey=0-_yuTmbsUWFzdIL135-WaCQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 2014年7月1日から、5営業日後の日付を求める。
+![](/images/uploads/calc/calc-workday-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzZTLVJhTlY3QkU/view?usp=sharing&resourcekey=0-_yuTmbsUWFzdIL135-WaCQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+2014年7月1日から、5営業日後の日付を求める。
 
 ## 回答
 

@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-proper-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUEYxVElUMjNvdms/view?usp=sharing&resourcekey=0-jM6XK-6JpicN_eoNF4dk1w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各アルファベットの先頭文字をすべて大文字表示にする。
+![](/images/uploads/calc/calc-proper-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUEYxVElUMjNvdms/view?usp=sharing&resourcekey=0-jM6XK-6JpicN_eoNF4dk1w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各アルファベットの先頭文字をすべて大文字表示にする。
 
 ## 回答
 

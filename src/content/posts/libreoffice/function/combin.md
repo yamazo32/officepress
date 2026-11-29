@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-  ![](/images/uploads/calc/calc-combin-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscUZRWXVkX25RWjA/view?usp=sharing&resourcekey=0-roYN3sV0SNxDO60P8tS6mw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各総数から抜取数分とるときの組合せの数を求める。
+  ![](/images/uploads/calc/calc-combin-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscUZRWXVkX25RWjA/view?usp=sharing&resourcekey=0-roYN3sV0SNxDO60P8tS6mw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各総数から抜取数分とるときの組合せの数を求める。
 
 ## 回答
 

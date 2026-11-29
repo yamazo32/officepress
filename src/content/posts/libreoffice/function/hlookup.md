@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-hlookup-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVVVVbVdibnhPeUE/view?usp=sharing&resourcekey=0-78ZraHnM-FtMLHH6wGLdww)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 成績表から、阿部友美の各項目の値を引き出す。
+![](/images/uploads/calc/calc-hlookup-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVVVVbVdibnhPeUE/view?usp=sharing&resourcekey=0-78ZraHnM-FtMLHH6wGLdww)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+成績表から、阿部友美の各項目の値を引き出す。
 
 ## 回答
 

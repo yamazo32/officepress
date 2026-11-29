@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-countblank-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRTRhN04tNllZaFk/view?usp=sharing&resourcekey=0-OydWQjQnPGuMFM0eQ43H5g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 仕入のない業者の数を求める。
+![](/images/uploads/calc/calc-countblank-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRTRhN04tNllZaFk/view?usp=sharing&resourcekey=0-OydWQjQnPGuMFM0eQ43H5g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+仕入のない業者の数を求める。
 
 ## 回答
 

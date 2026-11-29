@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-power-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZk5SNkVMaElDMGs/view?usp=sharing&resourcekey=0-9zCNOdRE0yIgm4Fx0PYMmg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各数値の、3のべき乗を求める。
+![](/images/uploads/calc/calc-power-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZk5SNkVMaElDMGs/view?usp=sharing&resourcekey=0-9zCNOdRE0yIgm4Fx0PYMmg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各数値の、3のべき乗を求める。
 
 ## 回答
 

@@ -44,7 +44,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-cell-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsemNaS0I0MmlEQjQ/view?usp=sharing&resourcekey=0-PZIz3vk4_YR0RDharR0GXA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 セル「E2」の書式・位置・内容などの情報を検査する。
+![](/images/uploads/calc/calc-cell-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsemNaS0I0MmlEQjQ/view?usp=sharing&resourcekey=0-PZIz3vk4_YR0RDharR0GXA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+セル「E2」の書式・位置・内容などの情報を検査する。
 
 ## 回答
 

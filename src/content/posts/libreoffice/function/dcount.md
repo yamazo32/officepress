@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-dcount-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscGhnZHBGUk9fYVE/view?usp=sharing&resourcekey=0-0Yg6RbteG6mjpFrOTkMg9g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 身長が170cm以上の人数を調べる。
+![](/images/uploads/calc/calc-dcount-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscGhnZHBGUk9fYVE/view?usp=sharing&resourcekey=0-0Yg6RbteG6mjpFrOTkMg9g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+身長が170cm以上の人数を調べる。
 
 ## 回答
 

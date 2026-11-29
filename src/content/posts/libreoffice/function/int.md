@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-int-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVWh5VENna2V0ejQ/view?usp=sharing&resourcekey=0-V-ZT6EKWShzTUO6muKyWqA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 小数点以下を切り捨て、最も近い整数にする。
+![](/images/uploads/calc/calc-int-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVWh5VENna2V0ejQ/view?usp=sharing&resourcekey=0-V-ZT6EKWShzTUO6muKyWqA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+小数点以下を切り捨て、最も近い整数にする。
 
 ## 回答
 

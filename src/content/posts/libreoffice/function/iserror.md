@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-iserror-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT0hVbmNWa3VhVXM/view?usp=sharing&resourcekey=0-UkY2bMW_88xezBaTj_1K7g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各セルの値が、エラーかどうかを調べる。
+![](/images/uploads/calc/calc-iserror-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT0hVbmNWa3VhVXM/view?usp=sharing&resourcekey=0-UkY2bMW_88xezBaTj_1K7g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各セルの値が、エラーかどうかを調べる。
 
 ## 回答
 

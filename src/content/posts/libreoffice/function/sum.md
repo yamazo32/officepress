@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-sum-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsYlFoQ1prMGJPanc/view?usp=sharing&resourcekey=0-izV2OlLw1J0_Z0A2vH_L-A)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 売り上げた商品の合計を求める。
+![](/images/uploads/calc/calc-sum-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsYlFoQ1prMGJPanc/view?usp=sharing&resourcekey=0-izV2OlLw1J0_Z0A2vH_L-A)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+売り上げた商品の合計を求める。
 
 ## 回答
 

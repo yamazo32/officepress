@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-substitute-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdFFXZjYxbDl5aXM/view?usp=sharing&resourcekey=0-7EkWni5STfG0LWP9Afhg1g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 旧市町村表示を、新市町村表示に変更する。
+![](/images/uploads/calc/calc-substitute-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdFFXZjYxbDl5aXM/view?usp=sharing&resourcekey=0-7EkWni5STfG0LWP9Afhg1g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+旧市町村表示を、新市町村表示に変更する。
 
 ## 回答
 

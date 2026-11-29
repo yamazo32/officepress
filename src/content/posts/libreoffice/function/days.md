@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-days-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRlFwTVFpbVBDelU/view?usp=sharing&resourcekey=0-EXMhYRbSY-Kbm7Nr8R_2uQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 二つの年月日から経過日数を求める。
+![](/images/uploads/calc/calc-days-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRlFwTVFpbVBDelU/view?usp=sharing&resourcekey=0-EXMhYRbSY-Kbm7Nr8R_2uQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+二つの年月日から経過日数を求める。
 
 ## 回答
 

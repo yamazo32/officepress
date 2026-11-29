@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-fact-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscHdvMzZMWkdOT0k/view?usp=sharing&resourcekey=0-WcClZF_0-OT_AcnCtQnMdA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各数値の階乗を求める。
+![](/images/uploads/calc/calc-fact-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscHdvMzZMWkdOT0k/view?usp=sharing&resourcekey=0-WcClZF_0-OT_AcnCtQnMdA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各数値の階乗を求める。
 
 ## 回答
 

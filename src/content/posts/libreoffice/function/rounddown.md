@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-rounddown-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT1M5WGdmUEZoTUU/view?usp=sharing&resourcekey=0-iIxLK7mlx4zxCEECE0yWUQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 各商品の消費税を求める。（小数点以下は切り捨て）
+![](/images/uploads/calc/calc-rounddown-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT1M5WGdmUEZoTUU/view?usp=sharing&resourcekey=0-iIxLK7mlx4zxCEECE0yWUQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+各商品の消費税を求める。（小数点以下は切り捨て）
 
 ## 回答
 

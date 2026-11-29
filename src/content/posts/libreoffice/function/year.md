@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-year-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVWJ1MVhGdzUzNXM/view?usp=sharing&resourcekey=0-6Dvk-x0xOKHfOTXO_aJBBA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 生年月日から年（year）を抽出する。
+![](/images/uploads/calc/calc-year-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVWJ1MVhGdzUzNXM/view?usp=sharing&resourcekey=0-6Dvk-x0xOKHfOTXO_aJBBA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+生年月日から年（year）を抽出する。
 
 ## 回答
 

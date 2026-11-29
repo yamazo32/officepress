@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-isnumber-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQ0xnSDMwVHVkU0k/view?usp=sharing&resourcekey=0-SBaGpHYV_zqPMDt1JC7Teg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 値が、数値であるのか調べる。
+![](/images/uploads/calc/calc-isnumber-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQ0xnSDMwVHVkU0k/view?usp=sharing&resourcekey=0-SBaGpHYV_zqPMDt1JC7Teg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+値が、数値であるのか調べる。
 
 ## 回答
 

@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-second-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWWpPRTBlM2ZOb1U/view?usp=sharing&resourcekey=0-sXeseJUSMF1OA32w88CVCA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 時間から秒（second）を抽出する。
+![](/images/uploads/calc/calc-second-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWWpPRTBlM2ZOb1U/view?usp=sharing&resourcekey=0-sXeseJUSMF1OA32w88CVCA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+時間から秒（second）を抽出する。
 
 ## 回答
 

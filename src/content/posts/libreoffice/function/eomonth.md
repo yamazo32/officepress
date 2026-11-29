@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-eomonth-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNFo4OGZwX243WGM/view?usp=sharing&resourcekey=0-yuMiMn6MghrwDaF2D4xiUw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 請求日から2ヵ月後の月末日付を求める。
+![](/images/uploads/calc/calc-eomonth-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNFo4OGZwX243WGM/view?usp=sharing&resourcekey=0-yuMiMn6MghrwDaF2D4xiUw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+請求日から2ヵ月後の月末日付を求める。
 
 ## 回答
 

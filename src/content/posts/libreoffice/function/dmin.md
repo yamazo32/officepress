@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-dmin-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbEJLQTh6eWlxUFE/view?usp=sharing&resourcekey=0-JdOTFHglyxRJqQ4J2GQxzw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 2組の各教科の最低点（最小値）を求める。
+![](/images/uploads/calc/calc-dmin-qes.jpg)
+
+【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbEJLQTh6eWlxUFE/view?usp=sharing&resourcekey=0-JdOTFHglyxRJqQ4J2GQxzw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+
+2組の各教科の最低点（最小値）を求める。
 
 ## 回答
 
