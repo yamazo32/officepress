@@ -33,7 +33,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-weekday-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1B34mkvaw0exW5zlObfXb8unJ-KnDly7O-DevR22nEkc/edit?usp=sharing)】 日付から曜日に対応する数値を表示する。
+![](/images/uploads/spreadsheet/spread-weekday-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1B34mkvaw0exW5zlObfXb8unJ-KnDly7O-DevR22nEkc/edit?usp=sharing)】
+
+日付から曜日に対応する数値を表示する。
 
 ## 回答
 

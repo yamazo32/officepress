@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dmax-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1urxUq0WF-yBW0K80oxmu2G3Cyl3nxwpaKMBhHaWGtgs/edit?usp=sharing)】 2組の各教科の最高点（最大値）を求める。
+![](/images/uploads/spreadsheet/spread-dmax-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1urxUq0WF-yBW0K80oxmu2G3Cyl3nxwpaKMBhHaWGtgs/edit?usp=sharing)】
+
+2組の各教科の最高点（最大値）を求める。
 
 ## 回答
 

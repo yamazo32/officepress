@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-dcount-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYlZhaERwNTY2YU0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-8bbQ0XxvIhNYfxYPmwEQzg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 身長が170cm以上の人数を調べる
+![](/images/uploads/excel/excel-dcount-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYlZhaERwNTY2YU0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-8bbQ0XxvIhNYfxYPmwEQzg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+身長が170cm以上の人数を調べる
 
 ## 回答
 

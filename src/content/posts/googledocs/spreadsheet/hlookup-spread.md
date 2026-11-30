@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-hlookup-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ij2gytWuHhOk_jbzMPHBLPH3tyOlAL5mwGnWzG6ix-w/edit?usp=sharing)】 成績表から、5行目（阿部友美）の各項目の値を引き出す。
+![](/images/uploads/spreadsheet/spread-hlookup-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ij2gytWuHhOk_jbzMPHBLPH3tyOlAL5mwGnWzG6ix-w/edit?usp=sharing)】
+
+成績表から、5行目（阿部友美）の各項目の値を引き出す。
 
 ## 回答
 

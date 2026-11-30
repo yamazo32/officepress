@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-search-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Yux_R1C5zhq6P9E_VSwZxauELxluchI6KkxW_LY3yPQ/edit?usp=sharing)】 文字列「県」は何番目に出現するか調べる。
+![](/images/uploads/spreadsheet/spread-search-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Yux_R1C5zhq6P9E_VSwZxauELxluchI6KkxW_LY3yPQ/edit?usp=sharing)】
+
+文字列「県」は何番目に出現するか調べる。
 
 ## 回答
 

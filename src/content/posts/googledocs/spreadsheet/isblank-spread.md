@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-isblank-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Uw-YYwLBmg98Bn3lCS3syrG8D9ZTExawcGdrZhMfmy4/edit?usp=sharing)】 各セルに、値があるかどうかを調べる。(空白の場合、Trueを返す)
+![](/images/uploads/spreadsheet/spread-isblank-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Uw-YYwLBmg98Bn3lCS3syrG8D9ZTExawcGdrZhMfmy4/edit?usp=sharing)】
+
+各セルに、値があるかどうかを調べる。(空白の場合、Trueを返す)
 
 ## 回答
 

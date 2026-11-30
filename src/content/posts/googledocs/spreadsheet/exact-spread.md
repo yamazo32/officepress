@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-exact-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WjAKr273spGQx_o8j_Ydg7-CjxHZrymBv5d-cbGvngY/edit?usp=sharing)】 2つの文字列を比較する。
+![](/images/uploads/spreadsheet/spread-exact-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WjAKr273spGQx_o8j_Ydg7-CjxHZrymBv5d-cbGvngY/edit?usp=sharing)】
+
+2つの文字列を比較する。
 
 ## 回答
 

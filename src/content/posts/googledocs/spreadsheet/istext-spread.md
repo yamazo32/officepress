@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-istext-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mrvfXOGZOJZc7PEOEVBc_wsFTc3Y8Wa0yVxbE5VUGtI/edit?usp=sharing)】 値が、テキストであるのか調べる。
+![](/images/uploads/spreadsheet/spread-istext-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mrvfXOGZOJZc7PEOEVBc_wsFTc3Y8Wa0yVxbE5VUGtI/edit?usp=sharing)】
+
+値が、テキストであるのか調べる。
 
 ## 回答
 

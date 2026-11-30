@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-year-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1S9lEh0NQWTczn25zn2_4YfwEy0SPlLuzbGkr5vmw6VQ/edit?usp=sharing)】 生年月日から年（year）を抽出する。
+![](/images/uploads/spreadsheet/spread-year-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1S9lEh0NQWTczn25zn2_4YfwEy0SPlLuzbGkr5vmw6VQ/edit?usp=sharing)】
+
+生年月日から年（year）を抽出する。
 
 ## 回答
 

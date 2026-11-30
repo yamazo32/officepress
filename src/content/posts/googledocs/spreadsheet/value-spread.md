@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-value-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1-H0BE8yBk5LI8xCVM3UDhbP8akgTC4owh6xy69KCxOc/edit?usp=sharing)】 各文字列を、数値に変換する。
+![](/images/uploads/spreadsheet/spread-value-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1-H0BE8yBk5LI8xCVM3UDhbP8akgTC4owh6xy69KCxOc/edit?usp=sharing)】
+
+各文字列を、数値に変換する。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-min-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1RoQ-A2dUW8k_TEgPH8wpbaMSf7dPP25z9eLS9yqQx-0/edit?usp=sharing)】 テスト結果から各教科の最低点（最小値）を求める
+![](/images/uploads/spreadsheet/spread-min-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1RoQ-A2dUW8k_TEgPH8wpbaMSf7dPP25z9eLS9yqQx-0/edit?usp=sharing)】
+
+テスト結果から各教科の最低点（最小値）を求める
 
 ## 回答
 

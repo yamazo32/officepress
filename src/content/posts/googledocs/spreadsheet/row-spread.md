@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-row-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nNzRkI_vX5pm4qQRNsaTDkZuoex9r59AN7dvg9TbZNM/edit?usp=sharing)】 各セルの行番号を調べる。
+![](/images/uploads/spreadsheet/spread-row-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nNzRkI_vX5pm4qQRNsaTDkZuoex9r59AN7dvg9TbZNM/edit?usp=sharing)】
+
+各セルの行番号を調べる。
 
 ## 回答
 

@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-sin-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Me70x6APDToSGyMPN4wmw0wmQ8ZDquAkYoEjaJgqx7c/edit?usp=sharing)】 0°/30°/45°/60°/90°の正弦値を求める。（角度をラジアンに変換後）
+![](/images/uploads/spreadsheet/spread-sin-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Me70x6APDToSGyMPN4wmw0wmQ8ZDquAkYoEjaJgqx7c/edit?usp=sharing)】
+
+0°/30°/45°/60°/90°の正弦値を求める。（角度をラジアンに変換後）
 
 ## 回答
 

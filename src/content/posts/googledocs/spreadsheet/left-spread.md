@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-left-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1hyCk60XRx09xzM3NzzIIAgW_ZaJcdfaF_-zT7AnqTxs/edit?usp=sharing)】 文字列の左端から、3文字を取り出す。
+![](/images/uploads/spreadsheet/spread-left-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1hyCk60XRx09xzM3NzzIIAgW_ZaJcdfaF_-zT7AnqTxs/edit?usp=sharing)】
+
+文字列の左端から、3文字を取り出す。
 
 ## 回答
 

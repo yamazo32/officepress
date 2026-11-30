@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-cos-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1As2xuZByLN4q_T8aQByIIGLZ9s-96zD7bSWloc3u5z8/edit?usp=sharing)】 0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
+![](/images/uploads/spreadsheet/spread-cos-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1As2xuZByLN4q_T8aQByIIGLZ9s-96zD7bSWloc3u5z8/edit?usp=sharing)】
+
+0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
 
 ## 回答
 

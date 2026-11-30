@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-log10-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1d__2mCYBpOrlCBxIpdOC0PFWOE452B79le3Dqv-RRKE/edit?usp=sharing)】 各数値の、常用対数を求める。
+![](/images/uploads/spreadsheet/spread-log10-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1d__2mCYBpOrlCBxIpdOC0PFWOE452B79le3Dqv-RRKE/edit?usp=sharing)】
+
+各数値の、常用対数を求める。
 
 ## 回答
 

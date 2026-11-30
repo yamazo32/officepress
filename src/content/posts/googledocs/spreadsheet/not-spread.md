@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-not-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1yzJZV7I1UyHcuK3JI-boZhaP_StXhL7t68qjc6hTIVU/edit?usp=sharing)】 NOTによる値1の判定結果を調べる。
+![](/images/uploads/spreadsheet/spread-not-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1yzJZV7I1UyHcuK3JI-boZhaP_StXhL7t68qjc6hTIVU/edit?usp=sharing)】
+
+NOTによる値1の判定結果を調べる。
 
 ## 回答
 

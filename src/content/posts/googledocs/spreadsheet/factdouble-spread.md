@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-factdouble-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1fXE4HbO8ATREW3Z_1ViyPJu696IUHN5wmGfAonnpr80/edit?usp=sharing)】 各数値の二重階乗を求める。
+![](/images/uploads/spreadsheet/spread-factdouble-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1fXE4HbO8ATREW3Z_1ViyPJu696IUHN5wmGfAonnpr80/edit?usp=sharing)】
+
+各数値の二重階乗を求める。
 
 ## 回答
 

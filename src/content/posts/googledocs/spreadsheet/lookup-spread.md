@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-lookup-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mDjFYZtWStgb4hXRxvxYiomX9nvATXGNgWCfcdrC9TA/edit?usp=sharing)】 商品管理表のIDに対する商品名と価格を求める。
+![](/images/uploads/spreadsheet/spread-lookup-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mDjFYZtWStgb4hXRxvxYiomX9nvATXGNgWCfcdrC9TA/edit?usp=sharing)】
+
+商品管理表のIDに対する商品名と価格を求める。
 
 ## 回答
 

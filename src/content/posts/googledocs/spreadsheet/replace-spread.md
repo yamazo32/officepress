@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-replace-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1uMMVLgzGyo0PupVvEK86hJq10V-h4PFXFQLYESxXfcs/edit?usp=sharing)】 各文字列を、文字の位置と文字数を指定して置換する。
+![](/images/uploads/spreadsheet/spread-replace-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1uMMVLgzGyo0PupVvEK86hJq10V-h4PFXFQLYESxXfcs/edit?usp=sharing)】
+
+各文字列を、文字の位置と文字数を指定して置換する。
 
 ## 回答
 

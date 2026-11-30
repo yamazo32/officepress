@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-month-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1lJEQNef7f5znr1Pq5b8mEXMbaWyqzFI8RgcytWx7GFY/edit?usp=sharing)】 生年月日から月（month）を抽出する。
+![](/images/uploads/spreadsheet/spread-month-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1lJEQNef7f5znr1Pq5b8mEXMbaWyqzFI8RgcytWx7GFY/edit?usp=sharing)】
+
+生年月日から月（month）を抽出する。
 
 ## 回答
 

@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-workday-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsa0lxOXptRWRxclE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zUzE18jqNJu6hMF9GiT5AQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 2014年8月1日から、14営業日後の日付を求める。
+![](/images/uploads/excel/excel-workday-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsa0lxOXptRWRxclE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zUzE18jqNJu6hMF9GiT5AQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+2014年8月1日から、14営業日後の日付を求める。
 
 ## 回答
 

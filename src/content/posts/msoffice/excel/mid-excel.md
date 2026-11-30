@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-mid-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsOUhaSThhbXM3b1U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-kOCJr4PZauD6H4CYQ6fPlQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 文字列の4番目から、3文字を取り出す。
+![](/images/uploads/excel/excel-mid-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsOUhaSThhbXM3b1U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-kOCJr4PZauD6H4CYQ6fPlQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+文字列の4番目から、3文字を取り出す。
 
 ## 回答
 

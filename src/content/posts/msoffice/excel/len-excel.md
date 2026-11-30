@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-len-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdVBZQzRwa3Q3Vm8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-0iLWcrwM25xAUj-RWop-3A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 各文字列の文字数を求める。
+![](/images/uploads/excel/excel-len-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdVBZQzRwa3Q3Vm8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-0iLWcrwM25xAUj-RWop-3A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+各文字列の文字数を求める。
 
 ## 回答
 

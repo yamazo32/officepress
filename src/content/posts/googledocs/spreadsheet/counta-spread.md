@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-counta-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/19lEZmO_QbR_FmY2JPOLqEhwXMFhigvcDiE9McfEesmQ/edit?usp=sharing)】 商品を仕入れた業者の数を求める。
+![](/images/uploads/spreadsheet/spread-counta-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/19lEZmO_QbR_FmY2JPOLqEhwXMFhigvcDiE9McfEesmQ/edit?usp=sharing)】
+
+商品を仕入れた業者の数を求める。
 
 ## 回答
 

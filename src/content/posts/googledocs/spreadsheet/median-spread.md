@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-median-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1hwFmEO3S-NFWK9IwbJnVV-muB0djdQr0ZLQ-o2Wvvik/edit?usp=sharing)】 各教科の点数の中央値を求める。
+![](/images/uploads/spreadsheet/spread-median-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1hwFmEO3S-NFWK9IwbJnVV-muB0djdQr0ZLQ-o2Wvvik/edit?usp=sharing)】
+
+各教科の点数の中央値を求める。
 
 ## 回答
 

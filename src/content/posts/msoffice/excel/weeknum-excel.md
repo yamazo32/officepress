@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-weeknum-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsd1NTVGNfa3lYTlE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-_RzWYpy_kIl9jlWjJ7yzsA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 各日付が2014年の何週目になるのか？
+![](/images/uploads/excel/excel-weeknum-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsd1NTVGNfa3lYTlE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-_RzWYpy_kIl9jlWjJ7yzsA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+各日付が2014年の何週目になるのか？
 
 ## 回答
 

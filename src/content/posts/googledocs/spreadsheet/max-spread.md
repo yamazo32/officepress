@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-max-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1dMURGM231v2ZsmUpOjeCkbNMtL-UcqR6ipq9PrQMfnw/edit?usp=sharing)】 テスト結果から各教科の最高点（最大値）を求める。
+![](/images/uploads/spreadsheet/spread-max-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1dMURGM231v2ZsmUpOjeCkbNMtL-UcqR6ipq9PrQMfnw/edit?usp=sharing)】
+
+テスト結果から各教科の最高点（最大値）を求める。
 
 ## 回答
 

@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-choose-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NRyMIdYyfE8DunQnVpz39kEelxsGRqlYG6HrRkszijE/edit?usp=sharing)】 商品リストの4行目に対応する商品名を取り出す。
+![](/images/uploads/spreadsheet/spread-choose-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NRyMIdYyfE8DunQnVpz39kEelxsGRqlYG6HrRkszijE/edit?usp=sharing)】
+
+商品リストの4行目に対応する商品名を取り出す。
 
 ## 回答
 

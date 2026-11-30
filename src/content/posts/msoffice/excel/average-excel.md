@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-average-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTWVDS3d5VTdEazQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-v0TgT8rMB2LpbWLUHfGJOg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 各科目の平均値を求める。
+![](/images/uploads/excel/excel-average-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTWVDS3d5VTdEazQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-v0TgT8rMB2LpbWLUHfGJOg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+各科目の平均値を求める。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-averagea-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1kdwZjWcRBKfUdoBx1EMi24sNhLN7y6mErb8dQgA41vk/edit?usp=sharing)】 各科目の平均値を求める。
+![](/images/uploads/spreadsheet/spread-averagea-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1kdwZjWcRBKfUdoBx1EMi24sNhLN7y6mErb8dQgA41vk/edit?usp=sharing)】
+
+各科目の平均値を求める。
 
 ## 回答
 

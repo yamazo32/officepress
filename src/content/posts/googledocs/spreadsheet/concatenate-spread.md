@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-concatenate-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1BJOE_Muy2ruiKZfvRC2JYnRWNQ2aVhrKeKhH92Dyxtw/edit?usp=sharing)】 各文字列を結合し1つにまとめる。
+![](/images/uploads/spreadsheet/spread-concatenate-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1BJOE_Muy2ruiKZfvRC2JYnRWNQ2aVhrKeKhH92Dyxtw/edit?usp=sharing)】
+
+各文字列を結合し1つにまとめる。
 
 ## 回答
 

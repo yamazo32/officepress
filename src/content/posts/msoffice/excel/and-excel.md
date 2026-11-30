@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-and-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWkk2c1FvWklHX1k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-dqNjS4rIUiXVJgPGo0xdXQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> ANDによる値1と値2の判定結果を調べる。
+![](/images/uploads/excel/excel-and-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWkk2c1FvWklHX1k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-dqNjS4rIUiXVJgPGo0xdXQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+ANDによる値1と値2の判定結果を調べる。
 
 ## 回答
 

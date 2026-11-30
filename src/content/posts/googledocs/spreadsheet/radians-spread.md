@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-radians-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1z3n0396fjfzZgBLax8NkxL997ztoYg7LJpV-mECX_Ic/edit?usp=sharing)】 0°/30°/45°/60°/90°をラジアンに変換する。
+![](/images/uploads/spreadsheet/spread-radians-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1z3n0396fjfzZgBLax8NkxL997ztoYg7LJpV-mECX_Ic/edit?usp=sharing)】
+
+0°/30°/45°/60°/90°をラジアンに変換する。
 
 ## 回答
 

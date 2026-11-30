@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-combin-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1U1h3MqUqkSVtIp6yBzO0N8LuRtkRgnZtVYv75kw6bco/edit?usp=sharing)】 各総数から抜取数分とるときの組合せの数を求める。
+![](/images/uploads/spreadsheet/spread-combin-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1U1h3MqUqkSVtIp6yBzO0N8LuRtkRgnZtVYv75kw6bco/edit?usp=sharing)】
+
+各総数から抜取数分とるときの組合せの数を求める。
 
 ## 回答
 

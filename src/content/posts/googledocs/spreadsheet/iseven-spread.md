@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-iseven-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1PilEg7x7zjC4D_UsUNQ-WrMkSScO-6pS7CYvH61MJoA/edit?usp=sharing)】 値が、偶数であるか調べる。
+![](/images/uploads/spreadsheet/spread-iseven-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1PilEg7x7zjC4D_UsUNQ-WrMkSScO-6pS7CYvH61MJoA/edit?usp=sharing)】
+
+値が、偶数であるか調べる。
 
 ## 回答
 

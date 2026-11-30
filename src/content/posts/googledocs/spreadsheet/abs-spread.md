@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-abs-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1S0AlsH3RlDgnWg5RZxFUt-EyyzFINHaNf8aAFQpWtbc/edit?usp=sharing)】 各数値の絶対値を求める。
+![](/images/uploads/spreadsheet/spread-abs-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1S0AlsH3RlDgnWg5RZxFUt-EyyzFINHaNf8aAFQpWtbc/edit?usp=sharing)】
+
+各数値の絶対値を求める。
 
 ## 回答
 

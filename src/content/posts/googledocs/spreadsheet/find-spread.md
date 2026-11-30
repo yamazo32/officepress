@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-find-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1YTWmWJ-6Y50JOjeuXOcM2nu2XNikz21hHTbRVJCnqJE/edit?usp=sharing)】 "客"は何番目に出現するか調べる。
+![](/images/uploads/spreadsheet/spread-find-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1YTWmWJ-6Y50JOjeuXOcM2nu2XNikz21hHTbRVJCnqJE/edit?usp=sharing)】
+
+"客"は何番目に出現するか調べる。
 
 ## 回答
 

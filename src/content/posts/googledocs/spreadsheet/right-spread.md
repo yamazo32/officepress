@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-right-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1DjUG4dnDwFd3ydetv8ZouttwXHqdwyOfEPMq---40HQ/edit?usp=sharing)】 文字列の右端から、4文字を取り出す。
+![](/images/uploads/spreadsheet/spread-right-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1DjUG4dnDwFd3ydetv8ZouttwXHqdwyOfEPMq---40HQ/edit?usp=sharing)】
+
+文字列の右端から、4文字を取り出す。
 
 ## 回答
 

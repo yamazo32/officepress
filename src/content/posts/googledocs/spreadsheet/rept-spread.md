@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-rept-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1HAamaAemwd1Irl35cN8kf62PGgivEP-wcjZV4ULkHt4/edit?usp=sharing)】 洋菓子の評価を★で表す。
+![](/images/uploads/spreadsheet/spread-rept-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1HAamaAemwd1Irl35cN8kf62PGgivEP-wcjZV4ULkHt4/edit?usp=sharing)】
+
+洋菓子の評価を★で表す。
 
 ## 回答
 

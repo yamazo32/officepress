@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-frequency-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS3B6cXROc1RRNzQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-wz6VfBcQt52wdTLtkfM00Q&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 仕入金額の度数分布を求める。
+![](/images/uploads/excel/excel-frequency-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS3B6cXROc1RRNzQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-wz6VfBcQt52wdTLtkfM00Q&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+仕入金額の度数分布を求める。
 
 ## 回答
 

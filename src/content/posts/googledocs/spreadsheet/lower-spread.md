@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-lower-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1l87zTz5XTrBwMpzsb3zT6FDicrLeOM0iNpvBUB1f8_U/edit?usp=sharing)】 各アルファベットをすべて小文字表示にする。
+![](/images/uploads/spreadsheet/spread-lower-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1l87zTz5XTrBwMpzsb3zT6FDicrLeOM0iNpvBUB1f8_U/edit?usp=sharing)】
+
+各アルファベットをすべて小文字表示にする。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-days-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsM1I0a1RxU2tjY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-rXDGpoF5N7AWstIhE8UnDg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 二つの年月日から経過日数を求める。
+![](/images/uploads/excel/excel-days-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsM1I0a1RxU2tjY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-rXDGpoF5N7AWstIhE8UnDg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+二つの年月日から経過日数を求める。
 
 ## 回答
 

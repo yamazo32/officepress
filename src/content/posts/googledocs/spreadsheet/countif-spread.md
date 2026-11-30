@@ -33,7 +33,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-countif-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1_FANmjFMwXGKvf2gvXFoAlLo4nQ3F7KNZFjbA27BAVQ/edit?usp=sharing)】 仕入額が10000円以上の業者の数を求める。
+![](/images/uploads/spreadsheet/spread-countif-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1_FANmjFMwXGKvf2gvXFoAlLo4nQ3F7KNZFjbA27BAVQ/edit?usp=sharing)】
+
+仕入額が10000円以上の業者の数を求める。
 
 ## 回答
 

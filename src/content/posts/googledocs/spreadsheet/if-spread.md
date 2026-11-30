@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-if-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ueIMekWHH0y19Q8U_meLNfaql7dac0AM0FIkGWS0jTQ/edit?usp=sharing)】 合計点が400点以上の場合は「合格」、それ以外は「不合格」の判定をする。
+![](/images/uploads/spreadsheet/spread-if-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ueIMekWHH0y19Q8U_meLNfaql7dac0AM0FIkGWS0jTQ/edit?usp=sharing)】
+
+合計点が400点以上の場合は「合格」、それ以外は「不合格」の判定をする。
 
 ## 回答
 

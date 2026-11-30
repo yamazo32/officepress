@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-and-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1JSdz5ggEfRbUHf5jNh9GcNAGmirovbiSAf1VV0zVB9Y/edit?usp=sharing)】 ANDによる値1と値2の判定結果を調べる。
+![](/images/uploads/spreadsheet/spread-and-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1JSdz5ggEfRbUHf5jNh9GcNAGmirovbiSAf1VV0zVB9Y/edit?usp=sharing)】
+
+ANDによる値1と値2の判定結果を調べる。
 
 ## 回答
 

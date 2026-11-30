@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-tan-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1aVWD-Vd0JRgIwghNR8TmgDM8SkcphA4CchlB-VaooZ8/edit?usp=sharing)】 0°/30°/45°/60°の正接値を求める。（角度をラジアンに変換後）
+![](/images/uploads/spreadsheet/spread-tan-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1aVWD-Vd0JRgIwghNR8TmgDM8SkcphA4CchlB-VaooZ8/edit?usp=sharing)】
+
+0°/30°/45°/60°の正接値を求める。（角度をラジアンに変換後）
 
 ## 回答
 

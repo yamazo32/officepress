@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-vlookup-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/14mvJjCXxlqlVLyMGhGMCvlkq0lP9ML10jopDGXZcPeo/edit?usp=sharing)】 商品ID：1003の商品名と価格を抜き出す。
+![](/images/uploads/spreadsheet/spread-vlookup-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/14mvJjCXxlqlVLyMGhGMCvlkq0lP9ML10jopDGXZcPeo/edit?usp=sharing)】
+
+商品ID：1003の商品名と価格を抜き出す。
 
 ## 回答
 

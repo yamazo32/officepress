@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-asc-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRzVNYTZFcnpBeUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-SkrtjO5Qpi8kISaUCqYTzA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 全角文字を半角文字に変換する。
+![](/images/uploads/excel/excel-asc-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRzVNYTZFcnpBeUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-SkrtjO5Qpi8kISaUCqYTzA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+全角文字を半角文字に変換する。
 
 ## 回答
 

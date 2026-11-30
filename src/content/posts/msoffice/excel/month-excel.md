@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-month-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsV09wa3NmdlBtRXM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-bjNhrbhJTm2UxXQ2OP-xug&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 生年月日から月（month）を抽出する。
+![](/images/uploads/excel/excel-month-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsV09wa3NmdlBtRXM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-bjNhrbhJTm2UxXQ2OP-xug&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+生年月日から月（month）を抽出する。
 
 ## 回答
 

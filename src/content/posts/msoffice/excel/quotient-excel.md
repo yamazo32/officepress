@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-quotient-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQmd0WFBEUXRsQVU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-f8GipXzPWTvQH2n7jIqW0Q&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 1,500円分のビール券で、336円のビールを何本買える？
+![](/images/uploads/excel/excel-quotient-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQmd0WFBEUXRsQVU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-f8GipXzPWTvQH2n7jIqW0Q&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+1,500円分のビール券で、336円のビールを何本買える？
 
 ## 回答
 

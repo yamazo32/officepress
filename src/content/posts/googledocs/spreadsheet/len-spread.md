@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-len-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1j2-Rbacru0BoNb_bgKLg0GLlhDk7oy6KLYqZDZ_Fpho/edit?usp=sharing)】 各文字列の文字数を求める。
+![](/images/uploads/spreadsheet/spread-len-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1j2-Rbacru0BoNb_bgKLg0GLlhDk7oy6KLYqZDZ_Fpho/edit?usp=sharing)】
+
+各文字列の文字数を求める。
 
 ## 回答
 

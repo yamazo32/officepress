@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-power-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1eYroeDtnCtXaTeDMwhQffOPpXEAonMVJQZ0LtcFaHMc/edit?usp=sharing)】 各数値の、3のべき乗を求める。
+![](/images/uploads/spreadsheet/spread-power-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1eYroeDtnCtXaTeDMwhQffOPpXEAonMVJQZ0LtcFaHMc/edit?usp=sharing)】
+
+各数値の、3のべき乗を求める。
 
 ## 回答
 

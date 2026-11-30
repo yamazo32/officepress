@@ -34,7 +34,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-match-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Eazcl9zXFnZ2lmXfqdCjBbQLBaEvrUwwTUk8RIwLz54/edit?usp=sharing)】 商品名「ステテコ」の行番号を求める。
+![](/images/uploads/spreadsheet/spread-match-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Eazcl9zXFnZ2lmXfqdCjBbQLBaEvrUwwTUk8RIwLz54/edit?usp=sharing)】
+
+商品名「ステテコ」の行番号を求める。
 
 ## 回答
 

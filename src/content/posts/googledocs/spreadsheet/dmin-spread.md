@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dmin-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1s7k-NqFH2fOVwnJoVRh9J9pQnuh_cex3b8e4kifwqlo/edit?usp=sharing)】 2組の各教科の最低点（最小値）を求める。
+![](/images/uploads/spreadsheet/spread-dmin-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1s7k-NqFH2fOVwnJoVRh9J9pQnuh_cex3b8e4kifwqlo/edit?usp=sharing)】
+
+2組の各教科の最低点（最小値）を求める。
 
 ## 回答
 

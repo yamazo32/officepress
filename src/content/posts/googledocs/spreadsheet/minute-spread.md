@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-minute-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1jOwipC7NTA1LxgxObzSwYghAQuJAxotgsyRNudM4wGY/edit?usp=sharing)】 時間から分（minute）を抽出する。
+![](/images/uploads/spreadsheet/spread-minute-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1jOwipC7NTA1LxgxObzSwYghAQuJAxotgsyRNudM4wGY/edit?usp=sharing)】
+
+時間から分（minute）を抽出する。
 
 ## 回答
 

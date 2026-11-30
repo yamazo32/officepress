@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-permut-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaTNGNU9Rb0hKTFE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zMrxrh27dvA1cFSxkQ9Igw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 各総数から選択した数抜き取るときの組合せの数を求める。
+![](/images/uploads/excel/excel-permut-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaTNGNU9Rb0hKTFE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zMrxrh27dvA1cFSxkQ9Igw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+各総数から選択した数抜き取るときの組合せの数を求める。
 
 ## 回答
 

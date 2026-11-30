@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-weeknum-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1V1p0q6nYvH7dFmZ_20umg9o19uxqwUhbm2IhZOdCFDo/edit?usp=sharing)】 各日付が2014年の何週目になるのか？
+![](/images/uploads/spreadsheet/spread-weeknum-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1V1p0q6nYvH7dFmZ_20umg9o19uxqwUhbm2IhZOdCFDo/edit?usp=sharing)】
+
+各日付が2014年の何週目になるのか？
 
 ## 回答
 

@@ -29,7 +29,11 @@ seo:
 -   範囲：データが入力されているセル範囲。 範囲に含まれる数値以外の値は無視されます。
 -   \[順序\]：0を指定するか省略すると降順。0以外の値を指定すると昇順。省略可。
 
-![](/images/uploads/excel/excel-rankeq-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSzRpNk45ZGNLOEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-AZwVjtH0sU1BiBaJ70WuCA&rtpof=true&sd=true)】<span style="color: #dc35450; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 鈴木一郎さんの全科目の順位を求める。
+![](/images/uploads/excel/excel-rankeq-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSzRpNk45ZGNLOEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-AZwVjtH0sU1BiBaJ70WuCA&rtpof=true&sd=true)】<span style="color: #dc35450; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+鈴木一郎さんの全科目の順位を求める。
 
 ## 回答
 

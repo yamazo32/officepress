@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-today-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbnQ2S3AwY0VQNUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-SQzRB58yc8nVxStYO6X6qg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 現在の日付は？
+![](/images/uploads/excel/excel-today-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbnQ2S3AwY0VQNUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-SQzRB58yc8nVxStYO6X6qg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+現在の日付は？
 
 ## 回答
 

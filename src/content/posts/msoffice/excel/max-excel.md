@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-max-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTkFhdWI2NXRPNTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-e5L8t97PxiYS-ADxQaefHw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> テスト結果から各教科の最高点（最大値）を求める。
+![](/images/uploads/excel/excel-max-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTkFhdWI2NXRPNTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-e5L8t97PxiYS-ADxQaefHw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+テスト結果から各教科の最高点（最大値）を求める。
 
 ## 回答
 

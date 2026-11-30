@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-istext-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsUVdzNUJTSDY2cTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-URS9RUIDJZqchpg_pXnngA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 値が、テキストであるのか調べる。
+![](/images/uploads/excel/excel-istext-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsUVdzNUJTSDY2cTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-URS9RUIDJZqchpg_pXnngA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+値が、テキストであるのか調べる。
 
 ## 回答
 

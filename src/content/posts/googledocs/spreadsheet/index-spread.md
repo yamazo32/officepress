@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-index-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1UN9c-byVt-i98ZfVmd34XekvR-E-PJbGh5IzER_pef0/edit?usp=sharing)】 行・列を指定し、商品管理表からデータを取り出す。
+![](/images/uploads/spreadsheet/spread-index-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1UN9c-byVt-i98ZfVmd34XekvR-E-PJbGh5IzER_pef0/edit?usp=sharing)】
+
+行・列を指定し、商品管理表からデータを取り出す。
 
 ## 回答
 

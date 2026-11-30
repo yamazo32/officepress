@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-now-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nL2g6Ml6BZQbE1eJ1TvtsOrwlYwJaacKWMUNd4sNkIg/edit?usp=sharing)】 現在の日付を取得する。
+![](/images/uploads/spreadsheet/spread-now-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nL2g6Ml6BZQbE1eJ1TvtsOrwlYwJaacKWMUNd4sNkIg/edit?usp=sharing)】
+
+現在の日付を取得する。
 
 ## 回答
 

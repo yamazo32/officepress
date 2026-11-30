@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dget-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/15AnjBAso12QGoX15BtabVNXavx98U6k9JnwLtsggNJ8/edit?usp=sharing)】 データベースの中から「佐藤健介」の各科目の点数を取り出す。
+![](/images/uploads/spreadsheet/spread-dget-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/15AnjBAso12QGoX15BtabVNXavx98U6k9JnwLtsggNJ8/edit?usp=sharing)】
+
+データベースの中から「佐藤健介」の各科目の点数を取り出す。
 
 ## 回答
 

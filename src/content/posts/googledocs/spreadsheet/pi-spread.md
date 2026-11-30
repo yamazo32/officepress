@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-pi-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1O7RL0mILHv_Ppy0k9CmeE2aKQXR4ZMpjjaN1GnhkwSs/edit?usp=sharing)】 各半径に対する円周の長さと円の面積を求める。
+![](/images/uploads/spreadsheet/spread-pi-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1O7RL0mILHv_Ppy0k9CmeE2aKQXR4ZMpjjaN1GnhkwSs/edit?usp=sharing)】
+
+各半径に対する円周の長さと円の面積を求める。
 
 ## 回答
 

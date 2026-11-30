@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-networkdays-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbF9FU0VBY0ZpLUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-Y4iUr9hsqK2u_7Y8JLca1A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 2014年7月の営業日数を求める
+![](/images/uploads/excel/excel-networkdays-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbF9FU0VBY0ZpLUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-Y4iUr9hsqK2u_7Y8JLca1A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+2014年7月の営業日数を求める
 
 ## 回答
 

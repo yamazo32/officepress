@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-quotient-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1RlBjC79bKbniQ6snuW4UGHVKZx22OTGvlIM1P90MjpA/edit?usp=sharing)】 1,500円分のビール券で、336円のビールを何本買える？
+![](/images/uploads/spreadsheet/spread-quotient-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1RlBjC79bKbniQ6snuW4UGHVKZx22OTGvlIM1P90MjpA/edit?usp=sharing)】
+
+1,500円分のビール券で、336円のビールを何本買える？
 
 ## 回答
 

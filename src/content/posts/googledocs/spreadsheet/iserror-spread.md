@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-iserror-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LpObSp4t4Bnhis_4BXks19O_3uMofLt9O-CTghmFVvg/edit?usp=sharing)】 各セルの値が、エラーかどうかを調べる。
+![](/images/uploads/spreadsheet/spread-iserror-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LpObSp4t4Bnhis_4BXks19O_3uMofLt9O-CTghmFVvg/edit?usp=sharing)】
+
+各セルの値が、エラーかどうかを調べる。
 
 ## 回答
 

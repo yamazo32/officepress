@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-transpose-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1BLna1aWpMXS6CE3lSKpjJ_O8Yacf8fCQC_JXf7iKsRY/edit?usp=sharing)】 データの行と列を入替える。
+![](/images/uploads/spreadsheet/spread-transpose-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1BLna1aWpMXS6CE3lSKpjJ_O8Yacf8fCQC_JXf7iKsRY/edit?usp=sharing)】
+
+データの行と列を入替える。
 
 ## 回答
 

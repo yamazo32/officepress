@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-hour-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1EiAfnC-tMc4qwpUW1oTIdR5k62nahD-GdEe83XUQX_c/edit?usp=sharing)】 時間から時（hour）を抽出する。
+![](/images/uploads/spreadsheet/spread-hour-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1EiAfnC-tMc4qwpUW1oTIdR5k62nahD-GdEe83XUQX_c/edit?usp=sharing)】
+
+時間から時（hour）を抽出する。
 
 ## 回答
 

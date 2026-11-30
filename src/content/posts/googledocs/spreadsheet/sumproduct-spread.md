@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-sumproduct-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/10o00G1MN9KLWii89uMw5Lsj1a8DZ-id1bm6LrgnFB6c/edit?usp=sharing)】 売り上げた商品の仕入原価の合計を求める。
+![](/images/uploads/spreadsheet/spread-sumproduct-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/10o00G1MN9KLWii89uMw5Lsj1a8DZ-id1bm6LrgnFB6c/edit?usp=sharing)】
+
+売り上げた商品の仕入原価の合計を求める。
 
 ## 回答
 

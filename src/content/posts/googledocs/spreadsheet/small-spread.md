@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-small-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/10FFvbDjpbronoNq_LKRtw1SuY1Rk1XE7mJ5WgPVDeCs/edit?usp=sharing)】 テスト結果から各教科の（小さい方から）2番目の点数を抜き出す。
+![](/images/uploads/spreadsheet/spread-small-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/10FFvbDjpbronoNq_LKRtw1SuY1Rk1XE7mJ5WgPVDeCs/edit?usp=sharing)】
+
+テスト結果から各教科の（小さい方から）2番目の点数を抜き出す。
 
 ## 回答
 

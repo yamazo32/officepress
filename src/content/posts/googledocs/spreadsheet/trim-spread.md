@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-trim-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/11CeYtPyEjxzGfHqQSTC60_EOfl4rUkPyAz0p94q3-Zg/edit?usp=sharing)】 先頭と末尾の余分なスペースを削除する。
+![](/images/uploads/spreadsheet/spread-trim-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/11CeYtPyEjxzGfHqQSTC60_EOfl4rUkPyAz0p94q3-Zg/edit?usp=sharing)】
+
+先頭と末尾の余分なスペースを削除する。
 
 ## 回答
 

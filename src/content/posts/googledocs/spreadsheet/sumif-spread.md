@@ -34,7 +34,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-sumif-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1h0Aq13I6X5rQKFHU-X6amy5UXMEfEV3H_xNN-MDxZKI/edit?usp=sharing)】 売り上げたステテコの合計を求める。
+![](/images/uploads/spreadsheet/spread-sumif-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1h0Aq13I6X5rQKFHU-X6amy5UXMEfEV3H_xNN-MDxZKI/edit?usp=sharing)】
+
+売り上げたステテコの合計を求める。
 
 ## 回答
 

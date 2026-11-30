@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-date-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/19rUhWNJJAiKI0S5xdWeOJfMOGCDJbKMPSuaLuzXKHhw/edit?usp=sharing)】 年・月・日から年月日（date）を表示する。
+![](/images/uploads/spreadsheet/spread-date-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/19rUhWNJJAiKI0S5xdWeOJfMOGCDJbKMPSuaLuzXKHhw/edit?usp=sharing)】
+
+年・月・日から年月日（date）を表示する。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-or-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1UyeuTKWUX1YnrMTOpmUJzbDpS_ZRXvpjLydpPig0klM/edit?usp=sharing)】 ORによる値1と値2の判定結果を調べる。
+![](/images/uploads/spreadsheet/spread-or-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1UyeuTKWUX1YnrMTOpmUJzbDpS_ZRXvpjLydpPig0klM/edit?usp=sharing)】
+
+ORによる値1と値2の判定結果を調べる。
 
 ## 回答
 

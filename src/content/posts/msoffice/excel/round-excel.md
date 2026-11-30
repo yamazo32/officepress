@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-round-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsNE9iTWJlVlFPVVk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7-iTPwHv3z8J520nqV8Mwg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 各商品の消費税を求める。（小数点以下は四捨五入）
+![](/images/uploads/excel/excel-round-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsNE9iTWJlVlFPVVk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7-iTPwHv3z8J520nqV8Mwg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+各商品の消費税を求める。（小数点以下は四捨五入）
 
 ## 回答
 

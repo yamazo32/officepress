@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-networkdays-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WO4WuF_XR_dVqKyrIgf83ioHTR8L9bU_TLjFr1GmzZw/edit?usp=sharing)】 2014年7月の営業日数を求める
+![](/images/uploads/spreadsheet/spread-networkdays-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WO4WuF_XR_dVqKyrIgf83ioHTR8L9bU_TLjFr1GmzZw/edit?usp=sharing)】
+
+2014年7月の営業日数を求める
 
 ## 回答
 

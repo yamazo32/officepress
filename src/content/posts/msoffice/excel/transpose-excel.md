@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-transpose-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseEJlVjdQNjY0bnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-JqNg97CkT_Pkexgs9JPoOA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> データの行と列を入替える。
+![](/images/uploads/excel/excel-transpose-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseEJlVjdQNjY0bnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-JqNg97CkT_Pkexgs9JPoOA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+データの行と列を入替える。
 
 ## 回答
 

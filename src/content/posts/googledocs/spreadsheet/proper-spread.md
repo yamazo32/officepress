@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-proper-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1vC5WFVvWeNBZLiku8LdVi5uZRhKRwo0t_IXdcJIZh7A/edit?usp=sharing)】 各アルファベットの先頭文字をすべて大文字表示にする。
+![](/images/uploads/spreadsheet/spread-proper-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1vC5WFVvWeNBZLiku8LdVi5uZRhKRwo0t_IXdcJIZh7A/edit?usp=sharing)】
+
+各アルファベットの先頭文字をすべて大文字表示にする。
 
 ## 回答
 

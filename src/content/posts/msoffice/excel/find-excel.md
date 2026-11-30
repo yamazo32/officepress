@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-find-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVUVxR2twX0hYLTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-HtMzWVpELiHvo678iRiCaQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> "客"は何番目に出現するか調べる。
+![](/images/uploads/excel/excel-find-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVUVxR2twX0hYLTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-HtMzWVpELiHvo678iRiCaQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+"客"は何番目に出現するか調べる。
 
 ## 回答
 

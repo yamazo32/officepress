@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-lookup-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVzI4bGlCUXM0blE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-sAdVL_F-6kSahaBksabO-A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 商品管理表のIDに対する商品名と価格を求める。
+![](/images/uploads/excel/excel-lookup-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVzI4bGlCUXM0blE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-sAdVL_F-6kSahaBksabO-A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+商品管理表のIDに対する商品名と価格を求める。
 
 ## 回答
 

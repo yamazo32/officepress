@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-fact-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WSJN7LbiWfGldeb4Rz4sJVFcgPgN-iP99-I9pvzt2Nc/edit?usp=sharing)】 各数値の階乗を求める。
+![](/images/uploads/spreadsheet/spread-fact-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WSJN7LbiWfGldeb4Rz4sJVFcgPgN-iP99-I9pvzt2Nc/edit?usp=sharing)】
+
+各数値の階乗を求める。
 
 ## 回答
 

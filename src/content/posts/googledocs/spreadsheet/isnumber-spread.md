@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-isnumber-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1pxrXyI2x2b1vbUM4uo0HSryb9zxp1C0vka3ni7Apil0/edit?usp=sharing)】 値が、数値であるのか調べる。
+![](/images/uploads/spreadsheet/spread-isnumber-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1pxrXyI2x2b1vbUM4uo0HSryb9zxp1C0vka3ni7Apil0/edit?usp=sharing)】
+
+値が、数値であるのか調べる。
 
 ## 回答
 

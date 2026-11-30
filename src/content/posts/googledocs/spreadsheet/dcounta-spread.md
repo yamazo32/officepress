@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dcounta-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1vrm9VPiG76p94yV6L4dRI4FOm0rIDPF-tOnBSLC_uN8/edit?usp=sharing)】 年齢が25歳以下、または、体重が60kg以下の人数を調べる
+![](/images/uploads/spreadsheet/spread-dcounta-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1vrm9VPiG76p94yV6L4dRI4FOm0rIDPF-tOnBSLC_uN8/edit?usp=sharing)】
+
+年齢が25歳以下、または、体重が60kg以下の人数を調べる
 
 ## 回答
 

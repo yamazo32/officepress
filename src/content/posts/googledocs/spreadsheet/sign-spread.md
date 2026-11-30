@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-sign-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1VAaWwffTlZHVzMbSqMTPy4CjKg4rY9XHl3ua9m0hmBs/edit?usp=sharing)】 各数値の符号（正負）を調べる。
+![](/images/uploads/spreadsheet/spread-sign-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1VAaWwffTlZHVzMbSqMTPy4CjKg4rY9XHl3ua9m0hmBs/edit?usp=sharing)】
+
+各数値の符号（正負）を調べる。
 
 ## 回答
 

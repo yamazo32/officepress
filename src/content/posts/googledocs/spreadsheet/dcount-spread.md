@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dcount-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ngQCGTmi9NuKpN4qV1vtxhRqsJ8ddXO9eCAMEt00Ays/edit?usp=sharing)】 身長が170cm以上の人数を調べる
+![](/images/uploads/spreadsheet/spread-dcount-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ngQCGTmi9NuKpN4qV1vtxhRqsJ8ddXO9eCAMEt00Ays/edit?usp=sharing)】
+
+身長が170cm以上の人数を調べる
 
 ## 回答
 

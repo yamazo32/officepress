@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-workday-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1TtLoH74KiUx1X75vKxeLci6jh8CvMniDdEtshtQFw-U/edit?usp=sharing)】 2014年8月1日から、14営業日後の日付を求める。
+![](/images/uploads/spreadsheet/spread-workday-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1TtLoH74KiUx1X75vKxeLci6jh8CvMniDdEtshtQFw-U/edit?usp=sharing)】
+
+2014年8月1日から、14営業日後の日付を求める。
 
 ## 回答
 

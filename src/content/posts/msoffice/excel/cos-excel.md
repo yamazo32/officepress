@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-cos-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYmFpSGE3MXRUdW8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5QbdVHuUpcHWA_GUDl1OkQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
+![](/images/uploads/excel/excel-cos-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYmFpSGE3MXRUdW8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5QbdVHuUpcHWA_GUDl1OkQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
 
 ## 回答
 

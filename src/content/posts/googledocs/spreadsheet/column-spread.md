@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-column-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ROVfCEipPTfoDP2oX80QXQ5r6F9RaP1M3s0uJ6-xLI4/edit?usp=sharing)】 セルの列番号を調べる。
+![](/images/uploads/spreadsheet/spread-column-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ROVfCEipPTfoDP2oX80QXQ5r6F9RaP1M3s0uJ6-xLI4/edit?usp=sharing)】
+
+セルの列番号を調べる。
 
 ## 回答
 

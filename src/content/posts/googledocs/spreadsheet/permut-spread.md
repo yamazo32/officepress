@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-permut-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1SI1bTv1hvEP3vvoPEuEUKnVir2YMvdBePBv15EsKPkI/edit?usp=sharing)】 各総数から選択した数抜き取るときの組合せの数を求める。
+![](/images/uploads/spreadsheet/spread-permut-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1SI1bTv1hvEP3vvoPEuEUKnVir2YMvdBePBv15EsKPkI/edit?usp=sharing)】
+
+各総数から選択した数抜き取るときの組合せの数を求める。
 
 ## 回答
 

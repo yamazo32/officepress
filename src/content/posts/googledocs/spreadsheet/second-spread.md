@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-second-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/14pO4pR0LIjN63P8xd61fHkqWzG8p_4FQAarm_LVvZ_c/edit?usp=sharing)】 時間から秒（second）を抽出する。
+![](/images/uploads/spreadsheet/spread-second-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/14pO4pR0LIjN63P8xd61fHkqWzG8p_4FQAarm_LVvZ_c/edit?usp=sharing)】
+
+時間から秒（second）を抽出する。
 
 ## 回答
 

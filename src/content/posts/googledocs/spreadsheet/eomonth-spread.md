@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-eomonth-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Zd0IBbB03qudgFEA26KNPaO75bi34YQ_oyG9RexeAQg/edit?usp=sharing)】 請求日から2ヵ月後の月末の日付を求める。
+![](/images/uploads/spreadsheet/spread-eomonth-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Zd0IBbB03qudgFEA26KNPaO75bi34YQ_oyG9RexeAQg/edit?usp=sharing)】
+
+請求日から2ヵ月後の月末の日付を求める。
 
 ## 回答
 

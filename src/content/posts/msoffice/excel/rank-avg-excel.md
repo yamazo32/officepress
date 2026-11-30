@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-rankavg-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsak9qSGkxWVlwaDA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PiRdJurWekz5HwbYXF7Akw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 鈴木一郎さんの全科目の順位を求める。
+![](/images/uploads/excel/excel-rankavg-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsak9qSGkxWVlwaDA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PiRdJurWekz5HwbYXF7Akw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+鈴木一郎さんの全科目の順位を求める。
 
 ## 回答
 

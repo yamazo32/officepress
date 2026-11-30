@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-text-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1qu86IRQBBBitzgxWxvQH090lHbYFOOIv_EMJwsEcubM/edit?usp=sharing)】 各日付・時刻・数値を、文字列に変換する
+![](/images/uploads/spreadsheet/spread-text-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1qu86IRQBBBitzgxWxvQH090lHbYFOOIv_EMJwsEcubM/edit?usp=sharing)】
+
+各日付・時刻・数値を、文字列に変換する
 
 ## 回答
 

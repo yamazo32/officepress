@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-ceiling-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1qfQ7TCZlKUvR-dAxkLKREe0dbwhgwPfYB76alDwlFJo/edit?usp=sharing)】 勤務の実働開始時間を求める。
+![](/images/uploads/spreadsheet/spread-ceiling-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1qfQ7TCZlKUvR-dAxkLKREe0dbwhgwPfYB76alDwlFJo/edit?usp=sharing)】
+
+勤務の実働開始時間を求める。
 
 ## 回答
 

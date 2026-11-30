@@ -39,7 +39,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-address-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1wZpd2gjlPPqQ_oHOPhnTnRAyJfFR1g9KuMrHVQ-ltwA/edit?usp=sharing)】 8行2列にあるセル「B8」の番地を文字列で表す。
+![](/images/uploads/spreadsheet/spread-address-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1wZpd2gjlPPqQ_oHOPhnTnRAyJfFR1g9KuMrHVQ-ltwA/edit?usp=sharing)】
+
+8行2列にあるセル「B8」の番地を文字列で表す。
 
 ## 回答
 

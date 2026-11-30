@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-iserror-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWTNEcEJ6NTBHNkE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5Y-s7MqExaJvlgdpNBgNrQ&rtpof=true&sd=true)】<span style="color: #c00; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 各セルの値が、エラーかどうかを調べる。
+![](/images/uploads/excel/excel-iserror-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWTNEcEJ6NTBHNkE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5Y-s7MqExaJvlgdpNBgNrQ&rtpof=true&sd=true)】<span style="color: #c00; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+各セルの値が、エラーかどうかを調べる。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-edate-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Mg7MjvswTvE2r-24fI4x3e3jDt2L44vAWF7fQ9vww-w/edit?usp=sharing)】 請求日から2ヵ月後の支払日を求める。
+![](/images/uploads/spreadsheet/spread-edate-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Mg7MjvswTvE2r-24fI4x3e3jDt2L44vAWF7fQ9vww-w/edit?usp=sharing)】
+
+請求日から2ヵ月後の支払日を求める。
 
 ## 回答
 

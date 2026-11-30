@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-mod-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsb3F1RmtnTmpCVmc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-I-d-HnSSiI5GRAbARdgfzA&rtpof=true&sd=true)】<span style="color: #dc35450; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 1,500円のビール券で1本336円のビールを購入可能本数購入したときのおつりは？
+![](/images/uploads/excel/excel-mod-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsb3F1RmtnTmpCVmc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-I-d-HnSSiI5GRAbARdgfzA&rtpof=true&sd=true)】<span style="color: #dc35450; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+1,500円のビール券で1本336円のビールを購入可能本数購入したときのおつりは？
 
 ## 回答
 

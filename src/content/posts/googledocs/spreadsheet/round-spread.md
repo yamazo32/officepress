@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-round-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1n1BDnqetwX8HL_ZJCuHl7TtnacVpkoyB1IqePt5SogA/edit?usp=sharing)】 各商品の消費税を求める。（小数点以下は四捨五入）
+![](/images/uploads/spreadsheet/spread-round-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1n1BDnqetwX8HL_ZJCuHl7TtnacVpkoyB1IqePt5SogA/edit?usp=sharing)】
+
+各商品の消費税を求める。（小数点以下は四捨五入）
 
 ## 回答
 

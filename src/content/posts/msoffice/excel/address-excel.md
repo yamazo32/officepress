@@ -41,7 +41,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-address-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbm1TV19ib3VKVTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GOXZGGaTNvvgETO8tEGgXw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 8行2列にあるセル「B8」のアドレスを文字列で表す。
+![](/images/uploads/excel/excel-address-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbm1TV19ib3VKVTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GOXZGGaTNvvgETO8tEGgXw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+8行2列にあるセル「B8」のアドレスを文字列で表す。
 
 ## 回答
 

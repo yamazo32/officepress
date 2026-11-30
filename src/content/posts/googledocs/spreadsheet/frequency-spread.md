@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-frequency-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1aDurJiuxOjK9KitxpPhf15sAsV0JrNviTK90qPXh8Fw/edit?usp=sharing)】 仕入金額の度数分布を求める。
+![](/images/uploads/spreadsheet/spread-frequency-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1aDurJiuxOjK9KitxpPhf15sAsV0JrNviTK90qPXh8Fw/edit?usp=sharing)】
+
+仕入金額の度数分布を求める。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-exact-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdXo5YzFRZm5HNUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5kISBCB36qXtqce5vXktPQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 2つの文字列を比較する。
+![](/images/uploads/excel/excel-exact-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdXo5YzFRZm5HNUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5kISBCB36qXtqce5vXktPQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+2つの文字列を比較する。
 
 ## 回答
 

@@ -31,7 +31,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-dmin-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsZXZFVVBCdUgza0k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-HCsWPGkwkU2GPs3vkGD_JQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 2組の各教科の最低点（最小値）を求める。
+![](/images/uploads/excel/excel-dmin-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsZXZFVVBCdUgza0k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-HCsWPGkwkU2GPs3vkGD_JQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+2組の各教科の最低点（最小値）を求める。
 
 ## 回答
 

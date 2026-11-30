@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-product-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1GuRMwDbmyCwHBpkgJFRuCT__SLasu3eCstjvFc9dFAM/edit?usp=sharing)】 3つの数値の積を求める。
+![](/images/uploads/spreadsheet/spread-product-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1GuRMwDbmyCwHBpkgJFRuCT__SLasu3eCstjvFc9dFAM/edit?usp=sharing)】
+
+3つの数値の積を求める。
 
 ## 回答
 

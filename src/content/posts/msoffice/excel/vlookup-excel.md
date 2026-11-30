@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/excel/excel-vlookup-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYVhNZGtyRXZ2WEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PHSf21tc1w_g4nWUJR8Vew&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span> 商品ID：1003の商品名と価格を抜き出す。
+![](/images/uploads/excel/excel-vlookup-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYVhNZGtyRXZ2WEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PHSf21tc1w_g4nWUJR8Vew&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+
+商品ID：1003の商品名と価格を抜き出す。
 
 ## 回答
 

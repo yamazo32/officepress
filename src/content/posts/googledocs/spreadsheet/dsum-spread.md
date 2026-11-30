@@ -32,7 +32,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dsum-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Du84mVbve7KTw8JgzBCS7NJg3xIsJCtDvOk4stN2R88/edit?usp=sharing)】 データの中から「ジーンズ」と「ステテコ」の合計金額を求める。
+![](/images/uploads/spreadsheet/spread-dsum-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Du84mVbve7KTw8JgzBCS7NJg3xIsJCtDvOk4stN2R88/edit?usp=sharing)】
+
+データの中から「ジーンズ」と「ステテコ」の合計金額を求める。
 
 ## 回答
 

@@ -30,7 +30,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-trunc-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nugMKSxug217bdPsEZr6EjJXtiQKUPHXOZWkreoitZk/edit?usp=sharing)】 桁数を指定して数値を切り捨てる。
+![](/images/uploads/spreadsheet/spread-trunc-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nugMKSxug217bdPsEZr6EjJXtiQKUPHXOZWkreoitZk/edit?usp=sharing)】
+
+桁数を指定して数値を切り捨てる。
 
 ## 回答
 

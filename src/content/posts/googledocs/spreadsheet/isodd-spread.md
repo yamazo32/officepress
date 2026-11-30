@@ -29,7 +29,11 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-isodd-qes.jpg) 【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NjN_7Sk46sHdqrIZn63y72BmIiwO1qoOBAqNlbIKX-A/edit?usp=sharing)】 値が、奇数であるか調べる。
+![](/images/uploads/spreadsheet/spread-isodd-qes.jpg)
+
+【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NjN_7Sk46sHdqrIZn63y72BmIiwO1qoOBAqNlbIKX-A/edit?usp=sharing)】
+
+値が、奇数であるか調べる。
 
 ## 回答
 
