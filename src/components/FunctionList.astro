@@ -1,0 +1,121 @@
+---
+import { getCollection } from "astro:content";
+
+interface Props {
+  parentCategorySlug?: string;
+  childCategorySlug?: string;
+  currentPermalink?: string;
+  heading?: string;
+}
+
+const { parentCategorySlug, childCategorySlug, currentPermalink, heading } =
+  Astro.props;
+
+const allPosts = await getCollection("posts");
+
+const matchedPosts = childCategorySlug
+  ? allPosts.filter((post) => {
+      const matchesChild = post.data.childCategory?.slug === childCategorySlug;
+      const matchesParent = parentCategorySlug
+        ? post.data.parentCategory?.slug === parentCategorySlug
+        : true;
+      return matchesChild && matchesParent;
+    })
+  : [];
+
+const isFunctionCategory = Boolean(childCategorySlug?.includes("function"));
+
+const getDefaultHeading = (): string => {
+  if (childCategorySlug === "function-excel") return "エクセル関数一覧";
+  if (childCategorySlug === "function-spread")
+    return "スプレッドシート関数一覧";
+  if (
+    parentCategorySlug === "libreoffice" &&
+    childCategorySlug === "function"
+  ) {
+    return "カルク関数一覧";
+  }
+  return isFunctionCategory ? "関数一覧" : "記事一覧";
+};
+
+const resolvedHeading = heading ?? getDefaultHeading();
+
+const getInitialLetter = (title: string): string => {
+  const match = title.trim().match(/[A-Za-z]/);
+  return match ? match[0].toUpperCase() : "#";
+};
+
+const groupedFunctions = (() => {
+  if (!isFunctionCategory) return [];
+
+  const sortedByTitle = [...matchedPosts].sort((a, b) =>
+    a.data.title.localeCompare(b.data.title, "en", { sensitivity: "base" }),
+  );
+
+  const groups = new Map<string, typeof sortedByTitle>();
+  for (const p of sortedByTitle) {
+    const initial = getInitialLetter(p.data.title);
+    const list = groups.get(initial) ?? [];
+    list.push(p);
+    groups.set(initial, list);
+  }
+
+  return Array.from(groups.entries()).sort(([a], [b]) =>
+    a.localeCompare(b, "en"),
+  );
+})();
+
+const sortedArticles = !isFunctionCategory
+  ? [...matchedPosts].sort((a, b) => {
+      const dateA = (a.data.updatedDate ?? a.data.pubDate).valueOf();
+      const dateB = (b.data.updatedDate ?? b.data.pubDate).valueOf();
+      return dateB - dateA;
+    })
+  : [];
+---
+
+{matchedPosts.length > 0 && (
+  <div class="widget widget_function_list">
+    <h2 class="widget-title">{resolvedHeading}</h2>
+    <div class="widget-body">
+      {isFunctionCategory ? (
+        <dl class="function-list">
+          {groupedFunctions.map(([letter, items]) => (
+            <>
+              <dt>{`- ${letter} -`}</dt>
+              {items.map((post) => {
+                const isCurrent = currentPermalink === post.data.permalink;
+                return (
+                  <dd class={isCurrent ? "is-current" : undefined}>
+                    <a
+                      href={post.data.permalink}
+                      aria-current={isCurrent ? "page" : undefined}
+                    >
+                      {post.data.title}
+                    </a>
+                  </dd>
+                );
+              })}
+            </>
+          ))}
+        </dl>
+      ) : (
+        <dl class="function-list">
+          {sortedArticles.map((post) => {
+            const isCurrent = currentPermalink === post.data.permalink;
+            return (
+              <dd class={isCurrent ? "is-current" : undefined}>
+                <a
+                  href={post.data.permalink}
+                  aria-current={isCurrent ? "page" : undefined}
+                >
+                  {post.data.title}
+                </a>
+              </dd>
+            );
+          })}
+        </dl>
+      )}
+    </div>
+  </div>
+)}

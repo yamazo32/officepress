@@ -127,28 +127,13 @@ const formattedRelated = relatedPosts.map(toRelatedItem);
   description={post.data.seo?.description || ""}
   bodyClass={bodyClass}
   parentCategorySlug={parentCatSlug}
+  childCategorySlug={catSlug}
+  currentPermalink={post.data.permalink}
+  parentCategory={parentCat}
+  childCategory={cat}
+  currentTitle={post.data.title}
+  linkChildCategory={true}
 >
-  <ul class="breadcrumb" slot="breadcrumb">
-    <li>
-      <a href="/">
-        <i class="fas fa-home" aria-hidden="true"></i>
-      </a>
-    </li>
-    {parentCat && <li>{parentCat.name}</li>}
-    {cat && cat.slug !== parentCat?.slug && (
-      <li>
-        <a
-          href={`/${
-            parentCat ? `${stripSlashes(parentCat.slug)}/` : ""
-          }${stripSlashes(cat.slug)}/`}
-        >
-          {cat.name}
-        </a>
-      </li>
-    )}
-    <li>{post.data.title}</li>
-  </ul>
-
   <div class={postClasses}>
     <h1 class="entry-title">{post.data.title}</h1>
 

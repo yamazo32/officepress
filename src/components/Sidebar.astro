@@ -1,83 +1,23 @@
 ---
-import { getCollection } from "astro:content";
+import RecentPosts from "./RecentPosts.astro";
+import FunctionList from "./FunctionList.astro";
 
-const allPosts = await getCollection("posts");
-const recentPosts = [...allPosts]
-  .sort((a, b) => {
-    const dateA = (a.data.updatedDate ?? a.data.pubDate).valueOf();
-    const dateB = (b.data.updatedDate ?? b.data.pubDate).valueOf();
-    return dateB - dateA;
-  })
-  .slice(0, 5);
+interface Props {
+  parentCategorySlug?: string;
+  childCategorySlug?: string;
+  currentPermalink?: string;
+}
 
-const formatDate = (date: Date) =>
-  date.toISOString().slice(0, 10).replace(/-/g, ".");
+const { parentCategorySlug, childCategorySlug, currentPermalink } = Astro.props;
 ---
 
 <aside id="side-area">
-  <div id="search-2" class="widget widget-top widget_search">
-    <form role="search" method="get" class="search-form" action="/">
-      <input
-        type="search"
-        name="s"
-        id="s"
-        class="search-field form-control"
-        placeholder="サイト内で検索したいテキストを入力"
-        value=""
-      />
-      <button type="submit" class="search-submit" title="検索">
-        <i class="fas fa-search"></i>
-      </button>
-    </form>
-  </div>
-
-  <div class="widget widget_recently_32">
-    <h2 class="widget-title">最近の投稿</h2>
-    <div class="widget-body">
-      {recentPosts.map((post) => {
-        const displayDate = post.data.updatedDate ?? post.data.pubDate;
-        const thumb = post.data.thumbnail ?? "/images/no-image.svg";
-        const cat = post.data.categories?.[0] ?? post.data.parentCategory;
-        const tag = post.data.tags?.[0];
-
-        return (
-          <dl class="media">
-            <dt>
-              <a href={post.data.permalink}>
-                <img class="img-thumbnail" src={thumb} alt={post.data.title} />
-              </a>
-            </dt>
-            <dd class="media-body">
-              <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
-                {formatDate(displayDate)}
-              </p>
-              <h3 class="entry-title">
-                <a href={post.data.permalink}>{post.data.title}</a>
-              </h3>
-              <div class="entry-meta">
-                {cat && (
-                  <>
-                    <i class="fas fa-folder" aria-hidden="true"></i>{" "}
-                    <a href={`/${cat.slug}/`} rel="category tag">
-                      {cat.name}
-                    </a>
-                    <br />
-                  </>
-                )}
-                {tag && (
-                  <>
-                    <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
-                    <a href={`/tag/${tag.slug}/`} rel="tag">
-                      {tag.name}
-                    </a>
-                  </>
-                )}
-              </div>
-            </dd>
-          </dl>
-        );
-      })}
-    </div>
-  </div>
+  {childCategorySlug && (
+    <FunctionList
+      parentCategorySlug={parentCategorySlug}
+      childCategorySlug={childCategorySlug}
+      currentPermalink={currentPermalink}
+    />
+  )}
+  <!-- <RecentPosts /> -->
 </aside>

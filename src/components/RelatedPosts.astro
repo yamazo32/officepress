@@ -1,4 +1,6 @@
 ---
+import { toThumb150Src } from "../utils/thumbnail";
+
 interface RelatedItem {
   title: string;
   permalink: string;
@@ -27,7 +29,7 @@ const { posts, heading = "あわせてお読みください" } = Astro.props;
             <a href={rel.permalink}>
               <img
                 class="img-thumbnail"
-                src={rel.thumbnail || "/images/no-image.svg"}
+                src={toThumb150Src(rel.thumbnail)}
                 alt={rel.title}
               />
             </a>

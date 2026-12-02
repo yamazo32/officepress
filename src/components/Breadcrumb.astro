@@ -1,0 +1,60 @@
+---
+interface CategoryInfo {
+  name: string;
+  slug: string;
+}
+
+interface Props {
+  parentCategory?: CategoryInfo;
+  childCategory?: CategoryInfo;
+  currentTitle?: string;
+  linkChildCategory?: boolean;
+}
+
+const {
+  parentCategory,
+  childCategory,
+  currentTitle,
+  linkChildCategory = false,
+} = Astro.props;
+
+const stripSlashes = (value: string) => {
+  let result = value.trim();
+  while (result.startsWith("/")) {
+    result = result.slice(1);
+  }
+  while (result.endsWith("/")) {
+    result = result.slice(0, -1);
+  }
+  return result;
+};
+
+const parentSlug = parentCategory?.slug
+  ? stripSlashes(parentCategory.slug)
+  : undefined;
+const childSlug = childCategory?.slug
+  ? stripSlashes(childCategory.slug)
+  : undefined;
+const childHref = childSlug
+  ? `/${parentSlug ? `${parentSlug}/` : ""}${childSlug}/`
+  : undefined;
+---
+
+<ul class="breadcrumb">
+  <li>
+    <a href="/">
+      <i class="fas fa-home" aria-hidden="true"></i>
+    </a>
+  </li>
+  {parentCategory && <li>{parentCategory.name}</li>}
+  {childCategory && childCategory.slug !== parentCategory?.slug && (
+    <li>
+      {linkChildCategory && childHref ? (
+        <a href={childHref}>{childCategory.name}</a>
+      ) : (
+        childCategory.name
+      )}
+    </li>
+  )}
+  {currentTitle && <li>{currentTitle}</li>}
+</ul>

@@ -1,15 +1,40 @@
 ---
 import Sidebar from "../components/Sidebar.astro";
 import CatchHero from "../components/CatchHero.astro";
+import Breadcrumb from "../components/Breadcrumb.astro";
+
+interface CategoryInfo {
+  name: string;
+  slug: string;
+}
 
 interface Props {
   title: string;
   description?: string;
   bodyClass?: string;
+  parentCategory?: CategoryInfo;
+  childCategory?: CategoryInfo;
   parentCategorySlug?: string;
+  childCategorySlug?: string;
+  currentPermalink?: string;
+  currentTitle?: string;
+  linkChildCategory?: boolean;
+  showBreadcrumb?: boolean;
 }
+const {
+  title,
+  description,
+  bodyClass,
+  parentCategory,
+  childCategory,
+  parentCategorySlug,
+  childCategorySlug,
+  currentPermalink,
+  currentTitle,
+  linkChildCategory = false,
+} = Astro.props;
 
-const { title, description, bodyClass = "", parentCategorySlug } = Astro.props;
+const hasBreadcrumb = Boolean(parentCategory || childCategory || currentTitle);
 ---
 
 <!doctype html>
@@ -124,7 +149,14 @@ const { title, description, bodyClass = "", parentCategorySlug } = Astro.props;
       <div class="breadcrumb-bg">
         <div class="container">
           <nav aria-label="パンくずリスト">
-            <slot name="breadcrumb" />
+            {hasBreadcrumb && (
+              <Breadcrumb
+                parentCategory={parentCategory}
+                childCategory={childCategory}
+                currentTitle={currentTitle}
+                linkChildCategory={linkChildCategory}
+              />
+            )}
           </nav>
         </div>
       </div>
@@ -135,7 +167,11 @@ const { title, description, bodyClass = "", parentCategorySlug } = Astro.props;
         <main id="content-area">
           <slot />
         </main>
-        <Sidebar />
+        <Sidebar
+          parentCategorySlug={parentCategorySlug}
+          childCategorySlug={childCategorySlug}
+          currentPermalink={currentPermalink}
+        />
       </div>
     </div>
 

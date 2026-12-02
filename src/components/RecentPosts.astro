@@ -1,0 +1,76 @@
+---
+import { getCollection } from "astro:content";
+import { toThumb150Src } from "../utils/thumbnail";
+
+interface Props {
+  heading?: string;
+  limit?: number;
+}
+
+const { heading = "最近の投稿", limit = 5 } = Astro.props;
+
+const allPosts = await getCollection("posts");
+const recentPosts = [...allPosts]
+  .sort((a, b) => {
+    const dateA = (a.data.updatedDate ?? a.data.pubDate).valueOf();
+    const dateB = (b.data.updatedDate ?? b.data.pubDate).valueOf();
+    return dateB - dateA;
+  })
+  .slice(0, limit);
+
+const formatDate = (date: Date) =>
+  date.toISOString().slice(0, 10).replace(/-/g, ".");
+---
+
+{recentPosts.length > 0 && (
+  <div class="widget widget_recently_32">
+    <h2 class="widget-title">{heading}</h2>
+    <div class="widget-body">
+      {recentPosts.map((post) => {
+        const displayDate = post.data.updatedDate ?? post.data.pubDate;
+        const rawThumb = post.data.firstImage ?? post.data.thumbnail;
+        const thumb = toThumb150Src(rawThumb);
+        const cat = post.data.childCategory ?? post.data.parentCategory;
+        const tag = post.data.tags?.[0];
+
+        return (
+          <dl class="media">
+            <dt>
+              <a href={post.data.permalink}>
+                <img class="img-thumbnail" src={thumb} alt={post.data.title} />
+              </a>
+            </dt>
+            <dd class="media-body">
+              <p class="entry-date">
+                <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                {formatDate(displayDate)}
+              </p>
+              <h3 class="entry-title">
+                <a href={post.data.permalink}>{post.data.title}</a>
+              </h3>
+              <div class="entry-meta">
+                {cat && (
+                  <>
+                    <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                    <a href={`/${cat.slug}/`} rel="category tag">
+                      {cat.name}
+                    </a>
+                    <br />
+                  </>
+                )}
+                {tag && (
+                  <>
+                    <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+                    <a href={`/tag/${tag.slug}/`} rel="tag">
+                      {tag.name}
+                    </a>
+                  </>
+                )}
+              </div>
+            </dd>
+          </dl>
+        );
+      })}
+    </div>
+  </div>
+)}
