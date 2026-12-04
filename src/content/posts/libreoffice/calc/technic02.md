@@ -16,6 +16,7 @@ tags:
     slug: "technic-calc"
 seo:
   keywords: "土・日曜日に色をつける,calc,libreoffice,カルク,リブレオフィス"
+recommend: 1
 ---
 
 自動で土日の色が変わるのはいいね！

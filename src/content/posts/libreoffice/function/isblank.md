@@ -17,6 +17,7 @@ tags:
 seo:
   title: "ISBLANK｜参照セルが空白であるかを検証【LibreOffice,OpenOffice】"
   keywords: "ISBLANK,セルが空白,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 5
 ---
 
 ## 構文

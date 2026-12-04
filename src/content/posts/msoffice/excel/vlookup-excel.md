@@ -17,6 +17,7 @@ tags:
 seo:
   title: "VLOOKUP｜検索条件に対応する値を返す（縦方向）【Excel】"
   keywords: "VLOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: 3
 ---
 
 ## 構文

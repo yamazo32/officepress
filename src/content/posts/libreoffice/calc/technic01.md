@@ -16,6 +16,7 @@ tags:
     slug: "technic-calc"
 seo:
   keywords: "一段おきのボーダー背景,MOD,calc,libreoffice,カルク,リブレオフィス"
+recommend: 2
 ---
 
 表を作成するときにボーダーにすると結構見やすいですよね～

@@ -17,6 +17,7 @@ tags:
 seo:
   title: "IF｜論理式に応じて値を返します【スプレッドシート,GoogleDocs】"
   keywords: "IF,論理式,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: true
 ---
 
 ## 構文

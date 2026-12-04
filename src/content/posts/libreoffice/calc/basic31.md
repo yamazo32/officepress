@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "ウィンドウ枠の固定,calc,libreoffice,カルク,リブレオフィス"
+recommend: true
 ---
 
 範囲の広い表ので活躍する、ウィンドウ枠の固定。

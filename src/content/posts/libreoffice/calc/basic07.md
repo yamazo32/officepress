@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "ツールメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+recommend: true
 ---
 
 ### スペルをチェックしたり、シートの参照先をトレースしたり

@@ -17,6 +17,7 @@ tags:
 seo:
   title: "ROUNDDOWN｜数値を切り捨てる【Excel】"
   keywords: "ROUNDDOWN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: true
 ---
 
 ## 構文

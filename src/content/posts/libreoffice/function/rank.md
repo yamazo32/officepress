@@ -17,6 +17,7 @@ tags:
 seo:
   title: "RANK｜データの中の順位【LibreOffice,OpenOffice】"
   keywords: "RANK,データの中の順位,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: true
 ---
 
 ## 構文

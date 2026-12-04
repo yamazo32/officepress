@@ -17,6 +17,7 @@ tags:
 seo:
   title: "COUNTA｜空白でないセルの個数【LibreOffice,OpenOffice】"
   keywords: "COUNTA,空白でないセル,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 3
 ---
 
 ## 構文

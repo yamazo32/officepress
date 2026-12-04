@@ -17,6 +17,7 @@ tags:
 seo:
   title: "VLOOKUP｜検索条件に対応する値を返す（縦方向）【スプレッドシート,GoogleDocs】"
   keywords: "VLOOKUP,垂直方向の検索"
+recommend: 1
 ---
 
 ## 構文

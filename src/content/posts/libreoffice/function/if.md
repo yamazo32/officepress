@@ -17,6 +17,7 @@ tags:
 seo:
   title: "IF｜論理式に応じて値を返します【LibreOffice,OpenOffice】"
   keywords: "IF,条件判定,分岐,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 2
 ---
 
 ## 構文

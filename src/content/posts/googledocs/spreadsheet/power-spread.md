@@ -17,6 +17,7 @@ tags:
 seo:
   title: "POWER｜指数でべき乗した数値【スプレッドシート,GoogleDocs】"
   keywords: "POWER,指数でべき乗,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: true
 ---
 
 ## 構文

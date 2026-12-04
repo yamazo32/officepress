@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "セル内の文字の装飾,calc,libreoffice,カルク,リブレオフィス"
+recommend: 3
 ---
 
 表や書類を作成の際、必ず使う装飾。 ツールバーで事を済ませているが、意外に機能は多い。

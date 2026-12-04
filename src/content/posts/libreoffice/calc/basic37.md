@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "印刷をする,calc,libreoffice,カルク,リブレオフィス"
+recommend: true
 ---
 
 印刷プレビューで確認した？確認したならOK！

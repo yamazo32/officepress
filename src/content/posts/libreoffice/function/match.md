@@ -17,6 +17,7 @@ tags:
 seo:
   title: "MATCH｜検索値に対する位置（行/列）を求める【LibreOffice,OpenOffice】"
   keywords: "MATCH,検索値に対する位置（行/列）,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: true
 ---
 
 ## 構文

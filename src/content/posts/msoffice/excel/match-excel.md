@@ -17,6 +17,7 @@ tags:
 seo:
   title: "MATCH｜検索値に対する位置を求める【Excel】"
   keywords: "MATCH,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: 4
 ---
 
 ## 構文

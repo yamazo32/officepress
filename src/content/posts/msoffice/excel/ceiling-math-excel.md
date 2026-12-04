@@ -17,6 +17,7 @@ tags:
 seo:
   title: "CEILING.MATH｜数値を最も近い基準値の倍数に切り上げます【EXCEL】"
   keywords: "CEILING.MATH,切り上げ,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: true
 ---
 
 ## 構文

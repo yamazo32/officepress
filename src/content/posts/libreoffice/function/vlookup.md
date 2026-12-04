@@ -17,6 +17,7 @@ tags:
 seo:
   title: "VLOOKUP｜検索条件に対応する値を返す（縦方向）【LibreOffice,OpenOffice】"
   keywords: "VLOOKUP,検索条件に対応する値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 4
 ---
 
 ## 構文

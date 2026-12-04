@@ -17,6 +17,7 @@ tags:
 seo:
   title: "FLOOR｜数値を最も近い整数の倍数に切り捨てます【スプレッドシート,GoogleDocs】"
   keywords: "FLOOR,倍数に切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: true
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: "ISERROR｜値がエラーであるかを検証【EXCEL】"
   keywords: "ISERROR,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: 5
 ---
 
 ## 構文

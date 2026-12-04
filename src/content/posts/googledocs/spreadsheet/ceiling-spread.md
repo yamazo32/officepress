@@ -17,6 +17,7 @@ tags:
 seo:
   title: "CEILING｜数値を最も近い基準値の倍数に切り上げます【スプレッドシート,GoogleDocs】"
   keywords: "CEILING,倍数切り上げ,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: true
 ---
 
 ## 構文

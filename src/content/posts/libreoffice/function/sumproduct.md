@@ -17,6 +17,7 @@ tags:
 seo:
   title: "SUMPRODUCT｜2つの配列の要素の積の合計【LibreOffice,OpenOffice】"
   keywords: "SUMPRODUCT,数値の積の総和,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 7
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: "SUMPRODUCT｜2つの配列の要素の積の合計【スプレッドシート,GoogleDocs】"
   keywords: "SUMPRODUCT,配列,積の合計,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: 4
 ---
 
 ## 構文

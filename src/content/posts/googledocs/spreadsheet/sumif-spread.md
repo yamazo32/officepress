@@ -17,6 +17,7 @@ tags:
 seo:
   title: "SUMIF｜条件に一致するセルの合計【スプレッドシート,GoogleDocs】"
   keywords: "SUMIF,条件に一致するセルの合計,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: 2
 ---
 
 ## 構文

@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "ヘルプメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+recommend: true
 ---
 
 ### 製品に関するヘルプや更新登録情報に関するメニュー

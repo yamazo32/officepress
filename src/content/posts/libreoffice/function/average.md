@@ -17,6 +17,7 @@ tags:
 seo:
   title: "AVERAGE｜数値の平均値【LibreOffice,OpenOffice】"
   keywords: "AVERAGE,平均値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 1
 ---
 
 ## 構文

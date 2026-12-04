@@ -17,6 +17,7 @@ tags:
 seo:
   title: "ISBLANK｜参照セルが空白であるかを検証【スプレッドシート,GoogleDocs】"
   keywords: "ISBLANK,参照セルが空白,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: true
 ---
 
 ## 構文

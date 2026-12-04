@@ -17,6 +17,7 @@ tags:
 seo:
   title: "COUNTA｜空白でないセルの個数【スプレッドシート,GoogleDocs】"
   keywords: "COUNTA,データセット,個数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: 3
 ---
 
 ## 構文

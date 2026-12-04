@@ -17,6 +17,7 @@ tags:
 seo:
   title: "ROUNDDOWN｜数値を切り捨てる【LibreOffice,OpenOffice】"
   keywords: "ROUNDDOWN,数値を切り捨て,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: true
 ---
 
 ## 構文

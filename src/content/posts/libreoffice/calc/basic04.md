@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "表示メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+recommend: true
 ---
 
 ### 各ツールバー表示・非表示や画面表示に関するメニュー

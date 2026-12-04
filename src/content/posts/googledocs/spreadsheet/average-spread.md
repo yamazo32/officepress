@@ -17,6 +17,7 @@ tags:
 seo:
   title: "AVERAGE｜データセット内のテキスト以外の値の平均値【スプレッドシート,GoogleDocs】"
   keywords: "AVERAGE,平均値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+recommend: 5
 ---
 
 ## 構文

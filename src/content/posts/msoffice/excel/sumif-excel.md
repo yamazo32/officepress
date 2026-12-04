@@ -17,6 +17,7 @@ tags:
 seo:
   title: "SUMIF｜条件に一致するセルの合計【Excel】"
   keywords: "SUMIF,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: 1
 ---
 
 ## 構文

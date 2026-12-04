@@ -17,6 +17,7 @@ tags:
 seo:
   title: "INDEX｜行・列番号を指定しデータを取り出す【EXCEL】"
   keywords: "INDEX,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: true
 ---
 
 ## 構文

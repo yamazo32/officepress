@@ -17,6 +17,7 @@ tags:
 seo:
   title: "AVERAGE｜数値の平均値【Excel】"
   keywords: "AVERAGE,平均値,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: true
 ---
 
 ## 構文

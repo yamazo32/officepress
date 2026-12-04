@@ -17,6 +17,7 @@ tags:
 seo:
   title: "SUMIF｜条件を合ったセルの合計【LibreOffice,OpenOffice】"
   keywords: "SUMIF,合計,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+recommend: 6
 ---
 
 ## 構文

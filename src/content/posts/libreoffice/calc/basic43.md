@@ -16,6 +16,7 @@ tags:
     slug: "basic-calc"
 seo:
   keywords: "シートをまたいだ足し算（くしざし合計）,calc,libreoffice,カルク,リブレオフィス"
+recommend: 4
 ---
 
 これは基本に入れておくくらい定番の技！

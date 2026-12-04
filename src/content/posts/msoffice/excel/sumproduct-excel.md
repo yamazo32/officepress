@@ -17,6 +17,7 @@ tags:
 seo:
   title: "SUMPRODUCT｜2つの配列の要素の積の合計【EXCEL】"
   keywords: "SUMPRODUCT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+recommend: 2
 ---
 
 ## 構文
