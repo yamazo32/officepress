@@ -1,58 +1,82 @@
-
+//
 // トップページへの矢印がフェードイン
 //
-jQuery(function() {
-    var pagetop = jQuery('.pagetop');
-    jQuery(window).scroll(function () {
-        if (jQuery(window).scrollTop() > 500) {
-            pagetop.fadeIn();
-        } else {
-            pagetop.fadeOut();
-        }
-    });
-    var gotop = jQuery('.go-top');
-    gotop.click(function () {
-        jQuery('body, html').animate({ scrollTop: 0 }, 500);
-        return false;
-    });
-});
+(() => {
+  const pagetop = document.querySelector(".pagetop");
+  const goTop = document.querySelector(".go-top");
+  if (!pagetop) return;
 
-// ページ内リンクへのスルスルスクロール
-// bootstrap4のnavtabsが使えなくなる。
-//
+  const threshold = 500;
+  let ticking = false;
+
+  const togglePagetop = () => {
+    const scrollY = window.scrollY || window.pageYOffset;
+    pagetop.classList.toggle("is-visible", scrollY > threshold);
+    ticking = false;
+  };
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        window.requestAnimationFrame(togglePagetop);
+        ticking = true;
+      }
+    },
+    { passive: true },
+  );
+
+  togglePagetop();
+
+  if (goTop) {
+    goTop.addEventListener("click", (event) => {
+      event.preventDefault();
+      const prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? "auto" : "smooth",
+      });
+    });
+  }
+})();
+
 // jQuery(function() {
-//     jQuery('a[href^="#"]').click(function() {
-//         var speed = 500;
-//         var href = jQuery(this).attr("href");
-//         var target = jQuery(href == "#" || href == "" ? 'html' : href);
-//         var position = target.offset().top;
-//         jQuery("html, body").animate({scrollTop:position}, speed, "swing");
+//     var pagetop = jQuery('.pagetop');
+//     jQuery(window).scroll(function () {
+//         if (jQuery(window).scrollTop() > 500) {
+//             pagetop.fadeIn();
+//         } else {
+//             pagetop.fadeOut();
+//         }
+//     });
+//     var gotop = jQuery('.go-top');
+//     gotop.click(function () {
+//         jQuery('body, html').animate({ scrollTop: 0 }, 500);
 //         return false;
 //     });
 // });
 
-// // sticky-state-master
-// //
-// // position: stickyがブラウザで使えるかチェックするための関数
-// function detectSticky() {
-//   const div = document.createElement('div');
-//   div.style.position = 'sticky';
-//   // position: stickyがブラウザで使えればtrue、使えなければfalseを返す
-//   return div.style.position.indexOf('sticky') !== -1;
-// }
 
-// // .stickyが指定されている要素に対してposition: stickyを適用させる関数
-// function callStickyState() {
-//   // position: stickyを適用させたい要素を引数に指定し、
-//   // StickyStateをnewしてインスタンスを返す
-//   return new StickyState(document.querySelectorAll('.sticky'));
-// }
+//
+// ぱんくずが上部に張り付く用
+//
+(() => {
+  const sentinel = document.querySelector(".sticky-sentinel");
+  const target = document.querySelector(".breadcrumb-sticky");
+  if (!sentinel || !target) return;
 
-// // もしブラウザでposition: stickyが使えなければ、
-// // callStickyState関数を呼び出す
-// if (!detectSticky()) {
-//   callStickyState();
-// }
-jQuery(function() {
-  new StickyState(document.querySelectorAll('.sticky'));
-});
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const entry = entries[0];
+      // sentinel が上端より上に抜けて見えなくなったら張り付き状態
+      const isStuck = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+      target.classList.toggle("is-sticky", isStuck);
+    },
+    { threshold: [0] },
+  );
+
+  observer.observe(sentinel);
+})();

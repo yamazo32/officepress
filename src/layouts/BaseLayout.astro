@@ -24,6 +24,7 @@ interface Props {
   showRecommend?: boolean;
   showFunctionList?: boolean;
   showRecentPosts?: boolean;
+  carousel?: boolean;
 }
 const {
   title,
@@ -40,6 +41,7 @@ const {
   showRecommend = false,
   showFunctionList = false,
   showRecentPosts = false,
+  carousel = false,
 } = Astro.props;
 
 const hasBreadcrumb =
@@ -138,10 +140,36 @@ const hasBreadcrumb =
               </ul>
 
               <ul class="sns-block">
+                <li class="sns-block-twitter">
+                  <a
+                    href="#"
+                    title="Tweetでシェア"
+                    onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600');return false;"
+                  >
+                    <i class="fab fa-twitter" aria-hidden="true"></i>
+                    <span>Twitter</span>
+                  </a>
+                </li>
                 <li class="sns-block-rss">
                   <a href="/rss.xml" title="RSSで更新情報をフォロー">
                     <i class="fas fa-rss" aria-hidden="true"></i>
                     <span>RSS</span>
+                  </a>
+                </li>
+                <li class="sns-block-feedly">
+                  <a
+                    href="//feedly.com/i/subscription/feed%2Fhttp%3A%2F%2Fwww.officepress.net%2Ffeed%2F"
+                    target="blank"
+                    title="feedlyで更新情報を購読"
+                  >
+                    <img
+                      id="feedlyFollow"
+                      src="//s3.feedly.com/img/follows/feedly-follow-rectangle-flat-small_2x.png"
+                      alt="follow us in feedly"
+                      width="66"
+                      height="20"
+                    />
+                    <span>feedly</span>
                   </a>
                 </li>
               </ul>
@@ -152,9 +180,10 @@ const hasBreadcrumb =
     </div>
 
     <slot name="hero" />
-    <CatchHero parentCategorySlug={parentCategorySlug} />
+    <CatchHero carousel={carousel} parentCategorySlug={parentCategorySlug} />
 
-    <div class="sticky sticky-top">
+    <div class="sticky-sentinel" aria-hidden="true"></div>
+    <div class="breadcrumb-sticky">
       <div class="breadcrumb-bg">
         <div class="container">
           <nav aria-label="パンくずリスト">
@@ -217,11 +246,11 @@ const hasBreadcrumb =
       </a>
     </div>
 
-    <script
+    <!-- <script
       type="text/javascript"
       src="//ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js?ver=3.2.1"
       id="jquery-js"
-    ></script>
+    ></script> -->
     <script
       type="text/javascript"
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js?ver=5.3.3"

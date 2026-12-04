@@ -1,11 +1,18 @@
 ---
 interface Props {
   parentCategorySlug?: string;
+  carousel?: boolean;
+  rotateMode?: "random" | "cycle";
 }
 
-const { parentCategorySlug } = Astro.props;
+const {
+  parentCategorySlug,
+  carousel = false,
+  rotateMode = "cycle",
+} = Astro.props;
 
 interface CatchConfig {
+  key: string;
   modifier: string;
   heading: string;
   subHeading: string;
@@ -14,30 +21,9 @@ interface CatchConfig {
   bodyLines: string[];
 }
 
-const CATCH_MAP: Record<string, CatchConfig> = {
-  msoffice: {
-    modifier: "msoffice",
-    heading: "MicroSoft Office",
-    subHeading: "言わずと知れたオフィスソフト",
-    image: "/images/msoffice.png",
-    lead: "最も親しまれているオフィスソフト。利用者が圧倒的に多いため書籍やWeb情報も豊富!",
-    bodyLines: [
-      "日本の書類作りはワードやエクセルに限るでしょ！",
-      "社会人の常識としてマイクロソフトオフィスを使いこなせるようになろう！そのためには関数は必須。",
-    ],
-  },
-  libreoffice: {
-    modifier: "libreoffice",
-    heading: "Libre Office",
-    subHeading: "無料で利用可能！オフラインでもOK!",
-    image: "/images/libreoffice.png",
-    lead: "LibreOfficeは信頼性も高く世界の公的機関でも利用されているらしい・・・",
-    bodyLines: [
-      "フランス政府、ブラジル政府、デンマーク運輸省、オランダ防衛省、イタリア防衛省、イギリス政府、台湾政府、",
-      "福島県会津若松市役所、埼玉県久喜市役所、滋賀県甲賀市役所、静岡県湖西市役所、愛知県豊明市役所、徳島県庁",
-    ],
-  },
-  googledocs: {
+const CATCH_ITEMS: CatchConfig[] = [
+  {
+    key: "googledocs",
     modifier: "googledocs",
     heading: "Google Docs",
     subHeading: "クラウドベースでインストール不要",
@@ -48,40 +34,158 @@ const CATCH_MAP: Record<string, CatchConfig> = {
       "※他にも、動画・画像・PDFなどさまざまなファイルを保管可能。",
     ],
   },
-};
+  {
+    key: "msoffice",
+    modifier: "msoffice",
+    heading: "MicroSoft Office",
+    subHeading: "言わずと知れたオフィスソフト",
+    image: "/images/msoffice.png",
+    lead: "最も親しまれているオフィスソフト。利用者が圧倒的に多いため書籍やWeb情報も豊富!",
+    bodyLines: [
+      "日本の書類作りはワードやエクセルに限るでしょ！",
+      "社会人の常識としてマイクロソフトオフィスを使いこなせるようになろう！そのためには関数は必須。",
+    ],
+  },
+  {
+    key: "libreoffice",
+    modifier: "libreoffice",
+    heading: "Libre Office",
+    subHeading: "無料で利用可能！オフラインでもOK!",
+    image: "/images/libreoffice.png",
+    lead: "LibreOfficeは信頼性も高く世界の公的機関でも利用されているらしい・・・",
+    bodyLines: [
+      "フランス政府、ブラジル政府、デンマーク運輸省、オランダ防衛省、イタリア防衛省、イギリス政府、台湾政府、",
+      "福島県会津若松市役所、埼玉県久喜市役所、滋賀県甲賀市役所、静岡県湖西市役所、愛知県豊明市役所、徳島県庁",
+    ],
+  },
+];
 
-const config = parentCategorySlug ? CATCH_MAP[parentCategorySlug] : undefined;
+const CATCH_MAP: Record<string, CatchConfig> = Object.fromEntries(
+  CATCH_ITEMS.map((item) => [item.key, item]),
+);
+
+const singleConfig = parentCategorySlug
+  ? CATCH_MAP[parentCategorySlug]
+  : undefined;
 ---
 
-{config && (
-  <div class={`catch-bg ${config.modifier}`}>
-    <div class="container">
-      <div class="catch">
-        <div class="catch-body">
-          <h1>{config.heading}</h1>
-          <h2>{config.subHeading}</h2>
-          <div>
-            <img src={config.image} alt={config.heading} />
+{carousel ? (
+  <div class="catch-switcher" data-rotate-mode={rotateMode}>
+    {CATCH_ITEMS.map((item, idx) => (
+      <div
+        class="catch-switcher-item"
+        data-catch-index={String(idx)}
+        hidden={idx !== 0}
+      >
+        <div class={`catch-bg ${item.modifier}`}>
+          <div class="container">
+            <div class="catch">
+              <div class="catch-body">
+                <h2>{item.heading}</h2>
+                <h3>{item.subHeading}</h3>
+                <div>
+                  <img src={item.image} alt={item.heading} />
+                </div>
+                <p class="catch-lead">{item.lead}</p>
+                <p>
+                  {item.bodyLines.map((line, lineIndex) => (
+                    <>
+                      {lineIndex > 0 && <br />}
+                      {line}
+                    </>
+                  ))}
+                </p>
+              </div>
+              <div class="ads-wrap ads-catch">
+                <div class="ads-space">
+                  <span>300 × 250</span>
+                  <span>ダミー広告</span>
+                </div>
+                <span class="ads-label">- スポンサーリンク -</span>
+              </div>
+            </div>
           </div>
-          <h3>{config.lead}</h3>
-          <p>
-            {config.bodyLines.map((line, index) => (
-              <>
-                {index > 0 && <br />}
-                {line}
-              </>
-            ))}
-          </p>
         </div>
-        <div class="ads-wrap ads-catch">
-          <div>
+      </div>
+    ))}
+  </div>
+) : (
+  singleConfig && (
+    <div class={`catch-bg ${singleConfig.modifier}`}>
+      <div class="container">
+        <div class="catch">
+          <div class="catch-body">
+            <h1>{singleConfig.heading}</h1>
+            <h2>{singleConfig.subHeading}</h2>
+            <div>
+              <img src={singleConfig.image} alt={singleConfig.heading} />
+            </div>
+            <h3>{singleConfig.lead}</h3>
+            <p>
+              {singleConfig.bodyLines.map((line, index) => (
+                <>
+                  {index > 0 && <br />}
+                  {line}
+                </>
+              ))}
+            </p>
+          </div>
+          <div class="ads-wrap ads-catch">
             <div class="ads-space">
-              <!-- officepress.net（WP） | サイド上部300 -->
+              <span>300 × 250</span>
+              <span>ダミー広告</span>
             </div>
             <span class="ads-label">- スポンサーリンク -</span>
           </div>
         </div>
       </div>
     </div>
-  </div>
+  )
 )}
+
+{carousel && <script is:inline>
+  (() => {
+    const STORAGE_KEY = "officepress_catch_index";
+    const containers = document.querySelectorAll(".catch-switcher");
+
+    containers.forEach((container) => {
+      const items = Array.from(
+        container.querySelectorAll(".catch-switcher-item"),
+      );
+      if (items.length === 0) return;
+
+      const mode = container.getAttribute("data-rotate-mode") || "cycle";
+      let nextIndex = 0;
+
+      try {
+        const prevRaw = window.sessionStorage.getItem(STORAGE_KEY);
+        const prevIndex = prevRaw === null ? -1 : Number.parseInt(prevRaw, 10);
+
+        if (mode === "random") {
+          if (items.length === 1) {
+            nextIndex = 0;
+          } else {
+            const candidates = items
+              .map((_, i) => i)
+              .filter((i) => i !== prevIndex);
+            nextIndex =
+              candidates[Math.floor(Math.random() * candidates.length)];
+          }
+        } else {
+          nextIndex =
+            Number.isNaN(prevIndex) || prevIndex < 0
+              ? 0
+              : (prevIndex + 1) % items.length;
+        }
+
+        window.sessionStorage.setItem(STORAGE_KEY, String(nextIndex));
+      } catch {
+        nextIndex = Math.floor(Math.random() * items.length);
+      }
+
+      items.forEach((el, idx) => {
+        el.hidden = idx !== nextIndex;
+      });
+    });
+  })();
+</script>}

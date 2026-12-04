@@ -46,6 +46,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
 	description="OfficePress.net 最新記事一覧"
 	bodyClass="home blog"
 	showRecentPosts={true}
+	carousel={true}
 >
 	<div class="widget entry-list">
 		{posts.map((post) => {
