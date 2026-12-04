@@ -148,9 +148,11 @@ const groupedFunctions = (() => {
   description={`${name}に関する一覧ページ`}
   bodyClass={`archive category category-${slug}`}
   parentCategorySlug={parentCategorySlug}
+  childCategorySlug={slug}
   parentCategory={parentCategory}
   childCategory={{ name, slug }}
   linkChildCategory={false}
+  showRecommend={true}
 >
   {isFunctionList ? (
     <div class="function-list">

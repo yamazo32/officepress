@@ -89,6 +89,7 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
     thumbnail: rel.data.firstImage ?? "/images/no-image.svg",
     dateLabel: formatDateDot(relDate),
     description: rel.data.seo?.description ?? "",
+    body: rel.body, // ← 追加
     category: relCat
       ? {
           name: relCat.name,
@@ -133,6 +134,7 @@ const formattedRelated = relatedPosts.map(toRelatedItem);
   childCategory={cat}
   currentTitle={post.data.title}
   linkChildCategory={true}
+  showFunctionList={true}
 >
   <div class={postClasses}>
     <h1 class="entry-title">{post.data.title}</h1>

@@ -2,6 +2,8 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Pagination from "../components/Pagination.astro";
+import { createExcerpt } from "../utils/excerpt";
+import { toThumb150Src } from "../utils/thumbnail";
 
 const PAGE_SIZE = 10;
 
@@ -29,14 +31,23 @@ const getPageUrl = (page: number) => (page === 1 ? "/" : `/page/${page}/`);
 
 const formatDate = (date: Date) =>
 	date.toISOString().slice(0, 10).split("-").join(".");
+
+const getSummary = (post: (typeof posts)[number]): string => {
+	const desc = post.data.seo?.description ?? post.data.description;
+	if (desc && desc.trim().length > 0) {
+		return desc.trim();
+	}
+	return createExcerpt(post.body, 78);
+};
 ---
 
 <BaseLayout
 	title="OfficePress.net"
 	description="OfficePress.net 最新記事一覧"
 	bodyClass="home blog"
+	showRecentPosts={true}
 >
-	<div class="entry-list">
+	<div class="widget entry-list">
 		{posts.map((post) => {
 			const thumb = post.data.firstImage ?? "/images/no-image.svg";
 			const childCat = post.data.childCategory;
@@ -47,12 +58,17 @@ const formatDate = (date: Date) =>
 				? `/${parentCatSlug ? `${parentCatSlug}/` : ""}${stripSlashes(childCat.slug)}/`
 				: undefined;
 			const tag = post.data.tags?.[0];
+			const summary = getSummary(post);
 
 			return (
 				<dl class="media">
 					<dt>
 						<a href={post.data.permalink}>
-							<img class="img-thumbnail" src={thumb} alt={post.data.title} />
+							<img
+								class="img-thumbnail"
+								src={toThumb150Src(post.data.firstImage)}
+								alt={post.data.title}
+							/>
 						</a>
 					</dt>
 					<dd class="media-body">
@@ -69,6 +85,7 @@ const formatDate = (date: Date) =>
 						<h2 class="entry-title">
 							<a href={post.data.permalink}>{post.data.title}</a>
 						</h2>
+						{summary && <p class="entry-summary">{summary}</p>}
 						<div class="entry-meta">
 							{childCat && catHref && (
 								<>

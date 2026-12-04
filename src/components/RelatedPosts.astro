@@ -1,5 +1,6 @@
 ---
 import { toThumb150Src } from "../utils/thumbnail";
+import { createExcerpt } from "../utils/excerpt";
 
 interface RelatedItem {
   title: string;
@@ -7,6 +8,7 @@ interface RelatedItem {
   thumbnail?: string;
   dateLabel: string;
   description?: string;
+  body?: string;
   category?: { name: string; href: string };
   tag?: { name: string; href: string };
 }
@@ -17,53 +19,64 @@ interface Props {
 }
 
 const { posts, heading = "あわせてお読みください" } = Astro.props;
+
+const getSummary = (rel: RelatedItem): string => {
+  if (rel.description && rel.description.trim().length > 0) {
+    return rel.description.trim();
+  }
+  return createExcerpt(rel.body, 78);
+};
 ---
 
 {posts.length > 0 && (
-  <aside class="yarpp">
-    <h2 class="yarpp-title">{heading}</h2>
-    <div class="yarpp yarpp-related yarpp-related-website yarpp-template-yarpp-template-yamazo">
-      {posts.map((rel) => (
-        <dl class="media">
-          <dt>
-            <a href={rel.permalink}>
-              <img
-                class="img-thumbnail"
-                src={toThumb150Src(rel.thumbnail)}
-                alt={rel.title}
-              />
-            </a>
-          </dt>
-          <dd class="media-body">
-            <p class="entry-date">
-              <i class="fas fa-sync-alt" aria-hidden="true"></i> {rel.dateLabel}
-            </p>
-            <h3 class="entry-title">
-              <a href={rel.permalink}>{rel.title}</a>
-            </h3>
-            {rel.description && <p class="entry-summary">{rel.description}</p>}
-            <div class="entry-meta">
-              {rel.category && (
-                <>
-                  <i class="fas fa-folder" aria-hidden="true"></i>{" "}
-                  <a href={rel.category.href} rel="category tag">
-                    {rel.category.name}
-                  </a>
-                  <br />
-                </>
-              )}
-              {rel.tag && (
-                <>
-                  <i class="fas fa-tags" aria-hidden="true"></i>{" "}
-                  <a href={rel.tag.href} rel="tag">
-                    {rel.tag.name}
-                  </a>
-                </>
-              )}
-            </div>
-          </dd>
-        </dl>
-      ))}
+  <aside class="widget related-post">
+    <h2 class="widget-title">{heading}</h2>
+    <div class="widget-body">
+      {posts.map((rel) => {
+        const summary = getSummary(rel);
+        return (
+          <dl class="media">
+            <dt>
+              <a href={rel.permalink}>
+                <img
+                  class="img-thumbnail"
+                  src={toThumb150Src(rel.thumbnail)}
+                  alt={rel.title}
+                />
+              </a>
+            </dt>
+            <dd class="media-body">
+              <p class="entry-date">
+                <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                {rel.dateLabel}
+              </p>
+              <h3 class="entry-title">
+                <a href={rel.permalink}>{rel.title}</a>
+              </h3>
+              {summary && <p class="entry-summary">{summary}</p>}
+              <div class="entry-meta">
+                {rel.category && (
+                  <>
+                    <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                    <a href={rel.category.href} rel="category tag">
+                      {rel.category.name}
+                    </a>
+                    <br />
+                  </>
+                )}
+                {rel.tag && (
+                  <>
+                    <i class="fas fa-tags" aria-hidden="true"></i>{" "}
+                    <a href={rel.tag.href} rel="tag">
+                      {rel.tag.name}
+                    </a>
+                  </>
+                )}
+              </div>
+            </dd>
+          </dl>
+        );
+      })}
     </div>
   </aside>
 )}

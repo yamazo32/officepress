@@ -1,0 +1,137 @@
+---
+import { getCollection } from "astro:content";
+import { toThumb150Src } from "../utils/thumbnail";
+import { createExcerpt } from "../utils/excerpt";
+
+interface Props {
+  heading?: string;
+  limit?: number;
+  parentCategorySlug?: string;
+  childCategorySlug?: string;
+}
+
+const {
+  heading = "おすすめ記事",
+  limit = 10,
+  parentCategorySlug,
+  childCategorySlug,
+} = Astro.props;
+
+const stripSlashes = (value?: string) => {
+  if (!value) return undefined;
+  return value.trim().replace(/^\/+|\/+$/g, "");
+};
+
+const targetParentSlug = stripSlashes(parentCategorySlug);
+const targetChildSlug = stripSlashes(childCategorySlug);
+
+const allPosts = await getCollection("posts");
+
+const recommendPosts =
+  !targetChildSlug && !targetParentSlug
+    ? []
+    : allPosts
+        .filter((post) => {
+          const r = post.data.recommend;
+          const isRecommended = typeof r === "number" || r === true;
+          if (!isRecommended) return false;
+
+          if (targetChildSlug) {
+            return (
+              stripSlashes(post.data.childCategory?.slug) === targetChildSlug
+            );
+          }
+
+          if (targetParentSlug) {
+            return (
+              stripSlashes(post.data.parentCategory?.slug) === targetParentSlug
+            );
+          }
+
+          return false;
+        })
+        .sort((a, b) => {
+          const aNum =
+            typeof a.data.recommend === "number"
+              ? a.data.recommend
+              : Number.POSITIVE_INFINITY;
+          const bNum =
+            typeof b.data.recommend === "number"
+              ? b.data.recommend
+              : Number.POSITIVE_INFINITY;
+
+          if (aNum !== bNum) {
+            return aNum - bNum;
+          }
+
+          const dateA = (a.data.updatedDate ?? a.data.pubDate).valueOf();
+          const dateB = (b.data.updatedDate ?? b.data.pubDate).valueOf();
+          return dateB - dateA;
+        })
+        .slice(0, limit);
+
+const formatDate = (date: Date) =>
+  date.toISOString().slice(0, 10).replace(/-/g, ".");
+
+const getSummary = (post: (typeof recommendPosts)[number]): string => {
+  const desc = post.data.seo?.description ?? post.data.description;
+  if (desc && desc.trim().length > 0) {
+    return desc.trim();
+  }
+  return createExcerpt(post.body, 110);
+};
+---
+
+{recommendPosts.length > 0 && (
+  <div class="widget recommend_post">
+    <h2 class="widget-title">{heading}</h2>
+    <div class="widget-body">
+      {recommendPosts.map((post) => {
+        const displayDate = post.data.updatedDate ?? post.data.pubDate;
+        const thumb = toThumb150Src(post.data.firstImage);
+        const cat = post.data.childCategory ?? post.data.parentCategory;
+        const tag = post.data.tags?.[0];
+        const summary = getSummary(post);
+
+        return (
+          <dl class="media">
+            <dt>
+              <a href={post.data.permalink}>
+                <img class="img-thumbnail" src={thumb} alt={post.data.title} />
+              </a>
+            </dt>
+            <dd class="media-body">
+              <p class="entry-date">
+                <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                {formatDate(displayDate)}
+              </p>
+              <h3 class="entry-title">
+                <a href={post.data.permalink}>{post.data.title}</a>
+              </h3>
+              {summary && <p class="entry-summary">{summary}</p>}
+              <div class="entry-meta">
+                {cat && (
+                  <>
+                    <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                    <a href={`/${cat.slug}/`} rel="category tag">
+                      {cat.name}
+                    </a>
+                    <br />
+                  </>
+                )}
+                {tag && (
+                  <>
+                    <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+                    <a href={`/tag/${tag.slug}/`} rel="tag">
+                      {tag.name}
+                    </a>
+                  </>
+                )}
+              </div>
+            </dd>
+          </dl>
+        );
+      })}
+    </div>
+  </div>
+)}

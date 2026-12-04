@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import { toThumb150Src } from "../utils/thumbnail";
+import { createExcerpt } from "../utils/excerpt";
 
 interface Props {
   heading?: string;
@@ -20,10 +21,18 @@ const recentPosts = [...allPosts]
 
 const formatDate = (date: Date) =>
   date.toISOString().slice(0, 10).replace(/-/g, ".");
+
+const getSummary = (post: (typeof recentPosts)[number]): string => {
+  const desc = post.data.seo?.description ?? post.data.description;
+  if (desc && desc.trim().length > 0) {
+    return desc.trim();
+  }
+  return createExcerpt(post.body, 110);
+};
 ---
 
 {recentPosts.length > 0 && (
-  <div class="widget widget_recently_32">
+  <div class="widget recent_post">
     <h2 class="widget-title">{heading}</h2>
     <div class="widget-body">
       {recentPosts.map((post) => {
@@ -32,6 +41,7 @@ const formatDate = (date: Date) =>
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
         const tag = post.data.tags?.[0];
+        const summary = getSummary(post);
 
         return (
           <dl class="media">
@@ -48,6 +58,7 @@ const formatDate = (date: Date) =>
               <h3 class="entry-title">
                 <a href={post.data.permalink}>{post.data.title}</a>
               </h3>
+              {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {cat && (
                   <>

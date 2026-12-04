@@ -48,6 +48,14 @@ const posts = defineCollection({
         })
         .optional()
     ),
+    description: z.preprocess(
+      (v) => (v ? v : undefined),
+      z.coerce.string().optional()
+    ),
+    recommend: z.preprocess(
+      (val) => (val === "" || val === null ? undefined : val),
+      z.union([z.number(), z.boolean()]).optional()
+    ),
   }),
 });
 

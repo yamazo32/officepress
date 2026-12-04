@@ -1,23 +1,40 @@
 ---
 import RecentPosts from "./RecentPosts.astro";
+import RecommendPosts from "./RecommendPosts.astro";
 import FunctionList from "./FunctionList.astro";
 
 interface Props {
   parentCategorySlug?: string;
   childCategorySlug?: string;
   currentPermalink?: string;
+  showRecommend?: boolean;
+  showFunctionList?: boolean;
+  showRecentPosts?: boolean;
 }
 
-const { parentCategorySlug, childCategorySlug, currentPermalink } = Astro.props;
+const {
+  parentCategorySlug,
+  childCategorySlug,
+  currentPermalink,
+  showRecommend = false,
+  showFunctionList = false,
+  showRecentPosts = false,
+} = Astro.props;
 ---
 
 <aside id="side-area">
-  {childCategorySlug && (
+  {showFunctionList && childCategorySlug && (
     <FunctionList
       parentCategorySlug={parentCategorySlug}
       childCategorySlug={childCategorySlug}
       currentPermalink={currentPermalink}
     />
   )}
-  <!-- <RecentPosts /> -->
+  {showRecommend && (
+    <RecommendPosts
+      parentCategorySlug={parentCategorySlug}
+      childCategorySlug={childCategorySlug}
+    />
+  )}
+  {showRecentPosts && <RecentPosts />}
 </aside>

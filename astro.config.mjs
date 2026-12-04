@@ -8,4 +8,14 @@ export default defineConfig({
     '/msoffice/': '/msoffice/function-excel/',
     '/googledocs/': '/googledocs/function-spread/',
   },
+  vite: {
+    css: {
+      preprocessorOptions: {
+        scss: {
+          quietDeps: true,
+          silenceDeprecations: ['import', 'if-function'],
+        },
+      },
+    },
+  },
 });
