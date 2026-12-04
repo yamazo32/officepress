@@ -1,0 +1,41 @@
+@use "sass:map";
+@use "functions" as fn;
+
+// min-width: (sm: 576px, md: 768px, lg: 1024px)
+@mixin mq-up($name) {
+  $min: map.get(fn.$breakpoints, $name);
+
+  @if $min == null {
+    @error "未定義のブレークポイントです: #{$name}";
+  }
+
+  @media (min-width: $min) {
+    @content;
+  }
+}
+
+// max-width: 767.98px（md 未満）
+@mixin mq-down-md() {
+  $max: map.get(fn.$max-breakpoints, md-down);
+
+  @media (max-width: $max) {
+    @content;
+  }
+}
+
+// 任意の max-width 指定が必要な場合（例: 1023.98px など）
+@mixin mq-max($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+// min-width: 576px and max-width: 1023.98px
+@mixin mq-sm-to-lg() {
+  $min: map.get(fn.$breakpoints, sm);
+  $max: map.get(fn.$max-breakpoints, lg-range-max);
+
+  @media (min-width: $min) and (max-width: $max) {
+    @content;
+  }
+}

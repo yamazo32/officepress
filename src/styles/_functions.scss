@@ -1,0 +1,32 @@
+@use "sass:math";
+@use "sass:map";
+
+$base-font-size: 16px !default;
+
+$breakpoints: (
+  sm: 576px,
+  md: 768px,
+  lg: 1024px,
+) !default;
+
+// 範囲指定の上限（767.98px / 1023.98px）を定義
+$max-breakpoints: (
+  md-down: 767.98px,
+  lg-range-max: 1023.98px,
+) !default;
+
+// px -> rem 変換関数
+// 例: rem(24) または rem(24px) -> 1.5rem
+@function rem($px, $base: $base-font-size) {
+  @if math.is-unitless($px) {
+    $px: $px * 1px;
+  } @else if math.unit($px) != "px" {
+    @return $px;
+  }
+
+  @if math.is-unitless($base) {
+    $base: $base * 1px;
+  }
+
+  @return math.div($px, $base) * 1rem;
+}
