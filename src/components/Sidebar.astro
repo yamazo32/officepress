@@ -2,6 +2,7 @@
 import RecentPosts from "./RecentPosts.astro";
 import RecommendPosts from "./RecommendPosts.astro";
 import FunctionList from "./FunctionList.astro";
+import RankingPosts from "./RankingPosts.astro";
 
 interface Props {
   parentCategorySlug?: string;
@@ -10,6 +11,7 @@ interface Props {
   showRecommend?: boolean;
   showFunctionList?: boolean;
   showRecentPosts?: boolean;
+  showRanking?: boolean;
 }
 
 const {
@@ -19,6 +21,7 @@ const {
   showRecommend = false,
   showFunctionList = false,
   showRecentPosts = false,
+  showRanking = false,
 } = Astro.props;
 ---
 
@@ -28,6 +31,12 @@ const {
       parentCategorySlug={parentCategorySlug}
       childCategorySlug={childCategorySlug}
       currentPermalink={currentPermalink}
+    />
+  )}
+  {showRanking && (
+    <RankingPosts
+      parentCategorySlug={parentCategorySlug}
+      childCategorySlug={childCategorySlug}
     />
   )}
   {showRecommend && (

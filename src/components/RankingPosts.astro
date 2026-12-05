@@ -1,0 +1,104 @@
+---
+import { getCollection } from "astro:content";
+import { getRankingItems } from "../utils/rankings";
+import { toThumb150Src } from "../utils/thumbnail";
+import { createExcerpt } from "../utils/excerpt";
+
+interface Props {
+  heading?: string;
+  limit?: number;
+  parentCategorySlug?: string;
+  childCategorySlug?: string;
+  showViews?: boolean;
+}
+
+const {
+  heading = "良く読まれる記事",
+  limit,
+  parentCategorySlug,
+  childCategorySlug,
+  showViews = true,
+} = Astro.props;
+
+const allPosts = await getCollection("posts");
+const postBySlug = new Map(
+  allPosts.map((post) => [post.data.slug ?? post.id, post]),
+);
+
+const candidates = allPosts.map((post) => {
+  const slug = post.data.slug ?? post.id;
+  return {
+    slug,
+    title: post.data.title,
+    url: post.data.permalink ?? `/${slug}/`,
+  };
+});
+
+const matched = getRankingItems(candidates, {
+  childCategorySlug,
+  parentCategorySlug,
+});
+
+const rankedList =
+  typeof limit === "number" ? matched.slice(0, limit) : matched;
+
+const getSummary = (post: (typeof allPosts)[number]): string => {
+  const desc = post.data.seo?.description ?? post.data.description;
+  if (desc && desc.trim().length > 0) {
+    return desc.trim();
+  }
+  return createExcerpt(post.body, 25);
+};
+---
+
+{rankedList.length > 0 && (
+  <div class="widget ranking_post">
+    <h2 class="widget-title">{heading}</h2>
+    <div class="widget-body">
+      {rankedList.map(({ item, slug, views }) => {
+        const post = postBySlug.get(slug);
+        if (!post) return null;
+
+        const rawThumb = post.data.firstImage ?? post.data.thumbnail;
+        const thumb = toThumb150Src(rawThumb);
+        const cat = post.data.childCategory ?? post.data.parentCategory;
+        const summary = getSummary(post);
+        const hasViews = showViews && typeof views === "number";
+
+        return (
+          <dl class="media">
+            <dt>
+              <a href={item.url}>
+                <img class="img-thumbnail" src={thumb} alt={post.data.title} />
+              </a>
+            </dt>
+            <dd class="media-body">
+              <h3 class="entry-title">
+                <a href={item.url}>{post.data.title}</a>
+              </h3>
+              {summary && <p class="entry-summary">{summary}</p>}
+              {(cat || hasViews) && (
+                <div class="entry-meta">
+                  {cat && (
+                    <>
+                      <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                      <a href={`/${cat.slug}/`} rel="category tag">
+                        {cat.name}
+                      </a>
+                    </>
+                  )}
+                  {cat && hasViews && <br />}
+                  {hasViews && (
+                    <span class="views" aria-hidden="true">
+                      {views.toLocaleString()}views
+                    </span>
+                  )}
+                </div>
+              )}
+            </dd>
+          </dl>
+        );
+      })}
+    </div>
+  </div>
+)}

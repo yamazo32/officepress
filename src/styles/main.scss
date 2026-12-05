@@ -801,36 +801,101 @@ table { // ????????????????????????????????????????????????
       display: block;
     }
   }
+}
 
-  #side-area & {
-    dl {
-      &:last-child {
-        border-bottom: none;
-      }
+#side-area .widget {
+  dl {
+    &:last-child {
+      border-bottom: none;
     }
+  }
 
-    .entry-title {
-      font-size: fn.rem(13);
-    }
-    
-    .entry-summary {
+  .entry-title {
+    font-size: fn.rem(13);
+  }
+}
+
+// アクセスランキング
+.ranking_post {
+  .entry-title {
+    margin-bottom: 0.5rem;
+  }
+  .entry-summary {
+    font-size: fn.rem(12);
+
+    @include mx.mq-max(sm){
       display: none;
     }
   }
 
+  dl {
+    position:relative;
+
+    &:after {
+      position:absolute;
+      top:10px;
+      left:20px;
+      padding:0rem .3125rem;
+      -webkit-transform:skew(-10deg);
+      transform:skew(-10deg);
+      background-color:#3f3f3d;
+      color:#fff;
+      font-family:"Roboto", sans-serif;
+      font-weight:bold;
+    }
+
+    &:nth-child(1):after {
+      content:"1";
+      background-color:#dc3545;
+      // background-color:#D4AF37;
+    }
+    
+    &:nth-child(2):after {
+      content:"2";
+      // background-color:#C0C0C0;
+    }
+    
+    &:nth-child(3):after {
+      content:"3";
+      // background-color:#B87333;
+    }
+
+    &:nth-child(4):after {
+      content:"4";
+    }
+
+    &:nth-child(5):after {
+      content:"5";
+    }
+  }
+
+  .views:before {
+    content:"[";
+  }
+  .views:after {
+    content:"]";
+  }
+}
+
+
+// 関連記事｜あわせてお読みください
+.recommend_post {
+  .entry-summary {
+    display: none;
+  }
+}
+
+// 最近の投稿
+.recent_post {
+  .entry-summary {
+    display: none;
+  }
 }
 
 .entry-list {
-  // トップページやページ送りページ用
+  // トップページやページ送りページ用　?????????????
 }
 
-.related-post {
-  // 関連記事｜あわせてお読みください
-}
-
-.recent-post {
-  // 最近の投稿
-}
 
 // 関数リスト（親カテゴリと詳細ページサイドエリア）
 .function-list {
@@ -1110,36 +1175,48 @@ table { // ????????????????????????????????????????????????
 // --------------------------------------------
 
 // AdSense
-.ads {
-  &-wrap {
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    text-align:center;
+.ads-wrap {
+  text-align: center;
+
+  .ads-space {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 300px;
+    height: 250px;
+    border: 1px dashed #999;
+    background-color: #f2f2f2;
+    color: #555;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 0;
   }
-  &-post-under,
-  &-post-inner,
-  &-side-bottom {
-    margin-top:3rem;
-    margin-bottom:3rem;
-  }
-  &-space {
-    margin-bottom:-5px;
-  }
-  &-label {
+  .ads-label {
+    display: inline-block;
     color:#fff;
+    margin-top: .5rem;
     font-size: fn.rem(12);
   }
-  &-catch {
-    display:none;
-    margin-top:10px;
+}
 
-    @include mx.mq-up(lg) {
-      display:block;
-      width:300px;
-    }
+.ads-catch {
+  display:none;
+  margin-top:10px;
+
+  @include mx.mq-up(lg) {
+    display:block;
+    width:300px;
   }
 }
+
+// .ads-post-under,
+// .ads-post-inner,
+// .ads-side-bottom {
+//   margin-top:3rem;
+//   margin-bottom:3rem;
+// }
 
 // sns
 .sns-block {
@@ -1220,27 +1297,5 @@ table { // ????????????????????????????????????????????????
 //     }
 //   }
 // }
-
-.ads-wrap {
-  .ads-space {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 4px;
-    width: 300px;
-    height: 250px;
-    border: 1px dashed #999;
-    background-color: #f2f2f2;
-    color: #555;
-    font-size: 14px;
-    box-sizing: border-box;
-  }
-  .ads-label {
-    display: inline-block;
-    color:#fff;
-    margin-top: .5rem;
-  }
-}
 
 

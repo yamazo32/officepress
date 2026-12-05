@@ -1333,7 +1333,7 @@ blockquote p {
 .widget_related_32 .entry-summary {
     display:none
 } */
-/* .widget_wpp_32 .nav-tabs {
+.widget_wpp_32 .nav-tabs {
     margin-bottom:1rem
 }
 .widget_wpp_32 .nav-item {
@@ -1367,8 +1367,8 @@ blockquote p {
     border-top-color:#3f3f3d;
     content:" ";
     pointer-events:none
-} */
-/* .widget_wpp_32 dl {
+}
+.widget_wpp_32 dl {
     position:relative
 }
 .widget_wpp_32 dl:after {
@@ -1406,7 +1406,7 @@ blockquote p {
 }
 .widget_wpp_32 .views:after {
     content:"]"
-} */
+}
 /* .yarpp dl,.entry-list dl {
     padding-bottom:2rem
 }

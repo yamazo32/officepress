@@ -25,6 +25,7 @@ interface Props {
   showFunctionList?: boolean;
   showRecentPosts?: boolean;
   carousel?: boolean;
+  showRanking?: boolean;
 }
 const {
   title,
@@ -42,6 +43,7 @@ const {
   showFunctionList = false,
   showRecentPosts = false,
   carousel = false,
+  showRanking = false,
 } = Astro.props;
 
 const hasBreadcrumb =
@@ -214,6 +216,7 @@ const hasBreadcrumb =
           showRecommend={showRecommend}
           showFunctionList={showFunctionList}
           showRecentPosts={showRecentPosts}
+          showRanking={showRanking}
         />
       </div>
     </div>
@@ -248,11 +251,6 @@ const hasBreadcrumb =
       </a>
     </div>
 
-    <!-- <script
-      type="text/javascript"
-      src="//ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js?ver=3.2.1"
-      id="jquery-js"
-    ></script> -->
     <script
       type="text/javascript"
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js?ver=5.3.3"
@@ -263,7 +261,6 @@ const hasBreadcrumb =
       src="//use.fontawesome.com/releases/v5.15.4/js/all.js?ver=5.15.4"
       id="fontawesome-js"
     ></script>
-    <script src="/js/sticky-state.min.js" is:inline></script>
     <script src="/js/myscript.js" is:inline></script>
   </body>
 </html>
