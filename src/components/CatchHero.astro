@@ -11,6 +11,24 @@ const {
   rotateMode = "cycle",
 } = Astro.props;
 
+const rawBase = import.meta.env.BASE_URL || "/";
+const basePath = rawBase.endsWith("/") ? rawBase : `${rawBase}/`;
+
+function withBase(urlPath: string): string {
+  if (/^(https?:)?\/\//i.test(urlPath)) {
+    return urlPath;
+  }
+  const cleanRelative = urlPath.replace(/^\/+/, "");
+  if (
+    basePath !== "/" &&
+    (cleanRelative === basePath.slice(1) ||
+      cleanRelative.startsWith(basePath.slice(1)))
+  ) {
+    return `/${cleanRelative}`;
+  }
+  return `${basePath}${cleanRelative}`;
+}
+
 interface CatchConfig {
   key: string;
   modifier: string;
@@ -84,7 +102,7 @@ const singleConfig = parentCategorySlug
                 <h2>{item.heading}</h2>
                 <h3>{item.subHeading}</h3>
                 <div>
-                  <img src={item.image} alt={item.heading} />
+                  <img src={withBase(item.image)} alt={item.heading} />
                 </div>
                 <p class="catch-lead">{item.lead}</p>
                 <p>
@@ -118,7 +136,10 @@ const singleConfig = parentCategorySlug
             <h1>{singleConfig.heading}</h1>
             <h2>{singleConfig.subHeading}</h2>
             <div>
-              <img src={singleConfig.image} alt={singleConfig.heading} />
+              <img
+                src={withBase(singleConfig.image)}
+                alt={singleConfig.heading}
+              />
             </div>
             <h3>{singleConfig.lead}</h3>
             <p>

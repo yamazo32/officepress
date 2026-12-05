@@ -3,6 +3,7 @@ import Sidebar from "../components/Sidebar.astro";
 import CatchHero from "../components/CatchHero.astro";
 import Breadcrumb from "../components/Breadcrumb.astro";
 import "../styles/main.scss";
+import { withBase } from "../utils/url";
 
 interface CategoryInfo {
   name: string;
@@ -46,8 +47,28 @@ const {
   showRanking = false,
 } = Astro.props;
 
-const hasBreadcrumb =
-  showBreadcrumb && Boolean(parentCategory || childCategory || currentTitle);
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const logoUrl = `${base}images/logo.svg`;
+
+// 相対パスや pathname を渡して正規 URL を作る例
+const rawPath = Astro.url.pathname.replace(/^\/+/, "");
+const cleanPath =
+  base !== "/" && rawPath.startsWith(base.slice(1))
+    ? rawPath.slice(base.slice(1).length)
+    : rawPath;
+
+const siteBase = Astro.site
+  ? Astro.site.toString()
+  : `${Astro.url.origin}${base}`;
+
+const canonicalUrl = new URL(cleanPath, siteBase).toString();
+
+const rssPath = withBase("rss.xml");
+const origin = Astro.site?.toString() ?? Astro.url.origin;
+const feedUrl = new URL(rssPath.replace(/^\/+/, ""), origin).toString();
+const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponent(feedUrl)}`;
 ---
 
 <!doctype html>
@@ -58,6 +79,7 @@ const hasBreadcrumb =
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonicalUrl} />
     <!-- <link rel="stylesheet" href="/css/style.css" /> -->
     <link
       rel="stylesheet"
@@ -68,12 +90,12 @@ const hasBreadcrumb =
       href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
     />
   </head>
-  <body id="top" class={bodyClass}>
+  <body id="top" class={bodyClass} style={`--logo-url: url('${logoUrl}');`}>
     <div id="site-top">
       <div class="container">
         <header class="site-header">
-          <div class="navbar navbar-expand-lg navbar-light bg-light">
-            <a class="navbar-brand" href="/">
+          <div class="navbar">
+            <a class="navbar-brand" href={withBase("/")}>
               officepress.net
             </a>
 
@@ -102,10 +124,14 @@ const hasBreadcrumb =
                   </a>
                   <ul class="sub-menu">
                     <li>
-                      <a href="/libreoffice/function/">カルク関数</a>
+                      <a href={withBase("/libreoffice/function/")}>
+                        カルク関数
+                      </a>
                     </li>
                     <li>
-                      <a href="/libreoffice/calc/">カルク（calc）</a>
+                      <a href={withBase("/libreoffice/calc/")}>
+                        カルク（calc）
+                      </a>
                     </li>
                   </ul>
                 </li>
@@ -120,7 +146,9 @@ const hasBreadcrumb =
                   </a>
                   <ul class="sub-menu">
                     <li>
-                      <a href="/msoffice/function-excel/">エクセル関数</a>
+                      <a href={withBase("/msoffice/function-excel/")}>
+                        エクセル関数
+                      </a>
                     </li>
                   </ul>
                 </li>
@@ -135,7 +163,7 @@ const hasBreadcrumb =
                   </a>
                   <ul class="sub-menu">
                     <li>
-                      <a href="/googledocs/function-spread/">
+                      <a href={withBase("/googledocs/function-spread/")}>
                         スプレッドシート関数
                       </a>
                     </li>
@@ -147,28 +175,33 @@ const hasBreadcrumb =
                 <li class="sns-block-twitter">
                   <a
                     href="#"
+                    class="js-twitter-share"
                     title="Tweetでシェア"
-                    onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600');return false;"
+                    rel="noopener noreferrer"
                   >
                     <i class="fab fa-twitter" aria-hidden="true"></i>
                     <span>Twitter</span>
                   </a>
                 </li>
                 <li class="sns-block-rss">
-                  <a href="/rss.xml" title="RSSで更新情報をフォロー">
+                  <a
+                    href={withBase("/rss.xml")}
+                    title="RSSで更新情報をフォロー"
+                  >
                     <i class="fas fa-rss" aria-hidden="true"></i>
                     <span>RSS</span>
                   </a>
                 </li>
                 <li class="sns-block-feedly">
                   <a
-                    href="//feedly.com/i/subscription/feed%2Fhttp%3A%2F%2Fwww.officepress.net%2Ffeed%2F"
-                    target="blank"
+                    href={feedlyHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     title="feedlyで更新情報を購読"
                   >
                     <img
                       id="feedlyFollow"
-                      src="//s3.feedly.com/img/follows/feedly-follow-rectangle-flat-small_2x.png"
+                      src="https://s3.feedly.com/img/follows/feedly-follow-rectangle-flat-small_2x.png"
                       alt="follow us in feedly"
                       width="66"
                       height="20"
@@ -177,6 +210,27 @@ const hasBreadcrumb =
                   </a>
                 </li>
               </ul>
+
+              <script>
+                document.addEventListener("click", (event) => {
+                  const target =
+                    event.target instanceof Element
+                      ? event.target.closest(".js-twitter-share")
+                      : null;
+                  if (!target) return;
+
+                  event.preventDefault();
+                  const shareUrl = encodeURIComponent(window.location.href);
+                  const shareText = encodeURIComponent(document.title);
+                  const intentUrl = `https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`;
+
+                  window.open(
+                    intentUrl,
+                    "twitter-share",
+                    "menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600",
+                  );
+                });
+              </script>
             </div>
           </div>
         </header>
@@ -187,22 +241,13 @@ const hasBreadcrumb =
     <CatchHero carousel={carousel} parentCategorySlug={parentCategorySlug} />
 
     <div class="sticky-sentinel" aria-hidden="true"></div>
-    <div class="breadcrumb-sticky">
-      <div class="breadcrumb-bg">
-        <div class="container">
-          <nav aria-label="パンくずリスト">
-            {hasBreadcrumb && (
-              <Breadcrumb
-                parentCategory={parentCategory}
-                childCategory={childCategory}
-                currentTitle={currentTitle}
-                linkChildCategory={linkChildCategory}
-              />
-            )}
-          </nav>
-        </div>
-      </div>
-    </div>
+    <Breadcrumb
+      parentCategory={parentCategory}
+      childCategory={childCategory}
+      currentTitle={currentTitle}
+      linkChildCategory={linkChildCategory}
+      showBreadcrumb={showBreadcrumb}
+    />
 
     <div id="site-middle">
       <div class="container">
@@ -245,7 +290,7 @@ const hasBreadcrumb =
         ></i>
         <span class="visually-hidden">lift up！</span>
       </a>
-      <a href="/" title="house!" class="go-home">
+      <a href={withBase("/")} title="house!" class="go-home">
         <i class="fas fa-home fa-lg" aria-hidden="true"></i>
         <span class="visually-hidden">house!</span>
       </a>

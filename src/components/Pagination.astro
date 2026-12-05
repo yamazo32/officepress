@@ -71,12 +71,12 @@ const items = buildItems();
         <span class="page-numbers dots">&hellip;</span>
       ) : item.page === currentPage ? (
         <span aria-current="page" class="page-numbers current">
-          <span class="screen-reader-text">Page </span>
+          <span class="visually-hidden">Page </span>
           {item.page}
         </span>
       ) : (
         <a class="page-numbers" href={getPageUrl(item.page)}>
-          <span class="screen-reader-text">Page </span>
+          <span class="visually-hidden">Page </span>
           {item.page}
         </a>
       ),

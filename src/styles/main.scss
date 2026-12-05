@@ -218,7 +218,7 @@ kbd {
     margin-right:1rem;
     border:0;
     background-color:transparent;
-    background-image:url("/images/logo.svg");
+    background-image: var(--logo-url);
     background-position:0 55%;
     background-repeat:no-repeat;
     background-size:contain;
@@ -1134,6 +1134,7 @@ kbd {
 
 .visually-hidden,
 .visually-hidden-focusable:not(:focus):not(:focus-within) {
+  position: absolute !important;
   width: 1px !important;
   height: 1px !important;
   padding: 0 !important;

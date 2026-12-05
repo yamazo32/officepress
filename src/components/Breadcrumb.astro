@@ -9,6 +9,7 @@ interface Props {
   childCategory?: CategoryInfo;
   currentTitle?: string;
   linkChildCategory?: boolean;
+  showBreadcrumb?: boolean;
 }
 
 const {
@@ -16,7 +17,11 @@ const {
   childCategory,
   currentTitle,
   linkChildCategory = false,
+  showBreadcrumb = true,
 } = Astro.props;
+
+const hasBreadcrumb =
+  showBreadcrumb && Boolean(parentCategory || childCategory || currentTitle);
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
@@ -40,21 +45,31 @@ const childHref = childSlug
   : undefined;
 ---
 
-<ul class="breadcrumb">
-  <li>
-    <a href="/">
-      <i class="fas fa-home" aria-hidden="true"></i>
-    </a>
-  </li>
-  {parentCategory && <li>{parentCategory.name}</li>}
-  {childCategory && childCategory.slug !== parentCategory?.slug && (
-    <li>
-      {linkChildCategory && childHref ? (
-        <a href={childHref}>{childCategory.name}</a>
-      ) : (
-        childCategory.name
-      )}
-    </li>
-  )}
-  {currentTitle && <li>{currentTitle}</li>}
-</ul>
+{hasBreadcrumb && (
+  <div class="breadcrumb-sticky">
+    <div class="breadcrumb-bg">
+      <div class="container">
+        <nav aria-label="パンくずリスト">
+          <ul class="breadcrumb">
+            <li>
+              <a href="/">
+                <i class="fas fa-home" aria-hidden="true"></i>
+              </a>
+            </li>
+            {parentCategory && <li>{parentCategory.name}</li>}
+            {childCategory && childCategory.slug !== parentCategory?.slug && (
+              <li>
+                {linkChildCategory && childHref ? (
+                  <a href={childHref}>{childCategory.name}</a>
+                ) : (
+                  childCategory.name
+                )}
+              </li>
+            )}
+            {currentTitle && <li>{currentTitle}</li>}
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+)}

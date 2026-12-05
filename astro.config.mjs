@@ -3,6 +3,10 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
+  // site: 'https://yamazo32.github.io',
+  // base: '/officepress',
+  // site: 'https://officepress.net',
+  // base: '/',
   redirects: {
     '/libreoffice/': '/libreoffice/function/',
     '/msoffice/': '/msoffice/function-excel/',
