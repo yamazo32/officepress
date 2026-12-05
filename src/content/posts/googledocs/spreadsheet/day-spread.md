@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-day-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LD2ZdlUjasN3PbsFu3D85Xjh3UGblLiUT8TVryjo0lg/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-day-qes.jpg)<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LD2ZdlUjasN3PbsFu3D85Xjh3UGblLiUT8TVryjo0lg/edit?usp=sharing)】</span>
 
 生年月日から日（day）を抽出する。
 

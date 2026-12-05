@@ -27,13 +27,13 @@ seo:
 
 -   数値：角度をラジアンで指定します。
 
-<span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
+<span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 
 ## 問題
 
 ![](/images/uploads/calc/calc-cos-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRkRJZExtS2VqLWc/view?usp=sharing&resourcekey=0-JgkyF4j5Xvhl7utcrAqlSA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRkRJZExtS2VqLWc/view?usp=sharing&resourcekey=0-JgkyF4j5Xvhl7utcrAqlSA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
 

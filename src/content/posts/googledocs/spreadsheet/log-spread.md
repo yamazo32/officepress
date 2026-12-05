@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-log-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LudodprZWN8UKLNDNmrB-TPwjVOuRUcfd3UpBPuURAE/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-log-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LudodprZWN8UKLNDNmrB-TPwjVOuRUcfd3UpBPuURAE/edit?usp=sharing)】</span>
 
 各数値の、底を4としたときの対数を求める。
 

@@ -30,8 +30,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-sqrt-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1_uMJCDRcIHLIs5_gg59VEvIvcMsiUmypLN-LrrL21Ow/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1_uMJCDRcIHLIs5_gg59VEvIvcMsiUmypLN-LrrL21Ow/edit?usp=sharing)】</span>
 
 各数値の、正の平方根を求める。
 

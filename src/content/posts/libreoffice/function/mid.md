@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-mid-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMWNQdFpJUHJJdDg/view?usp=sharing&resourcekey=0-XjC80MYDpGlrKGw7pniLrA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMWNQdFpJUHJJdDg/view?usp=sharing&resourcekey=0-XjC80MYDpGlrKGw7pniLrA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 文字列の4番目から、3文字を取り出す。
 
@@ -50,4 +50,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-mid-rlt.jpg)</span>
+![](/images/uploads/calc/calc-mid-rlt.jpg)

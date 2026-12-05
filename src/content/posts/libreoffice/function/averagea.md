@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-averagea-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQTlsVUg2VnYyTms/view?usp=sharing&resourcekey=0-GbALn07RV-LbI-FmUMDdow)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQTlsVUg2VnYyTms/view?usp=sharing&resourcekey=0-GbALn07RV-LbI-FmUMDdow)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各科目の平均値を求める。
 
@@ -46,4 +46,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-averagea-rlt.jpg) <span style="color: #dc3545;">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span> <span style="color: #dc3545;">テキスト値を無視するには、[AVERAGE](average.html) 関数を使用してください。</span></span>
+![](/images/uploads/calc/calc-averagea-rlt.jpg)
+<span class="text-danger">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span>
+
+<span class="text-danger">テキスト値を無視するには、[AVERAGE](/libreoffice/function/average/) 関数を使用してください。</span>

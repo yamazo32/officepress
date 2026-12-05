@@ -34,8 +34,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-countif-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTTdOeVJiRXZGY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-lDkRIN_l_CgfPO2ouXYxGA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTTdOeVJiRXZGY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-lDkRIN_l_CgfPO2ouXYxGA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 仕入額が10000円以上の業者の数を求める。
 
@@ -51,4 +51,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-countif-rlt.jpg) <span style="color: #dc3545;">※COUNTIF 関数は、1 つの条件に基づいてのみカウントできます。</span> <span style="color: #dc3545;">複数の条件を使用するには、[DCOUNT](https://officepress.net/msoffice/function-excel/dcount-excel.html) / [DCOUNTA](https://officepress.net/msoffice/function-excel/dcounta-excel.html) を使用。</span>
+![](/images/uploads/excel/excel-countif-rlt.jpg)
+<span class="text-danger">※COUNTIF 関数は、1 つの条件に基づいてのみカウントできます。</span> 
+
+<span class="text-danger">複数の条件を使用するには、[DCOUNT](/msoffice/function-excel/dcount-excel/) / [DCOUNTA](/msoffice/function-excel/dcounta-excel/) を使用。</span>

@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-ceiling-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsODhQVndqbnpOYkU/view?usp=sharing&resourcekey=0-Qj3ihUVsUwnaF6xzRMBghw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsODhQVndqbnpOYkU/view?usp=sharing&resourcekey=0-Qj3ihUVsUwnaF6xzRMBghw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 勤務の実働開始時間を求める。
 
@@ -49,4 +49,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-ceiling-rlt.jpg) ※結果が時間表示でない場合は、「セルの書式設定」にて変更が必要。</span>
+![](/images/uploads/calc/calc-ceiling-rlt.jpg)
+<span>※結果が時間表示でない場合は、「セルの書式設定」にて変更が必要。</span>

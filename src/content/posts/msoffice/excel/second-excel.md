@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-second-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdzhpS28xdk5fUGc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-M9VQ48N5wcL6TAE3SKfgNQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdzhpS28xdk5fUGc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-M9VQ48N5wcL6TAE3SKfgNQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 時間から秒（second）を抽出する。
 
@@ -46,4 +46,6 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-second-rlt.jpg) <span style="color: #dc3545;">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>
+![](/images/uploads/excel/excel-second-rlt.jpg)
+
+<span class="text-danger">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>

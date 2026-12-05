@@ -30,8 +30,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-second-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/14pO4pR0LIjN63P8xd61fHkqWzG8p_4FQAarm_LVvZ_c/edit?usp=sharing)】
+<spam>【[サンプルファイル](https://docs.google.com/spreadsheets/d/14pO4pR0LIjN63P8xd61fHkqWzG8p_4FQAarm_LVvZ_c/edit?usp=sharing)】</span>
 
 時間から秒（second）を抽出する。
 
@@ -45,4 +44,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-second-rlt.jpg) <span style="color: #dc3545;">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-second-rlt.jpg)
+<span class="text-danger">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>

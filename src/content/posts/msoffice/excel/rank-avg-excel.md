@@ -21,7 +21,7 @@ seo:
 
 ## 構文
 
-### データ範囲内で、特定の値の順位を返します。 複数の値が同じ順位にあるときは、<span style="color: #c00;">平均の順位が返されます。</span>
+### データ範囲内で、特定の値の順位を返します。 複数の値が同じ順位にあるときは、<span class="text-danger">平均の順位が返されます。</span>
 
 #### RANK.AVG(数値, 範囲, \[順序\])
 
@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-rankavg-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsak9qSGkxWVlwaDA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PiRdJurWekz5HwbYXF7Akw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsak9qSGkxWVlwaDA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PiRdJurWekz5HwbYXF7Akw&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 鈴木一郎さんの全科目の順位を求める。
 

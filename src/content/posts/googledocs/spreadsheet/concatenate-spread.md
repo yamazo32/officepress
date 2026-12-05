@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-concatenate-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1BJOE_Muy2ruiKZfvRC2JYnRWNQ2aVhrKeKhH92Dyxtw/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-concatenate-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1BJOE_Muy2ruiKZfvRC2JYnRWNQ2aVhrKeKhH92Dyxtw/edit?usp=sharing)】</span>
 
 各文字列を結合し1つにまとめる。
 
@@ -46,7 +44,7 @@ seo:
 4.  文字列2には、連結したい文字列のあるセル<kbd>C3</kbd>と入力。
 5.  文字列3には、連結したい文字列のあるセル<kbd>D3</kbd>と入力し「Enter」。
 
-<span style="color: #dc3545;">※引数を1つ1つ入力しましたが、文字列1に範囲<kbd>B3:D3</kbd>と入力しても同様の結果となります。</span>
+<span class="text-danger">※引数を1つ1つ入力しましたが、文字列1に範囲<kbd>B3:D3</kbd>と入力しても同様の結果となります。</span>
 
 ## 結果
 

@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-istext-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mrvfXOGZOJZc7PEOEVBc_wsFTc3Y8Wa0yVxbE5VUGtI/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-istext-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mrvfXOGZOJZc7PEOEVBc_wsFTc3Y8Wa0yVxbE5VUGtI/edit?usp=sharing)】</span>
 
 値が、テキストであるのか調べる。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-istext-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-istext-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

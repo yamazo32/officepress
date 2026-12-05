@@ -33,8 +33,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-hlookup-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVVVVbVdibnhPeUE/view?usp=sharing&resourcekey=0-78ZraHnM-FtMLHH6wGLdww)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVVVVbVdibnhPeUE/view?usp=sharing&resourcekey=0-78ZraHnM-FtMLHH6wGLdww)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 成績表から、阿部友美の各項目の値を引き出す。
 
@@ -50,8 +50,9 @@ seo:
 6.  インデックスには、値を返す行番号<kbd>5</kbd>と入力。
 7.  並び替え順序には、検索条件のＩＤが昇順ではないので<kbd>0</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、配列の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、配列の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 
-![](/images/uploads/calc/calc-hlookup-rlt.jpg)</span>
+![](/images/uploads/calc/calc-hlookup-rlt.jpg)

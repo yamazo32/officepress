@@ -36,8 +36,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-offset-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUk5TVXZGZ1p4RUE/view?usp=sharing&resourcekey=0-318BSlqcODxlZeuCFM8A4w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUk5TVXZGZ1p4RUE/view?usp=sharing&resourcekey=0-318BSlqcODxlZeuCFM8A4w)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 指定されたセル参照から特定の行数と列数だけシフトした位置にあるセルの値を求める。
 
@@ -55,4 +55,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-offset-rlt.jpg)</span>
+![](/images/uploads/calc/calc-offset-rlt.jpg)

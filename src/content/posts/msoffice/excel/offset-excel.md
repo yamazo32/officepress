@@ -34,8 +34,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-offset-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseUV0YnJ1d3hwa2M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-jwkyq-fZxm9evZ4YgdynxA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseUV0YnJ1d3hwa2M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-jwkyq-fZxm9evZ4YgdynxA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 指定されたセル参照から特定の行数と列数だけシフトした位置にあるセルの値を求める。
 

@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-len-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdDF1Qk1WNUhhWGM/view?usp=sharing&resourcekey=0-ukn1ZZNM04aNPV4Is5MPxw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdDF1Qk1WNUhhWGM/view?usp=sharing&resourcekey=0-ukn1ZZNM04aNPV4Is5MPxw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各文字列の文字数を求める。
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-len-rlt.jpg)</span>
+![](/images/uploads/calc/calc-len-rlt.jpg)

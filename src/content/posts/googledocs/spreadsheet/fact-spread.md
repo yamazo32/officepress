@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-fact-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WSJN7LbiWfGldeb4Rz4sJVFcgPgN-iP99-I9pvzt2Nc/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-fact-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WSJN7LbiWfGldeb4Rz4sJVFcgPgN-iP99-I9pvzt2Nc/edit?usp=sharing)】</span>
 
 各数値の階乗を求める。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-fact-rlt.jpg) <span style="color: #dc3545;">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>
+![](/images/uploads/spreadsheet/spread-fact-rlt.jpg)
+<span class="text-danger">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>

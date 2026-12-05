@@ -32,8 +32,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-time-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1IdAFc3pDdhMcjVg21dSrxxR7w53kMQrBiVOMwFrMA74/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1IdAFc3pDdhMcjVg21dSrxxR7w53kMQrBiVOMwFrMA74/edit?usp=sharing)】</span>
 
 時・分・秒から時刻（time）を表示する。
 

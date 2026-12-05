@@ -31,9 +31,7 @@ recommend: true
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-floor-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1xBb2rXjEl5QtnuCqoLb8h0SuY5VWzkbNFC1W56DDYrI/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-floor-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1xBb2rXjEl5QtnuCqoLb8h0SuY5VWzkbNFC1W56DDYrI/edit?usp=sharing)】</span>
 
 勤務の実働終了時間を求める。
 

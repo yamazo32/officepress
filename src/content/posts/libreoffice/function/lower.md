@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-lower-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseTJralVzQ3BIekE/view?usp=sharing&resourcekey=0-VqTmRivk61eM7KmHb4vQbg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseTJralVzQ3BIekE/view?usp=sharing&resourcekey=0-VqTmRivk61eM7KmHb4vQbg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各アルファベットをすべて小文字表示にする。
 
@@ -46,4 +46,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-lower-rlt.jpg)</span>
+![](/images/uploads/calc/calc-lower-rlt.jpg)

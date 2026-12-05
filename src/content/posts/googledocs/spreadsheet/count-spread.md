@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-count-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/13lr4zcuXzozfElEEgC3qa3trfNbUDLvRYwAxIQi-9A4/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-count-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/13lr4zcuXzozfElEEgC3qa3trfNbUDLvRYwAxIQi-9A4/edit?usp=sharing)】</span>
 
 商品を仕入れた業者の数を求める。
 
@@ -46,4 +44,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-count-rlt.jpg) <span style="color: #dc3545;">※COUNT 関数は数値のみをカウントし、テキスト値は無視されます。</span>
+![](/images/uploads/spreadsheet/spread-count-rlt.jpg)
+<span class="text-danger">※COUNT 関数は数値のみをカウントし、テキスト値は無視されます。</span>

@@ -27,13 +27,12 @@ seo:
 
 -   角度：角度をラジアンで指定します。
 
-<span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
+<span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-tan-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1aVWD-Vd0JRgIwghNR8TmgDM8SkcphA4CchlB-VaooZ8/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1aVWD-Vd0JRgIwghNR8TmgDM8SkcphA4CchlB-VaooZ8/edit?usp=sharing)】</span>
 
 0°/30°/45°/60°の正接値を求める。（角度をラジアンに変換後）
 

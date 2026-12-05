@@ -30,9 +30,7 @@ recommend: true
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-isblank-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Uw-YYwLBmg98Bn3lCS3syrG8D9ZTExawcGdrZhMfmy4/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-isblank-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Uw-YYwLBmg98Bn3lCS3syrG8D9ZTExawcGdrZhMfmy4/edit?usp=sharing)】</span>
 
 各セルに、値があるかどうかを調べる。(空白の場合、Trueを返す)
 
@@ -46,4 +44,5 @@ recommend: true
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-isblank-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-isblank-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

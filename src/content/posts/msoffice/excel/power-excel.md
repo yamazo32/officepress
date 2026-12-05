@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-power-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQThmSXY3OG1uN0U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-baDcrU2cXIdkI0vobyjUiQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQThmSXY3OG1uN0U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-baDcrU2cXIdkI0vobyjUiQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各数値の、3のべき乗を求める。
 

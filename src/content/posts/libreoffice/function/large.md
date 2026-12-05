@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-large-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaFdJb19TZHdibzA/view?usp=sharing&resourcekey=0-OoWA9LSMzio9T3q-EhovMg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaFdJb19TZHdibzA/view?usp=sharing&resourcekey=0-OoWA9LSMzio9T3q-EhovMg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 テスト結果から各教科の（大きい方から）2番目の点数を抜き出す。
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-large-rlt.jpg)</span>
+![](/images/uploads/calc/calc-large-rlt.jpg)

@@ -33,8 +33,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-hlookup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseXBiaU51dFcwQzA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GDLP9zmpIewxBNMBO1VhnA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseXBiaU51dFcwQzA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GDLP9zmpIewxBNMBO1VhnA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 成績表から、5行目（阿部友美）の各項目の値を引き出す。
 
@@ -50,7 +50,8 @@ seo:
 6.  行番号には、値を返す行番号<kbd>5</kbd>と入力。
 7.  検索の型には、並べ替えを行っていないので<kbd>false(0)</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、範囲の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、範囲の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-iserror-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT0hVbmNWa3VhVXM/view?usp=sharing&resourcekey=0-UkY2bMW_88xezBaTj_1K7g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT0hVbmNWa3VhVXM/view?usp=sharing&resourcekey=0-UkY2bMW_88xezBaTj_1K7g)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルの値が、エラーかどうかを調べる。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-iserror-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span></span>
+![](/images/uploads/calc/calc-iserror-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

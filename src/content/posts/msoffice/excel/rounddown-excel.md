@@ -34,8 +34,8 @@ recommend: true
 ## 問題
 
 ![](/images/uploads/excel/excel-rounddown-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsX0lIVW9vaHFfczA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-pTiH1vekRMgh4e_5SO3gww&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsX0lIVW9vaHFfczA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-pTiH1vekRMgh4e_5SO3gww&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各商品の消費税を求める。（小数点以下は切り捨て）
 

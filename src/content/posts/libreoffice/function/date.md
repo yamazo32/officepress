@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-date-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0J6cVBoQTNYWlE/view?usp=sharing&resourcekey=0-1DEZQ6qkiA0L28DTF5TR7Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0J6cVBoQTNYWlE/view?usp=sharing&resourcekey=0-1DEZQ6qkiA0L28DTF5TR7Q)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 年・月・日データから年月日（date）を表示する。
 
@@ -50,4 +50,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-date-rlt.jpg) ※結果の表記が違う場合、「セルの書式設定」で変更。</span>
+![](/images/uploads/calc/calc-date-rlt.jpg)
+<span>※結果の表記が違う場合、「セルの書式設定」で変更。</span>

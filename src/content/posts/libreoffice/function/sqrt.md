@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-sqrt-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOUtYU3ZUUnpTVEU/view?usp=sharing&resourcekey=0-YClKVd8BBA6OYwEjdQN9tQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOUtYU3ZUUnpTVEU/view?usp=sharing&resourcekey=0-YClKVd8BBA6OYwEjdQN9tQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の、正の平方根を求める。
 
@@ -46,4 +46,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-sqrt-rlt.jpg)</span>
+![](/images/uploads/calc/calc-sqrt-rlt.jpg)

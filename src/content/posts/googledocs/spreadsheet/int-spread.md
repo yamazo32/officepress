@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-int-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1cFm9ZZZ-7UxvMQJzIXuiRM9FehsVU7OLXpsBMgPTj7U/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-int-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1cFm9ZZZ-7UxvMQJzIXuiRM9FehsVU7OLXpsBMgPTj7U/edit?usp=sharing)】</span>
 
 小数点以下を切り捨て、最も近い整数にする。
 

@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-proper-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUEYxVElUMjNvdms/view?usp=sharing&resourcekey=0-jM6XK-6JpicN_eoNF4dk1w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUEYxVElUMjNvdms/view?usp=sharing&resourcekey=0-jM6XK-6JpicN_eoNF4dk1w)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各アルファベットの先頭文字をすべて大文字表示にする。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-proper-rlt.jpg) ※人名や土地の名前などの固有名詞で使用するのに便利です。</span>
+![](/images/uploads/calc/calc-proper-rlt.jpg)
+<span>※人名や土地の名前などの固有名詞で使用するのに便利です。</span>

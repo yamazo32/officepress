@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-modesingle-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsT25aX0hUWURyM3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7OJ20fajIc1x2S70-WIdoA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsT25aX0hUWURyM3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7OJ20fajIc1x2S70-WIdoA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 最頻値を求める。
 

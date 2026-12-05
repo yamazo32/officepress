@@ -31,9 +31,7 @@ recommend: true
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-ceiling-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1qfQ7TCZlKUvR-dAxkLKREe0dbwhgwPfYB76alDwlFJo/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-ceiling-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1qfQ7TCZlKUvR-dAxkLKREe0dbwhgwPfYB76alDwlFJo/edit?usp=sharing)】</span>
 
 勤務の実働開始時間を求める。
 
@@ -48,4 +46,5 @@ recommend: true
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-ceiling-rlt.jpg) <span style="color: #dc3545;">※表示形式が「自動」になっている場合、メニューバーの「表示形式」にて「時間」に変更が必要。</span>
+![](/images/uploads/spreadsheet/spread-ceiling-rlt.jpg)
+<span class="text-danger">※表示形式が「自動」になっている場合、メニューバーの「表示形式」にて「時間」に変更が必要。</span>

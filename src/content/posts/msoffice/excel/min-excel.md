@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-min-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsakNzQzRqd0JVZjg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-RgANgAP3mfS57c3KCz_43A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsakNzQzRqd0JVZjg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-RgANgAP3mfS57c3KCz_43A&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 テスト結果から各教科の最低点（最小値）を求める
 

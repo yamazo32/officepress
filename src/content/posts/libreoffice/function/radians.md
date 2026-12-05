@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-radians-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNkJKM2FOTDZzSEE/view?usp=sharing&resourcekey=0-2CsWnn_WpbNw-gDztAKxMw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNkJKM2FOTDZzSEE/view?usp=sharing&resourcekey=0-2CsWnn_WpbNw-gDztAKxMw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 0°/30°/45°/60°/90°をラジアンに変換する。
 
@@ -46,4 +46,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-radians-rlt.jpg)</span>
+![](/images/uploads/calc/calc-radians-rlt.jpg)

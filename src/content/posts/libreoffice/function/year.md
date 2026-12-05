@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-year-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVWJ1MVhGdzUzNXM/view?usp=sharing&resourcekey=0-6Dvk-x0xOKHfOTXO_aJBBA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVWJ1MVhGdzUzNXM/view?usp=sharing&resourcekey=0-6Dvk-x0xOKHfOTXO_aJBBA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 生年月日から年（year）を抽出する。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-year-rlt.jpg) ※結果の表記が違う場合、「セルの書式設定」で変更。</span>
+![](/images/uploads/calc/calc-year-rlt.jpg)
+<span>※結果の表記が違う場合、「セルの書式設定」で変更。</span>

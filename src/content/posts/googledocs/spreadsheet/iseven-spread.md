@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-iseven-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1PilEg7x7zjC4D_UsUNQ-WrMkSScO-6pS7CYvH61MJoA/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-iseven-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1PilEg7x7zjC4D_UsUNQ-WrMkSScO-6pS7CYvH61MJoA/edit?usp=sharing)】</span>
 
 値が、偶数であるか調べる。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-iseven-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-iseven-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

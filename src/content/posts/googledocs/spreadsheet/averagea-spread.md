@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-averagea-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1kdwZjWcRBKfUdoBx1EMi24sNhLN7y6mErb8dQgA41vk/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-averagea-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1kdwZjWcRBKfUdoBx1EMi24sNhLN7y6mErb8dQgA41vk/edit?usp=sharing)】</spanclass=>
 
 各科目の平均値を求める。
 
@@ -46,4 +44,8 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-averagea-rlt.jpg) <span style="color: #dc3545;">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span> <span style="color: #dc3545;">テキスト値を無視するには、[AVERAGE](average-spread.html) 関数を使用してください。</span>
+![](/images/uploads/spreadsheet/spread-averagea-rlt.jpg)
+<span class="text-danger">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span>
+
+<span class="text-danger">テキスト値を無視するには、[AVERAGE](/googledocs/function-spread/average-spread) 関数を使用してください。</span>
+

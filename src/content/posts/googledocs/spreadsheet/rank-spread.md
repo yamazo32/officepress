@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-rank-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1fAX9cwG6oKl6MA7MW76s5j00Zz0KsJo2tVG5NEuAJ3o/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-rank-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1fAX9cwG6oKl6MA7MW76s5j00Zz0KsJo2tVG5NEuAJ3o/edit?usp=sharing)】</span>
 
 鈴木一郎さんの全科目の順位を求める。
 

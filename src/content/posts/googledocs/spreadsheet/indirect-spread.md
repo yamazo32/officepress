@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-indirect-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/16U_MnhI6QLskqCI02tkBMgEDA6gde7ccxZJcvAj-McU/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-indirect-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/16U_MnhI6QLskqCI02tkBMgEDA6gde7ccxZJcvAj-McU/edit?usp=sharing)】</span>
 
 セルC9からC11にある文字列（セル番）を参照し、そのセル番のデータを引き出す
 

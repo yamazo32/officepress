@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-degrees-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMzdoM0tiMWdUYk0/view?usp=sharing&resourcekey=0-peiUZAqJHuerTjyfisKu-Q)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMzdoM0tiMWdUYk0/view?usp=sharing&resourcekey=0-peiUZAqJHuerTjyfisKu-Q)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各ラジアンを度（°）に変換する
 

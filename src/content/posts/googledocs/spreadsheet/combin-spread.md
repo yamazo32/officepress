@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-combin-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1U1h3MqUqkSVtIp6yBzO0N8LuRtkRgnZtVYv75kw6bco/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-combin-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1U1h3MqUqkSVtIp6yBzO0N8LuRtkRgnZtVYv75kw6bco/edit?usp=sharing)】</span>
 
 各総数から抜取数分とるときの組合せの数を求める。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-combin-rlt.jpg) ※COMBIN 関数は、通常 nCk と記述して「n 個から k 個選ぶ」と読みます。
+![](/images/uploads/spreadsheet/spread-combin-rlt.jpg)
+<span>※COMBIN 関数は、通常 nCk と記述して「n 個から k 個選ぶ」と読みます。</span>

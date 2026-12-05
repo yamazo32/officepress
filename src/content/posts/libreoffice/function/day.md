@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-day-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc3FtOHY5c0FhTFU/view?usp=sharing&resourcekey=0-joqkEJNqYg1LEYjf0BbqGw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc3FtOHY5c0FhTFU/view?usp=sharing&resourcekey=0-joqkEJNqYg1LEYjf0BbqGw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 生年月日から日（day）を抽出する。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-day-rlt.jpg) <span style="color: #dc3545;">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span></span>
+![](/images/uploads/calc/calc-day-rlt.jpg)
+<span class="text-danger">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>

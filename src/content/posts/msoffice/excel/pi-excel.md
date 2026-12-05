@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-pi-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsUER0THJjNXNrVGs/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-ohzxxLF2Gm6RvHang8oTfw&rtpof=true&sd=true)】<span style="color: #c00; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsUER0THJjNXNrVGs/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-ohzxxLF2Gm6RvHang8oTfw&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各半径に対する円周の長さと円の面積を求める。
 

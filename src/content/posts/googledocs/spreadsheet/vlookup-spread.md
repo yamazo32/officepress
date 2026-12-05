@@ -34,8 +34,7 @@ recommend: 1
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-vlookup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/14mvJjCXxlqlVLyMGhGMCvlkq0lP9ML10jopDGXZcPeo/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/14mvJjCXxlqlVLyMGhGMCvlkq0lP9ML10jopDGXZcPeo/edit?usp=sharing)】</span>
 
 商品ID：1003の商品名と価格を抜き出す。
 
@@ -50,7 +49,8 @@ recommend: 1
 5.  番号には、商品名を抜き取るので、データ2列目である<kbd>2</kbd>と入力。
 6.  並べ替え済みには、IDが並び替え済みなので<kbd>True</kbd>と入力し「Enter」。
 
-※オートフィルを利用するため、検索キーと範囲の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、検索キーと範囲の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-proper-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1vC5WFVvWeNBZLiku8LdVi5uZRhKRwo0t_IXdcJIZh7A/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-proper-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1vC5WFVvWeNBZLiku8LdVi5uZRhKRwo0t_IXdcJIZh7A/edit?usp=sharing)】</span>
 
 各アルファベットの先頭文字をすべて大文字表示にする。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-proper-rlt.jpg) ※人名や土地の名前などの固有名詞で使用するのに便利です。
+![](/images/uploads/spreadsheet/spread-proper-rlt.jpg)
+※人名や土地の名前などの固有名詞で使用するのに便利です。

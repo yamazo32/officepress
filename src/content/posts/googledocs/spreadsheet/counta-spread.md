@@ -31,9 +31,7 @@ recommend: 3
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-counta-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/19lEZmO_QbR_FmY2JPOLqEhwXMFhigvcDiE9McfEesmQ/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-counta-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/19lEZmO_QbR_FmY2JPOLqEhwXMFhigvcDiE9McfEesmQ/edit?usp=sharing)】</span>
 
 商品を仕入れた業者の数を求める。
 
@@ -47,4 +45,5 @@ recommend: 3
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-counta-rlt.jpg) <span style="color: #dc3545;">※COUNTA は数値以外も含むため、テキストなどもカウントされます。</span>
+![](/images/uploads/spreadsheet/spread-counta-rlt.jpg)
+<span class="text-danger">※COUNTA は数値以外も含むため、テキストなどもカウントされます。</span>

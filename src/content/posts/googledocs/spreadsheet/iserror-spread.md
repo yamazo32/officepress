@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-iserror-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LpObSp4t4Bnhis_4BXks19O_3uMofLt9O-CTghmFVvg/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-iserror-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1LpObSp4t4Bnhis_4BXks19O_3uMofLt9O-CTghmFVvg/edit?usp=sharing)】</span>
 
 各セルの値が、エラーかどうかを調べる。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-iserror-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-iserror-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

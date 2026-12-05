@@ -30,8 +30,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-upper-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NBTW_ajMRvLtx8FonvZy0QH7ox0PmFRWk2zvgbHjc4c/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NBTW_ajMRvLtx8FonvZy0QH7ox0PmFRWk2zvgbHjc4c/edit?usp=sharing)】</span>
 
 アルファベットをすべて大文字表示にする。
 

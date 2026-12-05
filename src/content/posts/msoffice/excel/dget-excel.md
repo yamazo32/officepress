@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-dget-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsLTJwNy16YjVZWnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-rENgE-cykRJb08IfDNdTNg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsLTJwNy16YjVZWnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-rENgE-cykRJb08IfDNdTNg&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 データベースの中から「佐藤健介」の各科目の点数を取り出す。
 
@@ -48,7 +48,8 @@ seo:
 5.  フィールドには、国語のデータを取り出すのでセル<kbd>D3</kbd>と入力。
 6.  条件には、検索条件であるセル範囲<kbd>$B$11:$B$12</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、データベースと条件部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、データベースと条件部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

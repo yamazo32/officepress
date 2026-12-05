@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-time-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWFExYktuQWRtOWc/view?usp=sharing&resourcekey=0-xRbuV5n_bKGRvqalSkm30g)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWFExYktuQWRtOWc/view?usp=sharing&resourcekey=0-xRbuV5n_bKGRvqalSkm30g)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 時・分・秒から時刻（time）を表示する。
 
@@ -50,4 +50,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-time-rlt.jpg)</span>
+![](/images/uploads/calc/calc-time-rlt.jpg)

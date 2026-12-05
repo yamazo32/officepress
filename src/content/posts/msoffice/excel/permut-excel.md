@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-permut-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaTNGNU9Rb0hKTFE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zMrxrh27dvA1cFSxkQ9Igw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaTNGNU9Rb0hKTFE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zMrxrh27dvA1cFSxkQ9Igw&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各総数から選択した数抜き取るときの組合せの数を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-permut-rlt.jpg) <span style="color: #dc3545;">※標準的な組み合わせ論関数で、通常 nPk と記述されます。</span>
+![](/images/uploads/excel/excel-permut-rlt.jpg)
+<span class="text-danger">※標準的な組み合わせ論関数で、通常 nPk と記述されます。</span>

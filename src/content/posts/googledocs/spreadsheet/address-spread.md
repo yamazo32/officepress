@@ -39,9 +39,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-address-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1wZpd2gjlPPqQ_oHOPhnTnRAyJfFR1g9KuMrHVQ-ltwA/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-address-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1wZpd2gjlPPqQ_oHOPhnTnRAyJfFR1g9KuMrHVQ-ltwA/edit?usp=sharing)】</span>
 
 8行2列にあるセル「B8」の番地を文字列で表す。
 
@@ -50,7 +48,7 @@ seo:
 ![](/images/uploads/spreadsheet/spread-address-wzd.jpg)
 
 1.  セル「B3」を選択状態にする。
-2.  <kbd>\=address</kbd>と入力し「Enter」。
+2.  <kbd>=address</kbd>と入力し「Enter」。
 3.  行には、セルB8を参照するので<kbd>8</kbd>と入力。
 4.  列には、セルB8を参照するので<kbd>2</kbd>と入力。
 5.  絶対相対モードには、絶対参照するので<kbd>1</kbd>と入力。

@@ -33,8 +33,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-power-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZk5SNkVMaElDMGs/view?usp=sharing&resourcekey=0-9zCNOdRE0yIgm4Fx0PYMmg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZk5SNkVMaElDMGs/view?usp=sharing&resourcekey=0-9zCNOdRE0yIgm4Fx0PYMmg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の、3のべき乗を求める。
 
@@ -50,4 +50,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-power-rlt.jpg)</span>
+![](/images/uploads/calc/calc-power-rlt.jpg)

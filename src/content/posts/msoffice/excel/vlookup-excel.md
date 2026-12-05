@@ -34,8 +34,8 @@ recommend: 3
 ## 問題
 
 ![](/images/uploads/excel/excel-vlookup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYVhNZGtyRXZ2WEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PHSf21tc1w_g4nWUJR8Vew&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYVhNZGtyRXZ2WEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PHSf21tc1w_g4nWUJR8Vew&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 商品ID：1003の商品名と価格を抜き出す。
 
@@ -51,7 +51,8 @@ recommend: 3
 6.  列番号には、商品名を抜き取るので、データ2列目である<kbd>2</kbd>と入力。
 7.  検索の型には、IDが並び替え済みなので<kbd>True</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、検索値と範囲の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、検索値と範囲の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

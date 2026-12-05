@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-date-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/19rUhWNJJAiKI0S5xdWeOJfMOGCDJbKMPSuaLuzXKHhw/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-date-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/19rUhWNJJAiKI0S5xdWeOJfMOGCDJbKMPSuaLuzXKHhw/edit?usp=sharing)】</span>
 
 年・月・日から年月日（date）を表示する。
 
@@ -49,4 +47,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-date-rlt.jpg) <span style="color: #dc3545;">※DATE 関数には数値を指定する必要があります。</span> <span style="color: #dc3545;">文字列や文字列を含むセルへの参照を指定すると、#VALUE! エラーが返されます。</span>
+![](/images/uploads/spreadsheet/spread-date-rlt.jpg)
+<span class="text-danger">※DATE 関数には数値を指定する必要があります。</span>
+
+<span class="text-danger">文字列や文字列を含むセルへの参照を指定すると、#VALUE! エラーが返されます。</span>

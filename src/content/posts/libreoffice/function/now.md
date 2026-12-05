@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-now-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdEpsNXBTY0g4UTg/view?usp=sharing&resourcekey=0-3wBD8NqCdvNe67fvbassOg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdEpsNXBTY0g4UTg/view?usp=sharing&resourcekey=0-3wBD8NqCdvNe67fvbassOg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 現在の日付を取得する。
 
@@ -46,4 +46,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-now-rlt.jpg)</span>
+![](/images/uploads/calc/calc-now-rlt.jpg)

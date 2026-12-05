@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-right-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1DjUG4dnDwFd3ydetv8ZouttwXHqdwyOfEPMq---40HQ/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-right-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1DjUG4dnDwFd3ydetv8ZouttwXHqdwyOfEPMq---40HQ/edit?usp=sharing)】</span>
 
 文字列の右端から、4文字を取り出す。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-right-rlt.jpg) <span style="color: #dc3545;">※0 も文字数に指定でき、その場合、空白の文字列を返します。</span>
+![](/images/uploads/spreadsheet/spread-right-rlt.jpg)
+<span class="text-danger">※0 も文字数に指定でき、その場合、空白の文字列を返します。</span>

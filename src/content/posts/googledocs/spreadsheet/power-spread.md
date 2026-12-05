@@ -31,9 +31,7 @@ recommend: true
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-power-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1eYroeDtnCtXaTeDMwhQffOPpXEAonMVJQZ0LtcFaHMc/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-power-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1eYroeDtnCtXaTeDMwhQffOPpXEAonMVJQZ0LtcFaHMc/edit?usp=sharing)】</span>
 
 各数値の、3のべき乗を求める。
 

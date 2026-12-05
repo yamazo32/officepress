@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-median-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1hwFmEO3S-NFWK9IwbJnVV-muB0djdQr0ZLQ-o2Wvvik/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-median-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1hwFmEO3S-NFWK9IwbJnVV-muB0djdQr0ZLQ-o2Wvvik/edit?usp=sharing)】</span>
 
 各教科の点数の中央値を求める。
 
@@ -46,4 +44,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-median-rlt.jpg) <span style="color: #dc3545;">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> <span style="color: #dc3545;">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>
+![](/images/uploads/spreadsheet/spread-median-rlt.jpg)
+<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span>
+
+<span class="text-danger">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>

@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-lookup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mDjFYZtWStgb4hXRxvxYiomX9nvATXGNgWCfcdrC9TA/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-lookup-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mDjFYZtWStgb4hXRxvxYiomX9nvATXGNgWCfcdrC9TA/edit?usp=sharing)】</span>
 
 商品管理表のIDに対する商品名と価格を求める。
 
@@ -47,7 +45,8 @@ seo:
 4.  検索範囲には、データのるセル範囲<kbd>$B$3:$I$7</kbd>と入力。
 5.  結果範囲には、結果を返すセル範囲<kbd>C3:C7</kbd>と入力し「Enter」。
 
-※オートフィルを利用するため、検索範囲の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、検索範囲の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

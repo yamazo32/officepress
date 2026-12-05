@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-hour-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1EiAfnC-tMc4qwpUW1oTIdR5k62nahD-GdEe83XUQX_c/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-hour-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1EiAfnC-tMc4qwpUW1oTIdR5k62nahD-GdEe83XUQX_c/edit?usp=sharing)】</span>
 
 時間から時（hour）を抽出する。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-hour-rlt.jpg) <span style="color: #dc3545;">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-hour-rlt.jpg)
+<span class="text-danger">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>

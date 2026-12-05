@@ -33,8 +33,8 @@ recommend: 5
 ## 問題
 
 ![](/images/uploads/calc/calc-isblank-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOEpwN3UxUENSTGs/view?usp=sharing&resourcekey=0-eOM2cgnppEqoH1Y9_uVVcg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOEpwN3UxUENSTGs/view?usp=sharing&resourcekey=0-eOM2cgnppEqoH1Y9_uVVcg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルに、値があるかどうかを調べる。(空白の場合、Trueを返す)
 
@@ -49,4 +49,5 @@ recommend: 5
 
 ## 結果
 
-![](/images/uploads/calc/calc-isblank-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span></span>
+![](/images/uploads/calc/calc-isblank-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

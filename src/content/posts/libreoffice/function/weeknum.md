@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-weeknum-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRXotY01PbVlqSms/view?usp=sharing&resourcekey=0-TrKLspjE_NjRsUr48_iDfQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRXotY01PbVlqSms/view?usp=sharing&resourcekey=0-TrKLspjE_NjRsUr48_iDfQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各日付が2014年の何週目になるのか？
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-weeknum-rlt.jpg)</span>
+![](/images/uploads/calc/calc-weeknum-rlt.jpg)

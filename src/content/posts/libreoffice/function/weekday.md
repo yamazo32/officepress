@@ -34,8 +34,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-weekday-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsS0xlTVV3NmVDd28/view?usp=sharing&resourcekey=0-MTHvBaoxNn2WC6z9_7jNIA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsS0xlTVV3NmVDd28/view?usp=sharing&resourcekey=0-MTHvBaoxNn2WC6z9_7jNIA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 日付から曜日に対応する数値を表示する。
 
@@ -51,4 +51,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-weekday-rlt.jpg)</span>
+![](/images/uploads/calc/calc-weekday-rlt.jpg)

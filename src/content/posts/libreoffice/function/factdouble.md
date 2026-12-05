@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-factdouble-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdlF2ajNqZjhldlE/view?usp=sharing&resourcekey=0-u61_KEbAmr3YcfvyVGKTSg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdlF2ajNqZjhldlE/view?usp=sharing&resourcekey=0-u61_KEbAmr3YcfvyVGKTSg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の二重階乗を求める。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-factdouble-rlt.jpg) <span style="color: #dc3545;">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられる。</span></span>
+![](/images/uploads/calc/calc-factdouble-rlt.jpg)
+<span class="text-danger">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられる。</span>

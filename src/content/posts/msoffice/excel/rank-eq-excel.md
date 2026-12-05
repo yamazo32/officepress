@@ -21,7 +21,7 @@ seo:
 
 ## 構文
 
-### データ範囲内で、特定の値の順位を返します。 複数の値が同じ順位にあるときは、<span style="color: #c00;">それらの値の最上位の順位が返されます。</span>
+### データ範囲内で、特定の値の順位を返します。 複数の値が同じ順位にあるときは、<span class="text-danger">それらの値の最上位の順位が返されます。</span>
 
 #### RANK.EQ(数値, 範囲, \[順序\])
 
@@ -30,8 +30,8 @@ seo:
 -   \[順序\]：0を指定するか省略すると降順。0以外の値を指定すると昇順。省略可。
 
 ![](/images/uploads/excel/excel-rankeq-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSzRpNk45ZGNLOEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-AZwVjtH0sU1BiBaJ70WuCA&rtpof=true&sd=true)】<span style="color: #dc35450; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSzRpNk45ZGNLOEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-AZwVjtH0sU1BiBaJ70WuCA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 鈴木一郎さんの全科目の順位を求める。
 

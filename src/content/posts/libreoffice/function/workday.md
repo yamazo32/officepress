@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-workday-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzZTLVJhTlY3QkU/view?usp=sharing&resourcekey=0-_yuTmbsUWFzdIL135-WaCQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzZTLVJhTlY3QkU/view?usp=sharing&resourcekey=0-_yuTmbsUWFzdIL135-WaCQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 2014年7月1日から、5営業日後の日付を求める。
 
@@ -48,8 +48,9 @@ seo:
 5.  週日には、営業日データのあるセル<kbd>C3</kbd>と入力。
 6.  祭日には、祭日リストのあるセル範囲<kbd>$G$3:$G$17</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、データベースと検索条件の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、データベースと検索条件の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 
-![](/images/uploads/calc/calc-workday-rlt.jpg)</span>
+![](/images/uploads/calc/calc-workday-rlt.jpg)

@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-degrees-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/10rcRUp2DfWQXFFVpXKTggOBIVSJYpgZqNVCy39iPpdk/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-degrees-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/10rcRUp2DfWQXFFVpXKTggOBIVSJYpgZqNVCy39iPpdk/edit?usp=sharing)】</span>
 
 各ラジアンを度（°）に変換する
 

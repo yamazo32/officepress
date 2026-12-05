@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-istext-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsM2tUR0I5TU5FSEU/view?usp=sharing&resourcekey=0-WiwTECaBP2bZelcB4lnclw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsM2tUR0I5TU5FSEU/view?usp=sharing&resourcekey=0-WiwTECaBP2bZelcB4lnclw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 値が、テキストであるのか調べる。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-istext-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span></span>
+![](/images/uploads/calc/calc-istext-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

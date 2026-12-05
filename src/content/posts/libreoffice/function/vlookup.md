@@ -34,8 +34,8 @@ recommend: 4
 ## 問題
 
 ![](/images/uploads/calc/calc-vlookup-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWGVzb0dmX2VrMWs/view?usp=sharing&resourcekey=0-8uJLBEVUY9crqqtx-3yoRw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWGVzb0dmX2VrMWs/view?usp=sharing&resourcekey=0-8uJLBEVUY9crqqtx-3yoRw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品ID：1003の商品名と価格を抜き出す。
 
@@ -55,4 +55,4 @@ recommend: 4
 
 ## 結果
 
-![](/images/uploads/calc/calc-vlookup-rlt.jpg)</span>
+![](/images/uploads/calc/calc-vlookup-rlt.jpg)

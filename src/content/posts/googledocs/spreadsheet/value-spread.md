@@ -30,8 +30,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-value-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1-H0BE8yBk5LI8xCVM3UDhbP8akgTC4owh6xy69KCxOc/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1-H0BE8yBk5LI8xCVM3UDhbP8akgTC4owh6xy69KCxOc/edit?usp=sharing)】</span>
 
 各文字列を、数値に変換する。
 
@@ -45,4 +44,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-value-rlt.jpg) <span style="color: #dc3545;">※指定した引数を日付と解釈した場合でも純粋な数値を返します。</span>
+![](/images/uploads/spreadsheet/spread-value-rlt.jpg)
+<span class="text-danger">※指定した引数を日付と解釈した場合でも純粋な数値を返します。</span>

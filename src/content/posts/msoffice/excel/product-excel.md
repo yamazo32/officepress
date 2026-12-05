@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-product-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseEMxb3FUcHRpNkU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-nzt2WNIwyFT92pilZ7kHnw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseEMxb3FUcHRpNkU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-nzt2WNIwyFT92pilZ7kHnw&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 3つの数値の積を求める。
 
@@ -47,4 +47,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-product-rlt.jpg) <span style="color: #dc3545;">※各因数には数値または範囲を指定でき、範囲を指定する場合、空白のセルは無視されます。</span>
+![](/images/uploads/excel/excel-product-rlt.jpg)
+<span class="text-danger">※各因数には数値または範囲を指定でき、範囲を指定する場合、空白のセルは無視されます。</span>

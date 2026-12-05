@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-row-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSEc0eWUxSU42MWs/view?usp=sharing&resourcekey=0-4aZF2DP4c0EwRymilq04TA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSEc0eWUxSU42MWs/view?usp=sharing&resourcekey=0-4aZF2DP4c0EwRymilq04TA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルの行番号を調べる。
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-row-rlt.jpg)</span>
+![](/images/uploads/calc/calc-row-rlt.jpg)

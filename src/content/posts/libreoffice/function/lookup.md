@@ -34,8 +34,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-lookup-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdHdoS0NiQjhJMDA/view?usp=sharing&resourcekey=0-h1b49vPi_rlUipfWQr-8Nw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdHdoS0NiQjhJMDA/view?usp=sharing&resourcekey=0-h1b49vPi_rlUipfWQr-8Nw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品管理表のIDに対する商品名と価格を求める。
 
@@ -50,8 +50,9 @@ seo:
 5.  検索範囲には、データのるセル範囲<kbd>$B$3:$I$7</kbd>と入力。
 6.  結果範囲には、結果を返すはセル範囲<kbd>C3:C7</kbd>」と入力し「OK」。
 
-※オートフィルを利用するため、検索基準と検索範囲の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、検索基準と検索範囲の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 
-![](/images/uploads/calc/calc-lookup-rlt.jpg)</span>
+![](/images/uploads/calc/calc-lookup-rlt.jpg)

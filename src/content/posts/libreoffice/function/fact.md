@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-fact-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscHdvMzZMWkdOT0k/view?usp=sharing&resourcekey=0-WcClZF_0-OT_AcnCtQnMdA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscHdvMzZMWkdOT0k/view?usp=sharing&resourcekey=0-WcClZF_0-OT_AcnCtQnMdA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の階乗を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-fact-rlt.jpg) <span style="color: #dc3545;">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span></span>
+![](/images/uploads/calc/calc-fact-rlt.jpg)
+<span class="text-danger">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>

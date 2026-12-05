@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-and-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWkk2c1FvWklHX1k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-dqNjS4rIUiXVJgPGo0xdXQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWkk2c1FvWklHX1k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-dqNjS4rIUiXVJgPGo0xdXQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 ANDによる値1と値2の判定結果を調べる。
 
@@ -48,4 +48,6 @@ ANDによる値1と値2の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/excel/excel-and-rlt.jpg) ご覧のとおり、論理式1が"山"であり、かつ論理式2が"川"である場合はTrueを返し、そうでなければFalseを返します。
+![](/images/uploads/excel/excel-and-rlt.jpg)
+
+ご覧のとおり、論理式1が"山"であり、かつ論理式2が"川"である場合はTrueを返し、そうでなければFalseを返します。

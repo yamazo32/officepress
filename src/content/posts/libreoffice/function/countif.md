@@ -34,8 +34,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-countif-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbkd0b29NcTJCWmc/view?usp=sharing&resourcekey=0-o7Kq0QMHb6sRynAMiLrIqQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbkd0b29NcTJCWmc/view?usp=sharing&resourcekey=0-o7Kq0QMHb6sRynAMiLrIqQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 仕入額が10000円以上の業者の数を求める。
 
@@ -51,4 +51,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-countif-rlt.jpg) <span style="color: #dc3545;">※COUNTIF 関数は、1 つの条件に基づいてのみカウントできます。</span> <span style="color: #dc3545;">複数の条件を使用するには、[DCOUNT](https://officepress.net/libreoffice/function/dcount.html) / [DCOUNTA](https://officepress.net/libreoffice/function/dcounta.html) を使用</span></span>
+![](/images/uploads/calc/calc-countif-rlt.jpg)
+<span class="text-danger">※COUNTIF 関数は、1 つの条件に基づいてのみカウントできます。</span> 
+
+<span class="text-danger">複数の条件を使用するには、[DCOUNT](/libreoffice/function/dcount/) / [DCOUNTA](/libreoffice/function/dcounta/) を使用</span>

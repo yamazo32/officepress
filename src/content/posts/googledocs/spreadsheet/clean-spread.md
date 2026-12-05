@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-clean-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1I08uxr3O7nX3YbEN58fMrvGRG1Tg4ifzmJYPJiXKWHo/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-clean-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1I08uxr3O7nX3YbEN58fMrvGRG1Tg4ifzmJYPJiXKWHo/edit?usp=sharing)】</span>
 
 改行を削除する。
 

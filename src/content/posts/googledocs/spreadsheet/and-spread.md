@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-and-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1JSdz5ggEfRbUHf5jNh9GcNAGmirovbiSAf1VV0zVB9Y/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-and-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1JSdz5ggEfRbUHf5jNh9GcNAGmirovbiSAf1VV0zVB9Y/edit?usp=sharing)】</span>
 
 ANDによる値1と値2の判定結果を調べる。
 
@@ -49,4 +47,6 @@ ANDによる値1と値2の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-and-rlt.jpg) ご覧のとおり、値1が"山"であり、かつ値2が"川"である場合はTrueを返し、そうでなければFalseを返します。
+![](/images/uploads/spreadsheet/spread-and-rlt.jpg)
+
+ご覧のとおり、値1が"山"であり、かつ値2が"川"である場合はTrueを返し、そうでなければFalseを返します。

@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-rept-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1HAamaAemwd1Irl35cN8kf62PGgivEP-wcjZV4ULkHt4/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-rept-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1HAamaAemwd1Irl35cN8kf62PGgivEP-wcjZV4ULkHt4/edit?usp=sharing)】</span>
 
 洋菓子の評価を★で表す。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-rept-rlt.jpg) <span style="color: #dc3545;">※繰り返し回数は最大で 100 まで指定できます。</span>
+![](/images/uploads/spreadsheet/spread-rept-rlt.jpg)
+<span class="text-danger">※繰り返し回数は最大で 100 まで指定できます。</span>

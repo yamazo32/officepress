@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-round-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1n1BDnqetwX8HL_ZJCuHl7TtnacVpkoyB1IqePt5SogA/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-round-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1n1BDnqetwX8HL_ZJCuHl7TtnacVpkoyB1IqePt5SogA/edit?usp=sharing)】</span>
 
 各商品の消費税を求める。（小数点以下は四捨五入）
 
@@ -49,4 +47,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-round-rlt.jpg) <span style="color: #dc3545;">※桁数には負の値も指定できますが、その場合、値は小数点の左側の指定した桁数で丸められます。</span>
+![](/images/uploads/spreadsheet/spread-round-rlt.jpg)
+<span class="text-danger">※桁数には負の値も指定できますが、その場合、値は小数点の左側の指定した桁数で丸められます。</span>

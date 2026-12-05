@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-median-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMndGSk1fdkoxSjg/view?usp=sharing&resourcekey=0-sktmyTObtLf4sGmceutxPQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMndGSk1fdkoxSjg/view?usp=sharing&resourcekey=0-sktmyTObtLf4sGmceutxPQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各教科の中央値を求める。
 
@@ -48,4 +48,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-median-rlt.jpg) <span style="color: #dc3545;">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> <span style="color: #dc3545;">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span></span>
+![](/images/uploads/calc/calc-median-rlt.jpg) 
+<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> 
+
+<span class="text-danger">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>

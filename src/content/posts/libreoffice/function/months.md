@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-months-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOG9wLTR2aUp1Vk0/view?usp=sharing&resourcekey=0-huDzzlQc3bdSGS7yNEVmDw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOG9wLTR2aUp1Vk0/view?usp=sharing&resourcekey=0-huDzzlQc3bdSGS7yNEVmDw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 二つの年月日から経過月数を求める。
 
@@ -50,4 +50,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-months-rlt.jpg)</span>
+![](/images/uploads/calc/calc-months-rlt.jpg)

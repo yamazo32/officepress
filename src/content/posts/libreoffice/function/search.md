@@ -31,7 +31,9 @@ seo:
 
 ## 問題
 
-![](/images/uploads/calc/calc-search-qes.jpg) 【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTTZ5WVJIQVpJNW8/view?usp=sharing&resourcekey=0-91UJu3NcS5fkzIai-IYMhw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列「県」は何番目に出現するか調べる。
+![](/images/uploads/calc/calc-search-qes.jpg) 
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTTZ5WVJIQVpJNW8/view?usp=sharing&resourcekey=0-91UJu3NcS5fkzIai-IYMhw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列「県」は何番目に出現するか調べる。
 
 ## 回答
 
@@ -46,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-search-rlt.jpg) <span style="color: #dc3545;">※大文字小文字を区別して検索するには、[FIND](https://officepress.net/libreoffice/function/find.html) 関数を使用してください。</span></span>
+![](/images/uploads/calc/calc-search-rlt.jpg)
+<span class="text-danger">※大文字小文字を区別して検索するには、[FIND](/libreoffice/function/find/) 関数を使用してください。</span>

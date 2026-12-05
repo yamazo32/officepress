@@ -31,8 +31,8 @@ recommend: 5
 ## 問題
 
 ![](/images/uploads/excel/excel-iserror-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWTNEcEJ6NTBHNkE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5Y-s7MqExaJvlgdpNBgNrQ&rtpof=true&sd=true)】<span style="color: #c00; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWTNEcEJ6NTBHNkE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5Y-s7MqExaJvlgdpNBgNrQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各セルの値が、エラーかどうかを調べる。
 
@@ -47,4 +47,5 @@ recommend: 5
 
 ## 結果
 
-![](/images/uploads/excel/excel-iserror-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/excel/excel-iserror-rlt.jpg)
+<span class="text-danger">※通常、[IF](/msoffice/function-excel/if-excel/) 関数と組み合わせて条件文で使用されます。</span>

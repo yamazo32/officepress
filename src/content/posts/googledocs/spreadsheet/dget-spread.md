@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dget-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/15AnjBAso12QGoX15BtabVNXavx98U6k9JnwLtsggNJ8/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-dget-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/15AnjBAso12QGoX15BtabVNXavx98U6k9JnwLtsggNJ8/edit?usp=sharing)】</span>
 
 データベースの中から「佐藤健介」の各科目の点数を取り出す。
 
@@ -47,7 +45,8 @@ seo:
 4.  フィールドには、国語のデータを取り出すのでセル<kbd>D3</kbd>と入力。
 5.  条件には、検索条件であるセル範囲<kbd>$B$11:$B$12</kbd>と入力し「Enter」。
 
-※オートフィルを利用するため、データベースと条件部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、データベースと条件部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-product-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1GuRMwDbmyCwHBpkgJFRuCT__SLasu3eCstjvFc9dFAM/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-product-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1GuRMwDbmyCwHBpkgJFRuCT__SLasu3eCstjvFc9dFAM/edit?usp=sharing)】</span>
 
 3つの数値の積を求める。
 
@@ -46,4 +44,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-product-rlt.jpg) <span style="color: #dc3545;">※各因数には数値または範囲を指定でき、範囲を指定する場合、空白のセルは無視されます。</span>
+![](/images/uploads/spreadsheet/spread-product-rlt.jpg)
+<span class="text-danger">※各因数には数値または範囲を指定でき、範囲を指定する場合、空白のセルは無視されます。</span>

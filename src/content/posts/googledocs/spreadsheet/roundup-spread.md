@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-roundup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1JMFDp0diKvTIGeX0dbYxoBZrvG4jePgfWxq2etEPr0M/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-roundup-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1JMFDp0diKvTIGeX0dbYxoBZrvG4jePgfWxq2etEPr0M/edit?usp=sharing)】</span>
 
 各商品の消費税を求める。（小数点以下は切り上げる）
 

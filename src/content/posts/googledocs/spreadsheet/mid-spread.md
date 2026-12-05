@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-mid-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1gpTLqDDH9xRZoOF8kF-jEIvh40fsgjH3XkNauEVr7Ys/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-mid-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1gpTLqDDH9xRZoOF8kF-jEIvh40fsgjH3XkNauEVr7Ys/edit?usp=sharing)】</span>
 
 文字列の4番目から、3文字を取り出す。
 

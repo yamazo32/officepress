@@ -31,9 +31,7 @@ recommend: 5
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-average-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mf48JHf1Sz8VvPKgkdOYyVSqknRRcgXENpE3CWtYXGw/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-average-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1mf48JHf1Sz8VvPKgkdOYyVSqknRRcgXENpE3CWtYXGw/edit?usp=sharing)】</span>
 
 各科目の平均値を求める。
 
@@ -47,4 +45,6 @@ recommend: 5
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-average-rlt.jpg) <span style="color: #dc3545;">※値の引数に指定したテキストはすべて無視されます。</span> <span style="color: #dc3545;">テキスト値を 0 として解釈するには、[AVERAGEA](averagea-spread.html) 関数を使用する。</span>
+![](/images/uploads/spreadsheet/spread-average-rlt.jpg) <span class="text-danger">※値の引数に指定したテキストはすべて無視されます。</span>
+
+<span class="text-danger">テキスト値を 0 として解釈するには、[AVERAGEA](/googledocs/function-spread/averagea-spread) 関数を使用する。</span>

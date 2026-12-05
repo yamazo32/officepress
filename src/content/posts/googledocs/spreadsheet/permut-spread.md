@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-permut-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1SI1bTv1hvEP3vvoPEuEUKnVir2YMvdBePBv15EsKPkI/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-permut-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1SI1bTv1hvEP3vvoPEuEUKnVir2YMvdBePBv15EsKPkI/edit?usp=sharing)】</span>
 
 各総数から選択した数抜き取るときの組合せの数を求める。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-permut-rlt.jpg) <span style="color: #dc3545;">※標準的な組み合わせ論関数で、通常 nPk と記述されます。</span>
+![](/images/uploads/spreadsheet/spread-permut-rlt.jpg)
+<span class="text-danger">※標準的な組み合わせ論関数で、通常 nPk と記述されます。</span>

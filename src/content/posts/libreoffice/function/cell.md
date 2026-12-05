@@ -45,8 +45,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-cell-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsemNaS0I0MmlEQjQ/view?usp=sharing&resourcekey=0-PZIz3vk4_YR0RDharR0GXA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsemNaS0I0MmlEQjQ/view?usp=sharing&resourcekey=0-PZIz3vk4_YR0RDharR0GXA)】
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 セル「E2」の書式・位置・内容などの情報を検査する。
 
@@ -60,7 +60,7 @@ seo:
 4.  検査の種類には、調べたもの、ここでは<kbd>"col"</kbd>を入力。
 5.  参照には、検査をするセル<kbd>E2</kbd>を入力し「OK」。
 
-<span style="color: #dc3545;">※複数のセルを選択した場合は、左上隅のセルの情報を返します。</span>
+<span class="text-danger">※複数のセルを選択した場合は、左上隅のセルの情報を返します。</span>
 
 ## 結果
 

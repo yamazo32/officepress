@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-not-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOHI4X196SXZBdFU/view?usp=sharing&resourcekey=0-b_crnhrLwCgFRA3hWoC0CA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOHI4X196SXZBdFU/view?usp=sharing&resourcekey=0-b_crnhrLwCgFRA3hWoC0CA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 NOTによる値1の判定結果を調べる。
 
@@ -46,4 +46,6 @@ NOTによる値1の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/calc/calc-not-rlt.jpg) ご覧のとおり、値1が"山"でなければTrueを返し、そうでなければFalseを返します。</span>
+![](/images/uploads/calc/calc-not-rlt.jpg)
+
+ご覧のとおり、値1が"山"でなければTrueを返し、そうでなければFalseを返します。

@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-edate-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsV3hSYm9PeUlIMTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-hDze1t45sX9rsRoPgfFSMQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsV3hSYm9PeUlIMTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-hDze1t45sX9rsRoPgfFSMQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 請求日から2ヵ月後の支払日を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-edate-rlt.jpg) <span style="color: #dc3545;">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>
+![](/images/uploads/excel/excel-edate-rlt.jpg)
+<span class="text-danger">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>

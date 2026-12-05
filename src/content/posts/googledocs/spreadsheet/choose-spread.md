@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-choose-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NRyMIdYyfE8DunQnVpz39kEelxsGRqlYG6HrRkszijE/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-choose-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NRyMIdYyfE8DunQnVpz39kEelxsGRqlYG6HrRkszijE/edit?usp=sharing)】</span>
 
 商品リストの4行目に対応する商品名を取り出す。
 
@@ -52,4 +50,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-choose-rlt.jpg) <span style="color: #dc3545;">※番号がゼロ、負の値、または指定した選択値よりも大きい場合、#VALUE! エラーが返されます。</span>
+![](/images/uploads/spreadsheet/spread-choose-rlt.jpg)
+<span class="text-danger">※番号がゼロ、負の値、または指定した選択値よりも大きい場合、#VALUE! エラーが返されます。</span>

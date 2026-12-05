@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-text-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRy0yRG9CQXFjb28/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-6bW4i0YAmOc3OV4zNXsGwA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRy0yRG9CQXFjb28/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-6bW4i0YAmOc3OV4zNXsGwA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各日付・時刻・数値を、文字列に変換する
 

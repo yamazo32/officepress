@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-clean-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZnFiWFNmanJiOFU/view?usp=sharing&resourcekey=0-_XBPQ9Iwxe7u4ELHLOqOkg)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZnFiWFNmanJiOFU/view?usp=sharing&resourcekey=0-_XBPQ9Iwxe7u4ELHLOqOkg)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 改行を削除する。
 

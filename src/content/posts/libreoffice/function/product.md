@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-product-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaUQ1cjkzaEJVQjg/view?usp=sharing&resourcekey=0-oirHhchgNL2wbmWkLkntXA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaUQ1cjkzaEJVQjg/view?usp=sharing&resourcekey=0-oirHhchgNL2wbmWkLkntXA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 3つの数値の積を求める。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-product-rlt.jpg) <span style="color: #dc3545;">※各因数には数値または範囲を指定でき、範囲を指定する場合、空白のセルは無視されます。</span></span>
+![](/images/uploads/calc/calc-product-rlt.jpg)
+<span class="text-danger">※各因数には数値または範囲を指定でき、範囲を指定する場合、空白のセルは無視されます。</span>

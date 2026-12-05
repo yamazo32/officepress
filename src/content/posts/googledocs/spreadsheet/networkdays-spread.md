@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-networkdays-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WO4WuF_XR_dVqKyrIgf83ioHTR8L9bU_TLjFr1GmzZw/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-networkdays-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WO4WuF_XR_dVqKyrIgf83ioHTR8L9bU_TLjFr1GmzZw/edit?usp=sharing)】</span>
 
 2014年7月の営業日数を求める
 
@@ -49,4 +47,6 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-networkdays-rlt.jpg)7/5が土曜日、7/10と7/21が平日となるので、営業日数が減るのは2日分（7/10,7/21）となる。
+![](/images/uploads/spreadsheet/spread-networkdays-rlt.jpg)
+
+7/5が土曜日、7/10と7/21が平日となるので、営業日数が減るのは2日分（7/10,7/21）となる。

@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-isnumber-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1pxrXyI2x2b1vbUM4uo0HSryb9zxp1C0vka3ni7Apil0/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-isnumber-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1pxrXyI2x2b1vbUM4uo0HSryb9zxp1C0vka3ni7Apil0/edit?usp=sharing)】</span>
 
 値が、数値であるのか調べる。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-isnumber-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-isnumber-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

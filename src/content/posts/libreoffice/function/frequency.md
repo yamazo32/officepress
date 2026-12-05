@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-frequency-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZlViVDVKM2lIeFk/view?usp=sharing&resourcekey=0-3Va1507shMj6f47g8BPuBQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZlViVDVKM2lIeFk/view?usp=sharing&resourcekey=0-3Va1507shMj6f47g8BPuBQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 仕入金額の度数分布を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-frequency-rlt.jpg) <span style="color: #dc3545;">※編集や削除をするときは、結果が表示されているセルすべてを選択し行う。</span></span>
+![](/images/uploads/calc/calc-frequency-rlt.jpg)
+<span class="text-danger">※編集や削除をするときは、結果が表示されているセルすべてを選択し行う。</span>

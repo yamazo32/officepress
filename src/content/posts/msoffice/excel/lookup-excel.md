@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-lookup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVzI4bGlCUXM0blE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-sAdVL_F-6kSahaBksabO-A&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVzI4bGlCUXM0blE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-sAdVL_F-6kSahaBksabO-A&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 商品管理表のIDに対する商品名と価格を求める。
 
@@ -48,7 +48,8 @@ seo:
 5.  検索範囲には、データのるセル範囲<kbd>$B$3:$I$7</kbd>と入力。
 6.  対応範囲には、対応を返すセル範囲<kbd>C3:C7</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、検査値と検索範囲の部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、検査値と検索範囲の部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

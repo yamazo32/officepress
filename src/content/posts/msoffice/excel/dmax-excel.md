@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-dmax-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsMm0xd2NfSVdOYUE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-ooATKwuoKvnb-66n5_ULQA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsMm0xd2NfSVdOYUE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-ooATKwuoKvnb-66n5_ULQA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 2組の各教科の最高点（最大値）を求める。
 
@@ -48,7 +48,8 @@ seo:
 5.  フィールドには、国語の最高点を求めるので、セル<kbd>D3</kbd>と入力。
 6.  条件には、検索条件を入力したセル範囲<kbd>$B$11:$B$12</kbd>と入力し「OK」。
 
-※オートフィルを利用するため、データベースと条件部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、データベースと条件部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

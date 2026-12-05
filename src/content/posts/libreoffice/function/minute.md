@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-minute-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc2MtVXkzbnA2T3M/view?usp=sharing&resourcekey=0-UlXRKiyGQN3G7vgBXyrlYw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc2MtVXkzbnA2T3M/view?usp=sharing&resourcekey=0-UlXRKiyGQN3G7vgBXyrlYw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 時間から分（minute）を抽出する。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-minute-rlt.jpg) <span style="color: #dc3545;">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span></span>
+![](/images/uploads/calc/calc-minute-rlt.jpg)
+<span class="text-danger">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>

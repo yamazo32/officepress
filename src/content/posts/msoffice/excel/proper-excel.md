@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-proper-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbDcwU3J2QnUtUTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-n4IyydJdmb841OtSNZpjcQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbDcwU3J2QnUtUTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-n4IyydJdmb841OtSNZpjcQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各アルファベットの先頭文字をすべて大文字表示にする。
 
@@ -46,4 +46,6 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-proper-rlt.jpg) ※人名や土地の名前などの固有名詞で使用するのに便利です。
+![](/images/uploads/excel/excel-proper-rlt.jpg)
+
+※人名や土地の名前などの固有名詞で使用するのに便利です。

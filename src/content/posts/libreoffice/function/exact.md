@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-exact-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS1EcE45RU5GNlE/view?usp=sharing&resourcekey=0-fE7BO23rzL8oEBb0ALjwdw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS1EcE45RU5GNlE/view?usp=sharing&resourcekey=0-fE7BO23rzL8oEBb0ALjwdw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 2つの文字列を比較する。
 

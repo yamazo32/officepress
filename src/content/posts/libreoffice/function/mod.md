@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-mod-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQVVkOXVlRE9zOW8/view?usp=sharing&resourcekey=0-bIqmCwZ_rCBMHc4nq048ng)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQVVkOXVlRE9zOW8/view?usp=sharing&resourcekey=0-bIqmCwZ_rCBMHc4nq048ng)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 1,500円のビール券で1本336円のビールを購入可能本数購入したときのおつりは？
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-mod-rlt.jpg)</span>
+![](/images/uploads/calc/calc-mod-rlt.jpg)

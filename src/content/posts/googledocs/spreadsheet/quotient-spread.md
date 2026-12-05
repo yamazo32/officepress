@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-quotient-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1RlBjC79bKbniQ6snuW4UGHVKZx22OTGvlIM1P90MjpA/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-quotient-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1RlBjC79bKbniQ6snuW4UGHVKZx22OTGvlIM1P90MjpA/edit?usp=sharing)】</span>
 
 1,500円分のビール券で、336円のビールを何本買える？
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-quotient-rlt.jpg) <span style="color: #dc3545;">※QUOTIENT 関数は DIVIDE 関数と同等です。</span>
+![](/images/uploads/spreadsheet/spread-quotient-rlt.jpg)
+<span class="text-danger">※QUOTIENT 関数は DIVIDE 関数と同等です。</span>

@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-trunc-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsLXBLejJEa3I3YTA/view?usp=sharing&resourcekey=0-qcoZX9-OObM_9oSdWa-faw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsLXBLejJEa3I3YTA/view?usp=sharing&resourcekey=0-qcoZX9-OObM_9oSdWa-faw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 桁数を指定して数値を切り捨てる。
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-trunc-rlt.jpg)</span>
+![](/images/uploads/calc/calc-trunc-rlt.jpg)

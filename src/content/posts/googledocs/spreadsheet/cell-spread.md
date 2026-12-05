@@ -37,9 +37,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-cell-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1AvOcuqCB6mTmflTZ9IpMOsVkrgDAhYg5mouOIyXF_fg/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-cell-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1AvOcuqCB6mTmflTZ9IpMOsVkrgDAhYg5mouOIyXF_fg/edit?usp=sharing)】</span>
 
 セル「E2」の書式・位置・内容などの情報を検査する。
 

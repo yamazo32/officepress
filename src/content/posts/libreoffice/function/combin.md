@@ -31,8 +31,8 @@ seo:
 ## 問題
 
   ![](/images/uploads/calc/calc-combin-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscUZRWXVkX25RWjA/view?usp=sharing&resourcekey=0-roYN3sV0SNxDO60P8tS6mw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscUZRWXVkX25RWjA/view?usp=sharing&resourcekey=0-roYN3sV0SNxDO60P8tS6mw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各総数から抜取数分とるときの組合せの数を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-combin-rlt.jpg) ※COMBIN 関数は、通常 nCk と記述して「n 個から k 個選ぶ」と読みます。</span>
+![](/images/uploads/calc/calc-combin-rlt.jpg)
+<span>※COMBIN 関数は、通常 nCk と記述して「n 個から k 個選ぶ」と読みます。</span>

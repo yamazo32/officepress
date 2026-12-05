@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-column-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdmdDVk16bTlGYVk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-A0JJ-intaEpI8zz1_ftr2Q&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdmdDVk16bTlGYVk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-A0JJ-intaEpI8zz1_ftr2Q&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 セルの列番号を調べる。
 

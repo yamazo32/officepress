@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-count-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZ3RXcUxJS1BETlU/view?usp=sharing&resourcekey=0-nyb_L3TCNXCI2YTnAqGE8w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZ3RXcUxJS1BETlU/view?usp=sharing&resourcekey=0-nyb_L3TCNXCI2YTnAqGE8w)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品を仕入れた業者の数を求める。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-count-rlt.jpg) <span style="color: #dc3545;">※COUNT 関数は数値のみをカウントし、テキスト値は無視されます。</span></span>
+![](/images/uploads/calc/calc-count-rlt.jpg)
+<span class="text-danger">※COUNT 関数は数値のみをカウントし、テキスト値は無視されます。</span></span>

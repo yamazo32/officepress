@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-trim-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVFVDRHJobVVRbEk/view?usp=sharing&resourcekey=0-m7chM2tm0O_TG3p39twhVQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVFVDRHJobVVRbEk/view?usp=sharing&resourcekey=0-m7chM2tm0O_TG3p39twhVQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 語頭の余分なスペースを削除する。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-trim-rlt.jpg) <span style="color: #dc3545;">※削除されるスペースは半角のみ。</span></span>
+![](/images/uploads/calc/calc-trim-rlt.jpg)
+<span class="text-danger">※削除されるスペースは半角のみ。</span>

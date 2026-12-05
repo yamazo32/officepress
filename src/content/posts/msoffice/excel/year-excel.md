@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-year-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsb0lsdm51MmI3MnM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-kZNBXzWXa6sh3lbL9LY6MA&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsb0lsdm51MmI3MnM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-kZNBXzWXa6sh3lbL9LY6MA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 生年月日から年（year）を抽出する。
 

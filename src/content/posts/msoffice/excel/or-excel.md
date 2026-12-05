@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-or-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsU2lVZW1PRXJ6QlE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-NbcsadfxXhZVciqGUkJyCw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsU2lVZW1PRXJ6QlE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-NbcsadfxXhZVciqGUkJyCw&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 ORによる値1と値2の判定結果を調べる。
 
@@ -48,4 +48,6 @@ ORによる値1と値2の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/excel/excel-or-rlt.jpg) ご覧のとおり、どちらかに「"山"」または「"川"」があれば場合はTrueを返し、そうでなければFalseを返します。
+![](/images/uploads/excel/excel-or-rlt.jpg)
+
+ご覧のとおり、どちらかに「"山"」または「"川"」があれば場合はTrueを返し、そうでなければFalseを返します。

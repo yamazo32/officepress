@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-month-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1lJEQNef7f5znr1Pq5b8mEXMbaWyqzFI8RgcytWx7GFY/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-month-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1lJEQNef7f5znr1Pq5b8mEXMbaWyqzFI8RgcytWx7GFY/edit?usp=sharing)】</span>
 
 生年月日から月（month）を抽出する。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-month-rlt.jpg) <span style="color: #dc3545;">※「表示形式」にて設定変更が必要な場合があります。</span>
+![](/images/uploads/spreadsheet/spread-month-rlt.jpg)
+<span class="text-danger">※「表示形式」にて設定変更が必要な場合があります。</span>

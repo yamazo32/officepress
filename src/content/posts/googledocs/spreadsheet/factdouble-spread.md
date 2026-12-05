@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-factdouble-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1fXE4HbO8ATREW3Z_1ViyPJu696IUHN5wmGfAonnpr80/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-factdouble-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1fXE4HbO8ATREW3Z_1ViyPJu696IUHN5wmGfAonnpr80/edit?usp=sharing)】</span>
 
 各数値の二重階乗を求める。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-factdouble-rlt.jpg) <span style="color: #dc3545;">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>
+![](/images/uploads/spreadsheet/spread-factdouble-rlt.jpg)
+<span class="text-danger">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>

@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-or-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1UyeuTKWUX1YnrMTOpmUJzbDpS_ZRXvpjLydpPig0klM/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-or-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1UyeuTKWUX1YnrMTOpmUJzbDpS_ZRXvpjLydpPig0klM/edit?usp=sharing)】</span>
 
 ORによる値1と値2の判定結果を調べる。
 
@@ -47,4 +45,6 @@ ORによる値1と値2の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-or-rlt.jpg) ご覧のとおり、どちらかに「"山"」または「"川"」があれば場合はTrueを返し、そうでなければFalseを返します。
+![](/images/uploads/spreadsheet/spread-or-rlt.jpg)
+
+ご覧のとおり、どちらかに「"山"」または「"川"」があれば場合はTrueを返し、そうでなければFalseを返します。

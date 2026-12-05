@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-count-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVHJiN2l5cWlDMmM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-MMdSeo4x7vRitzhLvXPahg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVHJiN2l5cWlDMmM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-MMdSeo4x7vRitzhLvXPahg&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 商品を仕入れた業者の数を求める。
 
@@ -47,4 +47,6 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-count-rlt.jpg) <span style="color: #dc3545;">※COUNT 関数は数値のみをカウントしテキスト値は無視されます。</span>
+![](/images/uploads/excel/excel-count-rlt.jpg)
+
+<span class="text-danger">※COUNT 関数は数値のみをカウントしテキスト値は無視されます。</span>

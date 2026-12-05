@@ -35,9 +35,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-offset-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1u9e0qsAqZVQcM8_U0NHFQxLzFU_5dVMOjn1GeVaPskc/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-offset-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1u9e0qsAqZVQcM8_U0NHFQxLzFU_5dVMOjn1GeVaPskc/edit?usp=sharing)】</span>
 
 指定されたセル参照から特定の行数と列数だけシフトした位置にあるセルの値を求める。
 

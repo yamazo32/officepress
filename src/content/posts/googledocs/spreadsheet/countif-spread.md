@@ -33,9 +33,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-countif-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1_FANmjFMwXGKvf2gvXFoAlLo4nQ3F7KNZFjbA27BAVQ/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-countif-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1_FANmjFMwXGKvf2gvXFoAlLo4nQ3F7KNZFjbA27BAVQ/edit?usp=sharing)】</span>
 
 仕入額が10000円以上の業者の数を求める。
 
@@ -50,6 +48,9 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-countif-rlt.jpg) <span style="color: #dc3545;">※COUNTIF 関数は、1 つの条件に基づいてのみカウントできます。</span> <span style="color: #dc3545;">複数の条件を使用するには、[DCOUNT](https://officepress.net/googledocs/function-spread/dcount-spread.html) / [DCOUNTA](https://officepress.net/googledocs/function-spread/dcounta-spread.html) を使用。</span>
+![](/images/uploads/spreadsheet/spread-countif-rlt.jpg)
+<span class="text-danger">※COUNTIF 関数は、1 つの条件に基づいてのみカウントできます。</span>
+
+ <span class="text-danger">複数の条件を使用するには、[DCOUNT](/googledocs/function-spread/dcount-spread) / [DCOUNTA](/googledocs/function-spread/dcounta-spread) を使用。</span>
 
 ## その他サンプル

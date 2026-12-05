@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-abs-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1S0AlsH3RlDgnWg5RZxFUt-EyyzFINHaNf8aAFQpWtbc/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-abs-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1S0AlsH3RlDgnWg5RZxFUt-EyyzFINHaNf8aAFQpWtbc/edit?usp=sharing)】</span>
 
 各数値の絶対値を求める。
 
@@ -41,7 +39,7 @@ seo:
 ![](/images/uploads/spreadsheet/spread-abs-wzd.jpg)
 
 1.  セル「C3」を選択状態にする。
-2.  <kbd>\=abs</kbd>と入力し「Enter」。
+2.  <kbd>=abs</kbd>と入力し「Enter」。
 3.  値には、絶対値を求めたいセル<kbd>B3</kbd>と入力し「Enter」。
 
 ## 結果

@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-or-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTFpiUzg5VU1hbU0/view?usp=sharing&resourcekey=0-eqeGJf60F9Jr_pY2-kjSnA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTFpiUzg5VU1hbU0/view?usp=sharing&resourcekey=0-eqeGJf60F9Jr_pY2-kjSnA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 ORによる値1と値2の判定結果を調べる。
 
@@ -47,4 +47,6 @@ ORによる値1と値2の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/calc/calc-or-rlt.jpg) ご覧のとおり、どちらかに「"山"」または「"川"」があれば場合はTrueを返し、そうでなければFalseを返します。</span>
+![](/images/uploads/calc/calc-or-rlt.jpg)
+
+ご覧のとおり、どちらかに「"山"」または「"川"」があれば場合はTrueを返し、そうでなければFalseを返します。

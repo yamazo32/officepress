@@ -27,13 +27,11 @@ seo:
 
 -   角度：角度をラジアンで指定します。
 
-<span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
+ <span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-cos-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1As2xuZByLN4q_T8aQByIIGLZ9s-96zD7bSWloc3u5z8/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-cos-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1As2xuZByLN4q_T8aQByIIGLZ9s-96zD7bSWloc3u5z8/edit?usp=sharing)】</span>
 
 0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
 

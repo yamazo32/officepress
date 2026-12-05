@@ -36,8 +36,7 @@ recommend: 2
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-sumif-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1h0Aq13I6X5rQKFHU-X6amy5UXMEfEV3H_xNN-MDxZKI/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1h0Aq13I6X5rQKFHU-X6amy5UXMEfEV3H_xNN-MDxZKI/edit?usp=sharing)】</span>
 
 売り上げたステテコの合計を求める。
 
@@ -55,4 +54,3 @@ recommend: 2
 
 ![](/images/uploads/spreadsheet/spread-sumif-rlt.jpg)
 
-## その他サンプル

@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-mod-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1MmU_KQYkUKMhTCsE2qXcxGTm8sBQZd4Ee2loLUddfDk/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-mod-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1MmU_KQYkUKMhTCsE2qXcxGTm8sBQZd4Ee2loLUddfDk/edit?usp=sharing)】</span>
 
 1,500円のビール券で1本336円のビールを購入可能本数購入したときのおつりは？
 

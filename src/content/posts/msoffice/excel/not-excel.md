@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-not-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRm5RbjBTbGxNVzA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-VBXR_11rN2DWc92pyqhfUw&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRm5RbjBTbGxNVzA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-VBXR_11rN2DWc92pyqhfUw&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 NOTによる値1の判定結果を調べる。
 
@@ -46,4 +46,6 @@ NOTによる値1の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/excel/excel-not-rlt.jpg) ご覧のとおり、値1が"山"でなければTrueを返し、そうでなければFalseを返します。
+![](/images/uploads/excel/excel-not-rlt.jpg)
+
+ご覧のとおり、値1が"山"でなければTrueを返し、そうでなければFalseを返します。

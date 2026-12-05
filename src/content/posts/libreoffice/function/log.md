@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-log-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZkdHTjVtaDBSTzA/view?usp=sharing&resourcekey=0-7SMbjirtXvQPLSmRi8j5vw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZkdHTjVtaDBSTzA/view?usp=sharing&resourcekey=0-7SMbjirtXvQPLSmRi8j5vw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の、底を4としたときの対数を求める。
 
@@ -48,4 +48,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-log-rlt.jpg)</span>
+![](/images/uploads/calc/calc-log-rlt.jpg)

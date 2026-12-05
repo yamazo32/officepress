@@ -32,8 +32,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-search-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Yux_R1C5zhq6P9E_VSwZxauELxluchI6KkxW_LY3yPQ/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Yux_R1C5zhq6P9E_VSwZxauELxluchI6KkxW_LY3yPQ/edit?usp=sharing)】</span>
 
 文字列「県」は何番目に出現するか調べる。
 
@@ -49,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-search-rlt.jpg) <span style="color: #dc3545;">※大文字小文字を区別して検索するには、[FIND](https://officepress.net/msoffice/function-spread/find-spread.html) 関数を使用してください。</span>
+![](/images/uploads/spreadsheet/spread-search-rlt.jpg)
+<span class="text-danger">※大文字小文字を区別して検索するには、[FIND](/googledocs/function-spread/find-spread) 関数を使用してください。</span>

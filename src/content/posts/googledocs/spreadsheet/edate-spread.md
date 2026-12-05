@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-edate-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Mg7MjvswTvE2r-24fI4x3e3jDt2L44vAWF7fQ9vww-w/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-edate-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Mg7MjvswTvE2r-24fI4x3e3jDt2L44vAWF7fQ9vww-w/edit?usp=sharing)】</span>
 
 請求日から2ヵ月後の支払日を求める。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-edate-rlt.jpg) <span style="color: #dc3545;">※「表示形式」の設定変更が必要な場合があります。</span>
+![](/images/uploads/spreadsheet/spread-edate-rlt.jpg)
+<span class="text-danger">※「表示形式」の設定変更が必要な場合があります。</span>

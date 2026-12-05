@@ -31,8 +31,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-sum-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/15_uRkhaMLT6BTEAwBDPm4mXsok7GXm6jqiBWKYCtLg0/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/15_uRkhaMLT6BTEAwBDPm4mXsok7GXm6jqiBWKYCtLg0/edit?usp=sharing)】</span>
 
 売り上げた商品の合計を求める。
 

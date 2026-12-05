@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-and-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbUh4NUZhYmVGNTg/view?usp=sharing&resourcekey=0-ZY0DmSHxpCdXxjV0c494oA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbUh4NUZhYmVGNTg/view?usp=sharing&resourcekey=0-ZY0DmSHxpCdXxjV0c494oA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 ANDによる値1と値2の判定結果を調べる。
 
@@ -47,4 +47,6 @@ ANDによる値1と値2の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/calc/calc-and-rlt.jpg) ご覧のとおり、値1が"山"であり、かつ値2が"川"である場合はTrueを返し、そうでなければFalseを返します。</span>
+![](/images/uploads/calc/calc-and-rlt.jpg)
+
+ご覧のとおり、値1が"山"であり、かつ値2が"川"である場合はTrueを返し、そうでなければFalseを返します。

@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-sign-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSGJxdXJ2MzAxMGM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-OShVv3JPDkpmWKYv1BGAfQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSGJxdXJ2MzAxMGM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-OShVv3JPDkpmWKYv1BGAfQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各数値の符号（正負）を調べる。
 

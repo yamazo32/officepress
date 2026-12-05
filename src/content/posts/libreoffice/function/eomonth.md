@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-eomonth-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNFo4OGZwX243WGM/view?usp=sharing&resourcekey=0-yuMiMn6MghrwDaF2D4xiUw)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNFo4OGZwX243WGM/view?usp=sharing&resourcekey=0-yuMiMn6MghrwDaF2D4xiUw)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 請求日から2ヵ月後の月末日付を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-eomonth-rlt.jpg) <span style="color: #dc3545;">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span></span>
+![](/images/uploads/calc/calc-eomonth-rlt.jpg)
+<span class="text-danger">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>

@@ -33,8 +33,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-substitute-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1eXEtS7Ljk8sCkytDGW6E5Ff-re2btIrLaJdjnHb7CLs/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1eXEtS7Ljk8sCkytDGW6E5Ff-re2btIrLaJdjnHb7CLs/edit?usp=sharing)】</span>
 
 旧市町村表示を、新市町村表示に変更する。
 
@@ -54,4 +53,3 @@ seo:
 
 ![](/images/uploads/spreadsheet/spread-substitute-rlt.jpg)
 
-## その他サンプル

@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-minute-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1jOwipC7NTA1LxgxObzSwYghAQuJAxotgsyRNudM4wGY/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-minute-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1jOwipC7NTA1LxgxObzSwYghAQuJAxotgsyRNudM4wGY/edit?usp=sharing)】</span>
 
 時間から分（minute）を抽出する。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-minute-rlt.jpg) <span style="color: #dc3545;">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-minute-rlt.jpg)
+<span class="text-danger">※値がわかる既知の時刻から時間要素を抽出するためよりも、主に他の計算で使用されます。</span>

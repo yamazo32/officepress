@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-frequency-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS3B6cXROc1RRNzQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-wz6VfBcQt52wdTLtkfM00Q&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS3B6cXROc1RRNzQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-wz6VfBcQt52wdTLtkfM00Q&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 仕入金額の度数分布を求める。
 
@@ -40,11 +40,11 @@ seo:
 
 ![](/images/uploads/excel/excel-frequency-wzd.jpg)
 
-1.  セル「<span style="color: #c00;">F3:F10</span>」を選択状態にする。
+1.  セル「<span class="text-danger">F3:F10</span>」を選択状態にする。
 2.  アドレスバー横の関数(fx)マークをクリック、又は「Shift」＋「F3」。
 3.  関数の分類「統計」、関数「FREQUENCY」を選択し「OK」。
 4.  データ配列には、データ範囲であるセル<kbd>C3:C32</kbd>と入力。
-5.  区間配列には、データを区切る範囲であるセル<kbd>E3:E9</kbd>と入力し、 <span style="color: #c00;">「Shift」＋「Ctrl」を押したまま</span>「OK」をクリック。
+5.  区間配列には、データを区切る範囲であるセル<kbd>E3:E9</kbd>と入力し、 <span class="text-danger">「Shift」＋「Ctrl」を押したまま</span>「OK」をクリック。
 
 ## 結果
 

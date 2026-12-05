@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-not-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1yzJZV7I1UyHcuK3JI-boZhaP_StXhL7t68qjc6hTIVU/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-not-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1yzJZV7I1UyHcuK3JI-boZhaP_StXhL7t68qjc6hTIVU/edit?usp=sharing)】</span>
 
 NOTによる値1の判定結果を調べる。
 
@@ -45,4 +43,6 @@ NOTによる値1の判定結果を調べる。
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-not-rlt.jpg) ご覧のとおり、値1が"山"でなければTrueを返し、そうでなければFalseを返します。
+![](/images/uploads/spreadsheet/spread-not-rlt.jpg)
+
+ご覧のとおり、値1が"山"でなければTrueを返し、そうでなければFalseを返します。

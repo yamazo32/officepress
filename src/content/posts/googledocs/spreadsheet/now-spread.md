@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-now-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nL2g6Ml6BZQbE1eJ1TvtsOrwlYwJaacKWMUNd4sNkIg/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-now-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1nL2g6Ml6BZQbE1eJ1TvtsOrwlYwJaacKWMUNd4sNkIg/edit?usp=sharing)】</span>
 
 現在の日付を取得する。
 
@@ -45,7 +43,5 @@ seo:
 ## 結果
 
 ![](/images/uploads/spreadsheet/spread-now-rlt.jpg)
-
-<span style="color: #dc3545;">※スプレッドシートに編集を加えるたびに更新する不安定な関数であるため、スプレッドシートの動作に影響を及ぼす可能性があります。</span>
-
-<span style="color: #dc3545;">※最初に関数を入力した時点の日付と時刻ではなく、スプレッドシートで最後に再計算したときの日付と時刻を返します。</span>
+<span class="text-danger">※スプレッドシートに編集を加えるたびに更新する不安定な関数であるため、スプレッドシートの動作に影響を及ぼす可能性があります。</span>
+<span class="text-danger">※最初に関数を入力した時点の日付と時刻ではなく、スプレッドシートで最後に再計算したときの日付と時刻を返します。</span>

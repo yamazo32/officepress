@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-hlookup-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ij2gytWuHhOk_jbzMPHBLPH3tyOlAL5mwGnWzG6ix-w/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-hlookup-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1ij2gytWuHhOk_jbzMPHBLPH3tyOlAL5mwGnWzG6ix-w/edit?usp=sharing)】</span>
 
 成績表から、5行目（阿部友美）の各項目の値を引き出す。
 
@@ -49,7 +47,8 @@ seo:
 5.  番号には、値を返す行番号<kbd>5</kbd>と入力。
 6.  並べ替え済みには、並べ替えを行っていないので<kbd>false</kbd>と入力し「Enter」。
 
-※オートフィルを利用するので、範囲部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するので、範囲部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

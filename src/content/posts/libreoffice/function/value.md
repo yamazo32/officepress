@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-value-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTmF4Nm9UZ3duYk0/view?usp=sharing&resourcekey=0-Bn1yB8R66dqm98ltLEqC-w)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTmF4Nm9UZ3duYk0/view?usp=sharing&resourcekey=0-Bn1yB8R66dqm98ltLEqC-w)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各文字列を、数値に変換する。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-value-rlt.jpg) <span style="color: #dc3545;">※指定した引数を日付と解釈した場合でも純粋な数値を返します。</span></span>
+![](/images/uploads/calc/calc-value-rlt.jpg)
+<span class="text-danger">※指定した引数を日付と解釈した場合でも純粋な数値を返します。</span>

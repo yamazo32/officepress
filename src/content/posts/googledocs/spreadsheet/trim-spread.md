@@ -30,8 +30,7 @@ seo:
 ## 問題
 
 ![](/images/uploads/spreadsheet/spread-trim-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/11CeYtPyEjxzGfHqQSTC60_EOfl4rUkPyAz0p94q3-Zg/edit?usp=sharing)】
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/11CeYtPyEjxzGfHqQSTC60_EOfl4rUkPyAz0p94q3-Zg/edit?usp=sharing)】</span>
 
 先頭と末尾の余分なスペースを削除する。
 
@@ -45,4 +44,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-trim-rlt.jpg) <span style="color: #dc3545;">※削除されるスペースは半角のみ。</span>
+![](/images/uploads/spreadsheet/spread-trim-rlt.jpg)
+<span class="text-danger">※削除されるスペースは半角のみ。</span>

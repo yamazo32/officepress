@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dsum-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Du84mVbve7KTw8JgzBCS7NJg3xIsJCtDvOk4stN2R88/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-dsum-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Du84mVbve7KTw8JgzBCS7NJg3xIsJCtDvOk4stN2R88/edit?usp=sharing)】</span>
 
 データの中から「ジーンズ」と「ステテコ」の合計金額を求める。
 
@@ -45,7 +43,8 @@ seo:
 1.  セル「D12」を選択状態にする。
 2.  <kbd>\=dsum</kbd>と入力し「Enter」。
 3.  データベースには、データの含まれるセル範囲<kbd>B2:D9</kbd>と入力。
-4.  フィールドには、金額を求めるので、見出しとなるセル<kbd>D2</kbd>と入力。 ※データ表が3列目なので<kbd>3</kbd>と入力しても良い。
+4.  フィールドには、金額を求めるので、見出しとなるセル<kbd>D2</kbd>と入力。<br/>
+※データ表が3列目なので<kbd>3</kbd>と入力しても良い。
 5.  条件には、検索条件が含まれるセル範囲<kbd>F2:F4</kbd>を入力し「Enter」。
 
 ## 結果

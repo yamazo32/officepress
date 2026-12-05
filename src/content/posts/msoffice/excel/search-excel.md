@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-search-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseklQOHBSSDVvTDg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-edTZDy1Nr3xGQ3m1OFqzLA&rtpof=true&sd=true)】<span style="color: #dc354500; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseklQOHBSSDVvTDg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-edTZDy1Nr3xGQ3m1OFqzLA&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 文字列「県」は何番目に出現するか調べる。
 
@@ -50,4 +50,6 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-search-rlt.jpg) <span style="color: #dc3545;">※大文字小文字を区別して検索するには、[FIND](https://officepress.net/msoffice/function-excel/find-excel.html) 関数を使用してください。</span>
+![](/images/uploads/excel/excel-search-rlt.jpg)
+
+<span class="text-danger">※大文字小文字を区別して検索するには、[FIND](/msoffice/function-excel/find-excel.html) 関数を使用してください。</span>

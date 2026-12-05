@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-dsum-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVDRwYlh4UlBfUW8/view?usp=sharing&resourcekey=0-QrioY4HZPDKTZrvsPhqlEQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVDRwYlh4UlBfUW8/view?usp=sharing&resourcekey=0-QrioY4HZPDKTZrvsPhqlEQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 表の中から「ジーンズ」と「ステテコ」の合計金額を求める。
 
@@ -50,4 +50,4 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-dsum-rlt.jpg)</span>
+![](/images/uploads/calc/calc-dsum-rlt.jpg)

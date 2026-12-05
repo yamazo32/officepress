@@ -33,8 +33,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-sign-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzg3eUxvdFJnYms/view?usp=sharing&resourcekey=0-tYlzo5Irn3Ha04Dmi2WpKQ)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzg3eUxvdFJnYms/view?usp=sharing&resourcekey=0-tYlzo5Irn3Ha04Dmi2WpKQ)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の符号（正負）を調べる。
 

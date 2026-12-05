@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-isodd-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NjN_7Sk46sHdqrIZn63y72BmIiwO1qoOBAqNlbIKX-A/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-isodd-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1NjN_7Sk46sHdqrIZn63y72BmIiwO1qoOBAqNlbIKX-A/edit?usp=sharing)】</span>
 
 値が、奇数であるか調べる。
 
@@ -45,4 +43,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-isodd-rlt.jpg) <span style="color: #dc3545;">※通常、IF 関数と組み合わせて条件文で使用されます。</span>
+![](/images/uploads/spreadsheet/spread-isodd-rlt.jpg)
+<span class="text-danger">※通常、IF 関数と組み合わせて条件文で使用されます。</span>

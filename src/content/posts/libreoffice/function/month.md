@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-month-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUjR6VGYwaUdyU28/view?usp=sharing&resourcekey=0-HJjdt7QA9sghAuG_q1zHcA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUjR6VGYwaUdyU28/view?usp=sharing&resourcekey=0-HJjdt7QA9sghAuG_q1zHcA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 生年月日から月（month）を抽出する。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-month-rlt.jpg) <span style="color: #dc3545;">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span></span>
+![](/images/uploads/calc/calc-month-rlt.jpg)
+<span class="text-danger">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>

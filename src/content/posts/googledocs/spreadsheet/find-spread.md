@@ -31,9 +31,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-find-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1YTWmWJ-6Y50JOjeuXOcM2nu2XNikz21hHTbRVJCnqJE/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-find-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1YTWmWJ-6Y50JOjeuXOcM2nu2XNikz21hHTbRVJCnqJE/edit?usp=sharing)】</span>
 
 "客"は何番目に出現するか調べる。
 
@@ -51,4 +49,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-find-rlt.jpg) <span style="color: #dc3545;">※大文字小文字を区別せずに検索するには、[SEARCH](https://officepress.net/googldocs/function-spread/search-spread.html) 関数を使用してください。</span>
+![](/images/uploads/spreadsheet/spread-find-rlt.jpg)
+<span class="text-danger">※大文字小文字を区別せずに検索するには、[SEARCH](/googledocs/function-spread/search-spread) 関数を使用してください。</span>

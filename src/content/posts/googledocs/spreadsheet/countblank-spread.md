@@ -29,9 +29,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-countblank-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1YNSIak8qa7Qjp_DvBScgw8LINZqXtJmxrZ-fpFJCqRE/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-countblank-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1YNSIak8qa7Qjp_DvBScgw8LINZqXtJmxrZ-fpFJCqRE/edit?usp=sharing)】</span>
 
 仕入のない業者の数を求める。
 

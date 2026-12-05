@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-median-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS2RwRnFoQmhqTDg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-WXqV4D2bQntCUX8qgy6csQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS2RwRnFoQmhqTDg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-WXqV4D2bQntCUX8qgy6csQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各教科の点数の中央値を求める。
 
@@ -47,4 +47,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-median-rlt.jpg) <span style="color: #dc3545;">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> <span style="color: #dc3545;">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>
+![](/images/uploads/excel/excel-median-rlt.jpg)
+<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> 
+
+<span class="text-danger">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>

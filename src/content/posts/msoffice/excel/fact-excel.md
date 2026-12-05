@@ -30,8 +30,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-fact-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsMm1OWWFBdW5hX28/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7RlbbHWWAy7KrONEc0TXWg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsMm1OWWFBdW5hX28/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7RlbbHWWAy7KrONEc0TXWg&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各数値の階乗を求める。
 
@@ -46,4 +46,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-fact-rlt.jpg) <span style="color: #dc3545;">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>
+![](/images/uploads/excel/excel-fact-rlt.jpg)
+<span class="text-danger">※小数部を含む数値または数値への参照を指定すると、小数部は計算前に自動的に切り捨てられます。</span>

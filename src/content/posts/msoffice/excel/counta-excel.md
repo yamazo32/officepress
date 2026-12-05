@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-counta-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseTRmU20wQi13YjA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-4XCaDjKny_GcbaMTn68erQ&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseTRmU20wQi13YjA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-4XCaDjKny_GcbaMTn68erQ&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 商品を仕入れた業者の数を求める。
 
@@ -47,4 +47,6 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-counta-rlt.jpg) <span style="color: #dc3545;">※COUNTA は数値以外も含むため、テキストなどもカウントされます。</span>
+![](/images/uploads/excel/excel-counta-rlt.jpg)
+
+<span class="text-danger">※COUNTA は数値以外も含むため、テキストなどもカウントされます。</span>

@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-mode-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1U-oJO8vZPAjnSbq4NmYw9MiAFHNzZA4ZHalQihg0bFE/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-mode-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1U-oJO8vZPAjnSbq4NmYw9MiAFHNzZA4ZHalQihg0bFE/edit?usp=sharing)】</span>
 
 最頻値を求める。
 

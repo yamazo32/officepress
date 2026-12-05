@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-exact-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WjAKr273spGQx_o8j_Ydg7-CjxHZrymBv5d-cbGvngY/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-exact-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1WjAKr273spGQx_o8j_Ydg7-CjxHZrymBv5d-cbGvngY/edit?usp=sharing)】</span>
 
 2つの文字列を比較する。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-exact-rlt.jpg) <span style="color: #dc3545;">※大文字小文字、空白文字、非表示の文字も比較されます。</span>
+![](/images/uploads/spreadsheet/spread-exact-rlt.jpg)
+<span class="text-danger">※大文字小文字、空白文字、非表示の文字も比較されます。</span>

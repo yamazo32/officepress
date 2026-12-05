@@ -32,8 +32,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/calc/calc-find-qes.jpg)
-
-【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS12SEFBOFVkNHM/view?usp=sharing&resourcekey=0-cJsm2J4yTbM9x2bCOPkXwA)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS12SEFBOFVkNHM/view?usp=sharing&resourcekey=0-cJsm2J4yTbM9x2bCOPkXwA)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 "客"は何番目に出現するか調べる。
 
@@ -52,4 +52,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-find-rlt.jpg) <span style="color: #dc3545;">※大文字小文字を区別せずに検索するには、[SEARCH](https://officepress.net/msoffice/function-calc/search.html) 関数を使用してください。</span></span>
+![](/images/uploads/calc/calc-find-rlt.jpg)
+<span class="text-danger">※大文字小文字を区別せずに検索するには、[SEARCH](/msoffice/function-calc/search/) 関数を使用してください。</span>

@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-days-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsM1I0a1RxU2tjY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-rXDGpoF5N7AWstIhE8UnDg&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsM1I0a1RxU2tjY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-rXDGpoF5N7AWstIhE8UnDg&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 二つの年月日から経過日数を求める。
 
@@ -48,4 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-days-rlt.jpg) <span style="color: #dc3545;">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>
+![](/images/uploads/excel/excel-days-rlt.jpg)
+<span class="text-danger">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>

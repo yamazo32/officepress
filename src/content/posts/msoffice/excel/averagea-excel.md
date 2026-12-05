@@ -31,8 +31,8 @@ seo:
 ## 問題
 
 ![](/images/uploads/excel/excel-averagea-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsNEFCYWxZWXZXdnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-JsCu3fiYavtJ-NdmHu739g&rtpof=true&sd=true)】<span style="color: #dc3545; font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsNEFCYWxZWXZXdnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-JsCu3fiYavtJ-NdmHu739g&rtpof=true&sd=true)】</span>
+<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各科目の平均値を求める。
 
@@ -47,4 +47,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/excel/excel-averagea-rlt.jpg) <span style="color: #dc3545;">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span> <span style="color: #dc3545;">テキスト値を無視するには、[AVERAGE](average-excel.html) 関数を使用してください。</span>
+![](/images/uploads/excel/excel-averagea-rlt.jpg)
+<span class="text-danger">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span>
+
+<span class="text-danger">テキスト値を無視するには、[AVERAGE](/msoffice/function-excel/average-excel/) 関数を使用してください。</span>

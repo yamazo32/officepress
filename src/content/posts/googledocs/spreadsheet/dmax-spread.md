@@ -32,9 +32,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-dmax-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1urxUq0WF-yBW0K80oxmu2G3Cyl3nxwpaKMBhHaWGtgs/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-dmax-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1urxUq0WF-yBW0K80oxmu2G3Cyl3nxwpaKMBhHaWGtgs/edit?usp=sharing)】</span>
 
 2組の各教科の最高点（最大値）を求める。
 
@@ -48,7 +46,8 @@ seo:
 4.  フィールドには、国語の最高点を求めるので、セル<kbd>D3</kbd>と入力。
 5.  条件には、検索条件を入力したセル範囲<kbd>$B$11:$B$12</kbd>と入力し「Enter」。
 
-※オートフィルを利用するため、データベースと条件部分は絶対参照としました。 <span style="color: #dc3545;">※絶対参照への変換は「F4」ボタン。</span>
+※オートフィルを利用するため、データベースと条件部分は絶対参照としました。<br/>
+<span class="text-danger">※絶対参照への変換は「F4」ボタン。</span>
 
 ## 結果
 

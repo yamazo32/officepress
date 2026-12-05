@@ -30,9 +30,7 @@ seo:
 
 ## 問題
 
-![](/images/uploads/spreadsheet/spread-eomonth-qes.jpg)
-
-【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Zd0IBbB03qudgFEA26KNPaO75bi34YQ_oyG9RexeAQg/edit?usp=sharing)】
+![](/images/uploads/spreadsheet/spread-eomonth-qes.jpg) <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/1Zd0IBbB03qudgFEA26KNPaO75bi34YQ_oyG9RexeAQg/edit?usp=sharing)】</span>
 
 請求日から2ヵ月後の月末の日付を求める。
 
@@ -47,4 +45,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/spreadsheet/spread-eomonth-rlt.jpg) <span style="color: #dc3545;">※「表示形式」の設定変更が必要な場合があります。</span>
+![](/images/uploads/spreadsheet/spread-eomonth-rlt.jpg)
+<span class="text-danger">※「表示形式」の設定変更が必要な場合があります。</span>
