@@ -1,0 +1,5 @@
+User-Agent:*
+# 全許可　Disallow:　|　全拒否Disallow:/
+Disallow:/
+
+# Sitemap: https://officepress.net/sitemap-index.xml
