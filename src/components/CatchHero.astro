@@ -1,5 +1,8 @@
 ---
+// 参照　BaseLayout.astro
+
 import AdSlot from "./AdSlot.astro";
+import { withBase } from "../utils/url";
 
 interface Props {
   parentCategorySlug?: string;
@@ -12,24 +15,6 @@ const {
   carousel = false,
   rotateMode = "cycle",
 } = Astro.props;
-
-const rawBase = import.meta.env.BASE_URL || "/";
-const basePath = rawBase.endsWith("/") ? rawBase : `${rawBase}/`;
-
-function withBase(urlPath: string): string {
-  if (/^(https?:)?\/\//i.test(urlPath)) {
-    return urlPath;
-  }
-  const cleanRelative = urlPath.replace(/^\/+/, "");
-  if (
-    basePath !== "/" &&
-    (cleanRelative === basePath.slice(1) ||
-      cleanRelative.startsWith(basePath.slice(1)))
-  ) {
-    return `/${cleanRelative}`;
-  }
-  return `${basePath}${cleanRelative}`;
-}
 
 interface CatchConfig {
   key: string;

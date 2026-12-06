@@ -25,7 +25,7 @@ export interface ResolveRankingOptions {
 
 const normalizeSlug = (value?: string) => value?.trim().replace(/^\/+|\/+$/g, "");
 
-export function resolveRankingEntries(options?: {
+function resolveRankingEntries(options?: {
   childCategorySlug?: string;
   parentCategorySlug?: string;
 }): RankingEntry[] {

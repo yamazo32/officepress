@@ -1,25 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-
-function withBase(urlPath: string): string {
-  if (/^(https?:)?\/\//i.test(urlPath)) {
-    return urlPath;
-  }
-
-  const base = import.meta.env.BASE_URL || "/";
-  const normalizedBase = base.endsWith("/") ? base : `${base}/`;
-  const cleanRelative = urlPath.replace(/^\/+/, "");
-
-  if (
-    normalizedBase !== "/" &&
-    (cleanRelative === normalizedBase.slice(1) ||
-      cleanRelative.startsWith(normalizedBase.slice(1)))
-  ) {
-    return `/${cleanRelative}`;
-  }
-
-  return `${normalizedBase}${cleanRelative}`;
-}
+import { withBase } from "./url";
 
 export function toThumb150Src(src?: string): string {
   if (!src) return withBase("/images/no-image.svg");

@@ -158,6 +158,13 @@ kbd {
   }
 }
 
+@include mx.mq-max(767.98px) {
+  .catch-bg,.sns-bg,.breadcrumb-bg,#site-top,#site-middle,#site-bottom {
+    padding-right:1rem;
+    padding-left:1rem
+  }
+}
+
 #site-top {
   background-color:#fff;
 }
@@ -587,7 +594,7 @@ kbd {
     span {
       margin-bottom:0;
       white-space:nowrap;
-      &::not(:last-child) {
+      &:not(:last-child) {
         margin-right:.75rem;
       }
     }
@@ -653,7 +660,7 @@ kbd {
 .pagination {
   margin-bottom:3rem;
   padding-top:2rem;
-  border-top:1px solid #dfdfdd;
+  // border-top:1px solid #dfdfdd;
   
   .page-numbers {
     display:block;
@@ -843,9 +850,10 @@ kbd {
   }
   .entry-summary {
     font-size: fn.rem(12);
-
-    @include mx.mq-max(sm){
-      display: none;
+    display: none;
+    
+    @include mx.mq-up(sm){
+      display: block;
     }
   }
 
@@ -975,7 +983,7 @@ kbd {
     &.active {
       background-color:#3f3f3d;
       color:#fff;
-      position:relative
+      position:relative;
       &:after {
         position:absolute;
         top:100%;
