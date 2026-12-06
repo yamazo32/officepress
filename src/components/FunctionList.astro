@@ -109,7 +109,7 @@ const sortedArticles = !isFunctionCategory
             return (
               <dd class={isCurrent ? "is-current" : undefined}>
                 <a
-                  href={post.data.permalink}
+                  href={withBase(post.data.permalink)}
                   aria-current={isCurrent ? "page" : undefined}
                 >
                   {post.data.title}
