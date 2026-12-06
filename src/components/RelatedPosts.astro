@@ -3,6 +3,7 @@
 
 import { toThumb150Src } from "../utils/thumbnail";
 import { createExcerpt } from "../utils/excerpt";
+import { withBase } from "../utils/url";
 
 interface RelatedItem {
   title: string;
@@ -39,7 +40,7 @@ const getSummary = (rel: RelatedItem): string => {
         return (
           <dl class="media">
             <dt>
-              <a href={rel.permalink}>
+              <a href={withBase(rel.permalink)}>
                 <img
                   class="img-thumbnail"
                   src={toThumb150Src(rel.thumbnail)}
@@ -53,16 +54,20 @@ const getSummary = (rel: RelatedItem): string => {
                 {rel.dateLabel}
               </p>
               <h3 class="entry-title">
-                <a href={rel.permalink}>{rel.title}</a>
+                <a href={withBase(rel.permalink)}>{rel.title}</a>
               </h3>
               {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {rel.category && (
                   <>
                     <i class="fas fa-folder" aria-hidden="true"></i>{" "}
-                    <a href={rel.category.href} rel="category tag">
-                      {rel.category.name}
-                    </a>
+                    {rel.category.href ? (
+                      <a href={rel.category.href} rel="category tag">
+                        {rel.category.name}
+                      </a>
+                    ) : (
+                      <span>{rel.category.name}</span>
+                    )}
                     <br />
                   </>
                 )}

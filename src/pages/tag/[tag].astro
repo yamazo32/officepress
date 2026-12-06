@@ -1,0 +1,181 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Pagination from "../../components/Pagination.astro";
+import { createExcerpt } from "../../utils/excerpt";
+import { toThumb150Src } from "../../utils/thumbnail";
+import { withBase } from "../../utils/url";
+
+const PAGE_SIZE = 10;
+
+const stripSlashes = (value: string) => {
+  let result = value.trim();
+  while (result.startsWith("/")) {
+    result = result.slice(1);
+  }
+  while (result.endsWith("/")) {
+    result = result.slice(0, -1);
+  }
+  return result;
+};
+
+const safeThumb150Src = (firstImage: unknown): string => {
+  if (typeof firstImage === "string" && firstImage.trim().length > 0) {
+    return toThumb150Src(firstImage.trim());
+  }
+  return withBase("/images/no-image.svg");
+};
+
+export async function getStaticPaths() {
+  const PAGE_SIZE = 10;
+
+  const stripSlashes = (value: string) => {
+    let result = value.trim();
+    while (result.startsWith("/")) {
+      result = result.slice(1);
+    }
+    while (result.endsWith("/")) {
+      result = result.slice(0, -1);
+    }
+    return result;
+  };
+
+  const allPosts = await getCollection("posts");
+  const sortedPosts = [...allPosts].sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+  );
+
+  const tagMap = new Map<
+    string,
+    { name: string; slug: string; posts: typeof sortedPosts }
+  >();
+
+  for (const post of sortedPosts) {
+    const rawTags = post.data.tags ?? [];
+    for (const rawTag of rawTags) {
+      const name = typeof rawTag === "string" ? rawTag : rawTag.name;
+      const slug = stripSlashes(
+        typeof rawTag === "string" ? rawTag : (rawTag.slug ?? rawTag.name),
+      );
+      if (!slug) continue;
+
+      if (!tagMap.has(slug)) {
+        tagMap.set(slug, { name, slug, posts: [] });
+      }
+      tagMap.get(slug)!.posts.push(post);
+    }
+  }
+
+  return Array.from(tagMap.values()).map((entry) => {
+    const totalPages = Math.max(1, Math.ceil(entry.posts.length / PAGE_SIZE));
+    return {
+      params: { tag: entry.slug },
+      props: {
+        tagName: entry.name,
+        tagSlug: entry.slug,
+        posts: entry.posts.slice(0, PAGE_SIZE),
+        currentPage: 1,
+        totalPages,
+      },
+    };
+  });
+}
+
+const { tagName, tagSlug, posts, currentPage, totalPages } = Astro.props;
+
+const getPageUrl = (page: number) =>
+  page === 1 ? `/tag/${tagSlug}/` : `/tag/${tagSlug}/page/${page}/`;
+
+const formatDate = (date: Date) =>
+  date.toISOString().slice(0, 10).split("-").join(".");
+
+const getSummary = (post: (typeof posts)[number]): string => {
+  const desc = post.data.seo?.description ?? post.data.description;
+  if (desc && desc.trim().length > 0) {
+    return desc.trim();
+  }
+  return createExcerpt(post.body, 120);
+};
+---
+
+<BaseLayout
+  title={`#${tagName}（${currentPage}ページ目） | OfficePress.net`}
+  description={`「${tagName}」タグの記事一覧（${currentPage}ページ目）`}
+  bodyClass="archive tag"
+  showRecentPosts={true}
+  carousel={true}
+  showRanking={true}
+>
+  <h1 class="archive-title">タグ: {tagName}</h1>
+
+  <div class="widget entry-list">
+    {posts.map((post) => {
+      const childCat = post.data.childCategory;
+      const parentCatSlug = post.data.parentCategory?.slug
+        ? stripSlashes(post.data.parentCategory.slug)
+        : undefined;
+      const catHref = childCat?.slug
+        ? `/${parentCatSlug ? `${parentCatSlug}/` : ""}${stripSlashes(childCat.slug)}/`
+        : undefined;
+      const tag = post.data.tags?.[0];
+      const summary = getSummary(post);
+
+      return (
+        <dl class="media">
+          <dt>
+            <a href={withBase(post.data.permalink)}>
+              <img
+                class="img-thumbnail"
+                src={safeThumb150Src(post.data.firstImage)}
+                alt={post.data.title}
+              />
+            </a>
+          </dt>
+          <dd class="media-body">
+            <p class="entry-date">
+              <i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
+              {formatDate(post.data.pubDate)}
+              {post.data.updatedDate && (
+                <span>
+                  &nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                  {formatDate(post.data.updatedDate)}
+                </span>
+              )}
+            </p>
+            <h2 class="entry-title">
+              <a href={withBase(post.data.permalink)}>{post.data.title}</a>
+            </h2>
+            {summary && <p class="entry-summary">{summary}</p>}
+            <div class="entry-meta">
+              {childCat && catHref && (
+                <>
+                  <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                  <a href={withBase(catHref)} rel="category tag">
+                    {childCat.name}
+                  </a>
+                </>
+              )}
+              {tag && (
+                <>
+                  &nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+                  <a
+                    href={withBase(`/tag/${stripSlashes(tag.slug)}/`)}
+                    rel="tag"
+                  >
+                    {tag.name}
+                  </a>
+                </>
+              )}
+            </div>
+          </dd>
+        </dl>
+      );
+    })}
+  </div>
+
+  <Pagination
+    currentPage={currentPage}
+    totalPages={totalPages}
+    getPageUrl={getPageUrl}
+  />
+</BaseLayout>

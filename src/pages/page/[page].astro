@@ -4,6 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Pagination from "../../components/Pagination.astro";
 import { createExcerpt } from "../../utils/excerpt";
 import { toThumb150Src } from "../../utils/thumbnail";
+import { withBase } from "../../utils/url";
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
@@ -81,7 +82,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
       return (
         <dl class="media">
           <dt>
-            <a href={post.data.permalink}>
+            <a href={withBase(post.data.permalink)}>
               <img
                 class="img-thumbnail"
                 src={toThumb150Src(post.data.firstImage)}
@@ -101,14 +102,14 @@ const getSummary = (post: (typeof posts)[number]): string => {
               )}
             </p>
             <h2 class="entry-title">
-              <a href={post.data.permalink}>{post.data.title}</a>
+              <a href={withBase(post.data.permalink)}>{post.data.title}</a>
             </h2>
             {summary && <p class="entry-summary">{summary}</p>}
             <div class="entry-meta">
               {childCat && catHref && (
                 <>
                   <i class="fas fa-folder" aria-hidden="true"></i>{" "}
-                  <a href={catHref} rel="category tag">
+                  <a href={withBase(catHref)} rel="category tag">
                     {childCat.name}
                   </a>
                 </>
@@ -116,7 +117,10 @@ const getSummary = (post: (typeof posts)[number]): string => {
               {tag && (
                 <>
                   &nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
-                  <a href={`/tag/${stripSlashes(tag.slug)}/`} rel="tag">
+                  <a
+                    href={withBase(`/tag/${stripSlashes(tag.slug)}/`)}
+                    rel="tag"
+                  >
                     {tag.name}
                   </a>
                 </>

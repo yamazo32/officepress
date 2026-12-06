@@ -4,6 +4,7 @@
 import { getCollection } from "astro:content";
 import { toThumb150Src } from "../utils/thumbnail";
 import { createExcerpt } from "../utils/excerpt";
+import { withBase, getCategoryUrl } from "../utils/url";
 
 interface Props {
   heading?: string;
@@ -42,13 +43,17 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
         const rawThumb = post.data.firstImage ?? post.data.thumbnail;
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
+        const categoryUrl = getCategoryUrl(
+          post.data.parentCategory,
+          post.data.childCategory,
+        );
         const tag = post.data.tags?.[0];
         const summary = getSummary(post);
 
         return (
           <dl class="media">
             <dt>
-              <a href={post.data.permalink}>
+              <a href={withBase(post.data.permalink)}>
                 <img class="img-thumbnail" src={thumb} alt={post.data.title} />
               </a>
             </dt>
@@ -58,23 +63,27 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
                 {formatDate(displayDate)}
               </p>
               <h3 class="entry-title">
-                <a href={post.data.permalink}>{post.data.title}</a>
+                <a href={withBase(post.data.permalink)}>{post.data.title}</a>
               </h3>
               {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {cat && (
                   <>
                     <i class="fas fa-folder" aria-hidden="true"></i>{" "}
-                    <a href={`/${cat.slug}/`} rel="category tag">
-                      {cat.name}
-                    </a>
+                    {categoryUrl ? (
+                      <a href={categoryUrl} rel="category tag">
+                        {cat.name}
+                      </a>
+                    ) : (
+                      <span>{cat.name}</span>
+                    )}
                     <br />
                   </>
                 )}
                 {tag && (
                   <>
                     <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
-                    <a href={`/tag/${tag.slug}/`} rel="tag">
+                    <a href={withBase(`/tag/${tag.slug}/`)} rel="tag">
                       {tag.name}
                     </a>
                   </>

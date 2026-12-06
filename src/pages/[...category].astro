@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AdSlot from "../components/AdSlot.astro";
+import { withBase, getCategoryUrl } from "../utils/url";
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
@@ -166,7 +167,7 @@ const groupedFunctions = (() => {
             <dt>{`- ${letter} -`}</dt>
             {items.map((item) => (
               <dd>
-                <a href={item.data.permalink}>{item.data.title}</a>
+                <a href={withBase(item.data.permalink)}>{item.data.title}</a>
               </dd>
             ))}
           </>
@@ -181,7 +182,7 @@ const groupedFunctions = (() => {
       <dl class="calc-post-list">
         {posts.map((post) => (
           <dd>
-            <a href={post.data.permalink}>{post.data.title}</a>
+            <a href={withBase(post.data.permalink)}>{post.data.title}</a>
           </dd>
         ))}
       </dl>

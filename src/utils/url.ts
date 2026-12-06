@@ -1,4 +1,23 @@
-// src/utils/url.ts
+interface Category {
+  slug: string;
+}
+
+export function getCategoryUrl(
+  parentCategory?: { slug: string },
+  childCategory?: { slug: string },
+): string | undefined {
+  if (!parentCategory?.slug || !childCategory?.slug) {
+    return undefined;
+  }
+
+  const parentSlug = parentCategory.slug.trim().replace(/^\/+|\/+$/g, "");
+  const childSlug = childCategory.slug.trim().replace(/^\/+|\/+$/g, "");
+
+  if (!parentSlug || !childSlug) return undefined;
+
+  return withBase(`/${parentSlug}/${childSlug}/`);
+}
+
 export function getBasePath(): string {
   const base = import.meta.env.BASE_URL || "/";
   return base.endsWith("/") ? base : `${base}/`;

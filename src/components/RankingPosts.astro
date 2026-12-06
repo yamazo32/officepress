@@ -5,6 +5,7 @@ import { getCollection } from "astro:content";
 import { getRankingItems } from "../utils/rankings";
 import { toThumb150Src } from "../utils/thumbnail";
 import { createExcerpt } from "../utils/excerpt";
+import { withBase, getCategoryUrl } from "../utils/url";
 
 interface Props {
   heading?: string;
@@ -64,19 +65,23 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
         const rawThumb = post.data.firstImage ?? post.data.thumbnail;
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
+        const categoryUrl = getCategoryUrl(
+          post.data.parentCategory,
+          post.data.childCategory,
+        );
         const summary = getSummary(post);
         const hasViews = showViews && typeof views === "number";
 
         return (
           <dl class="media">
             <dt>
-              <a href={item.url}>
+              <a href={withBase(item.url)}>
                 <img class="img-thumbnail" src={thumb} alt={post.data.title} />
               </a>
             </dt>
             <dd class="media-body">
               <h3 class="entry-title">
-                <a href={item.url}>{post.data.title}</a>
+                <a href={withBase(item.url)}>{post.data.title}</a>
               </h3>
               {summary && <p class="entry-summary">{summary}</p>}
               {(cat || hasViews) && (
@@ -84,9 +89,13 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
                   {cat && (
                     <>
                       <i class="fas fa-folder" aria-hidden="true"></i>{" "}
-                      <a href={`/${cat.slug}/`} rel="category tag">
-                        {cat.name}
-                      </a>
+                      {categoryUrl ? (
+                        <a href={categoryUrl} rel="category tag">
+                          {cat.name}
+                        </a>
+                      ) : (
+                        <span>{cat.name}</span>
+                      )}
                     </>
                   )}
                   {cat && hasViews && <br />}

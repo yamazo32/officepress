@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import RelatedPosts from "../components/RelatedPosts.astro";
 import AdSlot from "../components/AdSlot.astro";
+import { withBase, getCategoryUrl } from "../utils/url";
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
@@ -82,6 +83,10 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
   const relDate = rel.data.updatedDate ?? rel.data.pubDate;
   const relCat = rel.data.childCategory;
   const relParentCat = rel.data.parentCategory;
+  const categoryUrl = getCategoryUrl(
+    post.data.parentCategory,
+    post.data.childCategory,
+  );
   const relTag = rel.data.tags?.[0];
 
   return {
@@ -94,15 +99,13 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
     category: relCat
       ? {
           name: relCat.name,
-          href: `/${
-            relParentCat ? `${stripSlashes(relParentCat.slug)}/` : ""
-          }${stripSlashes(relCat.slug)}/`,
+          href: getCategoryUrl(relParentCat, relCat) ?? "",
         }
       : undefined,
     tag: relTag
       ? {
           name: relTag.name,
-          href: `/tag/${stripSlashes(relTag.slug)}/`,
+          href: withBase(`/tag/${stripSlashes(relTag.slug)}/`),
         }
       : undefined,
   };
@@ -136,6 +139,7 @@ const formattedRelated = relatedPosts.map(toRelatedItem);
   currentTitle={post.data.title}
   linkChildCategory={true}
   showFunctionList={true}
+  ogpImage={post.data.firstImage}
 >
   <div class={postClasses}>
     <h1 class="entry-title">{post.data.title}</h1>
@@ -159,9 +163,11 @@ const formattedRelated = relatedPosts.map(toRelatedItem);
         <span>
           <i class="fas fa-folder" aria-hidden="true"></i>{" "}
           <a
-            href={`/${
-              parentCat ? `${stripSlashes(parentCat.slug)}/` : ""
-            }${stripSlashes(cat.slug)}/`}
+            href={withBase(
+              `/${
+                parentCat ? `${stripSlashes(parentCat.slug)}/` : ""
+              }${stripSlashes(cat.slug)}/`,
+            )}
             rel="category tag"
           >
             {cat.name}
@@ -174,7 +180,7 @@ const formattedRelated = relatedPosts.map(toRelatedItem);
           {tags.map((tag, i) => (
             <>
               {i > 0 && ", "}
-              <a href={`/tag/${stripSlashes(tag.slug)}/`} rel="tag">
+              <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
                 {tag.name}
               </a>
             </>

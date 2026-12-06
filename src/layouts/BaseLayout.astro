@@ -4,7 +4,7 @@ import Sidebar from "../components/Sidebar.astro";
 import CatchHero from "../components/CatchHero.astro";
 import Breadcrumb from "../components/Breadcrumb.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-import { getBasePath, withBase } from "../utils/url";
+import { withBase } from "../utils/url";
 import "../styles/main.scss";
 
 interface CategoryInfo {
@@ -29,6 +29,7 @@ interface Props {
   showRecentPosts?: boolean;
   carousel?: boolean;
   showRanking?: boolean;
+  ogpImage?: string;
 }
 const {
   title,
@@ -47,21 +48,13 @@ const {
   showRecentPosts = false,
   carousel = false,
   showRanking = false,
+  ogpImage,
 } = Astro.props;
 
-const basePath = getBasePath();
-
-const rawPath = Astro.url.pathname.replace(/^\/+/, "");
-const cleanPath =
-  basePath !== "/" && rawPath.startsWith(basePath.slice(1))
-    ? rawPath.slice(basePath.slice(1).length)
-    : rawPath;
-
-const siteBase = Astro.site
-  ? Astro.site.toString()
-  : `${Astro.url.origin}${basePath}`;
-
-const canonicalUrl = new URL(cleanPath, siteBase).toString();
+const canonicalUrl = new URL(
+  Astro.url.pathname,
+  Astro.site ?? Astro.url.origin,
+).toString();
 ---
 
 <!doctype html>
@@ -73,6 +66,39 @@ const canonicalUrl = new URL(cleanPath, siteBase).toString();
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonicalUrl} />
+    <!-- OGP -->
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:site_name" content="OfficePress" />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:type" content={ogpImage ? "article" : "website"} />
+    <meta property="og:url" content={canonicalUrl} />
+    {ogpImage && (
+      <meta
+        property="og:image"
+        content={new URL(
+          withBase(ogpImage),
+          Astro.site ?? Astro.url.origin,
+        ).toString()}
+      />
+    )}
+
+    <!-- X (Twitter) -->
+    <meta
+      name="twitter:card"
+      content={ogpImage ? "summary_large_image" : "summary"}
+    />
+    <meta name="twitter:title" content={title} />
+    {description && <meta name="twitter:description" content={description} />}
+    {ogpImage && (
+      <meta
+        name="twitter:image"
+        content={new URL(
+          withBase(ogpImage),
+          Astro.site ?? Astro.url.origin,
+        ).toString()}
+      />
+    )}
     <script
       async
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1440703139824086"
