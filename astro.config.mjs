@@ -1,10 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  // site: 'https://yamazo32.github.io',
-  // base: '/officepress',
+  site: 'https://yamazo32.github.io',
+  base: '/officepress',
+
   // site: 'https://officepress.net',
   // base: '/',
   redirects: {
@@ -12,6 +14,7 @@ export default defineConfig({
     '/msoffice/': '/msoffice/function-excel/',
     '/googledocs/': '/googledocs/function-spread/',
   },
+
   vite: {
     css: {
       preprocessorOptions: {
@@ -22,4 +25,6 @@ export default defineConfig({
       },
     },
   },
+
+  integrations: [sitemap()],
 });
