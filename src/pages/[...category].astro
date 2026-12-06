@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import AdSlot from "../components/AdSlot.astro";
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
@@ -158,6 +159,7 @@ const groupedFunctions = (() => {
   {isFunctionList ? (
     <div class="function-list">
       <h1 class="page-title">{name}一覧</h1>
+      <AdSlot preset="post-inner" />
       <dl>
         {groupedFunctions.map(([letter, items]) => (
           <>
@@ -170,10 +172,12 @@ const groupedFunctions = (() => {
           </>
         ))}
       </dl>
+      <AdSlot preset="post-under" />
     </div>
   ) : (
     <div class="function-list calc-list">
       <h1 class="page-title">{name}一覧</h1>
+      <AdSlot preset="post-inner" />
       <dl class="calc-post-list">
         {posts.map((post) => (
           <dd>
@@ -181,6 +185,7 @@ const groupedFunctions = (() => {
           </dd>
         ))}
       </dl>
+      <AdSlot preset="post-under" />
     </div>
   )}
 </BaseLayout>

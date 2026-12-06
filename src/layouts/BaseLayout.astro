@@ -1,9 +1,11 @@
 ---
+import SiteHeader from "../components/SiteHeader.astro";
 import Sidebar from "../components/Sidebar.astro";
 import CatchHero from "../components/CatchHero.astro";
 import Breadcrumb from "../components/Breadcrumb.astro";
 import "../styles/main.scss";
-import { withBase } from "../utils/url";
+import { getBasePath, withBase } from "../utils/url";
+import SiteFooter from "../components/SiteFooter.astro";
 
 interface CategoryInfo {
   name: string;
@@ -47,28 +49,19 @@ const {
   showRanking = false,
 } = Astro.props;
 
-const base = import.meta.env.BASE_URL.endsWith("/")
-  ? import.meta.env.BASE_URL
-  : `${import.meta.env.BASE_URL}/`;
-const logoUrl = `${base}images/logo.svg`;
+const basePath = getBasePath();
 
-// 相対パスや pathname を渡して正規 URL を作る例
 const rawPath = Astro.url.pathname.replace(/^\/+/, "");
 const cleanPath =
-  base !== "/" && rawPath.startsWith(base.slice(1))
-    ? rawPath.slice(base.slice(1).length)
+  basePath !== "/" && rawPath.startsWith(basePath.slice(1))
+    ? rawPath.slice(basePath.slice(1).length)
     : rawPath;
 
 const siteBase = Astro.site
   ? Astro.site.toString()
-  : `${Astro.url.origin}${base}`;
+  : `${Astro.url.origin}${basePath}`;
 
 const canonicalUrl = new URL(cleanPath, siteBase).toString();
-
-const rssPath = withBase("rss.xml");
-const origin = Astro.site?.toString() ?? Astro.url.origin;
-const feedUrl = new URL(rssPath.replace(/^\/+/, ""), origin).toString();
-const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponent(feedUrl)}`;
 ---
 
 <!doctype html>
@@ -80,7 +73,11 @@ const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponen
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonicalUrl} />
-    <!-- <link rel="stylesheet" href="/css/style.css" /> -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1440703139824086"
+      crossorigin="anonymous"
+    ></script>
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css?family=Roboto|Material+Icons|Suez+One"
@@ -90,154 +87,9 @@ const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponen
       href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
     />
   </head>
-  <body id="top" class={bodyClass} style={`--logo-url: url('${logoUrl}');`}>
-    <div id="site-top">
-      <div class="container">
-        <header class="site-header">
-          <div class="navbar">
-            <a class="navbar-brand" href={withBase("/")}>
-              officepress.net
-            </a>
+  <body id="top" class={bodyClass}>
+    <SiteHeader />
 
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#site-header-menu"
-              aria-controls="site-header-menu"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="site-header-menu">
-              <ul id="menu-header-nav" class="navbar-nav">
-                <li>
-                  <a
-                    href="#"
-                    onclick="return false;"
-                    role="button"
-                    aria-haspopup="true"
-                  >
-                    LibreOffice
-                  </a>
-                  <ul class="sub-menu">
-                    <li>
-                      <a href={withBase("/libreoffice/function/")}>
-                        カルク関数
-                      </a>
-                    </li>
-                    <li>
-                      <a href={withBase("/libreoffice/calc/")}>
-                        カルク（calc）
-                      </a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    onclick="return false;"
-                    role="button"
-                    aria-haspopup="true"
-                  >
-                    MicrosoftOffice
-                  </a>
-                  <ul class="sub-menu">
-                    <li>
-                      <a href={withBase("/msoffice/function-excel/")}>
-                        エクセル関数
-                      </a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    onclick="return false;"
-                    role="button"
-                    aria-haspopup="true"
-                  >
-                    GoogleDocs
-                  </a>
-                  <ul class="sub-menu">
-                    <li>
-                      <a href={withBase("/googledocs/function-spread/")}>
-                        スプレッドシート関数
-                      </a>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-
-              <ul class="sns-block">
-                <li class="sns-block-twitter">
-                  <a
-                    href="#"
-                    class="js-twitter-share"
-                    title="Tweetでシェア"
-                    rel="noopener noreferrer"
-                  >
-                    <i class="fab fa-twitter" aria-hidden="true"></i>
-                    <span>Twitter</span>
-                  </a>
-                </li>
-                <li class="sns-block-rss">
-                  <a
-                    href={withBase("/rss.xml")}
-                    title="RSSで更新情報をフォロー"
-                  >
-                    <i class="fas fa-rss" aria-hidden="true"></i>
-                    <span>RSS</span>
-                  </a>
-                </li>
-                <li class="sns-block-feedly">
-                  <a
-                    href={feedlyHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title="feedlyで更新情報を購読"
-                  >
-                    <img
-                      id="feedlyFollow"
-                      src="https://s3.feedly.com/img/follows/feedly-follow-rectangle-flat-small_2x.png"
-                      alt="follow us in feedly"
-                      width="66"
-                      height="20"
-                    />
-                    <span>feedly</span>
-                  </a>
-                </li>
-              </ul>
-
-              <script>
-                document.addEventListener("click", (event) => {
-                  const target =
-                    event.target instanceof Element
-                      ? event.target.closest(".js-twitter-share")
-                      : null;
-                  if (!target) return;
-
-                  event.preventDefault();
-                  const shareUrl = encodeURIComponent(window.location.href);
-                  const shareText = encodeURIComponent(document.title);
-                  const intentUrl = `https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`;
-
-                  window.open(
-                    intentUrl,
-                    "twitter-share",
-                    "menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600",
-                  );
-                });
-              </script>
-            </div>
-          </div>
-        </header>
-      </div>
-    </div>
-
-    <slot name="hero" />
     <CatchHero carousel={carousel} parentCategorySlug={parentCategorySlug} />
 
     <div class="sticky-sentinel" aria-hidden="true"></div>
@@ -266,35 +118,7 @@ const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponen
       </div>
     </div>
 
-    <div id="site-bottom">
-      <div class="container">
-        <footer class="site-footer">
-          <dl class="manager">
-            <dt>管理人：@officepress32</dt>
-          </dl>
-          <small class="copyright">
-            Copyright <i class="fas fa-copyright" aria-hidden="true"></i> 2008-
-            {new Date().getFullYear()} OfficePress.net{" "}
-            <span>All right reserved.</span>
-          </small>
-        </footer>
-      </div>
-    </div>
-
-    <div class="pagetop">
-      <a href="#site-top" title="lift up！" class="go-top">
-        <i
-          class="fas fa-space-shuttle fa-lg"
-          data-fa-transform="rotate--90"
-          aria-hidden="true"
-        ></i>
-        <span class="visually-hidden">lift up！</span>
-      </a>
-      <a href={withBase("/")} title="house!" class="go-home">
-        <i class="fas fa-home fa-lg" aria-hidden="true"></i>
-        <span class="visually-hidden">house!</span>
-      </a>
-    </div>
+    <SiteFooter />
 
     <script
       type="text/javascript"
@@ -306,6 +130,6 @@ const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponen
       src="//use.fontawesome.com/releases/v5.15.4/js/all.js?ver=5.15.4"
       id="fontawesome-js"
     ></script>
-    <script src="/js/myscript.js" is:inline></script>
+    <script src={withBase("/js/myscript.js")} is:inline></script>
   </body>
 </html>

@@ -1,0 +1,152 @@
+---
+import { withBase } from "../utils/url";
+
+const rssPath = withBase("rss.xml");
+const origin = Astro.site?.toString() ?? Astro.url.origin;
+const feedUrl = new URL(rssPath.replace(/^\/+/, ""), origin).toString();
+const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponent(feedUrl)}`;
+const logoUrl = withBase("/images/logo.svg");
+---
+
+<div id="site-top">
+  <div class="container">
+    <header class="site-header">
+      <div class="navbar">
+        <a
+          class="navbar-brand"
+          href={withBase("/")}
+          style={`--logo-url: url('${logoUrl}');`}
+        >
+          officepress.net
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#site-header-menu"
+          aria-controls="site-header-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="site-header-menu">
+          <ul id="menu-header-nav" class="navbar-nav">
+            <li>
+              <a
+                href="#"
+                onclick="return false;"
+                role="button"
+                aria-haspopup="true"
+              >
+                LibreOffice
+              </a>
+              <ul class="sub-menu">
+                <li>
+                  <a href={withBase("/libreoffice/function/")}>カルク関数</a>
+                </li>
+                <li>
+                  <a href={withBase("/libreoffice/calc/")}>カルク（calc）</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="return false;"
+                role="button"
+                aria-haspopup="true"
+              >
+                MicrosoftOffice
+              </a>
+              <ul class="sub-menu">
+                <li>
+                  <a href={withBase("/msoffice/function-excel/")}>
+                    エクセル関数
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="return false;"
+                role="button"
+                aria-haspopup="true"
+              >
+                GoogleDocs
+              </a>
+              <ul class="sub-menu">
+                <li>
+                  <a href={withBase("/googledocs/function-spread/")}>
+                    スプレッドシート関数
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+
+          <ul class="sns-block">
+            <li class="sns-block-twitter">
+              <a
+                href="#"
+                class="js-twitter-share"
+                title="Tweetでシェア"
+                rel="noopener noreferrer"
+              >
+                <i class="fab fa-twitter" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+            </li>
+            <li class="sns-block-rss">
+              <a href={rssPath} title="RSSで更新情報をフォロー">
+                <i class="fas fa-rss" aria-hidden="true"></i>
+                <span>RSS</span>
+              </a>
+            </li>
+            <li class="sns-block-feedly">
+              <a
+                href={feedlyHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="feedlyで更新情報を購読"
+              >
+                <img
+                  id="feedlyFollow"
+                  src="https://s3.feedly.com/img/follows/feedly-follow-rectangle-flat-small_2x.png"
+                  alt="follow us in feedly"
+                  width="66"
+                  height="20"
+                />
+                <span>feedly</span>
+              </a>
+            </li>
+          </ul>
+
+          <script>
+            document.addEventListener("click", (event) => {
+              const target =
+                event.target instanceof Element
+                  ? event.target.closest(".js-twitter-share")
+                  : null;
+              if (!target) return;
+
+              event.preventDefault();
+              const shareUrl = encodeURIComponent(window.location.href);
+              const shareText = encodeURIComponent(document.title);
+              const intentUrl = `https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`;
+
+              window.open(
+                intentUrl,
+                "twitter-share",
+                "menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600",
+              );
+            });
+          </script>
+        </div>
+      </div>
+    </header>
+  </div>
+</div>

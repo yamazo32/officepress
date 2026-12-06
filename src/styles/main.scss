@@ -1159,8 +1159,6 @@ kbd {
     justify-content: center;
     align-items: center;
     gap: 4px;
-    width: 300px;
-    height: 250px;
     border: 1px dashed #999;
     background-color: #f2f2f2;
     color: #555;
@@ -1179,6 +1177,10 @@ kbd {
 .ads-catch {
   display:none;
   margin-top:10px;
+  .ads-space {
+    width: 300px;
+    height: 250px;
+  }
 
   @include mx.mq-up(lg) {
     display:block;
@@ -1186,11 +1188,43 @@ kbd {
   }
 }
 
-// .ads-post-under,
-// .ads-post-inner,
+.ads-side-bottom,
+.ads-post-under,
+.ads-post-inner {
+  margin-top:3rem;
+  margin-bottom:3rem;
+  .ads-space {
+    width: 336px;
+    height: 280px;
+  }
+}
+
+.ads-side-bottom,
+.ads-post-under,
+.ads-post-inner {
+  margin-top:3rem;
+  margin-bottom:3rem;
+}
+
+.ads-post-inner {
+  .ads-space {
+    width: 336px;
+    height: 280px;
+  }
+}
+
+.ads-post-under {
+  .ads-space {
+    width: 336px;
+    height: 280px;
+  }
+}
+
 // .ads-side-bottom {
-//   margin-top:3rem;
-//   margin-bottom:3rem;
+//   .ads-space {
+//     // width: 336px;
+//     // height: 280px;
+//   }
 // }
 
 // sns

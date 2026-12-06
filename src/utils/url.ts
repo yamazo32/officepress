@@ -1,24 +1,24 @@
-export function withBase(urlPath: string): string {
-  if (!urlPath) return import.meta.env.BASE_URL || "/";
-  if (/^(https?:)?\/\//i.test(urlPath)) {
-    return urlPath;
-  }
-
+// src/utils/url.ts
+export function getBasePath(): string {
   const base = import.meta.env.BASE_URL || "/";
-  const normalizedBase = base.endsWith("/") ? base : `${base}/`;
+  return base.endsWith("/") ? base : `${base}/`;
+}
+
+export function withBase(urlPath: string): string {
+  if (!urlPath) return getBasePath();
+  if (/^(https?:)?\/\//i.test(urlPath)) return urlPath;
+
+  const basePath = getBasePath();
   const cleanRelative = urlPath.replace(/^\/+/, "");
 
-  if (cleanRelative === "") {
-    return normalizedBase;
-  }
-
+  if (cleanRelative === "") return basePath;
   if (
-    normalizedBase !== "/" &&
-    (cleanRelative === normalizedBase.slice(1) ||
-      cleanRelative.startsWith(normalizedBase.slice(1)))
+    basePath !== "/" &&
+    (cleanRelative === basePath.slice(1) ||
+      cleanRelative.startsWith(basePath.slice(1)))
   ) {
     return `/${cleanRelative}`;
   }
 
-  return `${normalizedBase}${cleanRelative}`;
+  return `${basePath}${cleanRelative}`;
 }
