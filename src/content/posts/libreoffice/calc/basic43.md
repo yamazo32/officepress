@@ -19,32 +19,35 @@ seo:
 recommend: 4
 ---
 
-これは基本に入れておくくらい定番の技！
+<p>これは基本に入れておくくらい定番の技！</p>
 
-くしざし合計をExcelと同様に操作してうまくいきません。私だけでしょうか？
+<p>くしざし合計をExcelと同様に操作してうまくいきません。私だけでしょうか？</p>
 
 ### 実践！
 
 ![basic43-1](/images/uploads/calc-guide/basic43-1.jpg)
 
-準備として、sheet1からsheet4のセルB2に1000と入力。
+<p>準備として、sheet1からsheet4のセルB2に1000と入力。</p>
 
 ![basic43-2](/images/uploads/calc-guide/basic43-2.jpg)
 
-ここからが本番 sheet5のB2をアクティブにし、オートサムボタンをクリック。
+<p>ここからが本番<br>
+sheet5のB2をアクティブにし、オートサムボタンをクリック。</p>
 
 ![basic43-3](/images/uploads/calc-guide/basic43-3.jpg)
 
-sheet1からsheet4のB2セルの合計を求めるので、 sheet1を選択し、セルB2をクリック。
+<p>sheet1からsheet4のB2セルの合計を求めるので、<br>
+sheet1を選択し、セルB2をクリック。</p>
 
 ![basic43-4](/images/uploads/calc-guide/basic43-4.jpg)
 
-次に、sheet4までのすべてのシートのB2セルを含めるので キーボードで「：」（コロン）を入力。
+<p>次に、sheet4までのすべてのシートのB2セルを含めるので<br>
+キーボードで「：」（コロン）を入力。</p>
 
 ![basic43-5](/images/uploads/calc-guide/basic43-5.jpg)
 
-次に、sheet4を選択し、セルB2をクリック。
+<p>次に、sheet4を選択し、セルB2をクリック。</p>
 
 ![basic43-6](/images/uploads/calc-guide/basic43-6.jpg)
 
-Enterで完了！
+<p>Enterで完了！</p>

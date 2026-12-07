@@ -23,28 +23,35 @@ recommend: true
 
 ![basic-10](/images/uploads/calc-guide/basic-10.jpg)
 
-* * *
+<hr>
 
-【LibreOffice ヘルプ】（F1）
+<dl>
+  <dt>【LibreOffice ヘルプ】<span class="text-danger">（F1）</span></dt>
+  <dd>LibreOfficeのヘルプが表示されます。</dd>
+</dl>
 
-LibreOfficeのヘルプが表示されます。
+<dl>
+  <dt>【ヘルプ】<span class="text-danger"></span></dt>
+  <dd>マウスポインタの表示が変わります。<br>
+  その状態で、ツールバーやステータスバーにポインタを置くと、各説明が表示されます。</dd>
+</dl>
 
-【ヘルプ】
+<dl>
+  <dt>【フィードバックを送る】<span class="text-danger"></span></dt>
+  <dd>フィードバックを送ることができます。</dd>
+</dl>
 
-マウスポインタの表示が変わります。 その状態で、ツールバーやステータスバーにポインタを置くと、各説明が表示されます。
+<dl>
+  <dt>【ライセンス情報】<span class="text-danger"></span></dt>
+  <dd>利用許諾と法的な情報。ライセンス表示</dd>
+</dl>
 
-【フィードバックを送る】
+<dl>
+  <dt>【更新のチェック】<span class="text-danger"></span></dt>
+  <dd>最新バージョンのチェックができます。</dd>
+</dl>
 
-フィードバックを送ることができます。
-
-【ライセンス情報】
-
-利用許諾と法的な情報。ライセンス表示
-
-【更新のチェック】
-
-最新バージョンのチェックができます。
-
-【LibreOfficeについて】
-
-LibreOfficeのバージョン情報が表示されます。
+<dl>
+  <dt>【LibreOfficeについて】<span class="text-danger"></span></dt>
+  <dd>LibreOfficeのバージョン情報が表示されます。</dd>
+</dl>

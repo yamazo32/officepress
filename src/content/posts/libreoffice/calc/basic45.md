@@ -17,4 +17,8 @@ tags:
 seo:
 ---
 
-なかなか思い通りに関数が動かないと思ったら・・・カンマじゃないの～？ Excelの場合、引数の区切りは「,」（カンマ）を使うが、Calaでは「；」セミコロンを使う。 ![](/images/uploads/calc-guide/basic04.jpg)
+<p>なかなか思い通りに関数が動かないと思ったら・・・カンマじゃないの～？</p>
+
+<p>Excelの場合、引数の区切りは「,」（カンマ）を使うが、Calaでは「；」セミコロンを使う。</p>
+
+ ![](/images/uploads/calc-guide/basic04.jpg)

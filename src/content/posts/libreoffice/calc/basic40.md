@@ -17,49 +17,51 @@ seo:
   keywords: "良く使う操作一覧,calc,libreoffice,カルク,リブレオフィス"
 ---
 
-エクセルから乗り換える人が多いと思いますが、操作の違いをご紹介
+<p>エクセルから乗り換える人が多いと思いますが、操作の違いをご紹介</p>
 
-一覧を見ると、MSエクセルとの操作の違いは無いが、 ちょっとした違いでも、エクセルで染み付いた癖がなかなか・・・
+<p>一覧を見ると、MSエクセルとの操作の違いは無いが、<br>
+ちょっとした違いでも、エクセルで染み付いた癖がなかなか・・・</p>
 
 ### エクセルとの比較
 
-Excelの場合
-
-Calcの場合
-
-数値のコピー
-
-ドラッグ
-
-Ctrl＋ドラッグ
-
-数値の連続データル
-
-Ctrl＋ドラッグ
-
-ドラッグ
-
-文字列のコピー
-
-Ctrl＋ドラッグ
-
-Ctrl＋ドラッグ
-
-文字列の連続データ
-
-ドラッグ
-
-ドラッグ
-
-セル内で改行
-
-Atl＋Enter
-
-Ctrl＋Enter
-
-絶対参照と  
-相対参照の切替
-
-F4
-
-Shift＋F4
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th></th>
+      <th>Excelの場合</th>
+      <th>Calcの場合</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>数値のコピー</td>
+      <td>ドラッグ</td>
+      <td>Ctrl＋ドラッグ</td>
+    </tr>
+    <tr>
+      <td>数値の連続データル</td>
+      <td>Ctrl＋ドラッグ</td>
+      <td>ドラッグ</td>
+    </tr>
+    <tr>
+      <td>文字列のコピー</td>
+      <td>Ctrl＋ドラッグ</td>
+      <td>Ctrl＋ドラッグ</td>
+    </tr>
+    <tr>
+      <td>文字列の連続データ</td>
+      <td>ドラッグ</td>
+      <td>ドラッグ</td>
+    </tr>
+    <tr>
+      <td>セル内で改行</td>
+      <td>Atl＋Enter</td>
+      <td>Ctrl＋Enter</td>
+    </tr>
+    <tr>
+      <td>絶対参照と<br>相対参照の切替</td>
+      <td>F4</td>
+      <td>Shift＋F4</td>
+    </tr>
+  </tbody>
+</table>
