@@ -119,12 +119,30 @@ const cat = post.data.childCategory;
 const catSlug = cat?.slug ? stripSlashes(cat.slug) : undefined;
 const tags = post.data.tags ?? [];
 
-const bodyClass = catSlug ? `category-${catSlug}` : "";
-const postClasses = catSlug
-  ? `clearfix post category-${catSlug}`
-  : "clearfix post";
+const bodyClass = catSlug ? `single single-${catSlug}` : "";
+const postClasses = catSlug ? `post category-${catSlug}` : "post";
 
 const formattedRelated = relatedPosts.map(toRelatedItem);
+
+// 関数記事（Excel / スプレッドシート / Calc関数）
+const isFunctionPost =
+  Boolean(catSlug?.includes("function")) ||
+  (parentCatSlug === "libreoffice" && catSlug === "function");
+
+// Calc記事（関数記事以外のCalc系）
+const isCalcPost =
+  !isFunctionPost &&
+  (catSlug === "calc" ||
+    Boolean(catSlug?.includes("calc")) ||
+    parentCatSlug === "libreoffice");
+
+const contentClass = [
+  "entry-content",
+  isFunctionPost && "entry-content-function",
+  isCalcPost && "entry-content-calc",
+]
+  .filter(Boolean)
+  .join(" ");
 ---
 
 <BaseLayout
@@ -191,7 +209,7 @@ const formattedRelated = relatedPosts.map(toRelatedItem);
 
     <AdSlot preset="post-inner" />
 
-    <div class="entry-content">
+    <div class={contentClass}>
       <Content />
     </div>
 

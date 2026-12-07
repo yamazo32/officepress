@@ -68,11 +68,40 @@ const groupedFunctions = (() => {
   );
 })();
 
+const getArticleSortKey = (
+  post: (typeof matchedPosts)[number],
+): {
+  groupOrder: number;
+  baseName: string;
+} => {
+  const fileName = (post.id.split("/").pop() ?? post.id).replace(
+    /\.(md|mdx)$/i,
+    "",
+  );
+  const lower = fileName.toLowerCase();
+
+  if (lower.startsWith("basic")) {
+    return { groupOrder: 0, baseName: lower };
+  }
+  if (lower.startsWith("technic")) {
+    return { groupOrder: 1, baseName: lower };
+  }
+  return { groupOrder: 2, baseName: lower };
+};
+
 const sortedArticles = !isFunctionCategory
   ? [...matchedPosts].sort((a, b) => {
-      const dateA = (a.data.updatedDate ?? a.data.pubDate).valueOf();
-      const dateB = (b.data.updatedDate ?? b.data.pubDate).valueOf();
-      return dateB - dateA;
+      const keyA = getArticleSortKey(a);
+      const keyB = getArticleSortKey(b);
+
+      if (keyA.groupOrder !== keyB.groupOrder) {
+        return keyA.groupOrder - keyB.groupOrder;
+      }
+
+      return keyA.baseName.localeCompare(keyB.baseName, undefined, {
+        numeric: true,
+        sensitivity: "base",
+      });
     })
   : [];
 ---

@@ -20,6 +20,10 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   margin-bottom: 1rem;
+  color: inherit;
+  font-family: "Noto Sans Japanese", "Yu Gothic", YuGothic, "Hiragino Kaku Gothic Pro", Meiryo, Osaka, "MS PGothic", sans-serif;
+  font-weight: 500;
+  line-height: 1.2;
 }
 
 a {
@@ -112,7 +116,7 @@ h6,.h6 {
   }
 }
 
-table { // ????????????????????????????????????????????????
+table {
     width:100%;
     max-width:100%;
     margin-bottom:1rem;
@@ -644,6 +648,31 @@ kbd {
   }
 }
 
+.post.category-calc {
+  h3 {
+    padding: .625rem 1rem;
+    background-image: none;
+    background-color: #efefed;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.75rem;
+    font-weight: 500;
+    line-height: 1.2;
+    display: block;
+  }
+  table {
+    th, td {
+      padding: fn.rem(8) fn.rem(12);
+      border-bottom: 1px solid #efefef;
+      border-right: 1px solid #efefef;
+    }
+  }
+  p>img {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+
 
 // ページネーション [ by bootstrap ]
 .nextpage,
@@ -853,7 +882,7 @@ kbd {
     display: none;
     
     @include mx.mq-up(sm){
-      display: block;
+      // display: block;
     }
   }
 
