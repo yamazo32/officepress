@@ -57,6 +57,11 @@ import { withBase } from "../utils/url";
         word-break: break-all;
         margin: 1rem 0 1.5rem;
       }
+
+      .error-404-home {
+        display: inline-block;
+        text-decoration: none;
+      }
     </style>
   </head>
   <body>
@@ -71,30 +76,15 @@ import { withBase } from "../utils/url";
       <p class="error-404-path-wrap">
         Path: <code id="not-found-path"></code>
       </p>
-      <button type="button" id="back-page-btn" class="error-404-back">
-        前のページへ戻る
-      </button>
+      <a href={withBase("/")} class="error-404-home">
+        トップページへ戻る
+      </a>
     </div>
 
     <script is:inline>
       const pathEl = document.getElementById("not-found-path");
       if (pathEl) {
         pathEl.textContent = window.location.pathname;
-      }
-
-      const backBtn = document.getElementById("back-page-btn");
-      if (backBtn) {
-        backBtn.addEventListener("click", () => {
-          const hasSameOriginReferrer =
-            document.referrer &&
-            new URL(document.referrer).origin === window.location.origin;
-
-          if (window.history.length > 1 && hasSameOriginReferrer) {
-            window.history.back();
-          } else {
-            window.location.href = backBtn.dataset.fallbackHref || "/";
-          }
-        });
       }
     </script>
   </body>
