@@ -86,12 +86,12 @@ const singleConfig = parentCategorySlug
           <div class="container">
             <div class="catch">
               <div class="catch-body">
-                <h2>{item.heading}</h2>
-                <h3>{item.subHeading}</h3>
+                <h1>{item.heading}</h1>
+                <h2>{item.subHeading}</h2>
                 <div>
                   <img src={withBase(item.image)} alt={item.heading} />
                 </div>
-                <p class="catch-lead">{item.lead}</p>
+                <h3>{item.lead}</h3>
                 <p>
                   {item.bodyLines.map((line, lineIndex) => (
                     <>

@@ -2,7 +2,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-const base = '/officepress';
+const base = '/officepress';// GitHubPages サブパス用
+// const base = '';　// 独自ドメインのとき
 
 function remarkAddBaseToImages() {
   return (tree) => {
@@ -34,16 +35,14 @@ function remarkAddBaseToImages() {
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://yamazo32.github.io',
+  site: 'https://yamazo32.github.io',// GitHubPages
+  // site: 'https://officepress.net',　// 独自ドメインのとき
   base,
 
   markdown: {
     remarkPlugins: [remarkAddBaseToImages],
   },
 
-  // site: 'https://officepress.net',
-  // base: '/',
-  
   redirects: {
     '/libreoffice/': `${base}/libreoffice/function/`,
     '/msoffice/': `${base}/msoffice/function-excel/`,
