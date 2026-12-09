@@ -1,22 +1,22 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
+import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 
-const base = '/officepress';// GitHubPages サブパス用
-// const base = '';　// 独自ドメインのとき
+// const base = '/officepress';// GitHubPages サブパス用
+const base = ""; // 独自ドメインのとき
 
 function remarkAddBaseToImages() {
   return (tree) => {
     function visit(node) {
-      if (!node || typeof node !== 'object') return;
+      if (!node || typeof node !== "object") return;
 
-      if (node.type === 'image' && typeof node.url === 'string') {
+      if (node.type === "image" && typeof node.url === "string") {
         const url = node.url;
 
         // 外部画像・データURLは変更しない
         if (
-          url.startsWith('/') &&
-          !url.startsWith('//') &&
+          url.startsWith("/") &&
+          !url.startsWith("//") &&
           !url.startsWith(`${base}/`) &&
           url !== base
         ) {
@@ -35,8 +35,8 @@ function remarkAddBaseToImages() {
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://yamazo32.github.io',// GitHubPages
-  // site: 'https://officepress.net',　// 独自ドメインのとき
+  // site: 'https://yamazo32.github.io',// GitHubPages
+  site: "https://officepress.net", // 独自ドメインのとき
   base,
 
   markdown: {
@@ -44,9 +44,9 @@ export default defineConfig({
   },
 
   redirects: {
-    '/libreoffice/': `${base}/libreoffice/function/`,
-    '/msoffice/': `${base}/msoffice/function-excel/`,
-    '/googledocs/': `${base}/googledocs/function-spread/`,
+    "/libreoffice/": `${base}/libreoffice/function/`,
+    "/msoffice/": `${base}/msoffice/function-excel/`,
+    "/googledocs/": `${base}/googledocs/function-spread/`,
   },
 
   vite: {
@@ -54,7 +54,7 @@ export default defineConfig({
       preprocessorOptions: {
         scss: {
           quietDeps: true,
-          silenceDeprecations: ['import', 'if-function'],
+          silenceDeprecations: ["import", "if-function"],
         },
       },
     },
