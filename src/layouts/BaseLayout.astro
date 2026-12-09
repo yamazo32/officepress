@@ -82,6 +82,13 @@ const canonicalUrl = new URL(
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonicalUrl} />
+    <!-- Google AdSense -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1440703139824086"
+      crossorigin="anonymous"
+    ></script>
+    <!-- End Google AdSense -->
     <!-- OGP -->
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:site_name" content="OfficePress" />
@@ -115,11 +122,6 @@ const canonicalUrl = new URL(
         ).toString()}
       />
     )}
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1440703139824086"
-      crossorigin="anonymous"
-    ></script>
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css?family=Roboto|Material+Icons|Suez+One"
