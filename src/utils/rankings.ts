@@ -1,7 +1,9 @@
 import {
-  siteRanking,
-  categoryRankings,
+  DEFAULT_RANKING_PERIOD,
+  siteRankingsByPeriod,
+  categoryRankingsByPeriod,
   type RankingEntry,
+  type RankingPeriod,
 } from "../data/rankings";
 
 export interface RankingCandidate {
@@ -17,28 +19,33 @@ export interface ResolvedRankingItem<T extends RankingCandidate> {
 }
 
 export interface ResolveRankingOptions {
+  period?: RankingPeriod;
   childCategorySlug?: string;
   parentCategorySlug?: string;
   overrideViews?: Record<string, number>;
   sortByViews?: boolean;
 }
 
-const normalizeSlug = (value?: string) => value?.trim().replace(/^\/+|\/+$/g, "");
+const normalizeSlug = (value?: string) =>
+  value?.trim().replace(/^\/+|\/+$/g, "");
 
 function resolveRankingEntries(options?: {
+  period?: RankingPeriod;
   childCategorySlug?: string;
   parentCategorySlug?: string;
 }): RankingEntry[] {
+  const period = options?.period ?? DEFAULT_RANKING_PERIOD;
   const childSlug = normalizeSlug(options?.childCategorySlug);
   const parentSlug = normalizeSlug(options?.parentCategorySlug);
+  const periodCategories = categoryRankingsByPeriod[period];
 
-  if (childSlug && categoryRankings[childSlug]) {
-    return categoryRankings[childSlug];
+  if (childSlug && periodCategories?.[childSlug]) {
+    return periodCategories[childSlug];
   }
-  if (parentSlug && categoryRankings[parentSlug]) {
-    return categoryRankings[parentSlug];
+  if (parentSlug && periodCategories?.[parentSlug]) {
+    return periodCategories[parentSlug];
   }
-  return siteRanking;
+  return siteRankingsByPeriod[period] ?? [];
 }
 
 export function getRankingItems<T extends RankingCandidate>(
@@ -47,7 +54,10 @@ export function getRankingItems<T extends RankingCandidate>(
 ): ResolvedRankingItem<T>[] {
   const entries = resolveRankingEntries(options);
   const candidateMap = new Map(
-    candidates.map((candidate) => [normalizeSlug(candidate.slug) ?? candidate.slug, candidate]),
+    candidates.map((candidate) => [
+      normalizeSlug(candidate.slug) ?? candidate.slug,
+      candidate,
+    ]),
   );
 
   const resolved: ResolvedRankingItem<T>[] = [];
