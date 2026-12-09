@@ -1197,8 +1197,8 @@ kbd {
   .ads-space {
     display: flex;
     justify-content: center;
-    background-color: #eee;
     align-items: center;
+    background-color: #eee;
   }
   .ads-label {
     margin-top: 0.5rem;
@@ -1207,18 +1207,22 @@ kbd {
 }
 
 // キャッチ部広告
-.ads-wrap-catch {
+.ads-catch {
   text-align: center;
   margin-top: 10px;
+  display: none;
+
+  @include mx.mq-up(lg) {
+    display: block;
+  }
 
   &.ads-hidden {
     display: none;
   }
 
   .ads-space {
-    text-align: center;
-    width: 300px;
-    height: 250px;
+    // width: 300px;
+    // height: 250px;
     background-color: #eee;
   }
   .ads-label {

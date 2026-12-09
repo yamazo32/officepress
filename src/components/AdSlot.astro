@@ -46,7 +46,7 @@ const PRESETS: Record<AdPreset, AdConfig> = {
     adSlot: "9112664208",
     width: 300,
     height: 250,
-    wrapClass: "ads-wrap-catch",
+    wrapClass: "ads-wrap ads-catch",
     label: "- スポンサーリンク -",
   },
   "post-inner": {
@@ -94,8 +94,6 @@ const resolvedLabel = label !== undefined ? label : base.label;
 const resolvedHeading = heading ?? base.heading;
 const combinedWrapClass = `${base.wrapClass} ${className}`.trim();
 
-const isCatch = preset === "catch";
-
 const insStyle = base.isRelated
   ? "display:block"
   : `display:inline-block;${resolvedWidth ? `width:${resolvedWidth}px;` : ""}${resolvedHeight ? `height:${resolvedHeight}px` : ""}`;
@@ -117,10 +115,7 @@ const insStyle = base.isRelated
       </script>
     </aside>
   ) : (
-    <div
-      class:list={[combinedWrapClass, { "ads-hidden": isCatch }]}
-      data-ad-preset={preset}
-    >
+    <div class={combinedWrapClass}>
       <div class="ads-space">
         <ins
           class="adsbygoogle"
@@ -129,43 +124,10 @@ const insStyle = base.isRelated
           data-ad-slot={resolvedSlot}
           {...(resolvedFormat ? { "data-ad-format": resolvedFormat } : {})}
         ></ins>
-
-        {isCatch ? (
-          <script is:inline>
-            (() => {
-              const script = document.currentScript;
-              const wrap = script?.closest(".ads-wrap-catch");
-              const ins = wrap?.querySelector("ins.adsbygoogle");
-
-              if (!wrap || !ins) return;
-
-              const media = window.matchMedia("(min-width: 1024px)");
-
-              const loadAd = () => {
-                const isDesktop = media.matches;
-
-                wrap.classList.toggle("ads-hidden", !isDesktop);
-
-                if (!isDesktop || ins.dataset.adRequested === "true") {
-                  return;
-                }
-
-                ins.dataset.adRequested = "true";
-
-                (window.adsbygoogle = window.adsbygoogle || []).push({});
-              };
-
-              loadAd();
-              media.addEventListener("change", loadAd);
-            })();
-          </script>
-        ) : (
-          <script is:inline>
-            (adsbygoogle = window.adsbygoogle || []).push({});
-          </script>
-        )}
+        <script is:inline>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
       </div>
-
       {resolvedLabel && <span class="ads-label">{resolvedLabel}</span>}
     </div>
   ))}
