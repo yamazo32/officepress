@@ -1,9 +1,9 @@
 ---
 // 参照　[…permalink].astro,
 
-import { toThumb150Src } from "../utils/thumbnail";
-import { createExcerpt } from "../utils/excerpt";
-import { withBase } from "../utils/url";
+import { toThumb150Src } from '../utils/thumbnail';
+import { createExcerpt } from '../utils/excerpt';
+import { withBase } from '../utils/url';
 
 interface RelatedItem {
   title: string;
@@ -21,7 +21,7 @@ interface Props {
   heading?: string;
 }
 
-const { posts, heading = "あわせてお読みください" } = Astro.props;
+const { posts, heading = 'あわせてお読みください' } = Astro.props;
 
 const getSummary = (rel: RelatedItem): string => {
   if (rel.description && rel.description.trim().length > 0) {
@@ -50,7 +50,7 @@ const getSummary = (rel: RelatedItem): string => {
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                <i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
                 {rel.dateLabel}
               </p>
               <h3 class="entry-title">
@@ -60,7 +60,7 @@ const getSummary = (rel: RelatedItem): string => {
               <div class="entry-meta">
                 {rel.category && (
                   <>
-                    <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                    <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                     {rel.category.href ? (
                       <a href={rel.category.href} rel="category tag">
                         {rel.category.name}
@@ -73,7 +73,7 @@ const getSummary = (rel: RelatedItem): string => {
                 )}
                 {rel.tag && (
                   <>
-                    <i class="fas fa-tags" aria-hidden="true"></i>{" "}
+                    <i class="fas fa-tags" aria-hidden="true"></i>{' '}
                     <a href={rel.tag.href} rel="tag">
                       {rel.tag.name}
                     </a>

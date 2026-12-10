@@ -1,13 +1,13 @@
 ---
 // 参照　BaseLayout.astro
 
-import { withBase } from "../utils/url";
+import { withBase } from '../utils/url';
 
-const rssPath = withBase("rss.xml");
+const rssPath = withBase('rss.xml');
 const origin = Astro.site?.toString() ?? Astro.url.origin;
-const feedUrl = new URL(rssPath.replace(/^\/+/, ""), origin).toString();
+const feedUrl = new URL(rssPath.replace(/^\/+/, ''), origin).toString();
 const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponent(feedUrl)}`;
-const logoUrl = withBase("/images/logo.svg");
+const logoUrl = withBase('/images/logo.svg');
 ---
 
 <div id="site-top">
@@ -16,7 +16,7 @@ const logoUrl = withBase("/images/logo.svg");
       <div class="navbar">
         <a
           class="navbar-brand"
-          href={withBase("/")}
+          href={withBase('/')}
           style={`--logo-url: url('${logoUrl}');`}
         >
           officepress.net
@@ -47,10 +47,10 @@ const logoUrl = withBase("/images/logo.svg");
               </a>
               <ul class="sub-menu">
                 <li>
-                  <a href={withBase("/libreoffice/function/")}>カルク関数</a>
+                  <a href={withBase('/libreoffice/function/')}>カルク関数</a>
                 </li>
                 <li>
-                  <a href={withBase("/libreoffice/calc/")}>カルク（calc）</a>
+                  <a href={withBase('/libreoffice/calc/')}>カルク（calc）</a>
                 </li>
               </ul>
             </li>
@@ -65,7 +65,7 @@ const logoUrl = withBase("/images/logo.svg");
               </a>
               <ul class="sub-menu">
                 <li>
-                  <a href={withBase("/msoffice/function-excel/")}>
+                  <a href={withBase('/msoffice/function-excel/')}>
                     エクセル関数
                   </a>
                 </li>
@@ -82,7 +82,7 @@ const logoUrl = withBase("/images/logo.svg");
               </a>
               <ul class="sub-menu">
                 <li>
-                  <a href={withBase("/googledocs/function-spread/")}>
+                  <a href={withBase('/googledocs/function-spread/')}>
                     スプレッドシート関数
                   </a>
                 </li>
@@ -128,10 +128,10 @@ const logoUrl = withBase("/images/logo.svg");
           </ul>
 
           <script>
-            document.addEventListener("click", (event) => {
+            document.addEventListener('click', (event) => {
               const target =
                 event.target instanceof Element
-                  ? event.target.closest(".js-twitter-share")
+                  ? event.target.closest('.js-twitter-share')
                   : null;
               if (!target) return;
 
@@ -142,8 +142,8 @@ const logoUrl = withBase("/images/logo.svg");
 
               window.open(
                 intentUrl,
-                "twitter-share",
-                "menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600",
+                'twitter-share',
+                'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600',
               );
             });
           </script>

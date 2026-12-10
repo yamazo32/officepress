@@ -1,19 +1,19 @@
 ---
 // 参照　BaseLayout.astro
 
-import AdSlot from "./AdSlot.astro";
-import { withBase } from "../utils/url";
+import AdSlot from './AdSlot.astro';
+import { withBase } from '../utils/url';
 
 interface Props {
   parentCategorySlug?: string;
   carousel?: boolean;
-  rotateMode?: "random" | "cycle";
+  rotateMode?: 'random' | 'cycle';
 }
 
 const {
   parentCategorySlug,
   carousel = false,
-  rotateMode = "cycle",
+  rotateMode = 'cycle',
 } = Astro.props;
 
 interface CatchConfig {
@@ -28,39 +28,39 @@ interface CatchConfig {
 
 const CATCH_ITEMS: CatchConfig[] = [
   {
-    key: "googledocs",
-    modifier: "googledocs",
-    heading: "Google Docs",
-    subHeading: "クラウドベースでインストール不要",
-    image: "/images/googledocs.png",
-    lead: "Googleドライブでは Google のオンライン ストレージを無料で 15 GB 利用可能。",
+    key: 'googledocs',
+    modifier: 'googledocs',
+    heading: 'Google Docs',
+    subHeading: 'クラウドベースでインストール不要',
+    image: '/images/googledocs.png',
+    lead: 'Googleドライブでは Google のオンライン ストレージを無料で 15 GB 利用可能。',
     bodyLines: [
-      "ワードだぁって♪ パワポだぁって♪ エクセルだぁって♪ みんなみんな保管できるよ♪ Googleドライブ♪",
-      "※他にも、動画・画像・PDFなどさまざまなファイルを保管可能。",
+      'ワードだぁって♪ パワポだぁって♪ エクセルだぁって♪ みんなみんな保管できるよ♪ Googleドライブ♪',
+      '※他にも、動画・画像・PDFなどさまざまなファイルを保管可能。',
     ],
   },
   {
-    key: "msoffice",
-    modifier: "msoffice",
-    heading: "MicroSoft Office",
-    subHeading: "言わずと知れたオフィスソフト",
-    image: "/images/msoffice.png",
-    lead: "最も親しまれているオフィスソフト。利用者が圧倒的に多いため書籍やWeb情報も豊富!",
+    key: 'msoffice',
+    modifier: 'msoffice',
+    heading: 'MicroSoft Office',
+    subHeading: '言わずと知れたオフィスソフト',
+    image: '/images/msoffice.png',
+    lead: '最も親しまれているオフィスソフト。利用者が圧倒的に多いため書籍やWeb情報も豊富!',
     bodyLines: [
-      "日本の書類作りはワードやエクセルに限るでしょ！",
-      "社会人の常識としてマイクロソフトオフィスを使いこなせるようになろう！そのためには関数は必須。",
+      '日本の書類作りはワードやエクセルに限るでしょ！',
+      '社会人の常識としてマイクロソフトオフィスを使いこなせるようになろう！そのためには関数は必須。',
     ],
   },
   {
-    key: "libreoffice",
-    modifier: "libreoffice",
-    heading: "Libre Office",
-    subHeading: "無料で利用可能！オフラインでもOK!",
-    image: "/images/libreoffice.png",
-    lead: "LibreOfficeは信頼性も高く世界の公的機関でも利用されているらしい・・・",
+    key: 'libreoffice',
+    modifier: 'libreoffice',
+    heading: 'Libre Office',
+    subHeading: '無料で利用可能！オフラインでもOK!',
+    image: '/images/libreoffice.png',
+    lead: 'LibreOfficeは信頼性も高く世界の公的機関でも利用されているらしい・・・',
     bodyLines: [
-      "フランス政府、ブラジル政府、デンマーク運輸省、オランダ防衛省、イタリア防衛省、イギリス政府、台湾政府、",
-      "福島県会津若松市役所、埼玉県久喜市役所、滋賀県甲賀市役所、静岡県湖西市役所、愛知県豊明市役所、徳島県庁",
+      'フランス政府、ブラジル政府、デンマーク運輸省、オランダ防衛省、イタリア防衛省、イギリス政府、台湾政府、',
+      '福島県会津若松市役所、埼玉県久喜市役所、滋賀県甲賀市役所、静岡県湖西市役所、愛知県豊明市役所、徳島県庁',
     ],
   },
 ];
@@ -143,23 +143,23 @@ const singleConfig = parentCategorySlug
 
 {carousel && <script is:inline>
   (() => {
-    const STORAGE_KEY = "officepress_catch_index";
-    const containers = document.querySelectorAll(".catch-switcher");
+    const STORAGE_KEY = 'officepress_catch_index';
+    const containers = document.querySelectorAll('.catch-switcher');
 
     containers.forEach((container) => {
       const items = Array.from(
-        container.querySelectorAll(".catch-switcher-item"),
+        container.querySelectorAll('.catch-switcher-item'),
       );
       if (items.length === 0) return;
 
-      const mode = container.getAttribute("data-rotate-mode") || "cycle";
+      const mode = container.getAttribute('data-rotate-mode') || 'cycle';
       let nextIndex = 0;
 
       try {
         const prevRaw = window.sessionStorage.getItem(STORAGE_KEY);
         const prevIndex = prevRaw === null ? -1 : Number.parseInt(prevRaw, 10);
 
-        if (mode === "random") {
+        if (mode === 'random') {
           if (items.length === 1) {
             nextIndex = 0;
           } else {

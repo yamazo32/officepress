@@ -4,7 +4,7 @@ import {
   categoryRankingsByPeriod,
   type RankingEntry,
   type RankingPeriod,
-} from "../data/rankings";
+} from '../data/rankings';
 
 export interface RankingCandidate {
   slug: string;
@@ -27,7 +27,7 @@ export interface ResolveRankingOptions {
 }
 
 const normalizeSlug = (value?: string) =>
-  value?.trim().replace(/^\/+|\/+$/g, "");
+  value?.trim().replace(/^\/+|\/+$/g, '');
 
 function resolveRankingEntries(options?: {
   period?: RankingPeriod;

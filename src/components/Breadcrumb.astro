@@ -1,5 +1,5 @@
 ---
-import { withBase } from "../utils/url";
+import { withBase } from '../utils/url';
 
 // 参照　BaseLayout.astro
 
@@ -29,10 +29,10 @@ const hasBreadcrumb =
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
-  while (result.startsWith("/")) {
+  while (result.startsWith('/')) {
     result = result.slice(1);
   }
-  while (result.endsWith("/")) {
+  while (result.endsWith('/')) {
     result = result.slice(0, -1);
   }
   return result;
@@ -45,7 +45,7 @@ const childSlug = childCategory?.slug
   ? stripSlashes(childCategory.slug)
   : undefined;
 const childHref = childSlug
-  ? `/${parentSlug ? `${parentSlug}/` : ""}${childSlug}/`
+  ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug}/`
   : undefined;
 ---
 
@@ -56,7 +56,7 @@ const childHref = childSlug
         <nav aria-label="パンくずリスト">
           <ul class="breadcrumb">
             <li>
-              <a href={withBase("/")}>
+              <a href={withBase('/')}>
                 <i class="fas fa-home" aria-hidden="true"></i>
               </a>
             </li>

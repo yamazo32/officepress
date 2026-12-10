@@ -1,12 +1,12 @@
 ---
 // 参照　Sidebar.astro,
 
-import { getCollection } from "astro:content";
-import { getRankingItems } from "../utils/rankings";
-import { toThumb150Src } from "../utils/thumbnail";
-import { createExcerpt } from "../utils/excerpt";
-import { withBase, getCategoryUrl } from "../utils/url";
-import { type RankingPeriod } from "../data/rankings";
+import { getCollection } from 'astro:content';
+import { getRankingItems } from '../utils/rankings';
+import { toThumb150Src } from '../utils/thumbnail';
+import { createExcerpt } from '../utils/excerpt';
+import { withBase, getCategoryUrl } from '../utils/url';
+import { type RankingPeriod } from '../data/rankings';
 
 interface Props {
   heading?: string;
@@ -18,15 +18,15 @@ interface Props {
 }
 
 const {
-  heading = "良く読まれる記事(週間)",
+  heading = '良く読まれる記事(週間)',
   limit = 5, // ここが表示件数
-  period = "annual", // ← ここを "weekly" にする（今は "annual" にしておく）
+  period = 'annual', // ← ここを "weekly" にする（今は "annual" にしておく）
   parentCategorySlug,
   childCategorySlug,
   showViews = true,
 } = Astro.props;
 
-const allPosts = await getCollection("posts");
+const allPosts = await getCollection('posts');
 const postBySlug = new Map(
   allPosts.map((post) => [post.data.slug ?? post.id, post]),
 );
@@ -47,7 +47,7 @@ const matched = getRankingItems(candidates, {
 });
 
 const rankedList =
-  typeof limit === "number" ? matched.slice(0, limit) : matched;
+  typeof limit === 'number' ? matched.slice(0, limit) : matched;
 
 const getSummary = (post: (typeof allPosts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -74,7 +74,7 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
           post.data.childCategory,
         );
         const summary = getSummary(post);
-        const hasViews = showViews && typeof views === "number";
+        const hasViews = showViews && typeof views === 'number';
 
         return (
           <dl class="media">
@@ -92,7 +92,7 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
                 <div class="entry-meta">
                   {cat && (
                     <>
-                      <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                      <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                       {categoryUrl ? (
                         <a href={categoryUrl} rel="category tag">
                           {cat.name}

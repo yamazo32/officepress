@@ -1,7 +1,7 @@
 ---
 // 参照　/page/[page].astro,index.astro
 
-import { withBase } from "../utils/url";
+import { withBase } from '../utils/url';
 
 interface Props {
   currentPage: number;
@@ -15,7 +15,7 @@ const endSize = 1;
 const midSize = 3;
 
 type PaginationItem =
-  { type: "page"; page: number } | { type: "dots"; key: string };
+  { type: 'page'; page: number } | { type: 'dots'; key: string };
 
 const buildItems = (): PaginationItem[] => {
   if (totalPages <= 1) return [];
@@ -48,12 +48,12 @@ const buildItems = (): PaginationItem[] => {
       const prevPage = sortedPages[i - 1];
       if (page - prevPage === 2) {
         // 1ページだけ空く場合は省略記号ではなく数字を出す
-        items.push({ type: "page", page: prevPage + 1 });
+        items.push({ type: 'page', page: prevPage + 1 });
       } else if (page - prevPage > 2) {
-        items.push({ type: "dots", key: `dots-${prevPage}-${page}` });
+        items.push({ type: 'dots', key: `dots-${prevPage}-${page}` });
       }
     }
-    items.push({ type: "page", page });
+    items.push({ type: 'page', page });
   }
 
   return items;
@@ -71,7 +71,7 @@ const items = buildItems();
     )}
 
     {items.map((item) =>
-      item.type === "dots" ? (
+      item.type === 'dots' ? (
         <span class="page-numbers dots">&hellip;</span>
       ) : item.page === currentPage ? (
         <span aria-current="page" class="page-numbers current">

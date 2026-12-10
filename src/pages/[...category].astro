@@ -1,32 +1,32 @@
 ---
-import { getCollection } from "astro:content";
-import BaseLayout from "../layouts/BaseLayout.astro";
-import AdSlot from "../components/AdSlot.astro";
-import { withBase, getCategoryUrl } from "../utils/url";
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { withBase, getCategoryUrl } from '../utils/url';
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
-  while (result.startsWith("/")) {
+  while (result.startsWith('/')) {
     result = result.slice(1);
   }
-  while (result.endsWith("/")) {
+  while (result.endsWith('/')) {
     result = result.slice(0, -1);
   }
   return result;
 };
 
 export async function getStaticPaths() {
-  const allPosts = await getCollection("posts");
+  const allPosts = await getCollection('posts');
   const sortedPosts = [...allPosts].sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
 
   const normalizeSlug = (value: string) => {
     let result = value.trim();
-    while (result.startsWith("/")) {
+    while (result.startsWith('/')) {
       result = result.slice(1);
     }
-    while (result.endsWith("/")) {
+    while (result.endsWith('/')) {
       result = result.slice(0, -1);
     }
     return result;
@@ -87,7 +87,7 @@ export async function getStaticPaths() {
   }> = [];
 
   for (const entry of categoryMap.values()) {
-    const isFunctionList = entry.slug.includes("function");
+    const isFunctionList = entry.slug.includes('function');
 
     const orderedPosts = isFunctionList
       ? entry.posts
@@ -121,14 +121,14 @@ const {
 
 const getInitialLetter = (title: string): string => {
   const match = title.trim().match(/[A-Za-z]/);
-  return match ? match[0].toUpperCase() : "#";
+  return match ? match[0].toUpperCase() : '#';
 };
 
 const groupedFunctions = (() => {
   if (!isFunctionList) return [];
 
   const sortedByTitle = [...posts].sort((a, b) =>
-    a.data.title.localeCompare(b.data.title, "en", { sensitivity: "base" }),
+    a.data.title.localeCompare(b.data.title, 'en', { sensitivity: 'base' }),
   );
 
   const groups = new Map<string, typeof sortedByTitle>();
@@ -140,7 +140,7 @@ const groupedFunctions = (() => {
   }
 
   return Array.from(groups.entries()).sort(([a], [b]) =>
-    a.localeCompare(b, "en"),
+    a.localeCompare(b, 'en'),
   );
 })();
 ---

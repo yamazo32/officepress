@@ -1,8 +1,8 @@
 ---
 // 参照　Sidebar.astro
 
-import { getCollection } from "astro:content";
-import { withBase } from "../utils/url";
+import { getCollection } from 'astro:content';
+import { withBase } from '../utils/url';
 
 interface Props {
   parentCategorySlug?: string;
@@ -14,7 +14,7 @@ interface Props {
 const { parentCategorySlug, childCategorySlug, currentPermalink, heading } =
   Astro.props;
 
-const allPosts = await getCollection("posts");
+const allPosts = await getCollection('posts');
 
 const matchedPosts = childCategorySlug
   ? allPosts.filter((post) => {
@@ -26,33 +26,33 @@ const matchedPosts = childCategorySlug
     })
   : [];
 
-const isFunctionCategory = Boolean(childCategorySlug?.includes("function"));
+const isFunctionCategory = Boolean(childCategorySlug?.includes('function'));
 
 const getDefaultHeading = (): string => {
-  if (childCategorySlug === "function-excel") return "エクセル関数一覧";
-  if (childCategorySlug === "function-spread")
-    return "スプレッドシート関数一覧";
+  if (childCategorySlug === 'function-excel') return 'エクセル関数一覧';
+  if (childCategorySlug === 'function-spread')
+    return 'スプレッドシート関数一覧';
   if (
-    parentCategorySlug === "libreoffice" &&
-    childCategorySlug === "function"
+    parentCategorySlug === 'libreoffice' &&
+    childCategorySlug === 'function'
   ) {
-    return "カルク関数一覧";
+    return 'カルク関数一覧';
   }
-  return isFunctionCategory ? "関数一覧" : "記事一覧";
+  return isFunctionCategory ? '関数一覧' : '記事一覧';
 };
 
 const resolvedHeading = heading ?? getDefaultHeading();
 
 const getInitialLetter = (title: string): string => {
   const match = title.trim().match(/[A-Za-z]/);
-  return match ? match[0].toUpperCase() : "#";
+  return match ? match[0].toUpperCase() : '#';
 };
 
 const groupedFunctions = (() => {
   if (!isFunctionCategory) return [];
 
   const sortedByTitle = [...matchedPosts].sort((a, b) =>
-    a.data.title.localeCompare(b.data.title, "en", { sensitivity: "base" }),
+    a.data.title.localeCompare(b.data.title, 'en', { sensitivity: 'base' }),
   );
 
   const groups = new Map<string, typeof sortedByTitle>();
@@ -64,7 +64,7 @@ const groupedFunctions = (() => {
   }
 
   return Array.from(groups.entries()).sort(([a], [b]) =>
-    a.localeCompare(b, "en"),
+    a.localeCompare(b, 'en'),
   );
 })();
 
@@ -74,16 +74,16 @@ const getArticleSortKey = (
   groupOrder: number;
   baseName: string;
 } => {
-  const fileName = (post.id.split("/").pop() ?? post.id).replace(
+  const fileName = (post.id.split('/').pop() ?? post.id).replace(
     /\.(md|mdx)$/i,
-    "",
+    '',
   );
   const lower = fileName.toLowerCase();
 
-  if (lower.startsWith("basic")) {
+  if (lower.startsWith('basic')) {
     return { groupOrder: 0, baseName: lower };
   }
-  if (lower.startsWith("technic")) {
+  if (lower.startsWith('technic')) {
     return { groupOrder: 1, baseName: lower };
   }
   return { groupOrder: 2, baseName: lower };
@@ -100,7 +100,7 @@ const sortedArticles = !isFunctionCategory
 
       return keyA.baseName.localeCompare(keyB.baseName, undefined, {
         numeric: true,
-        sensitivity: "base",
+        sensitivity: 'base',
       });
     })
   : [];
@@ -118,10 +118,10 @@ const sortedArticles = !isFunctionCategory
               {items.map((post) => {
                 const isCurrent = currentPermalink === post.data.permalink;
                 return (
-                  <dd class={isCurrent ? "is-current" : undefined}>
+                  <dd class={isCurrent ? 'is-current' : undefined}>
                     <a
                       href={withBase(post.data.permalink)}
-                      aria-current={isCurrent ? "page" : undefined}
+                      aria-current={isCurrent ? 'page' : undefined}
                     >
                       {post.data.title}
                     </a>
@@ -136,10 +136,10 @@ const sortedArticles = !isFunctionCategory
           {sortedArticles.map((post) => {
             const isCurrent = currentPermalink === post.data.permalink;
             return (
-              <dd class={isCurrent ? "is-current" : undefined}>
+              <dd class={isCurrent ? 'is-current' : undefined}>
                 <a
                   href={withBase(post.data.permalink)}
-                  aria-current={isCurrent ? "page" : undefined}
+                  aria-current={isCurrent ? 'page' : undefined}
                 >
                   {post.data.title}
                 </a>

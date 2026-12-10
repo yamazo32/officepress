@@ -1,33 +1,33 @@
 ---
-import { getCollection, render } from "astro:content";
-import BaseLayout from "../layouts/BaseLayout.astro";
-import RelatedPosts from "../components/RelatedPosts.astro";
-import AdSlot from "../components/AdSlot.astro";
-import { withBase, getCategoryUrl } from "../utils/url";
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import RelatedPosts from '../components/RelatedPosts.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { withBase, getCategoryUrl } from '../utils/url';
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
-  while (result.startsWith("/")) {
+  while (result.startsWith('/')) {
     result = result.slice(1);
   }
-  while (result.endsWith("/")) {
+  while (result.endsWith('/')) {
     result = result.slice(0, -1);
   }
   return result;
 };
 
 export async function getStaticPaths() {
-  const allPosts = await getCollection("posts");
+  const allPosts = await getCollection('posts');
   const sortedPosts = [...allPosts].sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
 
   const normalizeSlug = (value: string) => {
     let result = value.trim();
-    while (result.startsWith("/")) {
+    while (result.startsWith('/')) {
       result = result.slice(1);
     }
-    while (result.endsWith("/")) {
+    while (result.endsWith('/')) {
       result = result.slice(0, -1);
     }
     return result;
@@ -69,15 +69,15 @@ export async function getStaticPaths() {
 const { post, relatedPosts } = Astro.props;
 
 if (!post) {
-  throw new Error("Post entry is undefined");
+  throw new Error('Post entry is undefined');
 }
 
 const { Content } = await render(post);
 
 const formatDateDot = (date: Date) =>
-  date.toISOString().slice(0, 10).split("-").join(".");
+  date.toISOString().slice(0, 10).split('-').join('.');
 const formatDateSlash = (date: Date) =>
-  date.toISOString().slice(0, 10).split("-").join("/");
+  date.toISOString().slice(0, 10).split('-').join('/');
 
 const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
   const relDate = rel.data.updatedDate ?? rel.data.pubDate;
@@ -92,14 +92,14 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
   return {
     title: rel.data.title,
     permalink: rel.data.permalink,
-    thumbnail: rel.data.firstImage ?? "/images/no-image.svg",
+    thumbnail: rel.data.firstImage ?? '/images/no-image.svg',
     dateLabel: formatDateDot(relDate),
-    description: rel.data.seo?.description ?? "",
+    description: rel.data.seo?.description ?? '',
     body: rel.body, // ← 追加
     category: relCat
       ? {
           name: relCat.name,
-          href: getCategoryUrl(relParentCat, relCat) ?? "",
+          href: getCategoryUrl(relParentCat, relCat) ?? '',
         }
       : undefined,
     tag: relTag
@@ -119,35 +119,35 @@ const cat = post.data.childCategory;
 const catSlug = cat?.slug ? stripSlashes(cat.slug) : undefined;
 const tags = post.data.tags ?? [];
 
-const bodyClass = catSlug ? `single single-${catSlug}` : "";
-const postClasses = catSlug ? `post category-${catSlug}` : "post";
+const bodyClass = catSlug ? `single single-${catSlug}` : '';
+const postClasses = catSlug ? `post category-${catSlug}` : 'post';
 
 const formattedRelated = relatedPosts.map(toRelatedItem);
 
 // 関数記事（Excel / スプレッドシート / Calc関数）
 const isFunctionPost =
-  Boolean(catSlug?.includes("function")) ||
-  (parentCatSlug === "libreoffice" && catSlug === "function");
+  Boolean(catSlug?.includes('function')) ||
+  (parentCatSlug === 'libreoffice' && catSlug === 'function');
 
 // Calc記事（関数記事以外のCalc系）
 const isCalcPost =
   !isFunctionPost &&
-  (catSlug === "calc" ||
-    Boolean(catSlug?.includes("calc")) ||
-    parentCatSlug === "libreoffice");
+  (catSlug === 'calc' ||
+    Boolean(catSlug?.includes('calc')) ||
+    parentCatSlug === 'libreoffice');
 
 const contentClass = [
-  "entry-content",
-  isFunctionPost && "entry-content-function",
-  isCalcPost && "entry-content-calc",
+  'entry-content',
+  isFunctionPost && 'entry-content-function',
+  isCalcPost && 'entry-content-calc',
 ]
   .filter(Boolean)
-  .join(" ");
+  .join(' ');
 ---
 
 <BaseLayout
   title={post.data.seo?.title || post.data.title}
-  description={post.data.seo?.description || ""}
+  description={post.data.seo?.description || ''}
   bodyClass={bodyClass}
   parentCategorySlug={parentCatSlug}
   childCategorySlug={catSlug}
@@ -163,12 +163,12 @@ const contentClass = [
 
     <div class="entry-date">
       <span>
-        <i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>{' '}
         {formatDateDot(post.data.pubDate)}
       </span>
       {post.data.updatedDate && (
         <span class="updated">
-          <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+          <i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
           {formatDateSlash(post.data.updatedDate)}
         </span>
       )}
@@ -178,11 +178,11 @@ const contentClass = [
     <div class="entry-meta">
       {cat && (
         <span>
-          <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+          <i class="fas fa-folder" aria-hidden="true"></i>{' '}
           <a
             href={withBase(
               `/${
-                parentCat ? `${stripSlashes(parentCat.slug)}/` : ""
+                parentCat ? `${stripSlashes(parentCat.slug)}/` : ''
               }${stripSlashes(cat.slug)}/`,
             )}
             rel="category tag"
@@ -193,10 +193,10 @@ const contentClass = [
       )}
       {tags.length > 0 && (
         <span>
-          <i class="fas fa-tags" aria-hidden="true"></i>{" "}
+          <i class="fas fa-tags" aria-hidden="true"></i>{' '}
           {tags.map((tag, i) => (
             <>
-              {i > 0 && ", "}
+              {i > 0 && ', '}
               <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
                 {tag.name}
               </a>

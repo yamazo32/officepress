@@ -1,5 +1,5 @@
 ---
-import { withBase } from "../utils/url";
+import { withBase } from '../utils/url';
 ---
 
 <!doctype html>
@@ -67,7 +67,7 @@ import { withBase } from "../utils/url";
   <body>
     <div class="error-404-card">
       <img
-        src={withBase("/images/logo.svg")}
+        src={withBase('/images/logo.svg')}
         alt="サイトロゴ"
         class="error-404-logo"
       />
@@ -76,13 +76,13 @@ import { withBase } from "../utils/url";
       <p class="error-404-path-wrap">
         Path: <code id="not-found-path"></code>
       </p>
-      <a href={withBase("/")} class="error-404-home">
+      <a href={withBase('/')} class="error-404-home">
         トップページへ戻る
       </a>
     </div>
 
     <script is:inline>
-      const pathEl = document.getElementById("not-found-path");
+      const pathEl = document.getElementById('not-found-path');
       if (pathEl) {
         pathEl.textContent = window.location.pathname;
       }

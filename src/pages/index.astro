@@ -1,25 +1,25 @@
 ---
-import { getCollection } from "astro:content";
-import BaseLayout from "../layouts/BaseLayout.astro";
-import Pagination from "../components/Pagination.astro";
-import { createExcerpt } from "../utils/excerpt";
-import { toThumb150Src } from "../utils/thumbnail";
-import { withBase } from "../utils/url";
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Pagination from '../components/Pagination.astro';
+import { createExcerpt } from '../utils/excerpt';
+import { toThumb150Src } from '../utils/thumbnail';
+import { withBase } from '../utils/url';
 
 const PAGE_SIZE = 10;
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
-  while (result.startsWith("/")) {
+  while (result.startsWith('/')) {
     result = result.slice(1);
   }
-  while (result.endsWith("/")) {
+  while (result.endsWith('/')) {
     result = result.slice(0, -1);
   }
   return result;
 };
 
-const allPosts = await getCollection("posts");
+const allPosts = await getCollection('posts');
 const sortedPosts = [...allPosts].sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
@@ -28,10 +28,10 @@ const totalPages = Math.max(1, Math.ceil(sortedPosts.length / PAGE_SIZE));
 const currentPage = 1;
 const posts = sortedPosts.slice(0, PAGE_SIZE);
 
-const getPageUrl = (page: number) => (page === 1 ? "/" : `/page/${page}/`);
+const getPageUrl = (page: number) => (page === 1 ? '/' : `/page/${page}/`);
 
 const formatDate = (date: Date) =>
-  date.toISOString().slice(0, 10).split("-").join(".");
+  date.toISOString().slice(0, 10).split('-').join('.');
 
 const getSummary = (post: (typeof posts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -52,13 +52,13 @@ const getSummary = (post: (typeof posts)[number]): string => {
 >
   <div class="widget entry-list">
     {posts.map((post) => {
-      const thumb = post.data.firstImage ?? "/images/no-image.svg";
+      const thumb = post.data.firstImage ?? '/images/no-image.svg';
       const childCat = post.data.childCategory;
       const parentCatSlug = post.data.parentCategory?.slug
         ? stripSlashes(post.data.parentCategory.slug)
         : undefined;
       const catHref = childCat?.slug
-        ? `/${parentCatSlug ? `${parentCatSlug}/` : ""}${stripSlashes(childCat.slug)}/`
+        ? `/${parentCatSlug ? `${parentCatSlug}/` : ''}${stripSlashes(childCat.slug)}/`
         : undefined;
       const tag = post.data.tags?.[0];
       const summary = getSummary(post);
@@ -76,11 +76,11 @@ const getSummary = (post: (typeof posts)[number]): string => {
           </dt>
           <dd class="media-body">
             <p class="entry-date">
-              <i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
+              <i class="far fa-calendar-alt" aria-hidden="true"></i>{' '}
               {formatDate(post.data.pubDate)}
               {post.data.updatedDate && (
                 <span>
-                  &nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                  &nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
                   {formatDate(post.data.updatedDate)}
                 </span>
               )}
@@ -92,7 +92,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
             <div class="entry-meta">
               {childCat && catHref && (
                 <>
-                  <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                  <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                   <a href={withBase(catHref)} rel="category tag">
                     {childCat.name}
                   </a>

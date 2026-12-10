@@ -1,7 +1,7 @@
 ---
 // 参照　CatchHero.astro,[…permalink].astro,[…category].astro,index.astro
 
-export type AdPreset = "catch" | "post-inner" | "post-under" | "related";
+export type AdPreset = 'catch' | 'post-inner' | 'post-under' | 'related';
 
 // そのまま使う場合：
 // <AdSlot preset="catch"/>
@@ -39,49 +39,49 @@ interface Props {
   enabled?: boolean;
 }
 
-const AD_CLIENT = "ca-pub-1440703139824086";
+const AD_CLIENT = 'ca-pub-1440703139824086';
 
 const PRESETS: Record<AdPreset, AdConfig> = {
   catch: {
-    adSlot: "9112664208",
+    adSlot: '9112664208',
     width: 300,
     height: 250,
-    wrapClass: "ads-wrap ads-catch",
-    label: "- スポンサーリンク -",
+    wrapClass: 'ads-wrap ads-catch',
+    label: '- スポンサーリンク -',
   },
-  "post-inner": {
-    adSlot: "5027861808",
+  'post-inner': {
+    adSlot: '5027861808',
     width: 336,
     height: 280,
-    wrapClass: "ads-wrap ads-post-inner",
-    label: "- スポンサーリンク -",
+    wrapClass: 'ads-wrap ads-post-inner',
+    label: '- スポンサーリンク -',
   },
-  "post-under": {
-    adSlot: "6504595007",
+  'post-under': {
+    adSlot: '6504595007',
     width: 336,
     height: 280,
-    wrapClass: "ads-wrap ads-post-under",
-    label: "- スポンサーリンク -",
+    wrapClass: 'ads-wrap ads-post-under',
+    label: '- スポンサーリンク -',
   },
   related: {
-    adSlot: "6888752617",
-    adFormat: "autorelaxed",
-    wrapClass: "ads-related",
-    insClass: "ads-related-ins",
-    heading: "関連記事広告",
+    adSlot: '6888752617',
+    adFormat: 'autorelaxed',
+    wrapClass: 'ads-related',
+    insClass: 'ads-related-ins',
+    heading: '関連記事広告',
     isRelated: true,
   },
 };
 
 const {
-  preset = "catch",
+  preset = 'catch',
   adSlot,
   width,
   height,
   adFormat,
   label,
   heading,
-  className = "",
+  className = '',
   enabled = true,
 } = Astro.props;
 
@@ -95,8 +95,8 @@ const resolvedHeading = heading ?? base.heading;
 const combinedWrapClass = `${base.wrapClass} ${className}`.trim();
 
 const insStyle = base.isRelated
-  ? "display:block"
-  : `display:inline-block;${resolvedWidth ? `width:${resolvedWidth}px;` : ""}${resolvedHeight ? `height:${resolvedHeight}px` : ""}`;
+  ? 'display:block'
+  : `display:inline-block;${resolvedWidth ? `width:${resolvedWidth}px;` : ''}${resolvedHeight ? `height:${resolvedHeight}px` : ''}`;
 ---
 
 {enabled &&
@@ -104,11 +104,11 @@ const insStyle = base.isRelated
     <aside class={combinedWrapClass}>
       {resolvedHeading && <h2 class="ads-related-title">{resolvedHeading}</h2>}
       <ins
-        class:list={["adsbygoogle", base.insClass]}
+        class:list={['adsbygoogle', base.insClass]}
         style={insStyle}
         data-ad-client={AD_CLIENT}
         data-ad-slot={resolvedSlot}
-        {...(resolvedFormat ? { "data-ad-format": resolvedFormat } : {})}
+        {...(resolvedFormat ? { 'data-ad-format': resolvedFormat } : {})}
       ></ins>
       <script is:inline>
         (adsbygoogle = window.adsbygoogle || []).push({});
@@ -122,7 +122,7 @@ const insStyle = base.isRelated
           style={insStyle}
           data-ad-client={AD_CLIENT}
           data-ad-slot={resolvedSlot}
-          {...(resolvedFormat ? { "data-ad-format": resolvedFormat } : {})}
+          {...(resolvedFormat ? { 'data-ad-format': resolvedFormat } : {})}
         ></ins>
         <script is:inline>
           (adsbygoogle = window.adsbygoogle || []).push({});

@@ -1,10 +1,10 @@
-import rss from "@astrojs/rss";
-import type { APIContext } from "astro";
-import { getCollection } from "astro:content";
-import { createExcerpt } from "../utils/excerpt";
+import rss from '@astrojs/rss';
+import type { APIContext } from 'astro';
+import { getCollection } from 'astro:content';
+import { createExcerpt } from '../utils/excerpt';
 
 export async function GET(context: APIContext) {
-  const posts = await getCollection("posts");
+  const posts = await getCollection('posts');
 
   const sortedPosts = [...posts]
     .filter((post) => !post.data.draft)
@@ -14,17 +14,17 @@ export async function GET(context: APIContext) {
       return dateB - dateA;
     });
 
-  const siteUrl = context.site ?? new URL("https://www.officepress.net");
-  const basePath = import.meta.env.BASE_URL.replace(/\/+$/, "");
+  const siteUrl = context.site ?? new URL('https://www.officepress.net');
+  const basePath = import.meta.env.BASE_URL.replace(/\/+$/, '');
 
   return rss({
-    title: "OfficePress",
-    description: "表計算ソフトや関数リファレンスの記事一覧",
+    title: 'OfficePress',
+    description: '表計算ソフトや関数リファレンスの記事一覧',
     site: siteUrl,
     items: sortedPosts.map((post) => {
       const slug = post.data.slug ?? post.id;
       const rawPath = post.data.permalink ?? `/${slug}/`;
-      const normalizedPath = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
+      const normalizedPath = rawPath.startsWith('/') ? rawPath : `/${rawPath}`;
       const fullPath =
         basePath && !normalizedPath.startsWith(`${basePath}/`)
           ? `${basePath}${normalizedPath}`

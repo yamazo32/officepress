@@ -1,10 +1,10 @@
 ---
 // 参照　Sidebar.astro
 
-import { getCollection } from "astro:content";
-import { toThumb150Src } from "../utils/thumbnail";
-import { createExcerpt } from "../utils/excerpt";
-import { withBase, getCategoryUrl } from "../utils/url";
+import { getCollection } from 'astro:content';
+import { toThumb150Src } from '../utils/thumbnail';
+import { createExcerpt } from '../utils/excerpt';
+import { withBase, getCategoryUrl } from '../utils/url';
 
 interface Props {
   heading?: string;
@@ -14,7 +14,7 @@ interface Props {
 }
 
 const {
-  heading = "おすすめ記事",
+  heading = 'おすすめ記事',
   limit = 10,
   parentCategorySlug,
   childCategorySlug,
@@ -22,13 +22,13 @@ const {
 
 const stripSlashes = (value?: string) => {
   if (!value) return undefined;
-  return value.trim().replace(/^\/+|\/+$/g, "");
+  return value.trim().replace(/^\/+|\/+$/g, '');
 };
 
 const targetParentSlug = stripSlashes(parentCategorySlug);
 const targetChildSlug = stripSlashes(childCategorySlug);
 
-const allPosts = await getCollection("posts");
+const allPosts = await getCollection('posts');
 
 const recommendPosts =
   !targetChildSlug && !targetParentSlug
@@ -36,7 +36,7 @@ const recommendPosts =
     : allPosts
         .filter((post) => {
           const r = post.data.recommend;
-          const isRecommended = typeof r === "number" || r === true;
+          const isRecommended = typeof r === 'number' || r === true;
           if (!isRecommended) return false;
 
           if (targetChildSlug) {
@@ -55,11 +55,11 @@ const recommendPosts =
         })
         .sort((a, b) => {
           const aNum =
-            typeof a.data.recommend === "number"
+            typeof a.data.recommend === 'number'
               ? a.data.recommend
               : Number.POSITIVE_INFINITY;
           const bNum =
-            typeof b.data.recommend === "number"
+            typeof b.data.recommend === 'number'
               ? b.data.recommend
               : Number.POSITIVE_INFINITY;
 
@@ -74,7 +74,7 @@ const recommendPosts =
         .slice(0, limit);
 
 const formatDate = (date: Date) =>
-  date.toISOString().slice(0, 10).replace(/-/g, ".");
+  date.toISOString().slice(0, 10).replace(/-/g, '.');
 
 const getSummary = (post: (typeof recommendPosts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -109,7 +109,7 @@ const getSummary = (post: (typeof recommendPosts)[number]): string => {
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                <i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
                 {formatDate(displayDate)}
               </p>
               <h3 class="entry-title">
@@ -119,7 +119,7 @@ const getSummary = (post: (typeof recommendPosts)[number]): string => {
               <div class="entry-meta">
                 {cat && (
                   <>
-                    <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                    <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                     {categoryUrl ? (
                       <a href={categoryUrl} rel="category tag">
                         {cat.name}
