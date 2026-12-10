@@ -9,19 +9,19 @@ import { withBase } from "../utils/url";
 const PAGE_SIZE = 10;
 
 const stripSlashes = (value: string) => {
-	let result = value.trim();
-	while (result.startsWith("/")) {
-		result = result.slice(1);
-	}
-	while (result.endsWith("/")) {
-		result = result.slice(0, -1);
-	}
-	return result;
+  let result = value.trim();
+  while (result.startsWith("/")) {
+    result = result.slice(1);
+  }
+  while (result.endsWith("/")) {
+    result = result.slice(0, -1);
+  }
+  return result;
 };
 
 const allPosts = await getCollection("posts");
 const sortedPosts = [...allPosts].sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 
 const totalPages = Math.max(1, Math.ceil(sortedPosts.length / PAGE_SIZE));
@@ -31,94 +31,94 @@ const posts = sortedPosts.slice(0, PAGE_SIZE);
 const getPageUrl = (page: number) => (page === 1 ? "/" : `/page/${page}/`);
 
 const formatDate = (date: Date) =>
-	date.toISOString().slice(0, 10).split("-").join(".");
+  date.toISOString().slice(0, 10).split("-").join(".");
 
 const getSummary = (post: (typeof posts)[number]): string => {
-	const desc = post.data.seo?.description ?? post.data.description;
-	if (desc && desc.trim().length > 0) {
-		return desc.trim();
-	}
-	return createExcerpt(post.body, 78);
+  const desc = post.data.seo?.description ?? post.data.description;
+  if (desc && desc.trim().length > 0) {
+    return desc.trim();
+  }
+  return createExcerpt(post.body, 78);
 };
 ---
 
 <BaseLayout
-	title="OfficePress.net"
-	description="OfficePress.net 最新記事一覧"
-	bodyClass="home"
-	showRecentPosts={true}
-	carousel={true}
-	showRanking={true}
+  title="OfficePress.net"
+  description="OfficePress.net"
+  bodyClass="home"
+  showRecentPosts={true}
+  carousel={true}
+  showRanking={true}
 >
-	<div class="widget entry-list">
-		{posts.map((post) => {
-			const thumb = post.data.firstImage ?? "/images/no-image.svg";
-			const childCat = post.data.childCategory;
-			const parentCatSlug = post.data.parentCategory?.slug
-				? stripSlashes(post.data.parentCategory.slug)
-				: undefined;
-			const catHref = childCat?.slug
-				? `/${parentCatSlug ? `${parentCatSlug}/` : ""}${stripSlashes(childCat.slug)}/`
-				: undefined;
-			const tag = post.data.tags?.[0];
-			const summary = getSummary(post);
+  <div class="widget entry-list">
+    {posts.map((post) => {
+      const thumb = post.data.firstImage ?? "/images/no-image.svg";
+      const childCat = post.data.childCategory;
+      const parentCatSlug = post.data.parentCategory?.slug
+        ? stripSlashes(post.data.parentCategory.slug)
+        : undefined;
+      const catHref = childCat?.slug
+        ? `/${parentCatSlug ? `${parentCatSlug}/` : ""}${stripSlashes(childCat.slug)}/`
+        : undefined;
+      const tag = post.data.tags?.[0];
+      const summary = getSummary(post);
 
-			return (
-				<dl class="media">
-					<dt>
-						<a href={withBase(post.data.permalink)}>
-							<img
-								class="img-thumbnail"
-								src={toThumb150Src(post.data.firstImage)}
-								alt={post.data.title}
-							/>
-						</a>
-					</dt>
-					<dd class="media-body">
-						<p class="entry-date">
-							<i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
-							{formatDate(post.data.pubDate)}
-							{post.data.updatedDate && (
-								<span>
-									&nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
-									{formatDate(post.data.updatedDate)}
-								</span>
-							)}
-						</p>
-						<h2 class="entry-title">
-							<a href={withBase(post.data.permalink)}>{post.data.title}</a>
-						</h2>
-						{summary && <p class="entry-summary">{summary}</p>}
-						<div class="entry-meta">
-							{childCat && catHref && (
-								<>
-									<i class="fas fa-folder" aria-hidden="true"></i>{" "}
-									<a href={withBase(catHref)} rel="category tag">
-										{childCat.name}
-									</a>
-								</>
-							)}
-							{tag && (
-								<>
-									&nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
-									<a
-										href={withBase(`/tag/${stripSlashes(tag.slug)}/`)}
-										rel="tag"
-									>
-										{tag.name}
-									</a>
-								</>
-							)}
-						</div>
-					</dd>
-				</dl>
-			);
-		})}
-	</div>
+      return (
+        <dl class="media">
+          <dt>
+            <a href={withBase(post.data.permalink)}>
+              <img
+                class="img-thumbnail"
+                src={toThumb150Src(post.data.firstImage)}
+                alt={post.data.title}
+              />
+            </a>
+          </dt>
+          <dd class="media-body">
+            <p class="entry-date">
+              <i class="far fa-calendar-alt" aria-hidden="true"></i>{" "}
+              {formatDate(post.data.pubDate)}
+              {post.data.updatedDate && (
+                <span>
+                  &nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{" "}
+                  {formatDate(post.data.updatedDate)}
+                </span>
+              )}
+            </p>
+            <h2 class="entry-title">
+              <a href={withBase(post.data.permalink)}>{post.data.title}</a>
+            </h2>
+            {summary && <p class="entry-summary">{summary}</p>}
+            <div class="entry-meta">
+              {childCat && catHref && (
+                <>
+                  <i class="fas fa-folder" aria-hidden="true"></i>{" "}
+                  <a href={withBase(catHref)} rel="category tag">
+                    {childCat.name}
+                  </a>
+                </>
+              )}
+              {tag && (
+                <>
+                  &nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+                  <a
+                    href={withBase(`/tag/${stripSlashes(tag.slug)}/`)}
+                    rel="tag"
+                  >
+                    {tag.name}
+                  </a>
+                </>
+              )}
+            </div>
+          </dd>
+        </dl>
+      );
+    })}
+  </div>
 
-	<Pagination
-		currentPage={currentPage}
-		totalPages={totalPages}
-		getPageUrl={getPageUrl}
-	/>
+  <Pagination
+    currentPage={currentPage}
+    totalPages={totalPages}
+    getPageUrl={getPageUrl}
+  />
 </BaseLayout>
