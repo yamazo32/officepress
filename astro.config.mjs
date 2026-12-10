@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
+import { unified } from "@astrojs/markdown-remark";
 import sitemap from "@astrojs/sitemap";
 
 // const base = '/officepress';// GitHubPages サブパス用
@@ -40,7 +41,9 @@ export default defineConfig({
   base,
 
   markdown: {
-    remarkPlugins: [remarkAddBaseToImages],
+    processor: unified({
+      remarkPlugins: [remarkAddBaseToImages],
+    }),
   },
 
   redirects: {
