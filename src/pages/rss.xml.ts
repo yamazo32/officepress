@@ -3,7 +3,7 @@ import type { APIContext } from 'astro';
 import { getCollection } from 'astro:content';
 import { createExcerpt } from '../utils/excerpt';
 
-const DEFAULT_OGP_PATH = '/ogp.png'; // 実際のサイト共通OGP画像パスに合わせて変更
+const DEFAULT_OGP_PATH = '/images/ogp-default.png'; // 実際のサイト共通OGP画像パスに合わせて変更
 
 function toAbsoluteUrl(pathOrUrl: string, origin: string, basePath: string): string {
   if (/^https?:\/\//i.test(pathOrUrl)) {
