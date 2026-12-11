@@ -3,6 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { BetaAnalyticsDataClient } from '@google-analytics/data';
 import { GoogleAuth } from 'google-auth-library';
+import * as prettier from 'prettier';
 
 const PROPERTY_ID = '397082497';
 const KEY_FILE = path.join(
@@ -122,14 +123,14 @@ async function run() {
   const outPath = path.resolve('src/data/rankings.ts');
   await fs.mkdir(path.dirname(outPath), { recursive: true });
 
-  const content = `export type RankingPeriod = "weekly" | "monthly" | "annual";
+  const rawContent = `export type RankingPeriod = 'weekly' | 'monthly' | 'annual';
 
 export interface RankingEntry {
   slug: string;
   views?: number;
 }
 
-export const DEFAULT_RANKING_PERIOD: RankingPeriod = "annual";
+export const DEFAULT_RANKING_PERIOD: RankingPeriod = 'annual';
 
 export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = ${JSON.stringify(siteRankingsByPeriod, null, 2)};
 
@@ -140,7 +141,13 @@ export const siteRanking: RankingEntry[] = siteRankingsByPeriod[DEFAULT_RANKING_
 export const categoryRankings: Record<string, RankingEntry[]> = categoryRankingsByPeriod[DEFAULT_RANKING_PERIOD];
 `;
 
-  await fs.writeFile(outPath, content, 'utf8');
+  const prettierConfig = await prettier.resolveConfig(outPath);
+  const formattedContent = await prettier.format(rawContent, {
+    ...prettierConfig,
+    filepath: outPath,
+  });
+
+  await fs.writeFile(outPath, formattedContent, 'utf8');
   console.log('Updated src/data/rankings.ts with weekly, monthly, and annual rankings.');
 }
 
