@@ -1,22 +1,22 @@
 ---
-title: "LEN｜文字列の長さを求める"
-slug: "len-excel"
-permalink: "/msoffice/function-excel/len-excel/"
-pubDate: "2015-07-24T09:00:52+09:00"
-updatedDate: "2021-10-17T19:58:37+09:00"
-firstImage: "/images/uploads/excel/excel-len-qes.jpg"
+title: 'LEN｜文字列の長さを求める'
+slug: 'len-excel'
+permalink: '/msoffice/function-excel/len-excel/'
+pubDate: '2015-07-24T09:00:52+09:00'
+updatedDate: '2021-10-17T19:58:37+09:00'
+firstImage: '/images/uploads/excel/excel-len-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "LEN｜文字列の長さを求める【Excel】"
-  keywords: "LEN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LEN｜文字列の長さを求める【Excel】'
+  keywords: 'LEN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LEN(文字列)
 
--   文字列：文字数またはバイト数を調べる文字列を指定します。
+- 文字列：文字数またはバイト数を調べる文字列を指定します。
 
 ※空白文字や非印刷可能な文字も含めたすべての文字をカウントします。
 

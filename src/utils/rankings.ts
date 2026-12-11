@@ -26,8 +26,7 @@ export interface ResolveRankingOptions {
   sortByViews?: boolean;
 }
 
-const normalizeSlug = (value?: string) =>
-  value?.trim().replace(/^\/+|\/+$/g, '');
+const normalizeSlug = (value?: string) => value?.trim().replace(/^\/+|\/+$/g, '');
 
 function resolveRankingEntries(options?: {
   period?: RankingPeriod;
@@ -54,10 +53,7 @@ export function getRankingItems<T extends RankingCandidate>(
 ): ResolvedRankingItem<T>[] {
   const entries = resolveRankingEntries(options);
   const candidateMap = new Map(
-    candidates.map((candidate) => [
-      normalizeSlug(candidate.slug) ?? candidate.slug,
-      candidate,
-    ]),
+    candidates.map((candidate) => [normalizeSlug(candidate.slug) ?? candidate.slug, candidate]),
   );
 
   const resolved: ResolvedRankingItem<T>[] = [];

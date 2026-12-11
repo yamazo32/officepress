@@ -1,22 +1,22 @@
 ---
-title: "COMBIN｜組合せの数を求める"
-slug: "combin"
-permalink: "/libreoffice/function/combin/"
-pubDate: "2010-10-12T08:00:00+09:00"
-updatedDate: "2021-10-17T18:52:38+09:00"
-firstImage: "/images/uploads/calc/calc-combin-qes.jpg"
+title: 'COMBIN｜組合せの数を求める'
+slug: 'combin'
+permalink: '/libreoffice/function/combin/'
+pubDate: '2010-10-12T08:00:00+09:00'
+updatedDate: '2021-10-17T18:52:38+09:00'
+firstImage: '/images/uploads/calc/calc-combin-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "COMBIN｜組合せの数を求める【LibreOffice,OpenOffice】"
-  keywords: "COMBIN,組合せ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'COMBIN｜組合せの数を求める【LibreOffice,OpenOffice】'
+  keywords: 'COMBIN,組合せ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### COMBIN(総数n; 抜き取り数r)
 
--   総数：要素の総数。
--   抜き取り数：一組の組み合わせに含まれる要素の数。
+- 総数：要素の総数。
+- 抜き取り数：一組の組み合わせに含まれる要素の数。
 
 ## 問題
 

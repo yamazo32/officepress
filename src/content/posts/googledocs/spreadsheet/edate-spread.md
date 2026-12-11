@@ -1,22 +1,22 @@
 ---
-title: "EDATE｜起算日から数ヶ月前または後ろの日付"
-slug: "edate-spread"
-permalink: "/googledocs/function-spread/edate-spread/"
-pubDate: "2014-11-15T09:00:36+09:00"
-updatedDate: "2018-04-04T18:21:19+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-edate-qes.jpg"
+title: 'EDATE｜起算日から数ヶ月前または後ろの日付'
+slug: 'edate-spread'
+permalink: '/googledocs/function-spread/edate-spread/'
+pubDate: '2014-11-15T09:00:36+09:00'
+updatedDate: '2018-04-04T18:21:19+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-edate-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "EDATE｜起算日から数ヶ月前または後ろの日付【スプレッドシート,GoogleDocs】"
-  keywords: "EDATE,,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'EDATE｜起算日から数ヶ月前または後ろの日付【スプレッドシート,GoogleDocs】'
+  keywords: 'EDATE,,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EDATE(開始日, 月数)
 
--   開始日：結果を計算するための起点となる日付です。
--   月数：開始日の前（負）または後ろ（正）の計算対象となる月数です。
+- 開始日：結果を計算するための起点となる日付です。
+- 月数：開始日の前（負）または後ろ（正）の計算対象となる月数です。
 
 ## 問題
 

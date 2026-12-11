@@ -1,21 +1,21 @@
 ---
-title: "挿入メニューの説明"
-slug: "basic05"
-permalink: "/libreoffice/calc/basic05/"
-pubDate: "2010-02-05T09:00:26+09:00"
-updatedDate: "2019-10-09T10:23:11+09:00"
-firstImage: "/images/uploads/calc-guide/basic-05.jpg"
+title: '挿入メニューの説明'
+slug: 'basic05'
+permalink: '/libreoffice/calc/basic05/'
+pubDate: '2010-02-05T09:00:26+09:00'
+updatedDate: '2019-10-09T10:23:11+09:00'
+firstImage: '/images/uploads/calc-guide/basic-05.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "挿入メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: '挿入メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ### セル/行/列/シートなどをはじめ画像・記号などの挿入に関するメニュー
@@ -116,5 +116,3 @@ seo:
   <dt>【フレーム】</dt>
   <dd>外部ファイルなどフレームとして挿入します。</dd>
 </dl>
-
-

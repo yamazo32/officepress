@@ -1,22 +1,22 @@
 ---
-title: "SMALL｜指定されたデータの中でN番目に小さい要素"
-slug: "small-spread"
-permalink: "/googledocs/function-spread/small-spread/"
-pubDate: "2015-01-14T09:00:05+09:00"
-updatedDate: "2018-04-05T13:15:00+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-small-qes.jpg"
+title: 'SMALL｜指定されたデータの中でN番目に小さい要素'
+slug: 'small-spread'
+permalink: '/googledocs/function-spread/small-spread/'
+pubDate: '2015-01-14T09:00:05+09:00'
+updatedDate: '2018-04-05T13:15:00+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-small-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "SMALL｜指定されたデータの中でK番目に小さい要素【スプレッドシート,GoogleDocs】"
-  keywords: "SMALL,小さい要素,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'SMALL｜指定されたデータの中でK番目に小さい要素【スプレッドシート,GoogleDocs】'
+  keywords: 'SMALL,小さい要素,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### SMALL(データ, n)
 
--   データ：データが入力されているセル範囲。
--   n：小さい方から数えたときの順位。
+- データ：データが入力されているセル範囲。
+- n：小さい方から数えたときの順位。
 
 ## 問題
 

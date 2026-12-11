@@ -1,22 +1,22 @@
 ---
-title: "LARGE｜指定されたデータの中でN番目に大きい要素"
-slug: "large-excel"
-permalink: "/msoffice/function-excel/large-excel/"
-pubDate: "2015-07-22T09:00:49+09:00"
-updatedDate: "2021-10-17T19:59:35+09:00"
-firstImage: "/images/uploads/excel/excel-large-qes.jpg"
+title: 'LARGE｜指定されたデータの中でN番目に大きい要素'
+slug: 'large-excel'
+permalink: '/msoffice/function-excel/large-excel/'
+pubDate: '2015-07-22T09:00:49+09:00'
+updatedDate: '2021-10-17T19:59:35+09:00'
+firstImage: '/images/uploads/excel/excel-large-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "LARGE｜指定されたデータの中でK番目に大きい要素【Excel】"
-  keywords: "LARGE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LARGE｜指定されたデータの中でK番目に大きい要素【Excel】'
+  keywords: 'LARGE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LARGE(範囲,  順位)
 
--   範囲：データが入力されているセル範囲。
--   順位：大きい方から数えたときの順位。
+- 範囲：データが入力されているセル範囲。
+- 順位：大きい方から数えたときの順位。
 
 ## 問題
 

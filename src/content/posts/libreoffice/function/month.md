@@ -1,22 +1,22 @@
 ---
-title: "MONTH｜指定された日付に対応する「月」"
-slug: "month"
-permalink: "/libreoffice/function/month/"
-pubDate: "2010-12-03T09:00:01+09:00"
-updatedDate: "2021-10-17T18:21:27+09:00"
-firstImage: "/images/uploads/calc/calc-month-qes.jpg"
+title: 'MONTH｜指定された日付に対応する「月」'
+slug: 'month'
+permalink: '/libreoffice/function/month/'
+pubDate: '2010-12-03T09:00:01+09:00'
+updatedDate: '2021-10-17T18:21:27+09:00'
+firstImage: '/images/uploads/calc/calc-month-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "MONTH｜シリアル値に対する月【LibreOffice,OpenOffice】"
-  keywords: "MONTH,シリアル値に対する月,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MONTH｜シリアル値に対する月【LibreOffice,OpenOffice】'
+  keywords: 'MONTH,シリアル値に対する月,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MONTH(数値)
 
--   数値：日付のシリアル値。
+- 数値：日付のシリアル値。
 
 ## 問題
 

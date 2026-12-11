@@ -1,22 +1,22 @@
 ---
-title: "COUNTA｜空白でないセルの個数"
-slug: "counta"
-permalink: "/libreoffice/function/counta/"
-pubDate: "2010-10-16T09:00:15+09:00"
-updatedDate: "2021-10-17T18:46:35+09:00"
-firstImage: "/images/uploads/calc/calc-counta-qes.jpg"
+title: 'COUNTA｜空白でないセルの個数'
+slug: 'counta'
+permalink: '/libreoffice/function/counta/'
+pubDate: '2010-10-16T09:00:15+09:00'
+updatedDate: '2021-10-17T18:46:35+09:00'
+firstImage: '/images/uploads/calc/calc-counta-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "COUNTA｜空白でないセルの個数【LibreOffice,OpenOffice】"
-  keywords: "COUNTA,空白でないセル,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'COUNTA｜空白でないセルの個数【LibreOffice,OpenOffice】'
+  keywords: 'COUNTA,空白でないセル,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: 3
 ---
 
@@ -26,7 +26,7 @@ recommend: 3
 
 #### COUNTA(値1; 値2; … 値30)
 
--   値1; 値2, …値30：数えられる値。
+- 値1; 値2, …値30：数えられる値。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "NETWORKDAYS｜指定された2つの日付から営業日数を求める"
-slug: "networkdays-spread"
-permalink: "/googledocs/function-spread/networkdays-spread/"
-pubDate: "2014-12-21T09:00:16+09:00"
-updatedDate: "2018-04-08T11:32:21+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-networkdays-qes.jpg"
+title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める'
+slug: 'networkdays-spread'
+permalink: '/googledocs/function-spread/networkdays-spread/'
+pubDate: '2014-12-21T09:00:16+09:00'
+updatedDate: '2018-04-08T11:32:21+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-networkdays-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "NETWORKDAYS｜指定された2つの日付から営業日数を求める【スプレッドシート,GoogleDocs】"
-  keywords: "NETWORKDAYS,就業日数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める【スプレッドシート,GoogleDocs】'
+  keywords: 'NETWORKDAYS,就業日数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### NETWORKDAYS(開始日, 終了日, \[祝日\])
 
--   開始日：正味就業日数の計算対象となる期間の開始日です。
--   終了日：正味就業日数の計算対象となる期間の終了日です。
--   \[祝日\]：祝日とみなす日付のシリアル値を含む範囲または配列定数です。
+- 開始日：正味就業日数の計算対象となる期間の開始日です。
+- 終了日：正味就業日数の計算対象となる期間の終了日です。
+- \[祝日\]：祝日とみなす日付のシリアル値を含む範囲または配列定数です。
 
 ## 問題
 

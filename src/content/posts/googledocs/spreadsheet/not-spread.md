@@ -1,22 +1,22 @@
 ---
-title: "NOT｜指定した論理値の逆を返します"
-slug: "not-spread"
-permalink: "/googledocs/function-spread/not-spread/"
-pubDate: "2014-12-22T09:00:00+09:00"
-updatedDate: "2018-04-02T20:23:31+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-not-qes.jpg"
+title: 'NOT｜指定した論理値の逆を返します'
+slug: 'not-spread'
+permalink: '/googledocs/function-spread/not-spread/'
+pubDate: '2014-12-22T09:00:00+09:00'
+updatedDate: '2018-04-02T20:23:31+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-not-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "論理｜spread"
-    slug: "logic-spread"
+  - name: '論理｜spread'
+    slug: 'logic-spread'
 seo:
-  title: "NOT｜指定した論理値の逆を返します【スプレッドシート,GoogleDocs】"
-  keywords: "NOT,論理値の逆,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'NOT｜指定した論理値の逆を返します【スプレッドシート,GoogleDocs】'
+  keywords: 'NOT,論理値の逆,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### NOT(論理式)
 
--   論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
+- 論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
 
 ## 問題
 

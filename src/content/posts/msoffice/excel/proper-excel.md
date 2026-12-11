@@ -1,22 +1,22 @@
 ---
-title: "PROPER｜アルファベットの先頭文字を大文字に"
-slug: "proper-excel"
-permalink: "/msoffice/function-excel/proper-excel/"
-pubDate: "2015-08-16T09:00:14+09:00"
-updatedDate: "2021-10-17T19:45:49+09:00"
-firstImage: "/images/uploads/excel/excel-proper-qes.jpg"
+title: 'PROPER｜アルファベットの先頭文字を大文字に'
+slug: 'proper-excel'
+permalink: '/msoffice/function-excel/proper-excel/'
+pubDate: '2015-08-16T09:00:14+09:00'
+updatedDate: '2021-10-17T19:45:49+09:00'
+firstImage: '/images/uploads/excel/excel-proper-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "PROPER｜アルファベットの先頭文字を大文字に【Excel】"
-  keywords: "PROPER,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'PROPER｜アルファベットの先頭文字を大文字に【Excel】'
+  keywords: 'PROPER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### PROPER(文字列)
 
--   文字列：文字列、戻り値が文字列となる数式、または文字列を含むセルの参照を指定します。
+- 文字列：文字列、戻り値が文字列となる数式、または文字列を含むセルの参照を指定します。
 
 ## 問題
 

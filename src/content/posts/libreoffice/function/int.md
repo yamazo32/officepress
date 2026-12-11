@@ -1,22 +1,22 @@
 ---
-title: "INT｜最も近い整数に数値を切り捨てます"
-slug: "int"
-permalink: "/libreoffice/function/int/"
-pubDate: "2010-11-11T09:00:34+09:00"
-updatedDate: "2021-10-17T18:31:26+09:00"
-firstImage: "/images/uploads/calc/calc-int-qes.jpg"
+title: 'INT｜最も近い整数に数値を切り捨てます'
+slug: 'int'
+permalink: '/libreoffice/function/int/'
+pubDate: '2010-11-11T09:00:34+09:00'
+updatedDate: '2021-10-17T18:31:26+09:00'
+firstImage: '/images/uploads/calc/calc-int-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "INT｜最も近い整数に数値を切り捨てます【LibreOffice,OpenOffice】"
-  keywords: "INT,小数点以下を切り捨て整数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'INT｜最も近い整数に数値を切り捨てます【LibreOffice,OpenOffice】'
+  keywords: 'INT,小数点以下を切り捨て整数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### INT(数値)
 
--   数値：切捨ての対象となる数値。
+- 数値：切捨ての対象となる数値。
 
 ## 問題
 

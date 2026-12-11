@@ -16,14 +16,8 @@ const posts = defineCollection({
     slug: z.coerce.string(),
     permalink: z.coerce.string(),
     pubDate: z.coerce.date(),
-    updatedDate: z.preprocess(
-      (val) => (val ? val : undefined),
-      z.coerce.date().optional(),
-    ),
-    firstImage: z.preprocess(
-      (val) => (val ? val : undefined),
-      z.coerce.string().optional(),
-    ),
+    updatedDate: z.preprocess((val) => (val ? val : undefined), z.coerce.date().optional()),
+    firstImage: z.preprocess((val) => (val ? val : undefined), z.coerce.string().optional()),
     parentCategory: z.preprocess(
       (val) => (isPlainObject(val) ? val : undefined),
       categoryItemSchema.optional(),
@@ -42,25 +36,13 @@ const posts = defineCollection({
       (val) => (isPlainObject(val) ? val : undefined),
       z
         .object({
-          title: z.preprocess(
-            (v) => (v ? v : undefined),
-            z.coerce.string().optional(),
-          ),
-          description: z.preprocess(
-            (v) => (v ? v : undefined),
-            z.coerce.string().optional(),
-          ),
-          keywords: z.preprocess(
-            (v) => (v ? v : undefined),
-            z.coerce.string().optional(),
-          ),
+          title: z.preprocess((v) => (v ? v : undefined), z.coerce.string().optional()),
+          description: z.preprocess((v) => (v ? v : undefined), z.coerce.string().optional()),
+          keywords: z.preprocess((v) => (v ? v : undefined), z.coerce.string().optional()),
         })
         .optional(),
     ),
-    description: z.preprocess(
-      (v) => (v ? v : undefined),
-      z.coerce.string().optional(),
-    ),
+    description: z.preprocess((v) => (v ? v : undefined), z.coerce.string().optional()),
     recommend: z.preprocess(
       (val) => (val === '' || val === null ? undefined : val),
       z.union([z.number(), z.boolean()]).optional(),

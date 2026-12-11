@@ -1,22 +1,22 @@
 ---
-title: "SUBSTITUTE｜文字を検索し置換する"
-slug: "substitute-spread"
-permalink: "/googledocs/function-spread/substitute-spread/"
-pubDate: "2015-01-16T09:00:03+09:00"
-updatedDate: "2018-04-10T14:22:37+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-substitute-qes.jpg"
+title: 'SUBSTITUTE｜文字を検索し置換する'
+slug: 'substitute-spread'
+permalink: '/googledocs/function-spread/substitute-spread/'
+pubDate: '2015-01-16T09:00:03+09:00'
+updatedDate: '2018-04-10T14:22:37+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-substitute-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "SUBSTITUTE｜文字を検索し置換する【スプレッドシート,GoogleDocs】"
-  keywords: "SUBSTITUTE,置換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'SUBSTITUTE｜文字を検索し置換する【スプレッドシート,GoogleDocs】'
+  keywords: 'SUBSTITUTE,置換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### SUBSTITUTE(検索対象のテキスト, 検索文字列, 置換文字列, \[出現回数\])
 
--   検索対象のテキスト：置換される文字を含む文字列。
--   検索文字列：置換される文字列。
--   置換文字列：検索文字列と置換文字列。
--   \[出現回数\]：検索対象のテキスト内の検索文字列を置換文字列と置換する回数を指定します。省略可。
+- 検索対象のテキスト：置換される文字を含む文字列。
+- 検索文字列：置換される文字列。
+- 置換文字列：検索文字列と置換文字列。
+- \[出現回数\]：検索対象のテキスト内の検索文字列を置換文字列と置換する回数を指定します。省略可。
 
 ## 問題
 
@@ -52,4 +52,3 @@ seo:
 ## 結果
 
 ![](/images/uploads/spreadsheet/spread-substitute-rlt.jpg)
-

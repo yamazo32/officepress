@@ -1,22 +1,22 @@
 ---
-title: "COS｜ラジアンで指定した角度の余弦値"
-slug: "cos"
-permalink: "/libreoffice/function/cos/"
-pubDate: "2010-10-14T09:00:44+09:00"
-updatedDate: "2021-10-17T18:48:00+09:00"
-firstImage: "/images/uploads/calc/calc-cos-qes.jpg"
+title: 'COS｜ラジアンで指定した角度の余弦値'
+slug: 'cos'
+permalink: '/libreoffice/function/cos/'
+pubDate: '2010-10-14T09:00:44+09:00'
+updatedDate: '2021-10-17T18:48:00+09:00'
+firstImage: '/images/uploads/calc/calc-cos-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "COS｜ラジアンで指定した角度の余弦値【LibreOffice,OpenOffice】"
-  keywords: "COS,余弦値,コサイン,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'COS｜ラジアンで指定した角度の余弦値【LibreOffice,OpenOffice】'
+  keywords: 'COS,余弦値,コサイン,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### COS(数値)
 
--   数値：角度をラジアンで指定します。
+- 数値：角度をラジアンで指定します。
 
 <span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

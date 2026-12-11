@@ -1,22 +1,22 @@
 ---
-title: "MAX｜データ範囲における数値の最大値"
-slug: "max-excel"
-permalink: "/msoffice/function-excel/max-excel/"
-pubDate: "2015-07-30T09:00:05+09:00"
-updatedDate: "2021-10-17T19:55:45+09:00"
-firstImage: "/images/uploads/excel/excel-max-qes.jpg"
+title: 'MAX｜データ範囲における数値の最大値'
+slug: 'max-excel'
+permalink: '/msoffice/function-excel/max-excel/'
+pubDate: '2015-07-30T09:00:05+09:00'
+updatedDate: '2021-10-17T19:55:45+09:00'
+firstImage: '/images/uploads/excel/excel-max-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "MAX｜データ範囲における数値の最大値【Excel】"
-  keywords: "MAX,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MAX｜データ範囲における数値の最大値【Excel】'
+  keywords: 'MAX,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MAX(数値 1, \[数値 2\], ...)
 
--   値1：最大値を見つける対象となる最初の値または範囲です。
--   \[値2\], ...： 最大値を見つける対象となる追加の値または範囲です。最大255個まで指定できます。
+- 値1：最大値を見つける対象となる最初の値または範囲です。
+- \[値2\], ...： 最大値を見つける対象となる追加の値または範囲です。最大255個まで指定できます。
 
 ## 問題
 

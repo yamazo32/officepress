@@ -1,22 +1,22 @@
 ---
-title: "RADIANS｜度（°）をラジアンに変換する"
-slug: "radians-excel"
-permalink: "/msoffice/function-excel/radians-excel/"
-pubDate: "2015-08-18T09:00:45+09:00"
-updatedDate: "2021-10-17T19:44:52+09:00"
-firstImage: "/images/uploads/excel/excel-radians-qes.jpg"
+title: 'RADIANS｜度（°）をラジアンに変換する'
+slug: 'radians-excel'
+permalink: '/msoffice/function-excel/radians-excel/'
+pubDate: '2015-08-18T09:00:45+09:00'
+updatedDate: '2021-10-17T19:44:52+09:00'
+firstImage: '/images/uploads/excel/excel-radians-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "RADIANS｜度（°）をラジアンに変換する【Excel】"
-  keywords: "RADIANS,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'RADIANS｜度（°）をラジアンに変換する【Excel】'
+  keywords: 'RADIANS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### RADIANS(角度)
 
--   角度：ラジアンに変換する角度を指定します。
+- 角度：ラジアンに変換する角度を指定します。
 
 ## 問題
 

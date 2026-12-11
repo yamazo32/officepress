@@ -27,9 +27,7 @@ const {
 } = Astro.props;
 
 const allPosts = await getCollection('posts');
-const postBySlug = new Map(
-  allPosts.map((post) => [post.data.slug ?? post.id, post]),
-);
+const postBySlug = new Map(allPosts.map((post) => [post.data.slug ?? post.id, post]));
 
 const candidates = allPosts.map((post) => {
   const slug = post.data.slug ?? post.id;
@@ -46,8 +44,7 @@ const matched = getRankingItems(candidates, {
   parentCategorySlug,
 });
 
-const rankedList =
-  typeof limit === 'number' ? matched.slice(0, limit) : matched;
+const rankedList = typeof limit === 'number' ? matched.slice(0, limit) : matched;
 
 const getSummary = (post: (typeof allPosts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -69,10 +66,7 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
         const rawThumb = post.data.firstImage ?? post.data.thumbnail;
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
-        const categoryUrl = getCategoryUrl(
-          post.data.parentCategory,
-          post.data.childCategory,
-        );
+        const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
         const summary = getSummary(post);
         const hasViews = showViews && typeof views === 'number';
 

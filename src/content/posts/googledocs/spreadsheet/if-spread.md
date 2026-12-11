@@ -1,22 +1,22 @@
 ---
-title: "IF｜論理式に応じて値を返します"
-slug: "if-spread"
-permalink: "/googledocs/function-spread/if-spread/"
-pubDate: "2014-11-25T09:00:56+09:00"
-updatedDate: "2018-04-04T19:30:08+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-if-qes.jpg"
+title: 'IF｜論理式に応じて値を返します'
+slug: 'if-spread'
+permalink: '/googledocs/function-spread/if-spread/'
+pubDate: '2014-11-25T09:00:56+09:00'
+updatedDate: '2018-04-04T19:30:08+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-if-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "論理｜spread"
-    slug: "logic-spread"
+  - name: '論理｜spread'
+    slug: 'logic-spread'
 seo:
-  title: "IF｜論理式に応じて値を返します【スプレッドシート,GoogleDocs】"
-  keywords: "IF,論理式,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'IF｜論理式に応じて値を返します【スプレッドシート,GoogleDocs】'
+  keywords: 'IF,論理式,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 recommend: true
 ---
 
@@ -26,9 +26,9 @@ recommend: true
 
 #### IF(論理式, TRUE値, \[FALSE値\])
 
--   論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
--   TRUE値：論理式が TRUE の場合に返される値です。
--   \[FALSE値\]：論理式が FALSE の場合に返される値です。（デフォルトは空白）
+- 論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
+- TRUE値：論理式が TRUE の場合に返される値です。
+- \[FALSE値\]：論理式が FALSE の場合に返される値です。（デフォルトは空白）
 
 ## 問題
 

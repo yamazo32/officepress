@@ -1,21 +1,21 @@
 ---
-title: "ウィンドウ枠の分割"
-slug: "basic32"
-permalink: "/libreoffice/calc/basic32/"
-pubDate: "2010-03-04T09:00:12+09:00"
-updatedDate: "2017-03-11T23:24:32+09:00"
-firstImage: "/images/uploads/calc-guide/basic32-1.jpg"
+title: 'ウィンドウ枠の分割'
+slug: 'basic32'
+permalink: '/libreoffice/calc/basic32/'
+pubDate: '2010-03-04T09:00:12+09:00'
+updatedDate: '2017-03-11T23:24:32+09:00'
+firstImage: '/images/uploads/calc-guide/basic32-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "ウィンドウ枠の分割,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'ウィンドウ枠の分割,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>ウィンドウ枠を4分割し、その4つの画面に同じ範囲のものを表示。<br>

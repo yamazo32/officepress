@@ -1,22 +1,22 @@
 ---
-title: "FACTDOUBLE｜数値の2重階乗"
-slug: "factdouble-excel"
-permalink: "/msoffice/function-excel/factdouble-excel/"
-pubDate: "2015-07-04T09:00:00+09:00"
-updatedDate: "2021-10-17T20:18:24+09:00"
-firstImage: "/images/uploads/excel/excel-factdouble-qes.jpg"
+title: 'FACTDOUBLE｜数値の2重階乗'
+slug: 'factdouble-excel'
+permalink: '/msoffice/function-excel/factdouble-excel/'
+pubDate: '2015-07-04T09:00:00+09:00'
+updatedDate: '2021-10-17T20:18:24+09:00'
+firstImage: '/images/uploads/excel/excel-factdouble-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "FACTDOUBLE｜数値の2重階乗【EXCEL】"
-  keywords: "FACTDOUBLE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'FACTDOUBLE｜数値の2重階乗【EXCEL】'
+  keywords: 'FACTDOUBLE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### FACTDOUBLE(数値)
 
--   数値：二重階乗を求める数値を指定します。 数値が整数でない場合は、小数点以下が切り捨てられます。
+- 数値：二重階乗を求める数値を指定します。 数値が整数でない場合は、小数点以下が切り捨てられます。
 
 ## 問題
 

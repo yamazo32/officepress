@@ -1,22 +1,22 @@
 ---
-title: "QUOTIENT｜除算の商の整数部"
-slug: "quotient-excel"
-permalink: "/msoffice/function-excel/quotient-excel/"
-pubDate: "2015-08-17T09:00:59+09:00"
-updatedDate: "2021-10-17T19:45:23+09:00"
-firstImage: "/images/uploads/excel/excel-quotient-qes.jpg"
+title: 'QUOTIENT｜除算の商の整数部'
+slug: 'quotient-excel'
+permalink: '/msoffice/function-excel/quotient-excel/'
+pubDate: '2015-08-17T09:00:59+09:00'
+updatedDate: '2021-10-17T19:45:23+09:00'
+firstImage: '/images/uploads/excel/excel-quotient-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "QUOTIENT｜除算の商の整数部【Excel】"
-  keywords: "QUOTIENT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'QUOTIENT｜除算の商の整数部【Excel】'
+  keywords: 'QUOTIENT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### QUOTIENT(分子, 分母)
 
--   分子：被除数 (割られる数) を指定します。
--   分母：除数 (割る数) を指定します。
+- 分子：被除数 (割られる数) を指定します。
+- 分母：除数 (割る数) を指定します。
 
 ## 問題
 

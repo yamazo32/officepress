@@ -1,22 +1,22 @@
 ---
-title: "TRUNC｜任意の桁数で数値を切り捨てる"
-slug: "trunc-spread"
-permalink: "/googledocs/function-spread/trunc-spread/"
-pubDate: "2015-01-26T09:00:11+09:00"
-updatedDate: "2018-04-05T15:32:13+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-trunc-qes.jpg"
+title: 'TRUNC｜任意の桁数で数値を切り捨てる'
+slug: 'trunc-spread'
+permalink: '/googledocs/function-spread/trunc-spread/'
+pubDate: '2015-01-26T09:00:11+09:00'
+updatedDate: '2018-04-05T15:32:13+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-trunc-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "TRUNC｜任意の桁数で数値を切り捨てる【スプレッドシート,GoogleDocs】"
-  keywords: "TRUNC,切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TRUNC｜任意の桁数で数値を切り捨てる【スプレッドシート,GoogleDocs】'
+  keywords: 'TRUNC,切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### TRUNC(値, \[桁数\])
 
--   値：切り捨てを実行する値です。
--   \[桁数\]：保持する小数点以下の有効桁数を数値で指定します。省略可。（デフォルトは 0）
+- 値：切り捨てを実行する値です。
+- \[桁数\]：保持する小数点以下の有効桁数を数値で指定します。省略可。（デフォルトは 0）
 
 ## 問題
 

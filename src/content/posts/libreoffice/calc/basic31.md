@@ -1,21 +1,21 @@
 ---
-title: "ウィンドウ枠の固定"
-slug: "basic31"
-permalink: "/libreoffice/calc/basic31/"
-pubDate: "2010-03-03T09:00:10+09:00"
-updatedDate: "2017-03-11T23:24:32+09:00"
-firstImage: "/images/uploads/calc-guide/basic31-1.jpg"
+title: 'ウィンドウ枠の固定'
+slug: 'basic31'
+permalink: '/libreoffice/calc/basic31/'
+pubDate: '2010-03-03T09:00:10+09:00'
+updatedDate: '2017-03-11T23:24:32+09:00'
+firstImage: '/images/uploads/calc-guide/basic31-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "ウィンドウ枠の固定,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'ウィンドウ枠の固定,calc,libreoffice,カルク,リブレオフィス'
 recommend: true
 ---
 

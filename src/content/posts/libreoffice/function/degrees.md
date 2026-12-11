@@ -1,22 +1,22 @@
 ---
-title: "DEGREES｜ラジアンを度（°）に変換する"
-slug: "degrees"
-permalink: "/libreoffice/function/degrees/"
-pubDate: "2010-10-24T09:00:24+09:00"
-updatedDate: "2021-10-17T18:39:27+09:00"
-firstImage: "/images/uploads/calc/calc-degrees-qes.jpg"
+title: 'DEGREES｜ラジアンを度（°）に変換する'
+slug: 'degrees'
+permalink: '/libreoffice/function/degrees/'
+pubDate: '2010-10-24T09:00:24+09:00'
+updatedDate: '2021-10-17T18:39:27+09:00'
+firstImage: '/images/uploads/calc/calc-degrees-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "DEGREES｜ラジアンを度（°）に変換する【LibreOffice,OpenOffice】"
-  keywords: "DEGREES,ラジアン,度に変換する,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DEGREES｜ラジアンを度（°）に変換する【LibreOffice,OpenOffice】'
+  keywords: 'DEGREES,ラジアン,度に変換する,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### DEGREES(数値)
 
--   数値：度に変換する角度をラジアンで指定。
+- 数値：度に変換する角度をラジアンで指定。
 
 ## 問題
 

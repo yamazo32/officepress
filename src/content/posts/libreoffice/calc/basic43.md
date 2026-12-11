@@ -1,21 +1,21 @@
 ---
-title: "シートをまたいだ足し算（くしざし合計）"
-slug: "basic43"
-permalink: "/libreoffice/calc/basic43/"
-pubDate: "2010-03-15T09:00:31+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
-firstImage: "/images/uploads/calc-guide/basic43-1.jpg"
+title: 'シートをまたいだ足し算（くしざし合計）'
+slug: 'basic43'
+permalink: '/libreoffice/calc/basic43/'
+pubDate: '2010-03-15T09:00:31+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
+firstImage: '/images/uploads/calc-guide/basic43-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "シートをまたいだ足し算（くしざし合計）,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'シートをまたいだ足し算（くしざし合計）,calc,libreoffice,カルク,リブレオフィス'
 recommend: 4
 ---
 

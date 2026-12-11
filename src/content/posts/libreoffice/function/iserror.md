@@ -1,22 +1,22 @@
 ---
-title: "ISERROR｜セルがエラーかどうか検査"
-slug: "iserror"
-permalink: "/libreoffice/function/iserror/"
-pubDate: "2010-11-13T09:00:18+09:00"
-updatedDate: "2021-10-17T18:30:35+09:00"
-firstImage: "/images/uploads/calc/calc-iserror-qes.jpg"
+title: 'ISERROR｜セルがエラーかどうか検査'
+slug: 'iserror'
+permalink: '/libreoffice/function/iserror/'
+pubDate: '2010-11-13T09:00:18+09:00'
+updatedDate: '2021-10-17T18:30:35+09:00'
+firstImage: '/images/uploads/calc/calc-iserror-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "情報｜calc"
-    slug: "information-calc"
+  - name: '情報｜calc'
+    slug: 'information-calc'
 seo:
-  title: "ISERROR｜セルがエラーかどうか検査【LibreOffice,OpenOffice】"
-  keywords: "ISERROR,エラー,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ISERROR｜セルがエラーかどうか検査【LibreOffice,OpenOffice】'
+  keywords: 'ISERROR,エラー,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -27,7 +27,7 @@ seo:
 
 #### ISERROR(値)
 
--   値：検査の対象となる値。
+- 値：検査の対象となる値。
 
 ## 問題
 

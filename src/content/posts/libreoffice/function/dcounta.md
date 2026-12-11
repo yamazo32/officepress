@@ -1,22 +1,22 @@
 ---
-title: "DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数"
-slug: "dcounta"
-permalink: "/libreoffice/function/dcounta/"
-pubDate: "2010-10-23T09:00:44+09:00"
-updatedDate: "2021-10-17T18:42:36+09:00"
-firstImage: "/images/uploads/calc/calc-dcounta-qes.jpg"
+title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数'
+slug: 'dcounta'
+permalink: '/libreoffice/function/dcounta/'
+pubDate: '2010-10-23T09:00:44+09:00'
+updatedDate: '2021-10-17T18:42:36+09:00'
+firstImage: '/images/uploads/calc/calc-dcounta-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "データベース｜calc"
-    slug: "db-calc"
+  - name: 'データベース｜calc'
+    slug: 'db-calc'
 seo:
-  title: "DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【LibreOffice,OpenOffice】"
-  keywords: "DCOUNTA,データベース,空白でない,セルの個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【LibreOffice,OpenOffice】'
+  keywords: 'DCOUNTA,データベース,空白でない,セルの個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DCOUNTA(データベース; データベースフィールド; 検索条件)
 
--   データベース：データのあるセル範囲。
--   データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
--   検索条件は、検索条件含むセル範囲。
+- データベース：データのあるセル範囲。
+- データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
+- 検索条件は、検索条件含むセル範囲。
 
 ## 問題
 

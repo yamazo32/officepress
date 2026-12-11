@@ -1,22 +1,22 @@
 ---
-title: "SUMPRODUCT｜2つの配列の要素の積の合計"
-slug: "sumproduct-spread"
-permalink: "/googledocs/function-spread/sumproduct-spread/"
-pubDate: "2015-01-18T09:00:54+09:00"
-updatedDate: "2018-04-05T15:09:39+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-sumproduct-qes.jpg"
+title: 'SUMPRODUCT｜2つの配列の要素の積の合計'
+slug: 'sumproduct-spread'
+permalink: '/googledocs/function-spread/sumproduct-spread/'
+pubDate: '2015-01-18T09:00:54+09:00'
+updatedDate: '2018-04-05T15:09:39+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-sumproduct-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "配列｜spread"
-    slug: "arrangement-spread"
+  - name: '配列｜spread'
+    slug: 'arrangement-spread'
 seo:
-  title: "SUMPRODUCT｜2つの配列の要素の積の合計【スプレッドシート,GoogleDocs】"
-  keywords: "SUMPRODUCT,配列,積の合計,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'SUMPRODUCT｜2つの配列の要素の積の合計【スプレッドシート,GoogleDocs】'
+  keywords: 'SUMPRODUCT,配列,積の合計,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 recommend: 4
 ---
 
@@ -26,8 +26,8 @@ recommend: 4
 
 #### SUMPRODUCT(配列1, \[配列2, ...\])
 
--   配列1：2 つ目の配列または範囲の対応する要素と掛け合わせる要素を含む 1 つ目の配列または範囲です。
--   \[配列2, ...\]：1 つ目の配列または範囲の対応する要素と掛け合わせる要素を含む 2 つ目の配列または範囲です。省略可。（デフォルトは 配列1 と同じ長さの {1,1,1,...}）
+- 配列1：2 つ目の配列または範囲の対応する要素と掛け合わせる要素を含む 1 つ目の配列または範囲です。
+- \[配列2, ...\]：1 つ目の配列または範囲の対応する要素と掛け合わせる要素を含む 2 つ目の配列または範囲です。省略可。（デフォルトは 配列1 と同じ長さの {1,1,1,...}）
 
 ## 問題
 

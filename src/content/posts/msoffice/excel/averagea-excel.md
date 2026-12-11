@@ -1,22 +1,22 @@
 ---
-title: "AVERAGEA｜空白セル以外の値の平均値"
-slug: "averagea-excel"
-permalink: "/msoffice/function-excel/averagea-excel/"
-pubDate: "2015-06-07T09:00:34+09:00"
-updatedDate: "2021-10-17T20:35:34+09:00"
-firstImage: "/images/uploads/excel/excel-averagea-qes.jpg"
+title: 'AVERAGEA｜空白セル以外の値の平均値'
+slug: 'averagea-excel'
+permalink: '/msoffice/function-excel/averagea-excel/'
+pubDate: '2015-06-07T09:00:34+09:00'
+updatedDate: '2021-10-17T20:35:34+09:00'
+firstImage: '/images/uploads/excel/excel-averagea-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
   title: "\tAVERAGEA｜空白セル以外の平均値【EXCEL】"
-  keywords: "AVERAGEA,平均値,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  keywords: 'AVERAGEA,平均値,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### AVERAGEA(値1、\[値2\], ...)
 
--   値1：平均を算出する1つ目の数値、セル参照、またはセル範囲を指定します。
--   \[値2\], ...：平均を求めるその他の数値、セル参照、またはセル範囲を指定します。引数は最大 255 個まで指定できます。
+- 値1：平均を算出する1つ目の数値、セル参照、またはセル範囲を指定します。
+- \[値2\], ...：平均を求めるその他の数値、セル参照、またはセル範囲を指定します。引数は最大 255 個まで指定できます。
 
 ## 問題
 

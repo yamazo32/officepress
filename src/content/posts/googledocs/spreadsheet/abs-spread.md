@@ -1,23 +1,23 @@
 ---
-title: "ABS｜数値の絶対値を返す"
-slug: "abs-spread"
-permalink: "/googledocs/function-spread/abs-spread/"
-pubDate: "2014-10-20T09:00:47+09:00"
-updatedDate: "2018-04-16T21:08:54+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-abs-qes.jpg"
+title: 'ABS｜数値の絶対値を返す'
+slug: 'abs-spread'
+permalink: '/googledocs/function-spread/abs-spread/'
+pubDate: '2014-10-20T09:00:47+09:00'
+updatedDate: '2018-04-16T21:08:54+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-abs-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "ABS｜数値の絶対値です【スプレッドシート,GoogleDocs】"
-  description: "【スプレットシート関数：abs(値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。"
-  keywords: "ABS,絶対値,スプレッドシート,spreadsheet,googledocs,グーグルドック"
+  title: 'ABS｜数値の絶対値です【スプレッドシート,GoogleDocs】'
+  description: '【スプレットシート関数：abs(値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。'
+  keywords: 'ABS,絶対値,スプレッドシート,spreadsheet,googledocs,グーグルドック'
 ---
 
 ## 構文
@@ -26,7 +26,7 @@ seo:
 
 #### ABS(値)
 
--   値：絶対値を求めたい数値
+- 値：絶対値を求めたい数値
 
 ## 問題
 

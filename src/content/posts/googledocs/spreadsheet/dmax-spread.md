@@ -1,22 +1,22 @@
 ---
-title: "DMAX｜データベースから指定した条件を満たす最大値"
-slug: "dmax-spread"
-permalink: "/googledocs/function-spread/dmax-spread/"
-pubDate: "2014-11-12T09:00:59+09:00"
-updatedDate: "2018-04-03T11:06:58+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-dmax-qes.jpg"
+title: 'DMAX｜データベースから指定した条件を満たす最大値'
+slug: 'dmax-spread'
+permalink: '/googledocs/function-spread/dmax-spread/'
+pubDate: '2014-11-12T09:00:59+09:00'
+updatedDate: '2018-04-03T11:06:58+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-dmax-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "データベース｜spread"
-    slug: "db-spread"
+  - name: 'データベース｜spread'
+    slug: 'db-spread'
 seo:
-  title: "DMAX｜データベースから指定した条件を満たす最大値【スプレッドシート,GoogleDocs】"
-  keywords: "DMAX,最大値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'DMAX｜データベースから指定した条件を満たす最大値【スプレッドシート,GoogleDocs】'
+  keywords: 'DMAX,最大値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### DMAX(データベース, フィールド, 条件)
 
--   データベース：検証するデータを含む配列または範囲で、1 行目に各列の値に対するラベルを含む形式とします。
--   フィールド：抽出して処理する値を含むデータベース内の列を指定します。
-    -   フィールドには、データベースの 1 行目の列見出しと対応するテキスト ラベルか、検証対象の列を示す番号（1 列目の値は 1）を指定します。
--   条件：処理前にデータベースの値をフィルタするためのゼロ以上の条件を含む配列または範囲です。
+- データベース：検証するデータを含む配列または範囲で、1 行目に各列の値に対するラベルを含む形式とします。
+- フィールド：抽出して処理する値を含むデータベース内の列を指定します。
+  - フィールドには、データベースの 1 行目の列見出しと対応するテキスト ラベルか、検証対象の列を示す番号（1 列目の値は 1）を指定します。
+- 条件：処理前にデータベースの値をフィルタするためのゼロ以上の条件を含む配列または範囲です。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "CLEAN｜印刷できない文字を削除"
-slug: "clean-excel"
-permalink: "/msoffice/function-excel/clean-excel/"
-pubDate: "2015-06-12T09:00:43+09:00"
-updatedDate: "2021-10-17T20:33:06+09:00"
-firstImage: "/images/uploads/excel/excel-clean-qes.jpg"
+title: 'CLEAN｜印刷できない文字を削除'
+slug: 'clean-excel'
+permalink: '/msoffice/function-excel/clean-excel/'
+pubDate: '2015-06-12T09:00:43+09:00'
+updatedDate: '2021-10-17T20:33:06+09:00'
+firstImage: '/images/uploads/excel/excel-clean-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
   title: "\tCLEAN｜印刷できない文字を文字列からすべて削除します【EXCEL】"
-  keywords: "CLEAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  keywords: 'CLEAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### CLEAN(文字列)
 
--   文字列：印刷できない文字を削除するワークシートの文字データを指定します。
+- 文字列：印刷できない文字を削除するワークシートの文字データを指定します。
 
 ## 問題
 

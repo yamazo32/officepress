@@ -1,22 +1,22 @@
 ---
-title: "COLUMN｜指定したセルの列番号を取り出す"
-slug: "column"
-permalink: "/libreoffice/function/column/"
-pubDate: "2010-10-11T08:00:04+09:00"
-updatedDate: "2021-10-17T18:53:07+09:00"
-firstImage: "/images/uploads/calc/calc-column-qes.jpg"
+title: 'COLUMN｜指定したセルの列番号を取り出す'
+slug: 'column'
+permalink: '/libreoffice/function/column/'
+pubDate: '2010-10-11T08:00:04+09:00'
+updatedDate: '2021-10-17T18:53:07+09:00'
+firstImage: '/images/uploads/calc/calc-column-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "COLUMN｜指定したセルの列番号を取り出す【LibreOffice,OpenOffice】"
-  keywords: "COLUMN,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'COLUMN｜指定したセルの列番号を取り出す【LibreOffice,OpenOffice】'
+  keywords: 'COLUMN,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -27,7 +27,7 @@ seo:
 
 #### COLUMN(参照)
 
--   参照：列番号を調べるセルまたはセル範囲。 １つのセルを指定することもできます。 参照を指定しない場合は、数式が入力されているセルの列番号が返ります。
+- 参照：列番号を調べるセルまたはセル範囲。 １つのセルを指定することもできます。 参照を指定しない場合は、数式が入力されているセルの列番号が返ります。
 
 ## 問題
 

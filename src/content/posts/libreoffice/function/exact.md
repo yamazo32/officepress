@@ -1,22 +1,22 @@
 ---
-title: "EXACT｜２つの文字列が同一であるか検証"
-slug: "exact"
-permalink: "/libreoffice/function/exact/"
-pubDate: "2010-10-31T09:00:40+09:00"
-updatedDate: "2021-10-17T18:36:01+09:00"
-firstImage: "/images/uploads/calc/calc-exact-qes.jpg"
+title: 'EXACT｜２つの文字列が同一であるか検証'
+slug: 'exact'
+permalink: '/libreoffice/function/exact/'
+pubDate: '2010-10-31T09:00:40+09:00'
+updatedDate: '2021-10-17T18:36:01+09:00'
+firstImage: '/images/uploads/calc/calc-exact-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "EXACT｜２つの文字列が同一であるか検証【LibreOffice,OpenOffice】"
-  keywords: "EXACT,文字列を比較,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'EXACT｜２つの文字列が同一であるか検証【LibreOffice,OpenOffice】'
+  keywords: 'EXACT,文字列を比較,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EXACT(“文字列1“; “文字列2“)
 
--   文字列1：対象となるひとつめの文字列。
--   文字列2：対象となるもうひとつの文字列。
+- 文字列1：対象となるひとつめの文字列。
+- 文字列2：対象となるもうひとつの文字列。
 
 ## 問題
 

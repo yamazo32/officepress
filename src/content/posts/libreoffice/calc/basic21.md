@@ -1,21 +1,21 @@
 ---
-title: "行列の幅・高さの調整"
-slug: "basic21"
-permalink: "/libreoffice/calc/basic21/"
-pubDate: "2010-02-21T09:00:52+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic21-1.jpg"
+title: '行列の幅・高さの調整'
+slug: 'basic21'
+permalink: '/libreoffice/calc/basic21/'
+pubDate: '2010-02-21T09:00:52+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic21-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "行列の幅・高さの調整,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '行列の幅・高さの調整,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>行列の高さ/幅を調整するにはドラックだけではない</p>

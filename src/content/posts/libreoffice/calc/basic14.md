@@ -1,21 +1,21 @@
 ---
-title: "セル内の文字の装飾"
-slug: "basic14"
-permalink: "/libreoffice/calc/basic14/"
-pubDate: "2010-02-14T09:00:58+09:00"
-updatedDate: "2017-03-11T23:24:46+09:00"
-firstImage: "/images/uploads/calc-guide/basic14-1.jpg"
+title: 'セル内の文字の装飾'
+slug: 'basic14'
+permalink: '/libreoffice/calc/basic14/'
+pubDate: '2010-02-14T09:00:58+09:00'
+updatedDate: '2017-03-11T23:24:46+09:00'
+firstImage: '/images/uploads/calc-guide/basic14-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セル内の文字の装飾,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セル内の文字の装飾,calc,libreoffice,カルク,リブレオフィス'
 recommend: 3
 ---
 

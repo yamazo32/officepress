@@ -1,22 +1,22 @@
 ---
-title: "ISEVEN｜指定した値が偶数であるか検証"
-slug: "iseven-spread"
-permalink: "/googledocs/function-spread/iseven-spread/"
-pubDate: "2014-12-01T09:00:58+09:00"
-updatedDate: "2018-04-02T19:48:22+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-iseven-qes.jpg"
+title: 'ISEVEN｜指定した値が偶数であるか検証'
+slug: 'iseven-spread'
+permalink: '/googledocs/function-spread/iseven-spread/'
+pubDate: '2014-12-01T09:00:58+09:00'
+updatedDate: '2018-04-02T19:48:22+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-iseven-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "ISEVEN｜指定した値が偶数であるか検証【スプレッドシート,GoogleDocs】"
-  keywords: "ISEVEN,指定した値が偶数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ISEVEN｜指定した値が偶数であるか検証【スプレッドシート,GoogleDocs】'
+  keywords: 'ISEVEN,指定した値が偶数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISEVEN(値)
 
--   値：偶数であるかを検証する値です。
+- 値：偶数であるかを検証する値です。
 
 ## 問題
 

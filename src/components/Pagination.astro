@@ -14,8 +14,7 @@ const { currentPage, totalPages, getPageUrl } = Astro.props;
 const endSize = 1;
 const midSize = 3;
 
-type PaginationItem =
-  { type: 'page'; page: number } | { type: 'dots'; key: string };
+type PaginationItem = { type: 'page'; page: number } | { type: 'dots'; key: string };
 
 const buildItems = (): PaginationItem[] => {
   if (totalPages <= 1) return [];

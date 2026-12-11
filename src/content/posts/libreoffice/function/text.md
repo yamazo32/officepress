@@ -1,22 +1,22 @@
 ---
-title: "TEXT｜数値を文字列に変換する"
-slug: "text"
-permalink: "/libreoffice/function/text/"
-pubDate: "2011-01-07T09:00:08+09:00"
-updatedDate: "2021-10-17T18:02:16+09:00"
-firstImage: "/images/uploads/calc/calc-text-qes.jpg"
+title: 'TEXT｜数値を文字列に変換する'
+slug: 'text'
+permalink: '/libreoffice/function/text/'
+pubDate: '2011-01-07T09:00:08+09:00'
+updatedDate: '2021-10-17T18:02:16+09:00'
+firstImage: '/images/uploads/calc/calc-text-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
   title: "\tTEXT｜数値を文字列に変換する【LibreOffice,OpenOffice】"
-  keywords: "TEXT,数値を文字列に変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  keywords: 'TEXT,数値を文字列に変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### TEXT(数値, 書式)
 
--   数値：変換される数値。
--   書式：書式を表す文字列。
+- 数値：変換される数値。
+- 書式：書式を表す文字列。
 
 ## 問題
 

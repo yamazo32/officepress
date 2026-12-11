@@ -1,22 +1,22 @@
 ---
-title: "EOMONTH｜起算日の前または後の月の最終日"
-slug: "eomonth"
-permalink: "/libreoffice/function/eomonth/"
-pubDate: "2010-10-29T09:00:14+09:00"
-updatedDate: "2021-10-17T18:36:55+09:00"
-firstImage: "/images/uploads/calc/calc-eomonth-qes.jpg"
+title: 'EOMONTH｜起算日の前または後の月の最終日'
+slug: 'eomonth'
+permalink: '/libreoffice/function/eomonth/'
+pubDate: '2010-10-29T09:00:14+09:00'
+updatedDate: '2021-10-17T18:36:55+09:00'
+firstImage: '/images/uploads/calc/calc-eomonth-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "EOMONTH｜起算日の前または後の月の最終日【LibreOffice,OpenOffice】"
-  keywords: "EOMONTH,数ヵ月後の月末の日付,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'EOMONTH｜起算日の前または後の月の最終日【LibreOffice,OpenOffice】'
+  keywords: 'EOMONTH,数ヵ月後の月末の日付,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EOMONTH(開始日; 月)
 
--   開始日：起算日を表す日付。
--   月：開始日から起算した前または後の月数。
+- 開始日：起算日を表す日付。
+- 月：開始日から起算した前または後の月数。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "DATE｜年月日に対応するシリアル値"
-slug: "date"
-permalink: "/libreoffice/function/date/"
-pubDate: "2010-10-19T09:00:04+09:00"
-updatedDate: "2021-10-17T18:44:34+09:00"
-firstImage: "/images/uploads/calc/calc-date-qes.jpg"
+title: 'DATE｜年月日に対応するシリアル値'
+slug: 'date'
+permalink: '/libreoffice/function/date/'
+pubDate: '2010-10-19T09:00:04+09:00'
+updatedDate: '2021-10-17T18:44:34+09:00'
+firstImage: '/images/uploads/calc/calc-date-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "DATE｜年月日に対応するシリアル値【LibreOffice,OpenOffice】"
-  keywords: "DATE,年月日,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DATE｜年月日に対応するシリアル値【LibreOffice,OpenOffice】'
+  keywords: 'DATE,年月日,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DATE(年; 月; 日)
 
--   年：1583～9957、あるいは0～99（オプションで設定された19××または20××）までの整数です。
--   月：1~12までの月の数値。
--   日：1~31までの月の数値。
+- 年：1583～9957、あるいは0～99（オプションで設定された19××または20××）までの整数です。
+- 月：1~12までの月の数値。
+- 日：1~31までの月の数値。
 
 ## 問題
 

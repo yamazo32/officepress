@@ -13,12 +13,7 @@ interface Props {
   childCategorySlug?: string;
 }
 
-const {
-  heading = 'おすすめ記事',
-  limit = 10,
-  parentCategorySlug,
-  childCategorySlug,
-} = Astro.props;
+const { heading = 'おすすめ記事', limit = 10, parentCategorySlug, childCategorySlug } = Astro.props;
 
 const stripSlashes = (value?: string) => {
   if (!value) return undefined;
@@ -40,28 +35,20 @@ const recommendPosts =
           if (!isRecommended) return false;
 
           if (targetChildSlug) {
-            return (
-              stripSlashes(post.data.childCategory?.slug) === targetChildSlug
-            );
+            return stripSlashes(post.data.childCategory?.slug) === targetChildSlug;
           }
 
           if (targetParentSlug) {
-            return (
-              stripSlashes(post.data.parentCategory?.slug) === targetParentSlug
-            );
+            return stripSlashes(post.data.parentCategory?.slug) === targetParentSlug;
           }
 
           return false;
         })
         .sort((a, b) => {
           const aNum =
-            typeof a.data.recommend === 'number'
-              ? a.data.recommend
-              : Number.POSITIVE_INFINITY;
+            typeof a.data.recommend === 'number' ? a.data.recommend : Number.POSITIVE_INFINITY;
           const bNum =
-            typeof b.data.recommend === 'number'
-              ? b.data.recommend
-              : Number.POSITIVE_INFINITY;
+            typeof b.data.recommend === 'number' ? b.data.recommend : Number.POSITIVE_INFINITY;
 
           if (aNum !== bNum) {
             return aNum - bNum;
@@ -73,8 +60,7 @@ const recommendPosts =
         })
         .slice(0, limit);
 
-const formatDate = (date: Date) =>
-  date.toISOString().slice(0, 10).replace(/-/g, '.');
+const formatDate = (date: Date) => date.toISOString().slice(0, 10).replace(/-/g, '.');
 
 const getSummary = (post: (typeof recommendPosts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -93,10 +79,7 @@ const getSummary = (post: (typeof recommendPosts)[number]): string => {
         const displayDate = post.data.updatedDate ?? post.data.pubDate;
         const thumb = toThumb150Src(post.data.firstImage);
         const cat = post.data.childCategory ?? post.data.parentCategory;
-        const categoryUrl = getCategoryUrl(
-          post.data.parentCategory,
-          post.data.childCategory,
-        );
+        const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
         const tag = post.data.tags?.[0];
         const summary = getSummary(post);
 
@@ -109,8 +92,7 @@ const getSummary = (post: (typeof recommendPosts)[number]): string => {
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
-                {formatDate(displayDate)}
+                <i class="fas fa-sync-alt" aria-hidden="true"></i> {formatDate(displayDate)}
               </p>
               <h3 class="entry-title">
                 <a href={withBase(post.data.permalink)}>{post.data.title}</a>
@@ -133,10 +115,7 @@ const getSummary = (post: (typeof recommendPosts)[number]): string => {
                 {tag && (
                   <>
                     <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
-                    <a
-                      href={withBase(`/tag/${stripSlashes(tag.slug)}/`)}
-                      rel="tag"
-                    >
+                    <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
                       {tag.name}
                     </a>
                   </>

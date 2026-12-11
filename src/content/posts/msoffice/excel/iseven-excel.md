@@ -1,22 +1,22 @@
 ---
-title: "ISEVEN｜指定した値が偶数であるか検証"
-slug: "iseven-excel"
-permalink: "/msoffice/function-excel/iseven-excel/"
-pubDate: "2015-07-17T09:00:14+09:00"
-updatedDate: "2021-10-17T20:02:44+09:00"
-firstImage: "/images/uploads/excel/excel-iseven-qes.jpg"
+title: 'ISEVEN｜指定した値が偶数であるか検証'
+slug: 'iseven-excel'
+permalink: '/msoffice/function-excel/iseven-excel/'
+pubDate: '2015-07-17T09:00:14+09:00'
+updatedDate: '2021-10-17T20:02:44+09:00'
+firstImage: '/images/uploads/excel/excel-iseven-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "情報｜excel"
-    slug: "information-excel"
+  - name: '情報｜excel'
+    slug: 'information-excel'
 seo:
-  title: "ISEVEN｜指定した値が偶数であるか検証【EXCEL】"
-  keywords: "ISEVEN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ISEVEN｜指定した値が偶数であるか検証【EXCEL】'
+  keywords: 'ISEVEN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISEVEN(テストの対象)
 
--   テストの対象：偶数であるかを検証する値です。
+- テストの対象：偶数であるかを検証する値です。
 
 ## 問題
 

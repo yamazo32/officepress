@@ -1,22 +1,22 @@
 ---
-title: "TODAY()｜現在の日付の表示"
-slug: "today-excel"
-permalink: "/msoffice/function-excel/today-excel/"
-pubDate: "2015-09-10T09:09:11+09:00"
-updatedDate: "2021-10-17T19:30:28+09:00"
-firstImage: "/images/uploads/excel/excel-today-qes.jpg"
+title: 'TODAY()｜現在の日付の表示'
+slug: 'today-excel'
+permalink: '/msoffice/function-excel/today-excel/'
+pubDate: '2015-09-10T09:09:11+09:00'
+updatedDate: '2021-10-17T19:30:28+09:00'
+firstImage: '/images/uploads/excel/excel-today-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "TODAY()｜現在の日付の表示【Excel】"
-  keywords: "TODAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'TODAY()｜現在の日付の表示【Excel】'
+  keywords: 'TODAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TODAY()
 
--   引数は必要ない
+- 引数は必要ない
 
 ## 問題
 

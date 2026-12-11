@@ -1,22 +1,22 @@
 ---
-title: "MID｜文字列の位置を指定し、指定した文字数だけ取り出す"
-slug: "mid-excel"
-permalink: "/msoffice/function-excel/mid-excel/"
-pubDate: "2015-08-01T09:00:05+09:00"
-updatedDate: "2021-10-17T19:54:59+09:00"
-firstImage: "/images/uploads/excel/excel-mid-qes.jpg"
+title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す'
+slug: 'mid-excel'
+permalink: '/msoffice/function-excel/mid-excel/'
+pubDate: '2015-08-01T09:00:05+09:00'
+updatedDate: '2021-10-17T19:54:59+09:00'
+firstImage: '/images/uploads/excel/excel-mid-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "MID｜文字列の位置を指定し、指定した文字数だけ取り出す【Excel】"
-  keywords: "MID,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す【Excel】'
+  keywords: 'MID,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### MID(文字列, 開始位置, 文字数)
 
--   文字列：取り出す文字を含む文字列を指定します。
--   開始位置：文字列から取り出す先頭文字の位置を数値で指定します。 文字列の先頭文字の位置が 1 になります。
--   文字数：取り出す文字数を指定します。
+- 文字列：取り出す文字を含む文字列を指定します。
+- 開始位置：文字列から取り出す先頭文字の位置を数値で指定します。 文字列の先頭文字の位置が 1 になります。
+- 文字数：取り出す文字数を指定します。
 
 ## 問題
 

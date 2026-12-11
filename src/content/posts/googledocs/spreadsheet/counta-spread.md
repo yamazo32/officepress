@@ -1,22 +1,22 @@
 ---
-title: "COUNTA｜空白でないセルの個数"
-slug: "counta-spread"
-permalink: "/googledocs/function-spread/counta-spread/"
-pubDate: "2014-11-02T09:00:31+09:00"
-updatedDate: "2018-04-04T16:34:35+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-counta-qes.jpg"
+title: 'COUNTA｜空白でないセルの個数'
+slug: 'counta-spread'
+permalink: '/googledocs/function-spread/counta-spread/'
+pubDate: '2014-11-02T09:00:31+09:00'
+updatedDate: '2018-04-04T16:34:35+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-counta-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "COUNTA｜空白でないセルの個数【スプレッドシート,GoogleDocs】"
-  keywords: "COUNTA,データセット,個数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'COUNTA｜空白でないセルの個数【スプレッドシート,GoogleDocs】'
+  keywords: 'COUNTA,データセット,個数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 recommend: 3
 ---
 
@@ -26,8 +26,8 @@ recommend: 3
 
 #### COUNTA(値1, \[値2, ...\])
 
--   値1：個数を数える最初の値または範囲です。
--   \[値2, ...\]：個数を数える追加の値または範囲です。
+- 値1：個数を数える最初の値または範囲です。
+- \[値2, ...\]：個数を数える追加の値または範囲です。
 
 ## 問題
 

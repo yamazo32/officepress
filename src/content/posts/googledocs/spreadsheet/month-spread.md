@@ -1,22 +1,22 @@
 ---
-title: "MONTH｜指定された日付に対応する「月」"
-slug: "month-spread"
-permalink: "/googledocs/function-spread/month-spread/"
-pubDate: "2014-12-20T09:00:23+09:00"
-updatedDate: "2018-04-04T20:18:29+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-month-qes.jpg"
+title: 'MONTH｜指定された日付に対応する「月」'
+slug: 'month-spread'
+permalink: '/googledocs/function-spread/month-spread/'
+pubDate: '2014-12-20T09:00:23+09:00'
+updatedDate: '2018-04-04T20:18:29+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-month-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "MONTH｜その月の指定された日付に対応する月【スプレッドシート,GoogleDocs】"
-  keywords: "MONTH,月,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'MONTH｜その月の指定された日付に対応する月【スプレッドシート,GoogleDocs】'
+  keywords: 'MONTH,月,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MONTH(日付)
 
--   日付：月の抽出元となる日付です。日付を含むセルへの参照、日付の種類を返す関数、または数値を指定する必要があります。
+- 日付：月の抽出元となる日付です。日付を含むセルへの参照、日付の種類を返す関数、または数値を指定する必要があります。
 
 ## 問題
 

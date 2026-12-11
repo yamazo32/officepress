@@ -1,21 +1,21 @@
 ---
-title: "印刷範囲の設定"
-slug: "basic35"
-permalink: "/libreoffice/calc/basic35/"
-pubDate: "2010-03-07T09:00:49+09:00"
-updatedDate: "2017-03-11T23:24:22+09:00"
-firstImage: "/images/uploads/calc-guide/basic35-1.jpg"
+title: '印刷範囲の設定'
+slug: 'basic35'
+permalink: '/libreoffice/calc/basic35/'
+pubDate: '2010-03-07T09:00:49+09:00'
+updatedDate: '2017-03-11T23:24:22+09:00'
+firstImage: '/images/uploads/calc-guide/basic35-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "印刷範囲の設定,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '印刷範囲の設定,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>必要な部分のみを印刷できる印刷範囲指定。</p>

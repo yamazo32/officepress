@@ -1,22 +1,22 @@
 ---
-title: "HOUR｜指定された時刻に対する「時」"
-slug: "hour-excel"
-permalink: "/msoffice/function-excel/hour-excel/"
-pubDate: "2015-07-10T09:00:02+09:00"
-updatedDate: "2021-10-17T20:12:40+09:00"
-firstImage: "/images/uploads/excel/excel-hour-qes.jpg"
+title: 'HOUR｜指定された時刻に対する「時」'
+slug: 'hour-excel'
+permalink: '/msoffice/function-excel/hour-excel/'
+pubDate: '2015-07-10T09:00:02+09:00'
+updatedDate: '2021-10-17T20:12:40+09:00'
+firstImage: '/images/uploads/excel/excel-hour-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "HOUR｜指定された時刻に対する「時」【EXCEL】"
-  keywords: "HOUR,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'HOUR｜指定された時刻に対する「時」【EXCEL】'
+  keywords: 'HOUR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### HOUR(シリアル値)
 
--   シリアル値：時間のシリアル値。
+- シリアル値：時間のシリアル値。
 
 ## 問題
 

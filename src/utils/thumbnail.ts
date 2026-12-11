@@ -15,11 +15,7 @@ export function toThumb150Src(src?: string): string {
   }
 
   // public/ 配下にある前提での存在確認
-  const publicFile = path.join(
-    process.cwd(),
-    'public',
-    thumbCleanPath.replace(/^\/+/, ''),
-  );
+  const publicFile = path.join(process.cwd(), 'public', thumbCleanPath.replace(/^\/+/, ''));
 
   if (fs.existsSync(publicFile)) {
     return withBase(`${thumbCleanPath}${query ? `?${query}` : ''}`);

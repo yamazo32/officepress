@@ -1,22 +1,22 @@
 ---
-title: "DAY｜指定された日付に対応する「日」"
-slug: "day-excel"
-permalink: "/msoffice/function-excel/day-excel/"
-pubDate: "2015-06-23T09:00:01+09:00"
-updatedDate: "2021-10-17T20:26:48+09:00"
-firstImage: "/images/uploads/excel/excel-day-qes.jpg"
+title: 'DAY｜指定された日付に対応する「日」'
+slug: 'day-excel'
+permalink: '/msoffice/function-excel/day-excel/'
+pubDate: '2015-06-23T09:00:01+09:00'
+updatedDate: '2021-10-17T20:26:48+09:00'
+firstImage: '/images/uploads/excel/excel-day-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "DAY｜指定された日付に対応する「日」【EXCEL】"
-  keywords: "DAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DAY｜指定された日付に対応する「日」【EXCEL】'
+  keywords: 'DAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### DAY(シリアル値)
 
--   シリアル値：検索する日付を指定します。日付は、DATE 関数を使って入力するか、他の数式または他の関数の結果を指定します。
+- シリアル値：検索する日付を指定します。日付は、DATE 関数を使って入力するか、他の数式または他の関数の結果を指定します。
 
 ## 問題
 

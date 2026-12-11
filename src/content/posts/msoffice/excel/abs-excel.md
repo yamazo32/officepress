@@ -1,23 +1,23 @@
 ---
-title: "ABS｜数値の絶対値を返す"
-slug: "abs-excel"
-permalink: "/msoffice/function-excel/abs-excel/"
-pubDate: "2015-06-03T09:00:17+09:00"
-updatedDate: "2021-10-17T20:37:26+09:00"
-firstImage: "/images/uploads/excel/excel-abs-qes.jpg"
+title: 'ABS｜数値の絶対値を返す'
+slug: 'abs-excel'
+permalink: '/msoffice/function-excel/abs-excel/'
+pubDate: '2015-06-03T09:00:17+09:00'
+updatedDate: '2021-10-17T20:37:26+09:00'
+firstImage: '/images/uploads/excel/excel-abs-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "ABS|数値の絶対値を返す【EXCEL】"
-  description: "【エクセル関数：abs(数値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。"
-  keywords: "ABS,絶対値,excel,エクセル,microsoftoffice,マイクロソフトオフィス"
+  title: 'ABS|数値の絶対値を返す【EXCEL】'
+  description: '【エクセル関数：abs(数値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。'
+  keywords: 'ABS,絶対値,excel,エクセル,microsoftoffice,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -26,7 +26,7 @@ seo:
 
 #### ABS(数値)
 
--   数値：絶対値を求めたい数値
+- 数値：絶対値を求めたい数値
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "VALUE｜文字列を数値に変換する"
-slug: "value-excel"
-permalink: "/msoffice/function-excel/value-excel/"
-pubDate: "2015-09-15T09:00:23+09:00"
-updatedDate: "2021-10-17T19:28:22+09:00"
-firstImage: "/images/uploads/excel/excel-value-qes.jpg"
+title: 'VALUE｜文字列を数値に変換する'
+slug: 'value-excel'
+permalink: '/msoffice/function-excel/value-excel/'
+pubDate: '2015-09-15T09:00:23+09:00'
+updatedDate: '2021-10-17T19:28:22+09:00'
+firstImage: '/images/uploads/excel/excel-value-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "VALUE｜文字列を数値に変換する【Excel】"
-  keywords: "VALUE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'VALUE｜文字列を数値に変換する【Excel】'
+  keywords: 'VALUE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### VALUE(文字列)
 
--   文字列：文字列を半角の二重引用符 (") で囲んで指定するか、または変換する文字列を含むセル参照を指定します。
+- 文字列：文字列を半角の二重引用符 (") で囲んで指定するか、または変換する文字列を含むセル参照を指定します。
 
 ## 問題
 

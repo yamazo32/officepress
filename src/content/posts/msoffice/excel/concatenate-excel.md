@@ -1,22 +1,22 @@
 ---
-title: "CONCATENATE｜文字列を結合し1つにまとめる"
-slug: "concatenate-excel"
-permalink: "/msoffice/function-excel/concatenate-excel/"
-pubDate: "2015-06-15T09:00:55+09:00"
-updatedDate: "2021-10-17T20:31:36+09:00"
-firstImage: "/images/uploads/excel/excel-concatenate-qes.jpg"
+title: 'CONCATENATE｜文字列を結合し1つにまとめる'
+slug: 'concatenate-excel'
+permalink: '/msoffice/function-excel/concatenate-excel/'
+pubDate: '2015-06-15T09:00:55+09:00'
+updatedDate: '2021-10-17T20:31:36+09:00'
+firstImage: '/images/uploads/excel/excel-concatenate-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "CONCATENATE｜文字列を結合し1つにまとめる【EXCEL】"
-  keywords: "CONCATENATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'CONCATENATE｜文字列を結合し1つにまとめる【EXCEL】'
+  keywords: 'CONCATENATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### CONCATENATE(文字列1, \[文字列2\], ...)
 
--   文字列1：結合対象となる 1 つ目の文字列。
--   \[文字列2\]：追加の文字列項目です。最大 255 項目まで追加できます。
+- 文字列1：結合対象となる 1 つ目の文字列。
+- \[文字列2\]：追加の文字列項目です。最大 255 項目まで追加できます。
 
 ## 問題
 

@@ -1,21 +1,21 @@
 ---
-title: "セルのコピー・貼り付け・切り取り"
-slug: "basic18"
-permalink: "/libreoffice/calc/basic18/"
-pubDate: "2010-02-18T09:00:56+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic18-1.gif"
+title: 'セルのコピー・貼り付け・切り取り'
+slug: 'basic18'
+permalink: '/libreoffice/calc/basic18/'
+pubDate: '2010-02-18T09:00:56+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic18-1.gif'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セルのコピー・貼り付け・切り取り,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セルのコピー・貼り付け・切り取り,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>俗にいう「コピペ」<br>

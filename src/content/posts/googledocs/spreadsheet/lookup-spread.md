@@ -1,22 +1,22 @@
 ---
-title: "LOOKUP｜範囲から値を検索します"
-slug: "lookup-spread"
-permalink: "/googledocs/function-spread/lookup-spread/"
-pubDate: "2014-12-10T09:00:42+09:00"
-updatedDate: "2018-04-04T20:02:38+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-lookup-qes.jpg"
+title: 'LOOKUP｜範囲から値を検索します'
+slug: 'lookup-spread'
+permalink: '/googledocs/function-spread/lookup-spread/'
+pubDate: '2014-12-10T09:00:42+09:00'
+updatedDate: '2018-04-04T20:02:38+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-lookup-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "参照｜spread"
-    slug: "reference-spread"
+  - name: '参照｜spread'
+    slug: 'reference-spread'
 seo:
-  title: "LOOKUP｜値を検索します【スプレッドシート,GoogleDocs】"
-  keywords: "LOOKUP,検索,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LOOKUP｜値を検索します【スプレッドシート,GoogleDocs】'
+  keywords: 'LOOKUP,検索,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### LOOKUP(検索キー, 検索範囲|検索結果配列, \[結果範囲\])
 
--   検索キー：検索する値です（42、"猫"、I24 など）。
--   検索範囲|検索結果配列：検索対象の範囲です。範囲の先頭行で検索キーで指定したキーを検索します。
--   \[結果範囲\]：結果を返す行の範囲です。
+- 検索キー：検索する値です（42、"猫"、I24 など）。
+- 検索範囲|検索結果配列：検索対象の範囲です。範囲の先頭行で検索キーで指定したキーを検索します。
+- \[結果範囲\]：結果を返す行の範囲です。
 
 ## 問題
 

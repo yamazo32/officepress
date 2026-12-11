@@ -1,22 +1,22 @@
 ---
-title: "ISODD｜指定した値が奇数であるか検証"
-slug: "isodd-spread"
-permalink: "/googledocs/function-spread/isodd-spread/"
-pubDate: "2014-12-03T09:00:52+09:00"
-updatedDate: "2018-04-02T19:50:38+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-isodd-qes.jpg"
+title: 'ISODD｜指定した値が奇数であるか検証'
+slug: 'isodd-spread'
+permalink: '/googledocs/function-spread/isodd-spread/'
+pubDate: '2014-12-03T09:00:52+09:00'
+updatedDate: '2018-04-02T19:50:38+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-isodd-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "ISODD｜指定した値が奇数であるか検証【スプレッドシート,GoogleDocs】"
-  keywords: "ISODD,指定した値が奇数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ISODD｜指定した値が奇数であるか検証【スプレッドシート,GoogleDocs】'
+  keywords: 'ISODD,指定した値が奇数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISODD(値)
 
--   値：奇数であるかを検証する値です。
+- 値：奇数であるかを検証する値です。
 
 ## 問題
 

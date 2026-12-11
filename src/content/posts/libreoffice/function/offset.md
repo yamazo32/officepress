@@ -1,22 +1,22 @@
 ---
-title: "OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照"
-slug: "offset"
-permalink: "/libreoffice/function/offset/"
-pubDate: "2010-12-09T09:00:03+09:00"
-updatedDate: "2021-10-17T18:18:46+09:00"
-firstImage: "/images/uploads/calc/calc-offset-qes.jpg"
+title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照'
+slug: 'offset'
+permalink: '/libreoffice/function/offset/'
+pubDate: '2010-12-09T09:00:03+09:00'
+updatedDate: '2021-10-17T18:18:46+09:00'
+firstImage: '/images/uploads/calc/calc-offset-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【LibreOffice,OpenOffice】"
-  keywords: "OFFSET,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【LibreOffice,OpenOffice】'
+  keywords: 'OFFSET,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,11 +25,11 @@ seo:
 
 #### OFFSET(参照; 行数; 列数; 縦; 横)
 
--   参照：このセルまたはセル範囲から行列数を数えます。
--   行数：参照のセルから上下方向に数える行数。
--   列数：参照のセルから左右方向に数えるれる列数。
--   縦：求めるセル範囲の行数。
--   横：求めるセル範囲の列数。
+- 参照：このセルまたはセル範囲から行列数を数えます。
+- 行数：参照のセルから上下方向に数える行数。
+- 列数：参照のセルから左右方向に数えるれる列数。
+- 縦：求めるセル範囲の行数。
+- 横：求めるセル範囲の列数。
 
 引数行数と列数は、ゼロまたは負の開始行または列にならないようにします。 引数縦と幅は、ゼロまたは負の行または列数にならないようにします。
 

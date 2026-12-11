@@ -1,22 +1,22 @@
 ---
-title: "WEEKDAY｜指定した日付に対応する曜日"
-slug: "weekday"
-permalink: "/libreoffice/function/weekday/"
-pubDate: "2011-01-15T09:00:20+09:00"
-updatedDate: "2021-10-17T17:58:06+09:00"
-firstImage: "/images/uploads/calc/calc-weekday-qes.jpg"
+title: 'WEEKDAY｜指定した日付に対応する曜日'
+slug: 'weekday'
+permalink: '/libreoffice/function/weekday/'
+pubDate: '2011-01-15T09:00:20+09:00'
+updatedDate: '2021-10-17T17:58:06+09:00'
+firstImage: '/images/uploads/calc/calc-weekday-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "WEEKDAY｜指定した日付に対応する曜日【LibreOffice,OpenOffice】"
-  keywords: "WEEKDAY,日付から曜日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'WEEKDAY｜指定した日付に対応する曜日【LibreOffice,OpenOffice】'
+  keywords: 'WEEKDAY,日付から曜日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,11 +25,11 @@ seo:
 
 #### WEEKDAY(数値;タイプ)
 
--   数値：日付のシリアル値。
--   タイプ：曜日の初めを決め算出方法を定めます。
-    1.  タイプ = 1 の場合、曜日は日曜から数えられます。
-    2.  タイプ = 2 の場合、曜日は月曜 = 1 から数えられます。
-    3.  タイプ = 3 の場合、曜日は月曜 = 0 から数えられます。
+- 数値：日付のシリアル値。
+- タイプ：曜日の初めを決め算出方法を定めます。
+  1.  タイプ = 1 の場合、曜日は日曜から数えられます。
+  2.  タイプ = 2 の場合、曜日は月曜 = 1 から数えられます。
+  3.  タイプ = 3 の場合、曜日は月曜 = 0 から数えられます。
 
 ## 問題
 

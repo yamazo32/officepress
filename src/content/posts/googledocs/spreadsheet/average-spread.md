@@ -1,22 +1,22 @@
 ---
-title: "AVERAGE｜数値の平均値"
-slug: "average-spread"
-permalink: "/googledocs/function-spread/average-spread/"
-pubDate: "2014-10-24T09:00:23+09:00"
-updatedDate: "2018-04-04T15:26:40+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-average-qes.jpg"
+title: 'AVERAGE｜数値の平均値'
+slug: 'average-spread'
+permalink: '/googledocs/function-spread/average-spread/'
+pubDate: '2014-10-24T09:00:23+09:00'
+updatedDate: '2018-04-04T15:26:40+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-average-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "AVERAGE｜データセット内のテキスト以外の値の平均値【スプレッドシート,GoogleDocs】"
-  keywords: "AVERAGE,平均値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'AVERAGE｜データセット内のテキスト以外の値の平均値【スプレッドシート,GoogleDocs】'
+  keywords: 'AVERAGE,平均値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 recommend: 5
 ---
 
@@ -26,8 +26,8 @@ recommend: 5
 
 #### AVERAGE(値1, \[値2, ...\])
 
--   値1：平均値の計算対象となる最初の値または範囲です。
--   \[値2, ...\]：平均値の計算対象となる追加の値または範囲です。
+- 値1：平均値の計算対象となる最初の値または範囲です。
+- \[値2, ...\]：平均値の計算対象となる追加の値または範囲です。
 
 ## 問題
 

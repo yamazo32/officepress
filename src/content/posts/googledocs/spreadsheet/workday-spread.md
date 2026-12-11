@@ -1,22 +1,22 @@
 ---
-title: "WORKDAY｜開始日からの就業日数"
-slug: "workday-spread"
-permalink: "/googledocs/function-spread/workday-spread/"
-pubDate: "2015-02-02T09:00:30+09:00"
-updatedDate: "2018-04-04T20:48:50+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-workday-qes.jpg"
+title: 'WORKDAY｜開始日からの就業日数'
+slug: 'workday-spread'
+permalink: '/googledocs/function-spread/workday-spread/'
+pubDate: '2015-02-02T09:00:30+09:00'
+updatedDate: '2018-04-04T20:48:50+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-workday-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "WORKDAY｜開始日からの就業日数【スプレッドシート,GoogleDocs】"
-  keywords: "WORKDAY,開始日からの就業日数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'WORKDAY｜開始日からの就業日数【スプレッドシート,GoogleDocs】'
+  keywords: 'WORKDAY,開始日からの就業日数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### WORKDAY(開始日, 日数, \[祝日\])
 
--   開始日：数え始める最初の日付です。
--   日数：開始日以降の就業日数です。この値が負の場合、開始日から遡って数えます。
--   \[祝日\]：祝日とみなす日付を含む範囲または配列定数です。
+- 開始日：数え始める最初の日付です。
+- 日数：開始日以降の就業日数です。この値が負の場合、開始日から遡って数えます。
+- \[祝日\]：祝日とみなす日付を含む範囲または配列定数です。
 
 ## 問題
 

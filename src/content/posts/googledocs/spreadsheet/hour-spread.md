@@ -1,22 +1,22 @@
 ---
-title: "HOUR｜指定された時刻に対する「時」"
-slug: "hour-spread"
-permalink: "/googledocs/function-spread/hour-spread/"
-pubDate: "2014-11-24T09:00:39+09:00"
-updatedDate: "2018-04-05T12:25:09+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-hour-qes.jpg"
+title: 'HOUR｜指定された時刻に対する「時」'
+slug: 'hour-spread'
+permalink: '/googledocs/function-spread/hour-spread/'
+pubDate: '2014-11-24T09:00:39+09:00'
+updatedDate: '2018-04-05T12:25:09+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-hour-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "HOUR｜指定された時刻に対する「時」【スプレッドシート,GoogleDocs】"
-  keywords: "HOUR,指定された時刻の時,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'HOUR｜指定された時刻に対する「時」【スプレッドシート,GoogleDocs】'
+  keywords: 'HOUR,指定された時刻の時,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### HOUR(時刻)
 
--   時刻：時間のシリアル値。
+- 時刻：時間のシリアル値。
 
 ## 問題
 

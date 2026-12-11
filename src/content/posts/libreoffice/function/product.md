@@ -1,22 +1,22 @@
 ---
-title: "PRODUCT｜指定した数値の積"
-slug: "product"
-permalink: "/libreoffice/function/product/"
-pubDate: "2010-12-14T09:00:15+09:00"
-updatedDate: "2021-10-17T18:16:24+09:00"
-firstImage: "/images/uploads/calc/calc-product-qes.jpg"
+title: 'PRODUCT｜指定した数値の積'
+slug: 'product'
+permalink: '/libreoffice/function/product/'
+pubDate: '2010-12-14T09:00:15+09:00'
+updatedDate: '2021-10-17T18:16:24+09:00'
+firstImage: '/images/uploads/calc/calc-product-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "PRODUCT｜指定した数値の積【LibreOffice,OpenOffice】"
-  keywords: "PRODUCT,積,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'PRODUCT｜指定した数値の積【LibreOffice,OpenOffice】'
+  keywords: 'PRODUCT,積,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### PRODUCT(数値1; 数値2; …; 数値30)
 
--   数値1から数値30：積を求める1～30個の引数。
+- 数値1から数値30：積を求める1～30個の引数。
 
 ## 問題
 

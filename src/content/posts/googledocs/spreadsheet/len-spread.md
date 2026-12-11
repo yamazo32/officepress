@@ -1,22 +1,22 @@
 ---
-title: "LEN｜文字列の長さを求める"
-slug: "len-spread"
-permalink: "/googledocs/function-spread/len-spread/"
-pubDate: "2014-12-07T09:00:08+09:00"
-updatedDate: "2018-04-04T19:59:54+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-len-qes.jpg"
+title: 'LEN｜文字列の長さを求める'
+slug: 'len-spread'
+permalink: '/googledocs/function-spread/len-spread/'
+pubDate: '2014-12-07T09:00:08+09:00'
+updatedDate: '2018-04-04T19:59:54+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-len-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "LEN｜文字列の長さ【スプレッドシート,GoogleDocs】"
-  keywords: "LEN,文字列の長さ,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LEN｜文字列の長さ【スプレッドシート,GoogleDocs】'
+  keywords: 'LEN,文字列の長さ,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LEN(テキスト)
 
--   テキスト：長さが返される文字列です。
+- テキスト：長さが返される文字列です。
 
 ※空白文字や非印刷可能な文字も含めたすべての文字をカウントします。
 

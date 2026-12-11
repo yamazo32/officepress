@@ -1,22 +1,22 @@
 ---
-title: "EXACT｜２つの文字列が同一であるか検証"
-slug: "exact-spread"
-permalink: "/googledocs/function-spread/exact-spread/"
-pubDate: "2014-11-17T09:00:11+09:00"
-updatedDate: "2018-04-02T18:29:41+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-exact-qes.jpg"
+title: 'EXACT｜２つの文字列が同一であるか検証'
+slug: 'exact-spread'
+permalink: '/googledocs/function-spread/exact-spread/'
+pubDate: '2014-11-17T09:00:11+09:00'
+updatedDate: '2018-04-02T18:29:41+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-exact-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "EXACT｜２つの文字列が同一であるか検証【スプレッドシート,GoogleDocs】"
-  keywords: "EXACT,同一,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'EXACT｜２つの文字列が同一であるか検証【スプレッドシート,GoogleDocs】'
+  keywords: 'EXACT,同一,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EXACT(文字列1, 文字列2)
 
--   文字列1：比較する 1 つ目の文字列です。
--   文字列2：比較する 2 つ目の文字列です。
+- 文字列1：比較する 1 つ目の文字列です。
+- 文字列2：比較する 2 つ目の文字列です。
 
 ## 問題
 

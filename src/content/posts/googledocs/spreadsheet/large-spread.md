@@ -1,22 +1,22 @@
 ---
-title: "LARGE｜指定されたデータの中でN番目に大きい要素"
-slug: "large-spread"
-permalink: "/googledocs/function-spread/large-spread/"
-pubDate: "2014-12-05T09:00:41+09:00"
-updatedDate: "2018-04-05T13:15:03+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-large-qes.jpg"
+title: 'LARGE｜指定されたデータの中でN番目に大きい要素'
+slug: 'large-spread'
+permalink: '/googledocs/function-spread/large-spread/'
+pubDate: '2014-12-05T09:00:41+09:00'
+updatedDate: '2018-04-05T13:15:03+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-large-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "LARGE｜データセット内でN番目に大きい要素【スプレッドシート,GoogleDocs】"
-  keywords: "LARGE,データセット,大きい要素,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LARGE｜データセット内でN番目に大きい要素【スプレッドシート,GoogleDocs】'
+  keywords: 'LARGE,データセット,大きい要素,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LARGE(データ, n)
 
--   データ：データが入力されているセル範囲。
--   n：大きい方から数えたときの順位。
+- データ：データが入力されているセル範囲。
+- n：大きい方から数えたときの順位。
 
 ## 問題
 

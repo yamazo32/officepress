@@ -1,22 +1,22 @@
 ---
-title: "HLOOKUP｜検索条件に対応する値を返す（横方向）"
-slug: "hlookup-spread"
-permalink: "/googledocs/function-spread/hlookup-spread/"
-pubDate: "2014-11-23T09:00:43+09:00"
-updatedDate: "2018-04-04T19:02:07+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-hlookup-qes.jpg"
+title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）'
+slug: 'hlookup-spread'
+permalink: '/googledocs/function-spread/hlookup-spread/'
+pubDate: '2014-11-23T09:00:43+09:00'
+updatedDate: '2018-04-04T19:02:07+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-hlookup-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "参照｜spread"
-    slug: "reference-spread"
+  - name: '参照｜spread'
+    slug: 'reference-spread'
 seo:
-  title: "HLOOKUP｜検索条件に対応する値を返す（横方向）【スプレッドシート,GoogleDocs】"
-  keywords: "HLOOKUP,水平方向の検索,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【スプレッドシート,GoogleDocs】'
+  keywords: 'HLOOKUP,水平方向の検索,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### HLOOKUP(検索キー, 範囲, 番号, \[並べ替え済み\])
 
--   検索キー：検索する値です（42、"猫"、I24 など）。
--   範囲：検索対象の範囲です。範囲の先頭行で検索キーで指定したキーを検索します。
--   番号：値を返す行の番号です。範囲の先頭行を 1 とします。
--   \[並べ替え済み\]：検索する行（指定した範囲の先頭行）が並べ替え済みであるかを指定します。 （デフォルトは TRUE）
+- 検索キー：検索する値です（42、"猫"、I24 など）。
+- 範囲：検索対象の範囲です。範囲の先頭行で検索キーで指定したキーを検索します。
+- 番号：値を返す行の番号です。範囲の先頭行を 1 とします。
+- \[並べ替え済み\]：検索する行（指定した範囲の先頭行）が並べ替え済みであるかを指定します。 （デフォルトは TRUE）
 
 ## 問題
 

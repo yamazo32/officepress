@@ -1,22 +1,22 @@
 ---
-title: "SIN｜ラジアンで指定した角度の正弦値"
-slug: "sin"
-permalink: "/libreoffice/function/sin/"
-pubDate: "2010-12-29T09:00:44+09:00"
-updatedDate: "2021-10-17T19:14:53+09:00"
-firstImage: "/images/uploads/calc/calc-sin-qes.jpg"
+title: 'SIN｜ラジアンで指定した角度の正弦値'
+slug: 'sin'
+permalink: '/libreoffice/function/sin/'
+pubDate: '2010-12-29T09:00:44+09:00'
+updatedDate: '2021-10-17T19:14:53+09:00'
+firstImage: '/images/uploads/calc/calc-sin-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "SIN｜ラジアンで指定した角度の正弦値【LibreOffice,OpenOffice】"
-  keywords: "SIN,指定した角度の正弦値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SIN｜ラジアンで指定した角度の正弦値【LibreOffice,OpenOffice】'
+  keywords: 'SIN,指定した角度の正弦値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SIN(数値)
 
--   数値：角度をラジアンで指定します。
+- 数値：角度をラジアンで指定します。
 
 <span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

@@ -1,22 +1,22 @@
 ---
-title: "WORKDAY｜開始日からの就業日数"
-slug: "workday-excel"
-permalink: "/msoffice/function-excel/workday-excel/"
-pubDate: "2015-09-19T09:00:00+09:00"
-updatedDate: "2021-10-17T19:26:32+09:00"
-firstImage: "/images/uploads/excel/excel-workday-qes.jpg"
+title: 'WORKDAY｜開始日からの就業日数'
+slug: 'workday-excel'
+permalink: '/msoffice/function-excel/workday-excel/'
+pubDate: '2015-09-19T09:00:00+09:00'
+updatedDate: '2021-10-17T19:26:32+09:00'
+firstImage: '/images/uploads/excel/excel-workday-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "WORKDAY｜開始日からの就業日数【Excel】"
-  keywords: "WORKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'WORKDAY｜開始日からの就業日数【Excel】'
+  keywords: 'WORKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### WORKDAY(開始日, 日数, \[祝日\])
 
--   開始日：起算日を表す日付を指定します。
--   日数：開始日から起算して、週末や祭日を除く週日の日数を指定します。
--   \[祝日\]：国民の祝日や夏期休暇など、稼働日数の計算から除外する日付のリストを指定します。
+- 開始日：起算日を表す日付を指定します。
+- 日数：開始日から起算して、週末や祭日を除く週日の日数を指定します。
+- \[祝日\]：国民の祝日や夏期休暇など、稼働日数の計算から除外する日付のリストを指定します。
 
 ## 問題
 

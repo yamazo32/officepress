@@ -1,22 +1,22 @@
 ---
-title: "PI()｜円周率の値を返す"
-slug: "pi"
-permalink: "/libreoffice/function/pi/"
-pubDate: "2010-12-12T09:00:33+09:00"
-updatedDate: "2021-10-17T18:17:23+09:00"
-firstImage: "/images/uploads/calc/calc-pi-qes.jpg"
+title: 'PI()｜円周率の値を返す'
+slug: 'pi'
+permalink: '/libreoffice/function/pi/'
+pubDate: '2010-12-12T09:00:33+09:00'
+updatedDate: '2021-10-17T18:17:23+09:00'
+firstImage: '/images/uploads/calc/calc-pi-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "PI（）｜円周率の値を返す【LibreOffice,OpenOffice】"
-  keywords: "PI(),3.14,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'PI（）｜円周率の値を返す【LibreOffice,OpenOffice】'
+  keywords: 'PI(),3.14,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### PI()
 
--   PI は引数のない関数です。
+- PI は引数のない関数です。
 
 ## 問題
 

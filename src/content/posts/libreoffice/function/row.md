@@ -1,22 +1,22 @@
 ---
-title: "ROW｜指定したセルの行番号を取り出す"
-slug: "row"
-permalink: "/libreoffice/function/row/"
-pubDate: "2010-12-25T09:00:25+09:00"
-updatedDate: "2021-10-17T18:08:51+09:00"
-firstImage: "/images/uploads/calc/calc-row-qes.jpg"
+title: 'ROW｜指定したセルの行番号を取り出す'
+slug: 'row'
+permalink: '/libreoffice/function/row/'
+pubDate: '2010-12-25T09:00:25+09:00'
+updatedDate: '2021-10-17T18:08:51+09:00'
+firstImage: '/images/uploads/calc/calc-row-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "ROW｜指定したセルの行番号を取り出す 【LibreOffice,OpenOffice】"
-  keywords: "ROW,行番号を取り出す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ROW｜指定したセルの行番号を取り出す 【LibreOffice,OpenOffice】'
+  keywords: 'ROW,行番号を取り出す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -27,7 +27,7 @@ seo:
 
 #### ROW(参照)
 
--   参照：行番号を調べるセルまたはセル範囲。（デフォルトは数式を入力したセル）
+- 参照：行番号を調べるセルまたはセル範囲。（デフォルトは数式を入力したセル）
 
 ## 問題
 

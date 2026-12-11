@@ -1,21 +1,21 @@
 ---
-title: "行列の選択"
-slug: "basic20"
-permalink: "/libreoffice/calc/basic20/"
-pubDate: "2010-02-20T09:00:27+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic20-1.gif"
+title: '行列の選択'
+slug: 'basic20'
+permalink: '/libreoffice/calc/basic20/'
+pubDate: '2010-02-20T09:00:27+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic20-1.gif'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "行列の選択,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '行列の選択,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>選択方法はセルなどと同じように、CtrlやShiftキーを使う方法も</p>

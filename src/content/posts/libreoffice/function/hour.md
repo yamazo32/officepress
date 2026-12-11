@@ -1,22 +1,22 @@
 ---
-title: "HOUR｜指定された時刻に対する「時」"
-slug: "hour"
-permalink: "/libreoffice/function/hour/"
-pubDate: "2010-11-07T09:00:39+09:00"
-updatedDate: "2021-10-17T18:33:05+09:00"
-firstImage: "/images/uploads/calc/calc-hour-qes.jpg"
+title: 'HOUR｜指定された時刻に対する「時」'
+slug: 'hour'
+permalink: '/libreoffice/function/hour/'
+pubDate: '2010-11-07T09:00:39+09:00'
+updatedDate: '2021-10-17T18:33:05+09:00'
+firstImage: '/images/uploads/calc/calc-hour-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "HOUR｜指定された時刻に対する「時」【LibreOffice,OpenOffice】"
-  keywords: "HOUR,シリアル値,時,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'HOUR｜指定された時刻に対する「時」【LibreOffice,OpenOffice】'
+  keywords: 'HOUR,シリアル値,時,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### HOUR(数値)
 
--   数値：時間のシリアル値。
+- 数値：時間のシリアル値。
 
 ## 問題
 

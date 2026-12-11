@@ -1,21 +1,21 @@
 ---
-title: "セルの移動"
-slug: "basic11"
-permalink: "/libreoffice/calc/basic11/"
-pubDate: "2010-02-12T09:00:54+09:00"
-updatedDate: "2017-03-11T23:24:46+09:00"
-firstImage: "/images/uploads/calc-guide/basic11-1.gif"
+title: 'セルの移動'
+slug: 'basic11'
+permalink: '/libreoffice/calc/basic11/'
+pubDate: '2010-02-12T09:00:54+09:00'
+updatedDate: '2017-03-11T23:24:46+09:00'
+firstImage: '/images/uploads/calc-guide/basic11-1.gif'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セルの移動,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セルの移動,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>セルの移動と言っても、マウスで移動する以外にもいくつかある。<br>

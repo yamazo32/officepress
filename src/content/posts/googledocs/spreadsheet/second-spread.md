@@ -1,22 +1,22 @@
 ---
-title: "SECOND｜指定された時刻に対する「秒」"
-slug: "second-spread"
-permalink: "/googledocs/function-spread/second-spread/"
-pubDate: "2015-01-11T09:00:12+09:00"
-updatedDate: "2018-04-05T12:25:12+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-second-qes.jpg"
+title: 'SECOND｜指定された時刻に対する「秒」'
+slug: 'second-spread'
+permalink: '/googledocs/function-spread/second-spread/'
+pubDate: '2015-01-11T09:00:12+09:00'
+updatedDate: '2018-04-05T12:25:12+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-second-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "SECOND｜指定された時刻に対する「秒」 【スプレッドシート,GoogleDocs】"
-  keywords: "SECOND,秒,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'SECOND｜指定された時刻に対する「秒」 【スプレッドシート,GoogleDocs】'
+  keywords: 'SECOND,秒,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SECOND(時刻)
 
--   時刻：時間のシリアル値。
+- 時刻：時間のシリアル値。
 
 ## 問題
 

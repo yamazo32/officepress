@@ -1,22 +1,22 @@
 ---
-title: "OR｜ORの論理演算子"
-slug: "or-excel"
-permalink: "/msoffice/function-excel/or-excel/"
-pubDate: "2015-08-11T09:00:45+09:00"
-updatedDate: "2021-10-17T19:48:37+09:00"
-firstImage: "/images/uploads/excel/excel-or-qes.jpg"
+title: 'OR｜ORの論理演算子'
+slug: 'or-excel'
+permalink: '/msoffice/function-excel/or-excel/'
+pubDate: '2015-08-11T09:00:45+09:00'
+updatedDate: '2021-10-17T19:48:37+09:00'
+firstImage: '/images/uploads/excel/excel-or-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "論理｜excel"
-    slug: "logic-excel"
+  - name: '論理｜excel'
+    slug: 'logic-excel'
 seo:
-  title: "OR｜ORの論理演算子【Excel】"
-  keywords: "OR,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'OR｜ORの論理演算子【Excel】'
+  keywords: 'OR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### OR(論理式1, \[論理式2\], ...)
 
--   論理式1：TRUE か FALSE かをテストする論理値を指定します。引数は 1 ～ 255 個まで指定できます。
--   \[論理式2\]：TRUE か FALSE かをテストする論理値を指定します。引数は 1 ～ 255 個まで指定できます。
+- 論理式1：TRUE か FALSE かをテストする論理値を指定します。引数は 1 ～ 255 個まで指定できます。
+- \[論理式2\]：TRUE か FALSE かをテストする論理値を指定します。引数は 1 ～ 255 個まで指定できます。
 
 ## 問題
 

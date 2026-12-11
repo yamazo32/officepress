@@ -1,22 +1,22 @@
 ---
-title: "TAN｜ラジアンで指定した角度の正接値"
-slug: "tan-excel"
-permalink: "/msoffice/function-excel/tan-excel/"
-pubDate: "2015-09-07T09:00:23+09:00"
-updatedDate: "2021-10-17T19:32:20+09:00"
-firstImage: "/images/uploads/excel/excel-tan-qes.jpg"
+title: 'TAN｜ラジアンで指定した角度の正接値'
+slug: 'tan-excel'
+permalink: '/msoffice/function-excel/tan-excel/'
+pubDate: '2015-09-07T09:00:23+09:00'
+updatedDate: '2021-10-17T19:32:20+09:00'
+firstImage: '/images/uploads/excel/excel-tan-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "TAN｜ラジアンで指定した角度の正接値【Excel】"
-  keywords: "TAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'TAN｜ラジアンで指定した角度の正接値【Excel】'
+  keywords: 'TAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TAN(角度)
 
--   角度：角度をラジアンで指定します。
+- 角度：角度をラジアンで指定します。
 
 <span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

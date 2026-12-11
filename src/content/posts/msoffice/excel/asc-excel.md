@@ -1,22 +1,22 @@
 ---
-title: "ASC｜全角の文字列を半角の文字に変換"
-slug: "asc-excel"
-permalink: "/msoffice/function-excel/asc-excel/"
-pubDate: "2015-06-06T09:00:26+09:00"
-updatedDate: "2021-10-17T20:36:00+09:00"
-firstImage: "/images/uploads/excel/excel-asc-qes.jpg"
+title: 'ASC｜全角の文字列を半角の文字に変換'
+slug: 'asc-excel'
+permalink: '/msoffice/function-excel/asc-excel/'
+pubDate: '2015-06-06T09:00:26+09:00'
+updatedDate: '2021-10-17T20:36:00+09:00'
+firstImage: '/images/uploads/excel/excel-asc-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "ASC｜全角の文字列を半角の文字に変換【EXCEL】"
-  keywords: "ASC,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ASC｜全角の文字列を半角の文字に変換【EXCEL】'
+  keywords: 'ASC,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ASC(文字列)
 
--   文字列：文字列または変換する文字列を含むセルの参照を指定します。
+- 文字列：文字列または変換する文字列を含むセルの参照を指定します。
 
 ## 問題
 

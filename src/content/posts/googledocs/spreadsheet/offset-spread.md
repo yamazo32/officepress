@@ -1,22 +1,22 @@
 ---
-title: "OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照"
-slug: "offset-spread"
-permalink: "/googledocs/function-spread/offset-spread/"
-pubDate: "2014-12-24T09:00:00+09:00"
-updatedDate: "2018-04-04T20:23:44+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-offset-qes.jpg"
+title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照'
+slug: 'offset-spread'
+permalink: '/googledocs/function-spread/offset-spread/'
+pubDate: '2014-12-24T09:00:00+09:00'
+updatedDate: '2018-04-04T20:23:44+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-offset-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "参照｜spread"
-    slug: "reference-spread"
+  - name: '参照｜spread'
+    slug: 'reference-spread'
 seo:
-  title: "OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【スプレッドシート,GoogleDocs】"
-  keywords: "OFFSET,範囲参照のオフセット,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【スプレッドシート,GoogleDocs】'
+  keywords: 'OFFSET,範囲参照のオフセット,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,11 +25,11 @@ seo:
 
 #### OFFSET(セル参照, オフセット行, オフセット列, \[高さ\], \[幅\])
 
--   セル参照：オフセット行とオフセット列を数え始める位置です。
--   オフセット行：シフトする行数です。
--   オフセット列：シフトする列数です。
--   \[高さ\]：オフセットの結果から開始する範囲の高さです。
--   \[幅\]：オフセットの結果から開始する範囲の幅です。
+- セル参照：オフセット行とオフセット列を数え始める位置です。
+- オフセット行：シフトする行数です。
+- オフセット列：シフトする列数です。
+- \[高さ\]：オフセットの結果から開始する範囲の高さです。
+- \[幅\]：オフセットの結果から開始する範囲の幅です。
 
 ※高さと幅は、配列数式で使用する場合以外は無視されます。
 

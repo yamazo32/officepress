@@ -1,21 +1,21 @@
 ---
-title: "書式メニューの説明"
-slug: "basic06"
-permalink: "/libreoffice/calc/basic06/"
-pubDate: "2010-02-06T09:00:52+09:00"
-updatedDate: "2019-10-09T10:23:37+09:00"
-firstImage: "/images/uploads/calc-guide/basic-06.jpg"
+title: '書式メニューの説明'
+slug: 'basic06'
+permalink: '/libreoffice/calc/basic06/'
+pubDate: '2010-02-06T09:00:52+09:00'
+updatedDate: '2019-10-09T10:23:37+09:00'
+firstImage: '/images/uploads/calc-guide/basic-06.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "書式メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: '書式メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ### セル・シート・ページなど様々な書式設定に関するメニュー

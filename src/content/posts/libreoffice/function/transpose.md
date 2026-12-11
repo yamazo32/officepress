@@ -1,22 +1,22 @@
 ---
-title: "TRANSPOSE｜配列の行と列を入替えます"
-slug: "transpose"
-permalink: "/libreoffice/function/transpose/"
-pubDate: "2011-01-09T09:00:42+09:00"
-updatedDate: "2021-10-17T18:00:54+09:00"
-firstImage: "/images/uploads/calc/calc-transpose-qes.jpg"
+title: 'TRANSPOSE｜配列の行と列を入替えます'
+slug: 'transpose'
+permalink: '/libreoffice/function/transpose/'
+pubDate: '2011-01-09T09:00:42+09:00'
+updatedDate: '2021-10-17T18:00:54+09:00'
+firstImage: '/images/uploads/calc/calc-transpose-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "行列｜calc"
-    slug: "procession-calc"
+  - name: '行列｜calc'
+    slug: 'procession-calc'
 seo:
-  title: "TRANSPOSE｜指定された範囲のデータの行列を入替え【LibreOffice,OpenOffice】"
-  keywords: "TRANSPOSE,行列,入替え,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'TRANSPOSE｜指定された範囲のデータの行列を入替え【LibreOffice,OpenOffice】'
+  keywords: 'TRANSPOSE,行列,入替え,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TRANSPOSE(配列)
 
--   配列：行と列を入れ替える配列または範囲。
+- 配列：行と列を入れ替える配列または範囲。
 
 ## 問題
 

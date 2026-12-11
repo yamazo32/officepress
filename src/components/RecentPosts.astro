@@ -22,8 +22,7 @@ const recentPosts = [...allPosts]
   })
   .slice(0, limit);
 
-const formatDate = (date: Date) =>
-  date.toISOString().slice(0, 10).replace(/-/g, '.');
+const formatDate = (date: Date) => date.toISOString().slice(0, 10).replace(/-/g, '.');
 
 const getSummary = (post: (typeof recentPosts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -43,10 +42,7 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
         const rawThumb = post.data.firstImage ?? post.data.thumbnail;
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
-        const categoryUrl = getCategoryUrl(
-          post.data.parentCategory,
-          post.data.childCategory,
-        );
+        const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
         const tag = post.data.tags?.[0];
         const summary = getSummary(post);
 
@@ -59,8 +55,7 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
-                {formatDate(displayDate)}
+                <i class="fas fa-sync-alt" aria-hidden="true"></i> {formatDate(displayDate)}
               </p>
               <h3 class="entry-title">
                 <a href={withBase(post.data.permalink)}>{post.data.title}</a>

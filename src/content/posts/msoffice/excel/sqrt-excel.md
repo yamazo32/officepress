@@ -1,22 +1,22 @@
 ---
-title: "SQRT｜正の平方根を求める"
-slug: "sqrt-excel"
-permalink: "/msoffice/function-excel/sqrt-excel/"
-pubDate: "2015-09-02T09:00:39+09:00"
-updatedDate: "2021-10-17T19:36:41+09:00"
-firstImage: "/images/uploads/excel/excel-sqrt-qes.jpg"
+title: 'SQRT｜正の平方根を求める'
+slug: 'sqrt-excel'
+permalink: '/msoffice/function-excel/sqrt-excel/'
+pubDate: '2015-09-02T09:00:39+09:00'
+updatedDate: '2021-10-17T19:36:41+09:00'
+firstImage: '/images/uploads/excel/excel-sqrt-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "SQRT｜正の平方根を求める【Excel】"
-  keywords: "SQRT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SQRT｜正の平方根を求める【Excel】'
+  keywords: 'SQRT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SQRT(値)
 
--   値：平方根を求める星の数値。
+- 値：平方根を求める星の数値。
 
 ## 問題
 

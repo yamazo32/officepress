@@ -1,22 +1,22 @@
 ---
-title: "TEXT｜数値を文字列に変換する"
-slug: "text-spread"
-permalink: "/googledocs/function-spread/text-spread/"
-pubDate: "2015-01-21T09:00:09+09:00"
-updatedDate: "2018-04-03T08:48:47+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-text-qes.jpg"
+title: 'TEXT｜数値を文字列に変換する'
+slug: 'text-spread'
+permalink: '/googledocs/function-spread/text-spread/'
+pubDate: '2015-01-21T09:00:09+09:00'
+updatedDate: '2018-04-03T08:48:47+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-text-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "TEXT｜数値を文字列に変換する【スプレッドシート,GoogleDocs】"
-  keywords: "TEXT,数値をテキストに変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TEXT｜数値を文字列に変換する【スプレッドシート,GoogleDocs】'
+  keywords: 'TEXT,数値をテキストに変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### TEXT(数値, 表示形式)
 
--   数値：変換する番号、日付、時刻です。
--   表示形式：変換する数値の表示形式を、二重引用符で囲って指定します。
+- 数値：変換する番号、日付、時刻です。
+- 表示形式：変換する数値の表示形式を、二重引用符で囲って指定します。
 
 ## 問題
 

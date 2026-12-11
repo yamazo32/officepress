@@ -1,21 +1,21 @@
 ---
-title: "ファイルの保存・名前を付けて保存"
-slug: "basic29"
-permalink: "/libreoffice/calc/basic29/"
-pubDate: "2010-03-01T09:00:27+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic29-1.jpg"
+title: 'ファイルの保存・名前を付けて保存'
+slug: 'basic29'
+permalink: '/libreoffice/calc/basic29/'
+pubDate: '2010-03-01T09:00:27+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic29-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "ファイルの保存・名前を付けて保存,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'ファイルの保存・名前を付けて保存,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>ファイルの保存方法には、上書き保存/名前をつけて保存/すべて保存があります。</p>

@@ -1,22 +1,22 @@
 ---
-title: "MOD｜数値を除数で割った余り（剰余演算子）"
-slug: "mod-excel"
-permalink: "/msoffice/function-excel/mod-excel/"
-pubDate: "2015-08-05T09:00:34+09:00"
-updatedDate: "2021-10-17T19:53:22+09:00"
-firstImage: "/images/uploads/excel/excel-mod-qes.jpg"
+title: 'MOD｜数値を除数で割った余り（剰余演算子）'
+slug: 'mod-excel'
+permalink: '/msoffice/function-excel/mod-excel/'
+pubDate: '2015-08-05T09:00:34+09:00'
+updatedDate: '2021-10-17T19:53:22+09:00'
+firstImage: '/images/uploads/excel/excel-mod-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "MOD｜数値を除数で割った余り（剰余演算子）【Excel】"
-  keywords: "MOD,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MOD｜数値を除数で割った余り（剰余演算子）【Excel】'
+  keywords: 'MOD,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MOD(数値, 除数)
 
--   数値 - 除算の分子となる数値を指定します。
--   除数 - 除算の分母となる数値を指定します。
+- 数値 - 除算の分子となる数値を指定します。
+- 除数 - 除算の分母となる数値を指定します。
 
 ## 問題
 

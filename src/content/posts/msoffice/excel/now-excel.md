@@ -1,22 +1,22 @@
 ---
-title: "NOW()｜現在の時刻を表示"
-slug: "now-excel"
-permalink: "/msoffice/function-excel/now-excel/"
-pubDate: "2015-08-09T09:00:59+09:00"
-updatedDate: "2021-10-17T19:49:28+09:00"
-firstImage: "/images/uploads/excel/excel-now-qes.jpg"
+title: 'NOW()｜現在の時刻を表示'
+slug: 'now-excel'
+permalink: '/msoffice/function-excel/now-excel/'
+pubDate: '2015-08-09T09:00:59+09:00'
+updatedDate: '2021-10-17T19:49:28+09:00'
+firstImage: '/images/uploads/excel/excel-now-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "NOW()｜現在の時刻を表示【Excel】"
-  keywords: "NOW,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'NOW()｜現在の時刻を表示【Excel】'
+  keywords: 'NOW,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### NOW()
 
--   引数は必要ない。
+- 引数は必要ない。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "LOOKUP｜範囲から値を検索します"
-slug: "lookup"
-permalink: "/libreoffice/function/lookup/"
-pubDate: "2010-11-24T09:00:37+09:00"
-updatedDate: "2021-10-17T18:25:23+09:00"
-firstImage: "/images/uploads/calc/calc-lookup-qes.jpg"
+title: 'LOOKUP｜範囲から値を検索します'
+slug: 'lookup'
+permalink: '/libreoffice/function/lookup/'
+pubDate: '2010-11-24T09:00:37+09:00'
+updatedDate: '2021-10-17T18:25:23+09:00'
+firstImage: '/images/uploads/calc/calc-lookup-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "LOOKUP｜検索範囲に対する対応範囲からデータを取り出す【LibreOffice,OpenOffice】"
-  keywords: "LOOKUP,データ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'LOOKUP｜検索範囲に対する対応範囲からデータを取り出す【LibreOffice,OpenOffice】'
+  keywords: 'LOOKUP,データ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -27,9 +27,9 @@ seo:
 
 #### LOOKUP(検索基準; 検索範囲; 結果範囲)
 
--   検索基準：検査を行う値。
--   検索範囲：検査値を比較する1行または1列の範囲。
--   結果範囲：戻り値のリストである1行または1列の範囲。結果は、検索範囲で検出されたインスタンスと同じインデックスを持つ結果範囲のセルです。
+- 検索基準：検査を行う値。
+- 検索範囲：検査値を比較する1行または1列の範囲。
+- 結果範囲：戻り値のリストである1行または1列の範囲。結果は、検索範囲で検出されたインスタンスと同じインデックスを持つ結果範囲のセルです。
 
 ## 問題
 

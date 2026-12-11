@@ -1,22 +1,22 @@
 ---
-title: "CHOOSE｜リストの中から特定の値を取り出す"
-slug: "choose-spread"
-permalink: "/googledocs/function-spread/choose-spread/"
-pubDate: "2014-10-27T09:00:55+09:00"
-updatedDate: "2018-04-04T16:23:29+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-choose-qes.jpg"
+title: 'CHOOSE｜リストの中から特定の値を取り出す'
+slug: 'choose-spread'
+permalink: '/googledocs/function-spread/choose-spread/'
+pubDate: '2014-10-27T09:00:55+09:00'
+updatedDate: '2018-04-04T16:23:29+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-choose-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "参照｜spread"
-    slug: "reference-spread"
+  - name: '参照｜spread'
+    slug: 'reference-spread'
 seo:
-  title: "CHOOSE｜リストの中から特定の値を取り出す【スプレッドシート,GoogleDocs】"
-  keywords: "CHOOSE,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'CHOOSE｜リストの中から特定の値を取り出す【スプレッドシート,GoogleDocs】'
+  keywords: 'CHOOSE,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### CHOOSE(番号, 選択1, \[選択2, ...\])
 
--   番号：30 までのリストから返す値です。
--   選択1：リスト内の値の 1 つです。セルへの参照や個々の値を指定できます。
--   \[選択2, ...\]：リスト内の追加の値です。
+- 番号：30 までのリストから返す値です。
+- 選択1：リスト内の値の 1 つです。セルへの参照や個々の値を指定できます。
+- \[選択2, ...\]：リスト内の追加の値です。
 
 ## 問題
 

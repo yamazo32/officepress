@@ -1,22 +1,22 @@
 ---
-title: "LOG10｜10を底とする数値の常用対数を求める"
-slug: "log10"
-permalink: "/libreoffice/function/log10/"
-pubDate: "2010-11-23T09:00:33+09:00"
-updatedDate: "2021-10-17T18:25:49+09:00"
-firstImage: "/images/uploads/calc/calc-log10-qes.jpg"
+title: 'LOG10｜10を底とする数値の常用対数を求める'
+slug: 'log10'
+permalink: '/libreoffice/function/log10/'
+pubDate: '2010-11-23T09:00:33+09:00'
+updatedDate: '2021-10-17T18:25:49+09:00'
+firstImage: '/images/uploads/calc/calc-log10-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "LOG10｜10を底とする数値の常用対数を求める【LibreOffice,OpenOffice】"
-  keywords: "LOG10,10を底,常用対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'LOG10｜10を底とする数値の常用対数を求める【LibreOffice,OpenOffice】'
+  keywords: 'LOG10,10を底,常用対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LOG10(数値)
 
--   数値：常用対数を求める正の実数。
+- 数値：常用対数を求める正の実数。
 
 ## 問題
 

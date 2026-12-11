@@ -1,22 +1,22 @@
 ---
-title: "TODAY()｜現在の日付の表示"
-slug: "today"
-permalink: "/libreoffice/function/today/"
-pubDate: "2011-01-08T09:00:22+09:00"
-updatedDate: "2021-10-17T18:01:40+09:00"
-firstImage: "/images/uploads/calc/calc-today-qes.jpg"
+title: 'TODAY()｜現在の日付の表示'
+slug: 'today'
+permalink: '/libreoffice/function/today/'
+pubDate: '2011-01-08T09:00:22+09:00'
+updatedDate: '2021-10-17T18:01:40+09:00'
+firstImage: '/images/uploads/calc/calc-today-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "TODAY()｜現在の日付の表示【LibreOffice,OpenOffice】"
-  keywords: "TODAY(),現在の日付の表示,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'TODAY()｜現在の日付の表示【LibreOffice,OpenOffice】'
+  keywords: 'TODAY(),現在の日付の表示,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TODAY()
 
--   TODAY は引数のない関数です。
+- TODAY は引数のない関数です。
 
 ## 問題
 

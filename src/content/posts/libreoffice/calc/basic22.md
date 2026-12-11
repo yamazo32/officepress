@@ -1,21 +1,21 @@
 ---
-title: "行列の挿入・削除"
-slug: "basic22"
-permalink: "/libreoffice/calc/basic22/"
-pubDate: "2010-02-22T09:00:09+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic22-1.jpg"
+title: '行列の挿入・削除'
+slug: 'basic22'
+permalink: '/libreoffice/calc/basic22/'
+pubDate: '2010-02-22T09:00:09+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic22-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "行列の挿入・削除,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '行列の挿入・削除,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>行列の挿入・削除は、列を選択しての右クリックメニューからが楽。</p>

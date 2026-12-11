@@ -1,22 +1,22 @@
 ---
-title: "ISTEXT｜値がテキストであるかを検証"
-slug: "istext"
-permalink: "/libreoffice/function/istext/"
-pubDate: "2010-11-17T09:00:41+09:00"
-updatedDate: "2021-10-17T18:28:28+09:00"
-firstImage: "/images/uploads/calc/calc-istext-qes.jpg"
+title: 'ISTEXT｜値がテキストであるかを検証'
+slug: 'istext'
+permalink: '/libreoffice/function/istext/'
+pubDate: '2010-11-17T09:00:41+09:00'
+updatedDate: '2021-10-17T18:28:28+09:00'
+firstImage: '/images/uploads/calc/calc-istext-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "情報｜calc"
-    slug: "information-calc"
+  - name: '情報｜calc'
+    slug: 'information-calc'
 seo:
-  title: "ISTEXT｜値がテキストであるかを検証【LibreOffice,OpenOffice】"
-  keywords: "ISTEXT,文字列,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ISTEXT｜値がテキストであるかを検証【LibreOffice,OpenOffice】'
+  keywords: 'ISTEXT,文字列,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISTEXT(値)
 
--   値：検査対象となる値。
+- 値：検査対象となる値。
 
 ## 問題
 

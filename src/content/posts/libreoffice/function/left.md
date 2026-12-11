@@ -1,22 +1,22 @@
 ---
-title: "LEFT｜文字列の左端から指定した文字数だけ取り出す"
-slug: "left"
-permalink: "/libreoffice/function/left/"
-pubDate: "2010-11-20T09:00:51+09:00"
-updatedDate: "2021-10-17T18:27:12+09:00"
-firstImage: "/images/uploads/calc/calc-left-qes.jpg"
+title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す'
+slug: 'left'
+permalink: '/libreoffice/function/left/'
+pubDate: '2010-11-20T09:00:51+09:00'
+updatedDate: '2021-10-17T18:27:12+09:00'
+firstImage: '/images/uploads/calc/calc-left-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "LEFT｜文字列の左端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】"
-  keywords: "LEFT,左端,文字数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
+  keywords: 'LEFT,左端,文字数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LEFT(“テキスト“; 数値)
 
--   テキスト：取り出す文字を含む文字列
--   数値：文字列の左（先頭）から取り出す文字数。このパラメータが指定されていない場合、テキストの一番左 (先頭) の文字だけを返します。
+- テキスト：取り出す文字を含む文字列
+- 数値：文字列の左（先頭）から取り出す文字数。このパラメータが指定されていない場合、テキストの一番左 (先頭) の文字だけを返します。
 
 ## 問題
 

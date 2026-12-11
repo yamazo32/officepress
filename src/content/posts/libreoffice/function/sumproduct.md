@@ -1,22 +1,22 @@
 ---
-title: "SUMPRODUCT｜2つの配列の要素の積の合計"
-slug: "sumproduct"
-permalink: "/libreoffice/function/sumproduct/"
-pubDate: "2011-01-04T09:00:34+09:00"
-updatedDate: "2021-10-17T18:03:53+09:00"
-firstImage: "/images/uploads/calc/calc-sumproduct-qes.jpg"
+title: 'SUMPRODUCT｜2つの配列の要素の積の合計'
+slug: 'sumproduct'
+permalink: '/libreoffice/function/sumproduct/'
+pubDate: '2011-01-04T09:00:34+09:00'
+updatedDate: '2021-10-17T18:03:53+09:00'
+firstImage: '/images/uploads/calc/calc-sumproduct-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "行列｜calc"
-    slug: "procession-calc"
+  - name: '行列｜calc'
+    slug: 'procession-calc'
 seo:
-  title: "SUMPRODUCT｜2つの配列の要素の積の合計【LibreOffice,OpenOffice】"
-  keywords: "SUMPRODUCT,数値の積の総和,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SUMPRODUCT｜2つの配列の要素の積の合計【LibreOffice,OpenOffice】'
+  keywords: 'SUMPRODUCT,数値の積の総和,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: 7
 ---
 
@@ -26,7 +26,7 @@ recommend: 7
 
 #### SUMPRODUCT(行列1; 行列2…行列30)
 
--   行列1;行列2…行列30 ：要素を乗算する30個までの行列。
+- 行列1;行列2…行列30 ：要素を乗算する30個までの行列。
 
 ## 問題
 

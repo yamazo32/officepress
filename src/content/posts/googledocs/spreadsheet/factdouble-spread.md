@@ -1,22 +1,22 @@
 ---
-title: "FACTDOUBLE｜数値の2重階乗"
-slug: "factdouble-spread"
-permalink: "/googledocs/function-spread/factdouble-spread/"
-pubDate: "2014-11-18T09:00:44+09:00"
-updatedDate: "2019-10-08T17:00:59+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-factdouble-qes.jpg"
+title: 'FACTDOUBLE｜数値の2重階乗'
+slug: 'factdouble-spread'
+permalink: '/googledocs/function-spread/factdouble-spread/'
+pubDate: '2014-11-18T09:00:44+09:00'
+updatedDate: '2019-10-08T17:00:59+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-factdouble-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "FACTDOUBLE｜数値の2重階乗【スプレッドシート,GoogleDocs】"
-  keywords: "FACTDOUBLE,2重階乗,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'FACTDOUBLE｜数値の2重階乗【スプレッドシート,GoogleDocs】'
+  keywords: 'FACTDOUBLE,2重階乗,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### FACTDOUBLE(値)
 
--   値：二重階乗を計算する数値または数値の参照です。
+- 値：二重階乗を計算する数値または数値の参照です。
 
 ## 問題
 

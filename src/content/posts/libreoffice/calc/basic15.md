@@ -1,21 +1,21 @@
 ---
-title: "セル内の数の書式"
-slug: "basic15"
-permalink: "/libreoffice/calc/basic15/"
-pubDate: "2010-02-15T09:00:24+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic15-1.jpg"
+title: 'セル内の数の書式'
+slug: 'basic15'
+permalink: '/libreoffice/calc/basic15/'
+pubDate: '2010-02-15T09:00:24+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic15-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セル内の数の書式,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セル内の数の書式,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>セル内の数の書式を、時間・日付・金額などに設定。パターンが多く迷うくらいだ。</p>

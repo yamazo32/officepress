@@ -1,22 +1,22 @@
 ---
-title: "ISNUMBER｜値が数値であるかを検証"
-slug: "isnumber-spread"
-permalink: "/googledocs/function-spread/isnumber-spread/"
-pubDate: "2014-12-02T09:00:43+09:00"
-updatedDate: "2018-04-02T19:49:16+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-isnumber-qes.jpg"
+title: 'ISNUMBER｜値が数値であるかを検証'
+slug: 'isnumber-spread'
+permalink: '/googledocs/function-spread/isnumber-spread/'
+pubDate: '2014-12-02T09:00:43+09:00'
+updatedDate: '2018-04-02T19:49:16+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-isnumber-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "情報｜spread"
-    slug: "information-spread"
+  - name: '情報｜spread'
+    slug: 'information-spread'
 seo:
-  title: "ISNUMBER｜値が数値であるかを検証【スプレッドシート,GoogleDocs】"
-  keywords: "ISNUMBER,値が数値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ISNUMBER｜値が数値であるかを検証【スプレッドシート,GoogleDocs】'
+  keywords: 'ISNUMBER,値が数値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISNUMBER(値)
 
--   値：数値であるかを検証する値を指定します。
+- 値：数値であるかを検証する値を指定します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "SUM｜数値の合計値"
-slug: "sum-spread"
-permalink: "/googledocs/function-spread/sum-spread/"
-pubDate: "2015-01-19T09:00:00+09:00"
-updatedDate: "2018-04-05T15:12:44+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-sum-qes.jpg"
+title: 'SUM｜数値の合計値'
+slug: 'sum-spread'
+permalink: '/googledocs/function-spread/sum-spread/'
+pubDate: '2015-01-19T09:00:00+09:00'
+updatedDate: '2018-04-05T15:12:44+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-sum-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "SUM｜数値の合計値【スプレッドシート,GoogleDocs】"
-  keywords: "SUM,合計,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'SUM｜数値の合計値【スプレッドシート,GoogleDocs】'
+  keywords: 'SUM,合計,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### SUM(値1, \[値2, ...\])
 
--   値1：合計する最初の数値または範囲です。
--   \[値2, ...\]：値1 に足す追加の数値または範囲です。省略可。
+- 値1：合計する最初の数値または範囲です。
+- \[値2, ...\]：値1 に足す追加の数値または範囲です。省略可。
 
 ## 問題
 

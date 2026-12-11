@@ -1,22 +1,22 @@
 ---
-title: "DAY｜指定された日付に対応する「日」"
-slug: "day"
-permalink: "/libreoffice/function/day/"
-pubDate: "2010-10-20T09:00:52+09:00"
-updatedDate: "2021-10-17T18:44:03+09:00"
-firstImage: "/images/uploads/calc/calc-day-qes.jpg"
+title: 'DAY｜指定された日付に対応する「日」'
+slug: 'day'
+permalink: '/libreoffice/function/day/'
+pubDate: '2010-10-20T09:00:52+09:00'
+updatedDate: '2021-10-17T18:44:03+09:00'
+firstImage: '/images/uploads/calc/calc-day-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "DAY｜指定された日付に対応する「日」【LibreOffice,OpenOffice】"
-  keywords: "DAY,シリアル値,日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DAY｜指定された日付に対応する「日」【LibreOffice,OpenOffice】'
+  keywords: 'DAY,シリアル値,日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### DAY(数値)
 
--   数値：日付のシリアル値。
+- 数値：日付のシリアル値。
 
 ## 問題
 

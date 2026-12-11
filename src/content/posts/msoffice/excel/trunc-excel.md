@@ -1,22 +1,22 @@
 ---
-title: "TRUNC｜任意の桁数で数値を切り捨てる"
-slug: "trunc-excel"
-permalink: "/msoffice/function-excel/trunc-excel/"
-pubDate: "2015-09-13T09:00:16+09:00"
-updatedDate: "2021-10-17T19:29:06+09:00"
-firstImage: "/images/uploads/excel/excel-trunc-qes.jpg"
+title: 'TRUNC｜任意の桁数で数値を切り捨てる'
+slug: 'trunc-excel'
+permalink: '/msoffice/function-excel/trunc-excel/'
+pubDate: '2015-09-13T09:00:16+09:00'
+updatedDate: '2021-10-17T19:29:06+09:00'
+firstImage: '/images/uploads/excel/excel-trunc-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "TRUNC｜任意の桁数で数値を切り捨てる【Excel】"
-  keywords: "TRUNC,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'TRUNC｜任意の桁数で数値を切り捨てる【Excel】'
+  keywords: 'TRUNC,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### TRUNC(数値, \[桁数\])
 
--   数値：小数部を切り捨てる数値を指定します。
--   \[桁数\]：切り捨てを行った後の桁数を指定します。省略可。（デフォルトは 0）
+- 数値：小数部を切り捨てる数値を指定します。
+- \[桁数\]：切り捨てを行った後の桁数を指定します。省略可。（デフォルトは 0）
 
 ## 問題
 

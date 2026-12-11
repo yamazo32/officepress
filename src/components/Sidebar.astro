@@ -36,16 +36,10 @@ const {
     />
   )}
   {showRanking && (
-    <RankingPosts
-      parentCategorySlug={parentCategorySlug}
-      childCategorySlug={childCategorySlug}
-    />
+    <RankingPosts parentCategorySlug={parentCategorySlug} childCategorySlug={childCategorySlug} />
   )}
   {showRecommend && (
-    <RecommendPosts
-      parentCategorySlug={parentCategorySlug}
-      childCategorySlug={childCategorySlug}
-    />
+    <RecommendPosts parentCategorySlug={parentCategorySlug} childCategorySlug={childCategorySlug} />
   )}
   {showRecentPosts && <RecentPosts />}
 </aside>

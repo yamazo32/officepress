@@ -1,22 +1,22 @@
 ---
-title: "ASC｜全角の文字列を半角の文字に変換"
-slug: "asc"
-permalink: "/libreoffice/function/asc/"
-pubDate: "2010-10-04T08:15:58+09:00"
-updatedDate: "2021-10-17T18:56:15+09:00"
-firstImage: "/images/uploads/calc/calc-asc-qes.jpg"
+title: 'ASC｜全角の文字列を半角の文字に変換'
+slug: 'asc'
+permalink: '/libreoffice/function/asc/'
+pubDate: '2010-10-04T08:15:58+09:00'
+updatedDate: '2021-10-17T18:56:15+09:00'
+firstImage: '/images/uploads/calc/calc-asc-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "ASC｜全角の文字列を半角の文字に変換【LibreOffice,OpenOffice】"
-  keywords: "ASC,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ASC｜全角の文字列を半角の文字に変換【LibreOffice,OpenOffice】'
+  keywords: 'ASC,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ASC(“テキスト“)
 
--   テキスト：変換するテキスト。
+- テキスト：変換するテキスト。
 
 ## 問題
 

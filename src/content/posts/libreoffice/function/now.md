@@ -1,22 +1,22 @@
 ---
-title: "NOW()｜現在の時刻を表示"
-slug: "now"
-permalink: "/libreoffice/function/now/"
-pubDate: "2010-12-08T09:00:46+09:00"
-updatedDate: "2021-10-17T18:19:09+09:00"
-firstImage: "/images/uploads/calc/calc-now-qes.jpg"
+title: 'NOW()｜現在の時刻を表示'
+slug: 'now'
+permalink: '/libreoffice/function/now/'
+pubDate: '2010-12-08T09:00:46+09:00'
+updatedDate: '2021-10-17T18:19:09+09:00'
+firstImage: '/images/uploads/calc/calc-now-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "NOW()｜現在の時刻を表示【LibreOffice,OpenOffice】"
-  keywords: "NOW,現在の時刻,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'NOW()｜現在の時刻を表示【LibreOffice,OpenOffice】'
+  keywords: 'NOW,現在の時刻,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### NOW()
 
--   NOW は引数のない関数です。
+- NOW は引数のない関数です。
 
 ## 問題
 

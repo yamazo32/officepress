@@ -1,22 +1,22 @@
 ---
-title: "CELL｜セルに関する情報を取得"
-slug: "cell"
-permalink: "/libreoffice/function/cell/"
-pubDate: "2010-10-08T08:00:16+09:00"
-updatedDate: "2021-10-17T18:54:36+09:00"
-firstImage: "/images/uploads/calc/calc-cell-qes.jpg"
+title: 'CELL｜セルに関する情報を取得'
+slug: 'cell'
+permalink: '/libreoffice/function/cell/'
+pubDate: '2010-10-08T08:00:16+09:00'
+updatedDate: '2021-10-17T18:54:36+09:00'
+firstImage: '/images/uploads/calc/calc-cell-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "情報｜calc"
-    slug: "information-calc"
+  - name: '情報｜calc'
+    slug: 'information-calc'
 seo:
-  title: "CELL｜セルに関する情報を取得【LibreOffice,OpenOffice】"
-  keywords: "CELL,セル情報,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'CELL｜セルに関する情報を取得【LibreOffice,OpenOffice】'
+  keywords: 'CELL,セル情報,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,22 +25,22 @@ seo:
 
 #### CELL(“検査の種類“; 参照)
 
--   検査の種類：調べたいセル情報の種類を表す文字列値を指定。
--   参照：調べるセルを指定。
-    -   COL – 参照列の番号を数で返します。
-    -   ROW – 参照行の番号を返します。
-    -   SHEET – 参照シートの番号を返します。
-    -   ADDRESS – 参照セルの絶対参照を返します。
-    -   FILENAME – 参照セルのファイル名と表名を返します。
-    -   COORD – Lotus(TM)表記でセルの完全な参照を返します。
-    -   CONTENTS – 参照セルの内容を書式なしで返します。
-    -   TYPE – セル内容の種類を返します。
-    -   WIDTH – 参照列の幅を返します。標準フォントの標準サイズで入力できるゼロ (0) の数で幅を表します。
-    -   PREFIX – 参照セルの文字配置の種類を返します。
-    -   PROTECT – セルが保護されているかどうかを返します。
-    -   FORMAT – 数の書式が付いた文字列を返します。
-    -   COLOR – 負の数が色付きに設定されている場合は 1、それ以外は 0 を返します。
-    -   PARENTHESES – 書式コードに左かっこ ( が含まれている場合は 1、それ以外は 0 を返します。
+- 検査の種類：調べたいセル情報の種類を表す文字列値を指定。
+- 参照：調べるセルを指定。
+  - COL – 参照列の番号を数で返します。
+  - ROW – 参照行の番号を返します。
+  - SHEET – 参照シートの番号を返します。
+  - ADDRESS – 参照セルの絶対参照を返します。
+  - FILENAME – 参照セルのファイル名と表名を返します。
+  - COORD – Lotus(TM)表記でセルの完全な参照を返します。
+  - CONTENTS – 参照セルの内容を書式なしで返します。
+  - TYPE – セル内容の種類を返します。
+  - WIDTH – 参照列の幅を返します。標準フォントの標準サイズで入力できるゼロ (0) の数で幅を表します。
+  - PREFIX – 参照セルの文字配置の種類を返します。
+  - PROTECT – セルが保護されているかどうかを返します。
+  - FORMAT – 数の書式が付いた文字列を返します。
+  - COLOR – 負の数が色付きに設定されている場合は 1、それ以外は 0 を返します。
+  - PARENTHESES – 書式コードに左かっこ ( が含まれている場合は 1、それ以外は 0 を返します。
 
 ## 問題
 

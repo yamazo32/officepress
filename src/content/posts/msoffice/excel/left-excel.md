@@ -1,22 +1,22 @@
 ---
-title: "LEFT｜文字列の左端から指定した文字数だけ取り出す"
-slug: "left-excel"
-permalink: "/msoffice/function-excel/left-excel/"
-pubDate: "2015-07-23T09:00:33+09:00"
-updatedDate: "2021-10-17T19:59:04+09:00"
-firstImage: "/images/uploads/excel/excel-left-qes.jpg"
+title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す'
+slug: 'left-excel'
+permalink: '/msoffice/function-excel/left-excel/'
+pubDate: '2015-07-23T09:00:33+09:00'
+updatedDate: '2021-10-17T19:59:04+09:00'
+firstImage: '/images/uploads/excel/excel-left-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "LEFT｜文字列の左端から指定した文字数だけ取り出す【Excel】"
-  keywords: "LEFT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す【Excel】'
+  keywords: 'LEFT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LEFT(文字列, \[文字数\])
 
--   文字列：先頭部分を返す元の文字列です。
--   \[文字数\]：文字列の先頭から返される文字数です。（デフォルトは 1）
+- 文字列：先頭部分を返す元の文字列です。
+- \[文字数\]：文字列の先頭から返される文字数です。（デフォルトは 1）
 
 ## 問題
 

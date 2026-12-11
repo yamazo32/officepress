@@ -1,22 +1,22 @@
 ---
-title: "DMIN｜データベースから指定した条件を満たす最小値"
-slug: "dmin-excel"
-permalink: "/msoffice/function-excel/dmin-excel/"
-pubDate: "2015-06-29T09:00:29+09:00"
-updatedDate: "2021-10-17T20:23:34+09:00"
-firstImage: "/images/uploads/excel/excel-dmin-qes.jpg"
+title: 'DMIN｜データベースから指定した条件を満たす最小値'
+slug: 'dmin-excel'
+permalink: '/msoffice/function-excel/dmin-excel/'
+pubDate: '2015-06-29T09:00:29+09:00'
+updatedDate: '2021-10-17T20:23:34+09:00'
+firstImage: '/images/uploads/excel/excel-dmin-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "データベース｜excel"
-    slug: "db-excel"
+  - name: 'データベース｜excel'
+    slug: 'db-excel'
 seo:
-  title: "DMIN｜データベースから指定した条件を満たす最小値【EXCEL】"
-  keywords: "DMIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DMIN｜データベースから指定した条件を満たす最小値【EXCEL】'
+  keywords: 'DMIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DMIN(データベース, フィールド, 条件)
 
--   データベース：リストまたはデータベースを構成するセル範囲を指定します。
--   フィールド：関数の中で使用する列を指定します。
--   条件：指定した条件が設定されているセル範囲を指定します。
+- データベース：リストまたはデータベースを構成するセル範囲を指定します。
+- フィールド：関数の中で使用する列を指定します。
+- 条件：指定した条件が設定されているセル範囲を指定します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "MEDIAN｜データ範囲における数値の中央値"
-slug: "median"
-permalink: "/libreoffice/function/median/"
-pubDate: "2010-11-28T09:30:05+09:00"
-updatedDate: "2021-10-17T18:23:45+09:00"
-firstImage: "/images/uploads/calc/calc-median-qes.jpg"
+title: 'MEDIAN｜データ範囲における数値の中央値'
+slug: 'median'
+permalink: '/libreoffice/function/median/'
+pubDate: '2010-11-28T09:30:05+09:00'
+updatedDate: '2021-10-17T18:23:45+09:00'
+firstImage: '/images/uploads/calc/calc-median-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "MEDIAN｜データの中央値【LibreOffice,OpenOffice】"
-  keywords: "MEDIAN,中央値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MEDIAN｜データの中央値【LibreOffice,OpenOffice】'
+  keywords: 'MEDIAN,中央値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MEDIAN(数値1; 数値2; …数値30)
 
--   数値1,数値2,…数値30：対象となる30個までの引数。
+- 数値1,数値2,…数値30：対象となる30個までの引数。
 
 データ数が奇数のときに中央に位置する値のことです。 データ数が偶数の場合は、中央に位置する 2 つのデータの平均が中央値になります。
 
@@ -48,7 +48,7 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-median-rlt.jpg) 
-<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> 
+![](/images/uploads/calc/calc-median-rlt.jpg)
+<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span>
 
 <span class="text-danger">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>

@@ -1,22 +1,22 @@
 ---
-title: "DSUM｜複数の条件を満たすセルの合計"
-slug: "dsum"
-permalink: "/libreoffice/function/dsum/"
-pubDate: "2010-10-28T09:00:25+09:00"
-updatedDate: "2021-10-17T18:37:48+09:00"
-firstImage: "/images/uploads/calc/calc-dsum-qes.jpg"
+title: 'DSUM｜複数の条件を満たすセルの合計'
+slug: 'dsum'
+permalink: '/libreoffice/function/dsum/'
+pubDate: '2010-10-28T09:00:25+09:00'
+updatedDate: '2021-10-17T18:37:48+09:00'
+firstImage: '/images/uploads/calc/calc-dsum-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "データベース｜calc"
-    slug: "db-calc"
+  - name: 'データベース｜calc'
+    slug: 'db-calc'
 seo:
-  title: "DSUM｜複数の条件を満たすセルの合計【LibreOffice,OpenOffice】"
-  keywords: "DSUM,複数の条件を満たす,セルの合計,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DSUM｜複数の条件を満たすセルの合計【LibreOffice,OpenOffice】'
+  keywords: 'DSUM,複数の条件を満たす,セルの合計,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DSUM(データベース; データベースフィールド; 検索条件)
 
--   データベース：データのあるセル範囲。
--   データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
--   検索条件は、検索条件含むセル範囲。
+- データベース：データのあるセル範囲。
+- データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
+- 検索条件は、検索条件含むセル範囲。
 
 ## 問題
 

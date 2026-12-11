@@ -2,8 +2,8 @@
 // トップページへの矢印がフェードイン
 //
 (() => {
-  const pagetop = document.querySelector(".pagetop");
-  const goTop = document.querySelector(".go-top");
+  const pagetop = document.querySelector('.pagetop');
+  const goTop = document.querySelector('.go-top');
   if (!pagetop) return;
 
   const threshold = 500;
@@ -11,12 +11,12 @@
 
   const togglePagetop = () => {
     const scrollY = window.scrollY || window.pageYOffset;
-    pagetop.classList.toggle("is-visible", scrollY > threshold);
+    pagetop.classList.toggle('is-visible', scrollY > threshold);
     ticking = false;
   };
 
   window.addEventListener(
-    "scroll",
+    'scroll',
     () => {
       if (!ticking) {
         window.requestAnimationFrame(togglePagetop);
@@ -29,15 +29,13 @@
   togglePagetop();
 
   if (goTop) {
-    goTop.addEventListener("click", (event) => {
+    goTop.addEventListener('click', (event) => {
       event.preventDefault();
-      const prefersReducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)",
-      ).matches;
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       window.scrollTo({
         top: 0,
-        behavior: prefersReducedMotion ? "auto" : "smooth",
+        behavior: prefersReducedMotion ? 'auto' : 'smooth',
       });
     });
   }
@@ -59,13 +57,12 @@
 //     });
 // });
 
-
 //
 // ぱんくずが上部に張り付く用
 //
 (() => {
-  const sentinel = document.querySelector(".sticky-sentinel");
-  const target = document.querySelector(".breadcrumb-sticky");
+  const sentinel = document.querySelector('.sticky-sentinel');
+  const target = document.querySelector('.breadcrumb-sticky');
   if (!sentinel || !target) return;
 
   const observer = new IntersectionObserver(
@@ -73,7 +70,7 @@
       const entry = entries[0];
       // sentinel が上端より上に抜けて見えなくなったら張り付き状態
       const isStuck = !entry.isIntersecting && entry.boundingClientRect.top < 0;
-      target.classList.toggle("is-sticky", isStuck);
+      target.classList.toggle('is-sticky', isStuck);
     },
     { threshold: [0] },
   );

@@ -1,22 +1,22 @@
 ---
-title: "ISERROR｜値がエラーであるかを検証"
-slug: "iserror-excel"
-permalink: "/msoffice/function-excel/iserror-excel/"
-pubDate: "2015-07-16T09:00:59+09:00"
-updatedDate: "2021-10-17T20:03:30+09:00"
-firstImage: "/images/uploads/excel/excel-iserror-qes.jpg"
+title: 'ISERROR｜値がエラーであるかを検証'
+slug: 'iserror-excel'
+permalink: '/msoffice/function-excel/iserror-excel/'
+pubDate: '2015-07-16T09:00:59+09:00'
+updatedDate: '2021-10-17T20:03:30+09:00'
+firstImage: '/images/uploads/excel/excel-iserror-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "情報｜excel"
-    slug: "information-excel"
+  - name: '情報｜excel'
+    slug: 'information-excel'
 seo:
-  title: "ISERROR｜値がエラーであるかを検証【EXCEL】"
-  keywords: "ISERROR,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ISERROR｜値がエラーであるかを検証【EXCEL】'
+  keywords: 'ISERROR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: 5
 ---
 
@@ -26,7 +26,7 @@ recommend: 5
 
 #### ISERROR(テストの対象)
 
--   テストの対象：エラータイプであるかを検証する値を指定します。
+- テストの対象：エラータイプであるかを検証する値を指定します。
 
 ## 問題
 

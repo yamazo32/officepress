@@ -1,22 +1,22 @@
 ---
-title: "MEDIAN｜データ範囲における数値の中央値"
-slug: "median-excel"
-permalink: "/msoffice/function-excel/median-excel/"
-pubDate: "2015-07-31T09:00:22+09:00"
-updatedDate: "2021-10-17T19:55:20+09:00"
-firstImage: "/images/uploads/excel/excel-median-qes.jpg"
+title: 'MEDIAN｜データ範囲における数値の中央値'
+slug: 'median-excel'
+permalink: '/msoffice/function-excel/median-excel/'
+pubDate: '2015-07-31T09:00:22+09:00'
+updatedDate: '2021-10-17T19:55:20+09:00'
+firstImage: '/images/uploads/excel/excel-median-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "MEDIAN｜データ範囲における数値の中央値【Excel】"
-  keywords: "MEDIAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MEDIAN｜データ範囲における数値の中央値【Excel】'
+  keywords: 'MEDIAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MEDIAN(数値 1, \[数値 2\], ...)
 
--   値1：中央値の計算対象となる最初の値または範囲です。
--   \[値2\], ...：中央値の計算対象となる追加の値または範囲です。最大255個まで指定できます。
+- 値1：中央値の計算対象となる最初の値または範囲です。
+- \[値2\], ...：中央値の計算対象となる追加の値または範囲です。最大255個まで指定できます。
 
 ## 問題
 
@@ -48,6 +48,6 @@ seo:
 ## 結果
 
 ![](/images/uploads/excel/excel-median-rlt.jpg)
-<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span> 
+<span class="text-danger">※データセットに奇数個の値が含まれる場合に中央の値を返します。</span>
 
 <span class="text-danger">値の引数に偶数個の値が含まれる場合は、2 つの中央値の平均を返します。</span>

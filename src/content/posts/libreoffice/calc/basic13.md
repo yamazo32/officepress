@@ -1,21 +1,21 @@
 ---
-title: "セル内の文字の配置"
-slug: "basic13"
-permalink: "/libreoffice/calc/basic13/"
-pubDate: "2010-02-13T09:00:40+09:00"
-updatedDate: "2017-03-11T23:24:46+09:00"
-firstImage: "/images/uploads/calc-guide/basic13-1.jpg"
+title: 'セル内の文字の配置'
+slug: 'basic13'
+permalink: '/libreoffice/calc/basic13/'
+pubDate: '2010-02-13T09:00:40+09:00'
+updatedDate: '2017-03-11T23:24:46+09:00'
+firstImage: '/images/uploads/calc-guide/basic13-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セル内の文字の配置,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セル内の文字の配置,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>表などの作成の際は、必ずと言って良いくらいよく使う配置設定の方法。</p>

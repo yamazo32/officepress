@@ -1,21 +1,21 @@
 ---
-title: "画面の説明"
-slug: "basic01"
-permalink: "/libreoffice/calc/basic01/"
-pubDate: "2010-02-01T09:00:29+09:00"
-updatedDate: "2019-10-09T10:17:12+09:00"
-firstImage: "/images/uploads/calc-guide/basic-01.jpg"
+title: '画面の説明'
+slug: 'basic01'
+permalink: '/libreoffice/calc/basic01/'
+pubDate: '2010-02-01T09:00:29+09:00'
+updatedDate: '2019-10-09T10:17:12+09:00'
+firstImage: '/images/uploads/calc-guide/basic-01.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "画面,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: '画面,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 無料で使えるオフィスソフト「LibreOffice」を開いた時の画面の説明をしていきます
@@ -24,7 +24,7 @@ seo:
 
 ![basic-01](/images/uploads/calc-guide/basic-01.jpg)
 
-* * *
+---
 
 1.タイトルバー
 
@@ -58,14 +58,12 @@ seo:
 
 #### 必要なツールバーを表示させたい場合
 
--   メニューバーを「表示」-「ツールバー」の順で進み、表示したいツールバーの項目をクリックすることでチェックが入り表示されます。
+- メニューバーを「表示」-「ツールバー」の順で進み、表示したいツールバーの項目をクリックすることでチェックが入り表示されます。
 
 #### 不要なツールバーを表示させたくない場合
 
--   非表示にしたいツールバー右端にある下向きの矢印をクリックし、「ツールバーを閉じる」をクリックすることで非表示にできます。
--   メニューバーを「表示」-「ツールバー」の順で進み、非表示にしたいツールバーの項目をクリックすることで、チェックが外れ非表示にできます。
-
-
+- 非表示にしたいツールバー右端にある下向きの矢印をクリックし、「ツールバーを閉じる」をクリックすることで非表示にできます。
+- メニューバーを「表示」-「ツールバー」の順で進み、非表示にしたいツールバーの項目をクリックすることで、チェックが外れ非表示にできます。
 
 無料で使えるオフィスソフト「LibreOffice」を開いた時の画面の説明をしていきます
 

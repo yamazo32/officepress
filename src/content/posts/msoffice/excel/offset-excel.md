@@ -1,22 +1,22 @@
 ---
-title: "OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照"
-slug: "offset-excel"
-permalink: "/msoffice/function-excel/offset-excel/"
-pubDate: "2015-08-10T09:00:36+09:00"
-updatedDate: "2021-10-17T19:48:59+09:00"
-firstImage: "/images/uploads/excel/excel-offset-qes.jpg"
+title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照'
+slug: 'offset-excel'
+permalink: '/msoffice/function-excel/offset-excel/'
+pubDate: '2015-08-10T09:00:36+09:00'
+updatedDate: '2021-10-17T19:48:59+09:00'
+firstImage: '/images/uploads/excel/excel-offset-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【Excel】"
-  keywords: "OFFSET,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【Excel】'
+  keywords: 'OFFSET,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,11 +25,11 @@ seo:
 
 #### OFFSET(基準, 行数, 列数, \[高さ\], \[幅\])
 
--   基準：オフセットの基準となる参照を指定します。
--   行数：基準の左上隅のセルを上方向または下方向へシフトする距離を行数単位で指定します。
--   列数：結果の左上隅のセルを左方向または右方向へシフトする距離を列数単位で指定します。
--   \[高さ\]：オフセット参照の行数を指定します。
--   \[幅\]：オフセット参照の列数を指定します。
+- 基準：オフセットの基準となる参照を指定します。
+- 行数：基準の左上隅のセルを上方向または下方向へシフトする距離を行数単位で指定します。
+- 列数：結果の左上隅のセルを左方向または右方向へシフトする距離を列数単位で指定します。
+- \[高さ\]：オフセット参照の行数を指定します。
+- \[幅\]：オフセット参照の列数を指定します。
 
 ## 問題
 

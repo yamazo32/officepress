@@ -1,22 +1,22 @@
 ---
-title: "FREQUENCY｜配列の度数分布"
-slug: "frequency-excel"
-permalink: "/msoffice/function-excel/frequency-excel/"
-pubDate: "2015-07-08T09:00:40+09:00"
-updatedDate: "2021-10-17T20:13:34+09:00"
-firstImage: "/images/uploads/excel/excel-frequency-qes.jpg"
+title: 'FREQUENCY｜配列の度数分布'
+slug: 'frequency-excel'
+permalink: '/msoffice/function-excel/frequency-excel/'
+pubDate: '2015-07-08T09:00:40+09:00'
+updatedDate: '2021-10-17T20:13:34+09:00'
+firstImage: '/images/uploads/excel/excel-frequency-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "FREQUENCY｜配列の度数分布【EXCEL】"
-  keywords: "FREQUENCY,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'FREQUENCY｜配列の度数分布【EXCEL】'
+  keywords: 'FREQUENCY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### FREQUENCY(データ配列, 区間配列)
 
--   データ配列：頻度分布の計算対象となる値セットの配列、またはこのセットへの参照を指定します。
--   区間配列：区間配列の値をグループ化する間隔の配列、またはこの間隔への参照を指定します。
+- データ配列：頻度分布の計算対象となる値セットの配列、またはこのセットへの参照を指定します。
+- 区間配列：区間配列の値をグループ化する間隔の配列、またはこの間隔への参照を指定します。
 
 ## 問題
 

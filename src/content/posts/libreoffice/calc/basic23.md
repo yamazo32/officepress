@@ -1,21 +1,21 @@
 ---
-title: "行列の表示・非表示"
-slug: "basic23"
-permalink: "/libreoffice/calc/basic23/"
-pubDate: "2010-02-23T09:00:00+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic23-1.jpg"
+title: '行列の表示・非表示'
+slug: 'basic23'
+permalink: '/libreoffice/calc/basic23/'
+pubDate: '2010-02-23T09:00:00+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic23-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "行列の表示・非表示,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '行列の表示・非表示,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>数式などの使っていると、意外に行列の非表示が必要になる。</p>
@@ -44,4 +44,3 @@ seo:
 ![basic23-4](/images/uploads/calc-guide/basic23-4.jpg)
 
 <p>その他にも、メニューバー「書式」-「行」-「表示」の順に進むことで表示されます。</p>
-

@@ -1,22 +1,22 @@
 ---
-title: "DATE｜年月日に対応するシリアル値"
-slug: "date-spread"
-permalink: "/googledocs/function-spread/date-spread/"
-pubDate: "2014-11-06T09:00:02+09:00"
-updatedDate: "2018-04-04T16:48:48+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-date-qes.jpg"
+title: 'DATE｜年月日に対応するシリアル値'
+slug: 'date-spread'
+permalink: '/googledocs/function-spread/date-spread/'
+pubDate: '2014-11-06T09:00:02+09:00'
+updatedDate: '2018-04-04T16:48:48+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-date-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "DATE｜年月日に対応するシリアル値【スプレッドシート,GoogleDocs】"
-  keywords: "DATE,日付に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'DATE｜年月日に対応するシリアル値【スプレッドシート,GoogleDocs】'
+  keywords: 'DATE,日付に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DATE(年, 月, 日)
 
--   年：日付の年引数です。
--   月：日付の月引数です。
--   日：日付の日引数です。
+- 年：日付の年引数です。
+- 月：日付の月引数です。
+- 日：日付の日引数です。
 
 ## 問題
 

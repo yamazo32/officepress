@@ -1,22 +1,22 @@
 ---
-title: "PERMUT｜順列の組合せの数を求める"
-slug: "permut"
-permalink: "/libreoffice/function/permut/"
-pubDate: "2010-12-11T09:00:40+09:00"
-updatedDate: "2021-10-17T18:17:48+09:00"
-firstImage: "/images/uploads/calc/calc-permut-qes.jpg"
+title: 'PERMUT｜順列の組合せの数を求める'
+slug: 'permut'
+permalink: '/libreoffice/function/permut/'
+pubDate: '2010-12-11T09:00:40+09:00'
+updatedDate: '2021-10-17T18:17:48+09:00'
+firstImage: '/images/uploads/calc/calc-permut-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "PERMUT｜順列の組合せの数を求める【LibreOffice,OpenOffice】"
-  keywords: "PERMUT,順列の組合せの数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'PERMUT｜順列の組合せの数を求める【LibreOffice,OpenOffice】'
+  keywords: 'PERMUT,順列の組合せの数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### PERMUT(標本数n; 抜き取り数r)
 
--   標本数n：要素の総数。
--   抜き取り数r：一組に含まれる要素の数。
+- 標本数n：要素の総数。
+- 抜き取り数r：一組に含まれる要素の数。
 
 ## 問題
 

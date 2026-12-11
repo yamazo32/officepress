@@ -1,22 +1,22 @@
 ---
-title: "ROUNDDOWN｜数値を切り捨てる"
-slug: "rounddown-excel"
-permalink: "/msoffice/function-excel/rounddown-excel/"
-pubDate: "2015-08-24T09:00:49+09:00"
-updatedDate: "2021-10-17T19:42:10+09:00"
-firstImage: "/images/uploads/excel/excel-rounddown-qes.jpg"
+title: 'ROUNDDOWN｜数値を切り捨てる'
+slug: 'rounddown-excel'
+permalink: '/msoffice/function-excel/rounddown-excel/'
+pubDate: '2015-08-24T09:00:49+09:00'
+updatedDate: '2021-10-17T19:42:10+09:00'
+firstImage: '/images/uploads/excel/excel-rounddown-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "ROUNDDOWN｜数値を切り捨てる【Excel】"
-  keywords: "ROUNDDOWN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ROUNDDOWN｜数値を切り捨てる【Excel】'
+  keywords: 'ROUNDDOWN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: true
 ---
 
@@ -26,10 +26,10 @@ recommend: true
 
 #### ROUNDDOWN(数値, 桁数)
 
--   数値：切り捨て対象となる数値。
--   桁数：切捨てした後の桁数。
-    -   桁数が正の数の場合、そのひとつ下の桁を切捨て。
-    -   桁数が負の数の場合、その桁の数を切捨て。
+- 数値：切り捨て対象となる数値。
+- 桁数：切捨てした後の桁数。
+  - 桁数が正の数の場合、そのひとつ下の桁を切捨て。
+  - 桁数が負の数の場合、その桁の数を切捨て。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "DAY｜指定された日付に対応する「日」"
-slug: "day-spread"
-permalink: "/googledocs/function-spread/day-spread/"
-pubDate: "2014-11-07T09:00:26+09:00"
-updatedDate: "2018-04-02T21:31:53+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-day-qes.jpg"
+title: 'DAY｜指定された日付に対応する「日」'
+slug: 'day-spread'
+permalink: '/googledocs/function-spread/day-spread/'
+pubDate: '2014-11-07T09:00:26+09:00'
+updatedDate: '2018-04-02T21:31:53+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-day-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "DAY｜指定された日付に対応する「日」【スプレッドシート,GoogleDocs】"
-  keywords: "DAY,日付,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'DAY｜指定された日付に対応する「日」【スプレッドシート,GoogleDocs】'
+  keywords: 'DAY,日付,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### DAY(日付)
 
--   日付：日の抽出元となる日付です。日付を含むセルへの参照、日付の種類を返す関数、または数値を指定する必要があります
+- 日付：日の抽出元となる日付です。日付を含むセルへの参照、日付の種類を返す関数、または数値を指定する必要があります
 
 ## 問題
 

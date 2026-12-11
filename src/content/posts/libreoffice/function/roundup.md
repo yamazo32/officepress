@@ -1,22 +1,22 @@
 ---
-title: "ROUNDUP｜数値を切り上げる"
-slug: "roundup"
-permalink: "/libreoffice/function/roundup/"
-pubDate: "2010-12-24T09:00:04+09:00"
-updatedDate: "2021-10-17T18:09:30+09:00"
-firstImage: "/images/uploads/calc/calc-roundup-qes.jpg"
+title: 'ROUNDUP｜数値を切り上げる'
+slug: 'roundup'
+permalink: '/libreoffice/function/roundup/'
+pubDate: '2010-12-24T09:00:04+09:00'
+updatedDate: '2021-10-17T18:09:30+09:00'
+firstImage: '/images/uploads/calc/calc-roundup-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "ROUNDUP｜数値を切り上げる【LibreOffice,OpenOffice】"
-  keywords: "ROUNDUP,切り上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ROUNDUP｜数値を切り上げる【LibreOffice,OpenOffice】'
+  keywords: 'ROUNDUP,切り上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### ROUNDUP(数値, 桁数)
 
--   数値：切り上げ対象となる数値。
--   桁数：切り上げした後の桁数。
-    -   桁数が正の数の場合、そのひとつ下の桁を切り上げ。
-    -   桁数が負の数の場合、その桁の数を切り上げ。
+- 数値：切り上げ対象となる数値。
+- 桁数：切り上げした後の桁数。
+  - 桁数が正の数の場合、そのひとつ下の桁を切り上げ。
+  - 桁数が負の数の場合、その桁の数を切り上げ。
 
 ## 問題
 

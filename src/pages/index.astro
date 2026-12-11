@@ -30,8 +30,7 @@ const posts = sortedPosts.slice(0, PAGE_SIZE);
 
 const getPageUrl = (page: number) => (page === 1 ? '/' : `/page/${page}/`);
 
-const formatDate = (date: Date) =>
-  date.toISOString().slice(0, 10).split('-').join('.');
+const formatDate = (date: Date) => date.toISOString().slice(0, 10).split('-').join('.');
 
 const getSummary = (post: (typeof posts)[number]): string => {
   const desc = post.data.seo?.description ?? post.data.description;
@@ -76,8 +75,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
           </dt>
           <dd class="media-body">
             <p class="entry-date">
-              <i class="far fa-calendar-alt" aria-hidden="true"></i>{' '}
-              {formatDate(post.data.pubDate)}
+              <i class="far fa-calendar-alt" aria-hidden="true"></i> {formatDate(post.data.pubDate)}
               {post.data.updatedDate && (
                 <span>
                   &nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
@@ -101,10 +99,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
               {tag && (
                 <>
                   &nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
-                  <a
-                    href={withBase(`/tag/${stripSlashes(tag.slug)}/`)}
-                    rel="tag"
-                  >
+                  <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
                     {tag.name}
                   </a>
                 </>
@@ -116,9 +111,5 @@ const getSummary = (post: (typeof posts)[number]): string => {
     })}
   </div>
 
-  <Pagination
-    currentPage={currentPage}
-    totalPages={totalPages}
-    getPageUrl={getPageUrl}
-  />
+  <Pagination currentPage={currentPage} totalPages={totalPages} getPageUrl={getPageUrl} />
 </BaseLayout>

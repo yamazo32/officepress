@@ -1,22 +1,22 @@
 ---
-title: "CEILING.MATH｜数値を最も近い基準値の倍数に切り上げ"
-slug: "ceiling-math-excel"
-permalink: "/msoffice/function-excel/ceiling-math-excel/"
-pubDate: "2015-06-09T09:00:50+09:00"
-updatedDate: "2021-10-17T20:34:34+09:00"
-firstImage: "/images/uploads/excel/excel-ceilingmath-qes.jpg"
+title: 'CEILING.MATH｜数値を最も近い基準値の倍数に切り上げ'
+slug: 'ceiling-math-excel'
+permalink: '/msoffice/function-excel/ceiling-math-excel/'
+pubDate: '2015-06-09T09:00:50+09:00'
+updatedDate: '2021-10-17T20:34:34+09:00'
+firstImage: '/images/uploads/excel/excel-ceilingmath-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "CEILING.MATH｜数値を最も近い基準値の倍数に切り上げます【EXCEL】"
-  keywords: "CEILING.MATH,切り上げ,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'CEILING.MATH｜数値を最も近い基準値の倍数に切り上げます【EXCEL】'
+  keywords: 'CEILING.MATH,切り上げ,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: true
 ---
 
@@ -26,9 +26,9 @@ recommend: true
 
 #### CEILING.MATH(数値, \[基準値\], \[モード\])
 
--   数値：数値は、9.99E+307 未満でかつ -2.229E-308 より大きくなければなりません。
--   \[基準値\]：切り捨てる倍数の数値を指定します。
--   \[モード\]：負の数値の場合は、0 に近い値または 0 から離れた値のどちらに値を丸めるかを制御します。
+- 数値：数値は、9.99E+307 未満でかつ -2.229E-308 より大きくなければなりません。
+- \[基準値\]：切り捨てる倍数の数値を指定します。
+- \[モード\]：負の数値の場合は、0 に近い値または 0 から離れた値のどちらに値を丸めるかを制御します。
 
 ## 問題
 

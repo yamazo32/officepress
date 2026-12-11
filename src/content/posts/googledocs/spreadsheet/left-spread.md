@@ -1,22 +1,22 @@
 ---
-title: "LEFT｜文字列の左端から指定した文字数だけ取り出す"
-slug: "left-spread"
-permalink: "/googledocs/function-spread/left-spread/"
-pubDate: "2014-12-06T09:00:38+09:00"
-updatedDate: "2018-04-04T19:57:47+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-left-qes.jpg"
+title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す'
+slug: 'left-spread'
+permalink: '/googledocs/function-spread/left-spread/'
+pubDate: '2014-12-06T09:00:38+09:00'
+updatedDate: '2018-04-04T19:57:47+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-left-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "LEFT｜文字列の左端から指定した文字数だけ取り出す【スプレッドシート,GoogleDocs】"
-  keywords: "LEFT,先頭,文字列,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す【スプレッドシート,GoogleDocs】'
+  keywords: 'LEFT,先頭,文字列,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LEFT(文字列, \[文字数\])
 
--   文字列：先頭部分を返す元の文字列です。
--   \[文字数\]：文字列の先頭から返される文字数です。（デフォルトは 1）
+- 文字列：先頭部分を返す元の文字列です。
+- \[文字数\]：文字列の先頭から返される文字数です。（デフォルトは 1）
 
 ## 問題
 

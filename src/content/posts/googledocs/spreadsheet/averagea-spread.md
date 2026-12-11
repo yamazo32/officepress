@@ -1,22 +1,22 @@
 ---
-title: "AVERAGEA｜空白セル以外の平均値"
-slug: "averagea-spread"
-permalink: "/googledocs/function-spread/averagea-spread/"
-pubDate: "2014-10-23T09:00:36+09:00"
-updatedDate: "2018-04-04T15:23:23+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-averagea-qes.jpg"
+title: 'AVERAGEA｜空白セル以外の平均値'
+slug: 'averagea-spread'
+permalink: '/googledocs/function-spread/averagea-spread/'
+pubDate: '2014-10-23T09:00:36+09:00'
+updatedDate: '2018-04-04T15:23:23+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-averagea-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "AVERAGEA｜データセット内の値の平均値【スプレッドシート,GoogleDocs】"
-  keywords: "AVERAGEA, 平均値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'AVERAGEA｜データセット内の値の平均値【スプレッドシート,GoogleDocs】'
+  keywords: 'AVERAGEA, 平均値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### AVERAGEA(値1, \[値2, ...\])
 
--   値1：平均値の計算対象となる最初の値または範囲です。
--   \[値2, ...\]：平均値の計算対象となる追加の値または範囲です。
+- 値1：平均値の計算対象となる最初の値または範囲です。
+- \[値2, ...\]：平均値の計算対象となる追加の値または範囲です。
 
 ## 問題
 
@@ -48,4 +48,3 @@ seo:
 <span class="text-danger">※値の引数に指定したテキストはすべて 0 と解釈され、計算に使用されます。</span>
 
 <span class="text-danger">テキスト値を無視するには、[AVERAGE](/googledocs/function-spread/average-spread) 関数を使用してください。</span>
-

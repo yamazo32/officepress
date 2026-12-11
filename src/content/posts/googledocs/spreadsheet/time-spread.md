@@ -1,22 +1,22 @@
 ---
-title: "TIME｜時・分・秒を時刻に変換する"
-slug: "time-spread"
-permalink: "/googledocs/function-spread/time-spread/"
-pubDate: "2015-01-22T09:00:57+09:00"
-updatedDate: "2018-04-05T15:20:36+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-time-qes.jpg"
+title: 'TIME｜時・分・秒を時刻に変換する'
+slug: 'time-spread'
+permalink: '/googledocs/function-spread/time-spread/'
+pubDate: '2015-01-22T09:00:57+09:00'
+updatedDate: '2018-04-05T15:20:36+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-time-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "TIME｜時・分・秒を時刻に変換する【スプレッドシート,GoogleDocs】"
-  keywords: "TIME,時刻に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TIME｜時・分・秒を時刻に変換する【スプレッドシート,GoogleDocs】'
+  keywords: 'TIME,時刻に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### TIME(時, 分, 秒)
 
--   時：0～23の数値。
--   分：0～59の数値。
--   秒：0～59の数値。
+- 時：0～23の数値。
+- 分：0～59の数値。
+- 秒：0～59の数値。
 
 ## 問題
 

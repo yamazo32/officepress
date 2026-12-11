@@ -1,22 +1,22 @@
 ---
-title: "ISODD｜指定した値が奇数であるか検証"
-slug: "isodd-excel"
-permalink: "/msoffice/function-excel/isodd-excel/"
-pubDate: "2015-07-19T09:00:24+09:00"
-updatedDate: "2021-10-17T20:01:37+09:00"
-firstImage: "/images/uploads/excel/excel-isodd-qes.jpg"
+title: 'ISODD｜指定した値が奇数であるか検証'
+slug: 'isodd-excel'
+permalink: '/msoffice/function-excel/isodd-excel/'
+pubDate: '2015-07-19T09:00:24+09:00'
+updatedDate: '2021-10-17T20:01:37+09:00'
+firstImage: '/images/uploads/excel/excel-isodd-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "情報｜excel"
-    slug: "information-excel"
+  - name: '情報｜excel'
+    slug: 'information-excel'
 seo:
-  title: "ISODD｜指定した値が奇数であるか検証【EXCEL】"
-  keywords: "ISODD,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ISODD｜指定した値が奇数であるか検証【EXCEL】'
+  keywords: 'ISODD,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISODD(テストの対象)
 
--   テストの対象：奇数であるかを検証する値です。
+- テストの対象：奇数であるかを検証する値です。
 
 ## 問題
 

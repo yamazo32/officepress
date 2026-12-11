@@ -1,22 +1,22 @@
 ---
-title: "CONCATENATE｜文字列を結合し1つにまとめる"
-slug: "concatenate-spread"
-permalink: "/googledocs/function-spread/concatenate-spread/"
-pubDate: "2014-10-31T09:00:04+09:00"
-updatedDate: "2018-04-04T16:31:35+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-concatenate-qes.jpg"
+title: 'CONCATENATE｜文字列を結合し1つにまとめる'
+slug: 'concatenate-spread'
+permalink: '/googledocs/function-spread/concatenate-spread/'
+pubDate: '2014-10-31T09:00:04+09:00'
+updatedDate: '2018-04-04T16:31:35+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-concatenate-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "CONCATENATE｜文字列を結合し1つにまとめる【スプレッドシート,GoogleDocs】"
-  keywords: "CONCATENATE,文字列を連結,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'CONCATENATE｜文字列を結合し1つにまとめる【スプレッドシート,GoogleDocs】'
+  keywords: 'CONCATENATE,文字列を連結,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### CONCATENATE(文字列1, \[文字列2, ...\])
 
--   文字列1：最初の文字列です。
--   \[文字列2, ...\]：順番に連結するその他の文字列です。
+- 文字列1：最初の文字列です。
+- \[文字列2, ...\]：順番に連結するその他の文字列です。
 
 ## 問題
 

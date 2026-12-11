@@ -1,22 +1,22 @@
 ---
-title: "DEGREES｜ラジアンを度（°）に変換する"
-slug: "degrees-excel"
-permalink: "/msoffice/function-excel/degrees-excel/"
-pubDate: "2015-06-26T09:00:58+09:00"
-updatedDate: "2021-10-17T20:25:11+09:00"
-firstImage: "/images/uploads/excel/excel-degrees-qes.jpg"
+title: 'DEGREES｜ラジアンを度（°）に変換する'
+slug: 'degrees-excel'
+permalink: '/msoffice/function-excel/degrees-excel/'
+pubDate: '2015-06-26T09:00:58+09:00'
+updatedDate: '2021-10-17T20:25:11+09:00'
+firstImage: '/images/uploads/excel/excel-degrees-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "DEGREES｜ラジアンを度（°）に変換する【EXCEL】"
-  keywords: "DEGREES,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DEGREES｜ラジアンを度（°）に変換する【EXCEL】'
+  keywords: 'DEGREES,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### DEGREES(角度)
 
--   角度：度に変換するラジアン単位の角度を指定します。
+- 角度：度に変換するラジアン単位の角度を指定します。
 
 ## 問題
 

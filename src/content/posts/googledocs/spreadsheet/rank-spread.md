@@ -1,22 +1,22 @@
 ---
-title: "RANK｜データの中の順位"
-slug: "rank-spread"
-permalink: "/googledocs/function-spread/rank-spread/"
-pubDate: "2015-01-02T09:00:24+09:00"
-updatedDate: "2018-04-05T13:16:30+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-rank-qes.jpg"
+title: 'RANK｜データの中の順位'
+slug: 'rank-spread'
+permalink: '/googledocs/function-spread/rank-spread/'
+pubDate: '2015-01-02T09:00:24+09:00'
+updatedDate: '2018-04-05T13:16:30+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-rank-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "RANK｜データの中の順位【スプレッドシート,GoogleDocs】"
-  keywords: "RANK,順位,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'RANK｜データの中の順位【スプレッドシート,GoogleDocs】'
+  keywords: 'RANK,順位,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### RANK(値, データ, \[降順\])
 
--   値：順位を特定する値です。
--   データ：データが入力されているセル範囲。
--   \[降順\]：データ内の値の並べ方を降順または昇順で指定します。省略可。（デフォルトは 0）
-    -   0 を指定すると、データ内の最大値が 1 番目となり、1 を指定すると、データ内の最小値が 1 番目となります。
+- 値：順位を特定する値です。
+- データ：データが入力されているセル範囲。
+- \[降順\]：データ内の値の並べ方を降順または昇順で指定します。省略可。（デフォルトは 0）
+  - 0 を指定すると、データ内の最大値が 1 番目となり、1 を指定すると、データ内の最小値が 1 番目となります。
 
 ## 問題
 

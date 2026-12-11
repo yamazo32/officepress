@@ -1,22 +1,22 @@
 ---
-title: "PROPER｜アルファベットの先頭文字を大文字に"
-slug: "proper"
-permalink: "/libreoffice/function/proper/"
-pubDate: "2010-12-15T09:00:13+09:00"
-updatedDate: "2021-10-17T18:14:46+09:00"
-firstImage: "/images/uploads/calc/calc-proper-qes.jpg"
+title: 'PROPER｜アルファベットの先頭文字を大文字に'
+slug: 'proper'
+permalink: '/libreoffice/function/proper/'
+pubDate: '2010-12-15T09:00:13+09:00'
+updatedDate: '2021-10-17T18:14:46+09:00'
+firstImage: '/images/uploads/calc/calc-proper-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "PROPER｜アルファベットの先頭文字を大文字に【LibreOffice,OpenOffice】"
-  keywords: "PROPER,アルファベットの先頭文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'PROPER｜アルファベットの先頭文字を大文字に【LibreOffice,OpenOffice】'
+  keywords: 'PROPER,アルファベットの先頭文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### PROPER(“テキスト“)
 
--   テキスト：英単語の先頭文字大文字に変換する文字列。
+- テキスト：英単語の先頭文字大文字に変換する文字列。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "ISODD｜指定した値が奇数であるか検証"
-slug: "isodd"
-permalink: "/libreoffice/function/isodd/"
-pubDate: "2010-11-16T09:00:27+09:00"
-updatedDate: "2021-10-17T18:29:13+09:00"
-firstImage: "/images/uploads/calc/calc-isodd-qes.jpg"
+title: 'ISODD｜指定した値が奇数であるか検証'
+slug: 'isodd'
+permalink: '/libreoffice/function/isodd/'
+pubDate: '2010-11-16T09:00:27+09:00'
+updatedDate: '2021-10-17T18:29:13+09:00'
+firstImage: '/images/uploads/calc/calc-isodd-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "ISODD｜指定した値が奇数であるか検証【LibreOffice,OpenOffice】"
-  keywords: "ISODD,奇数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ISODD｜指定した値が奇数であるか検証【LibreOffice,OpenOffice】'
+  keywords: 'ISODD,奇数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISODD(値)
 
--   値：検査対象となる値。値が整数ではない場合、小数点以下のすべての桁数は無視されます。値の符号も無視されます。
+- 値：検査対象となる値。値が整数ではない場合、小数点以下のすべての桁数は無視されます。値の符号も無視されます。
 
 ## 問題
 

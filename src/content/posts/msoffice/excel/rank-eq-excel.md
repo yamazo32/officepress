@@ -1,22 +1,22 @@
 ---
-title: "RANK.EQ｜データの中の順位"
-slug: "rank-eq-excel"
-permalink: "/msoffice/function-excel/rank-eq-excel/"
-pubDate: "2015-08-20T09:00:01+09:00"
-updatedDate: "2021-10-17T19:44:05+09:00"
-firstImage: "/images/uploads/excel/excel-rankeq-qes.jpg"
+title: 'RANK.EQ｜データの中の順位'
+slug: 'rank-eq-excel'
+permalink: '/msoffice/function-excel/rank-eq-excel/'
+pubDate: '2015-08-20T09:00:01+09:00'
+updatedDate: '2021-10-17T19:44:05+09:00'
+firstImage: '/images/uploads/excel/excel-rankeq-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "RANK.EQ｜データの中の順位【Excel】"
-  keywords: "RANK.EQ,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'RANK.EQ｜データの中の順位【Excel】'
+  keywords: 'RANK.EQ,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### RANK.EQ(数値, 範囲, \[順序\])
 
--   数値：順位を特定する値です。
--   範囲：データが入力されているセル範囲。 範囲に含まれる数値以外の値は無視されます。
--   \[順序\]：0を指定するか省略すると降順。0以外の値を指定すると昇順。省略可。
+- 数値：順位を特定する値です。
+- 範囲：データが入力されているセル範囲。 範囲に含まれる数値以外の値は無視されます。
+- \[順序\]：0を指定するか省略すると降順。0以外の値を指定すると昇順。省略可。
 
 ![](/images/uploads/excel/excel-rankeq-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSzRpNk45ZGNLOEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-AZwVjtH0sU1BiBaJ70WuCA&rtpof=true&sd=true)】</span>

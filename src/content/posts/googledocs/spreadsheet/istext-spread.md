@@ -1,22 +1,22 @@
 ---
-title: "ISTEXT｜値がテキストであるかを検証"
-slug: "istext-spread"
-permalink: "/googledocs/function-spread/istext-spread/"
-pubDate: "2014-12-04T09:00:26+09:00"
-updatedDate: "2018-04-02T19:51:40+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-istext-qes.jpg"
+title: 'ISTEXT｜値がテキストであるかを検証'
+slug: 'istext-spread'
+permalink: '/googledocs/function-spread/istext-spread/'
+pubDate: '2014-12-04T09:00:26+09:00'
+updatedDate: '2018-04-02T19:51:40+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-istext-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "情報｜spread"
-    slug: "information-spread"
+  - name: '情報｜spread'
+    slug: 'information-spread'
 seo:
-  title: "ISTEXT｜値がテキストであるかを検証【スプレッドシート,GoogleDocs】"
-  keywords: "ISTEXT,値がテキスト,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ISTEXT｜値がテキストであるかを検証【スプレッドシート,GoogleDocs】'
+  keywords: 'ISTEXT,値がテキスト,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISTEXT(値)
 
--   値：テキストであるかを検証する値を指定します。
+- 値：テキストであるかを検証する値を指定します。
 
 ## 問題
 

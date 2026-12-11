@@ -1,22 +1,22 @@
 ---
-title: "FREQUENCY｜配列の度数分布"
-slug: "frequency"
-permalink: "/libreoffice/function/frequency/"
-pubDate: "2010-11-05T09:00:27+09:00"
-updatedDate: "2021-10-17T18:33:47+09:00"
-firstImage: "/images/uploads/calc/calc-frequency-qes.jpg"
+title: 'FREQUENCY｜配列の度数分布'
+slug: 'frequency'
+permalink: '/libreoffice/function/frequency/'
+pubDate: '2010-11-05T09:00:27+09:00'
+updatedDate: '2021-10-17T18:33:47+09:00'
+firstImage: '/images/uploads/calc/calc-frequency-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "行列｜calc"
-    slug: "procession-calc"
+  - name: '行列｜calc'
+    slug: 'procession-calc'
 seo:
-  title: "FREQUENCY｜度数分布【LibreOffice,OpenOffice】"
-  keywords: "FREQUENCY,度数分布,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'FREQUENCY｜度数分布【LibreOffice,OpenOffice】'
+  keywords: 'FREQUENCY,度数分布,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### FREQUENCY(データ; 区間)
 
--   データ：検査の対象となる範囲。
--   区間：データを区切る期間。
+- データ：検査の対象となる範囲。
+- 区間：データを区切る期間。
 
 ## 問題
 

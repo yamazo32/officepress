@@ -1,22 +1,22 @@
 ---
-title: "ISEVEN｜指定した値が偶数であるか検証"
-slug: "iseven"
-permalink: "/libreoffice/function/iseven/"
-pubDate: "2010-11-14T09:00:34+09:00"
-updatedDate: "2021-10-17T18:29:59+09:00"
-firstImage: "/images/uploads/calc/calc-iseven-qes.jpg"
+title: 'ISEVEN｜指定した値が偶数であるか検証'
+slug: 'iseven'
+permalink: '/libreoffice/function/iseven/'
+pubDate: '2010-11-14T09:00:34+09:00'
+updatedDate: '2021-10-17T18:29:59+09:00'
+firstImage: '/images/uploads/calc/calc-iseven-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "ISEVEN｜指定した値が偶数であるか検証【LibreOffice,OpenOffice】"
-  keywords: "ISEVEN,偶,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ISEVEN｜指定した値が偶数であるか検証【LibreOffice,OpenOffice】'
+  keywords: 'ISEVEN,偶,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISEVEN(値)
 
--   値：検査の対象となる値。値が整数ではない場合、小数点以下のすべての桁数は無視されます。値の符号も無視されます。
+- 値：検査の対象となる値。値が整数ではない場合、小数点以下のすべての桁数は無視されます。値の符号も無視されます。
 
 ## 問題
 

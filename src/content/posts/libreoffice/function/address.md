@@ -1,22 +1,22 @@
 ---
-title: "ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得"
-slug: "address"
-permalink: "/libreoffice/function/address/"
-pubDate: "2010-10-02T08:05:13+09:00"
-updatedDate: "2021-10-17T18:57:08+09:00"
-firstImage: "/images/uploads/calc/calc-address-qes.jpg"
+title: 'ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得'
+slug: 'address'
+permalink: '/libreoffice/function/address/'
+pubDate: '2010-10-02T08:05:13+09:00'
+updatedDate: '2021-10-17T18:57:08+09:00'
+firstImage: '/images/uploads/calc/calc-address-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "ADDRESS｜指定した行・列番号に対応するセルの番地を文字列で表す【LibreOffice,OpenOffice】"
-  keywords: "ADDRESS,列番号,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ADDRESS｜指定した行・列番号に対応するセルの番地を文字列で表す【LibreOffice,OpenOffice】'
+  keywords: 'ADDRESS,列番号,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -27,17 +27,17 @@ seo:
 
 #### ADDRESS(行; 列; 種類; A1; “シート”)
 
--   行：セルの行番号。
--   列：セルの列番号。
--   種類：どの参照を使用するか指定。
-    1.  絶対参照($A$1)
-    2.  行が絶対参照、列が相対参照(A$1）
-    3.  行が相対参照、列が絶対参照($A1）
-    4.  相対参照(A1)
--   A1：参照スタイル。
-    -   0またはFALSEの場合は、R1C1スタイル。
-    -   他の値または省略の場合、A1スタイル。
--   シートは、シートの名前を表します。二重引用符で囲む。
+- 行：セルの行番号。
+- 列：セルの列番号。
+- 種類：どの参照を使用するか指定。
+  1.  絶対参照($A$1)
+  2.  行が絶対参照、列が相対参照(A$1）
+  3.  行が相対参照、列が絶対参照($A1）
+  4.  相対参照(A1)
+- A1：参照スタイル。
+  - 0またはFALSEの場合は、R1C1スタイル。
+  - 他の値または省略の場合、A1スタイル。
+- シートは、シートの名前を表します。二重引用符で囲む。
 
 ## 問題
 

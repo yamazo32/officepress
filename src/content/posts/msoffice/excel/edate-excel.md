@@ -1,22 +1,22 @@
 ---
-title: "EDATE｜起算日から数ヶ月前または後ろの日付"
-slug: "edate-excel"
-permalink: "/msoffice/function-excel/edate-excel/"
-pubDate: "2015-07-01T09:00:43+09:00"
-updatedDate: "2021-10-17T20:20:49+09:00"
-firstImage: "/images/uploads/excel/excel-edate-qes.jpg"
+title: 'EDATE｜起算日から数ヶ月前または後ろの日付'
+slug: 'edate-excel'
+permalink: '/msoffice/function-excel/edate-excel/'
+pubDate: '2015-07-01T09:00:43+09:00'
+updatedDate: '2021-10-17T20:20:49+09:00'
+firstImage: '/images/uploads/excel/excel-edate-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "EDATE｜起算日から数ヶ月前または後ろの日付【EXCEL】"
-  keywords: "EDATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'EDATE｜起算日から数ヶ月前または後ろの日付【EXCEL】'
+  keywords: 'EDATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EDATE(開始日, 月)
 
--   開始日：起算日を表す日付を指定します。 日付は、DATE 関数を使って入力するか、他の数式または他の関数の結果を指定します。
--   月：開始日から起算した月数を指定します。正の数を指定すると起算日より後の日付を返し、負の数を指定すると起算日より前の日付を返します。
+- 開始日：起算日を表す日付を指定します。 日付は、DATE 関数を使って入力するか、他の数式または他の関数の結果を指定します。
+- 月：開始日から起算した月数を指定します。正の数を指定すると起算日より後の日付を返し、負の数を指定すると起算日より前の日付を返します。
 
 ## 問題
 

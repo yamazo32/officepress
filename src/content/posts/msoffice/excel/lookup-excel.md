@@ -1,22 +1,22 @@
 ---
-title: "LOOKUP｜範囲から値を検索します"
-slug: "lookup-excel"
-permalink: "/msoffice/function-excel/lookup-excel/"
-pubDate: "2015-07-27T09:00:00+09:00"
-updatedDate: "2021-10-17T19:57:05+09:00"
-firstImage: "/images/uploads/excel/excel-lookup-qes.jpg"
+title: 'LOOKUP｜範囲から値を検索します'
+slug: 'lookup-excel'
+permalink: '/msoffice/function-excel/lookup-excel/'
+pubDate: '2015-07-27T09:00:00+09:00'
+updatedDate: '2021-10-17T19:57:05+09:00'
+firstImage: '/images/uploads/excel/excel-lookup-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "LOOKUP｜範囲から値を検索します【Excel】"
-  keywords: "LOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LOOKUP｜範囲から値を検索します【Excel】'
+  keywords: 'LOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### LOOKUP(検査値, 検査範囲, \[対応範囲\])
 
--   検査値：検索する値。数値、文字列、論理値、または値を参照する名前やセル参照を指定できます。
--   検索範囲：1行または1列のみの範囲を指定します。 文字列、数値、または論理値を指定できます。
--   対応範囲：1行または1列のみの範囲を指定します。 検査範囲と同じサイズであることが必要です。
+- 検査値：検索する値。数値、文字列、論理値、または値を参照する名前やセル参照を指定できます。
+- 検索範囲：1行または1列のみの範囲を指定します。 文字列、数値、または論理値を指定できます。
+- 対応範囲：1行または1列のみの範囲を指定します。 検査範囲と同じサイズであることが必要です。
 
 ## 問題
 

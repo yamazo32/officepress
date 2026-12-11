@@ -1,22 +1,22 @@
 ---
-title: "QUOTIENT｜除算の商の整数部"
-slug: "quotient-spread"
-permalink: "/googledocs/function-spread/quotient-spread/"
-pubDate: "2014-12-31T09:00:29+09:00"
-updatedDate: "2018-04-02T20:44:04+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-quotient-qes.jpg"
+title: 'QUOTIENT｜除算の商の整数部'
+slug: 'quotient-spread'
+permalink: '/googledocs/function-spread/quotient-spread/'
+pubDate: '2014-12-31T09:00:29+09:00'
+updatedDate: '2018-04-02T20:44:04+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-quotient-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "QUOTIENT｜除算の商の整数部【スプレッドシート,GoogleDocs】"
-  keywords: "QUOTIENT,除算,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'QUOTIENT｜除算の商の整数部【スプレッドシート,GoogleDocs】'
+  keywords: 'QUOTIENT,除算,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### QUOTIENT(被除数, 除数)
 
--   被除数：割られる方の数値です。
--   除数：割る方の数値です。
+- 被除数：割られる方の数値です。
+- 除数：割る方の数値です。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "TRANSPOSE｜配列の行と列を入替えます"
-slug: "transpose-spread"
-permalink: "/googledocs/function-spread/transpose-spread/"
-pubDate: "2015-01-24T09:00:07+09:00"
-updatedDate: "2018-04-05T15:24:00+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-transpose-qes.jpg"
+title: 'TRANSPOSE｜配列の行と列を入替えます'
+slug: 'transpose-spread'
+permalink: '/googledocs/function-spread/transpose-spread/'
+pubDate: '2015-01-24T09:00:07+09:00'
+updatedDate: '2018-04-05T15:24:00+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-transpose-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "配列｜spread"
-    slug: "arrangement-spread"
+  - name: '配列｜spread'
+    slug: 'arrangement-spread'
 seo:
-  title: "TRANSPOSE｜配列の行と列を入替えます【スプレッドシート,GoogleDocs】"
-  keywords: "TRANSPOSE,配列の行と列を入替え,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TRANSPOSE｜配列の行と列を入替えます【スプレッドシート,GoogleDocs】'
+  keywords: 'TRANSPOSE,配列の行と列を入替え,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TRANSPOSE(配列または範囲)
 
--   配列または範囲：行と列を入れ替える配列または範囲。
+- 配列または範囲：行と列を入れ替える配列または範囲。
 
 ## 問題
 

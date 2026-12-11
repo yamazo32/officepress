@@ -1,23 +1,23 @@
 ---
-title: "SIGN｜正負の符号を調べる"
-slug: "sign-spread"
-permalink: "/googledocs/function-spread/sign-spread/"
-pubDate: "2015-01-12T09:00:40+09:00"
-updatedDate: "2018-04-16T21:12:01+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-sign-qes.jpg"
+title: 'SIGN｜正負の符号を調べる'
+slug: 'sign-spread'
+permalink: '/googledocs/function-spread/sign-spread/'
+pubDate: '2015-01-12T09:00:40+09:00'
+updatedDate: '2018-04-16T21:12:01+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-sign-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "SIGN｜正負の符号を調べる【スプレッドシート,GoogleDocs】"
-  description: "【スプレットシート関数：sign(値)】数値の正負の符号を調べたいときはSIGN関数を使います。SIGN関数では、指定した数値が正の数なら「1」、負の数なら「-1」、0なら「0」を返します。"
-  keywords: "SIGN,正負の符号,スプレッドシート,spreadsheet,googledocs,グーグルドック"
+  title: 'SIGN｜正負の符号を調べる【スプレッドシート,GoogleDocs】'
+  description: '【スプレットシート関数：sign(値)】数値の正負の符号を調べたいときはSIGN関数を使います。SIGN関数では、指定した数値が正の数なら「1」、負の数なら「-1」、0なら「0」を返します。'
+  keywords: 'SIGN,正負の符号,スプレッドシート,spreadsheet,googledocs,グーグルドック'
 ---
 
 ## 構文
@@ -26,7 +26,7 @@ seo:
 
 #### SIGN(値)
 
--   値：正負の符号を調べたい数値
+- 値：正負の符号を調べたい数値
 
 ## 問題
 

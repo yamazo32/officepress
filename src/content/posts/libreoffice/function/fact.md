@@ -1,22 +1,22 @@
 ---
-title: "FACT｜数値の階乗"
-slug: "fact"
-permalink: "/libreoffice/function/fact/"
-pubDate: "2014-11-07T09:00:06+09:00"
-updatedDate: "2021-10-17T17:53:25+09:00"
-firstImage: "/images/uploads/calc/calc-fact-qes.jpg"
+title: 'FACT｜数値の階乗'
+slug: 'fact'
+permalink: '/libreoffice/function/fact/'
+pubDate: '2014-11-07T09:00:06+09:00'
+updatedDate: '2021-10-17T17:53:25+09:00'
+firstImage: '/images/uploads/calc/calc-fact-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "FACT｜数値の階乗【LibreOffice,OpenOffice】"
-  keywords: "FACT,数値の階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'FACT｜数値の階乗【LibreOffice,OpenOffice】'
+  keywords: 'FACT,数値の階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### FACT(数値)
 
--   数値：階乗を求める数値。
+- 数値：階乗を求める数値。
 
 定義上、=FACT(0) は 1 を返します。 負の数の乗数は、「無効な引数」エラーを返します。
 

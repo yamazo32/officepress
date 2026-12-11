@@ -53,8 +53,7 @@ export async function getStaticPaths() {
       .filter((item) => item.score > 0)
       .sort(
         (a, b) =>
-          b.score - a.score ||
-          b.post.data.pubDate.valueOf() - a.post.data.pubDate.valueOf(),
+          b.score - a.score || b.post.data.pubDate.valueOf() - a.post.data.pubDate.valueOf(),
       )
       .slice(0, 5)
       .map((item) => item.post);
@@ -74,19 +73,14 @@ if (!post) {
 
 const { Content } = await render(post);
 
-const formatDateDot = (date: Date) =>
-  date.toISOString().slice(0, 10).split('-').join('.');
-const formatDateSlash = (date: Date) =>
-  date.toISOString().slice(0, 10).split('-').join('/');
+const formatDateDot = (date: Date) => date.toISOString().slice(0, 10).split('-').join('.');
+const formatDateSlash = (date: Date) => date.toISOString().slice(0, 10).split('-').join('/');
 
 const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
   const relDate = rel.data.updatedDate ?? rel.data.pubDate;
   const relCat = rel.data.childCategory;
   const relParentCat = rel.data.parentCategory;
-  const categoryUrl = getCategoryUrl(
-    post.data.parentCategory,
-    post.data.childCategory,
-  );
+  const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
   const relTag = rel.data.tags?.[0];
 
   return {
@@ -112,9 +106,7 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
 };
 
 const parentCat = post.data.parentCategory;
-const parentCatSlug = parentCat?.slug
-  ? stripSlashes(parentCat.slug)
-  : undefined;
+const parentCatSlug = parentCat?.slug ? stripSlashes(parentCat.slug) : undefined;
 const cat = post.data.childCategory;
 const catSlug = cat?.slug ? stripSlashes(cat.slug) : undefined;
 const tags = post.data.tags ?? [];
@@ -132,9 +124,7 @@ const isFunctionPost =
 // Calc記事（関数記事以外のCalc系）
 const isCalcPost =
   !isFunctionPost &&
-  (catSlug === 'calc' ||
-    Boolean(catSlug?.includes('calc')) ||
-    parentCatSlug === 'libreoffice');
+  (catSlug === 'calc' || Boolean(catSlug?.includes('calc')) || parentCatSlug === 'libreoffice');
 
 const contentClass = [
   'entry-content',
@@ -163,8 +153,7 @@ const contentClass = [
 
     <div class="entry-date">
       <span>
-        <i class="far fa-calendar-alt" aria-hidden="true"></i>{' '}
-        {formatDateDot(post.data.pubDate)}
+        <i class="far fa-calendar-alt" aria-hidden="true"></i> {formatDateDot(post.data.pubDate)}
       </span>
       {post.data.updatedDate && (
         <span class="updated">
@@ -181,9 +170,7 @@ const contentClass = [
           <i class="fas fa-folder" aria-hidden="true"></i>{' '}
           <a
             href={withBase(
-              `/${
-                parentCat ? `${stripSlashes(parentCat.slug)}/` : ''
-              }${stripSlashes(cat.slug)}/`,
+              `/${parentCat ? `${stripSlashes(parentCat.slug)}/` : ''}${stripSlashes(cat.slug)}/`,
             )}
             rel="category tag"
           >

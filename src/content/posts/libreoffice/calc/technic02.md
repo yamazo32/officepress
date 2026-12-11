@@ -1,21 +1,21 @@
 ---
-title: "土・日曜日に色をつける"
-slug: "technic02"
-permalink: "/libreoffice/calc/technic02/"
-pubDate: "2010-03-17T09:00:56+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
-firstImage: "/images/uploads/calc-guide/technic02-1.jpg"
+title: '土・日曜日に色をつける'
+slug: 'technic02'
+permalink: '/libreoffice/calc/technic02/'
+pubDate: '2010-03-17T09:00:56+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
+firstImage: '/images/uploads/calc-guide/technic02-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "応用｜calc"
-    slug: "technic-calc"
+  - name: '応用｜calc'
+    slug: 'technic-calc'
 seo:
-  keywords: "土・日曜日に色をつける,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '土・日曜日に色をつける,calc,libreoffice,カルク,リブレオフィス'
 recommend: 1
 ---
 

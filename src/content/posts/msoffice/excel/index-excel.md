@@ -1,22 +1,22 @@
 ---
-title: "INDEX｜行・列番号を指定しデータを取り出す"
-slug: "index-excel"
-permalink: "/msoffice/function-excel/index-excel/"
-pubDate: "2015-07-12T09:00:04+09:00"
-updatedDate: "2021-10-17T20:06:08+09:00"
-firstImage: "/images/uploads/excel/excel-index-qes.jpg"
+title: 'INDEX｜行・列番号を指定しデータを取り出す'
+slug: 'index-excel'
+permalink: '/msoffice/function-excel/index-excel/'
+pubDate: '2015-07-12T09:00:04+09:00'
+updatedDate: '2021-10-17T20:06:08+09:00'
+firstImage: '/images/uploads/excel/excel-index-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "INDEX｜行・列番号を指定しデータを取り出す【EXCEL】"
-  keywords: "INDEX,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'INDEX｜行・列番号を指定しデータを取り出す【EXCEL】'
+  keywords: 'INDEX,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: true
 ---
 
@@ -26,9 +26,9 @@ recommend: true
 
 #### INDEX(配列, 行番号, \[列番号\])
 
--   配列：セル範囲または配列定数を指定します。
--   行番号：配列の中にあり、値を返す行を数値で指定します
--   \[列番号\]：配列の中にあり、値を返す列を数値で指定します。
+- 配列：セル範囲または配列定数を指定します。
+- 行番号：配列の中にあり、値を返す行を数値で指定します
+- \[列番号\]：配列の中にあり、値を返す列を数値で指定します。
 
 ## 問題
 

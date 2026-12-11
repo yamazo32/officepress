@@ -33,8 +33,7 @@ export function withBase(urlPath: string): string {
   if (cleanRelative === '') return basePath;
   if (
     basePath !== '/' &&
-    (cleanRelative === basePath.slice(1) ||
-      cleanRelative.startsWith(basePath.slice(1)))
+    (cleanRelative === basePath.slice(1) || cleanRelative.startsWith(basePath.slice(1)))
   ) {
     return `/${cleanRelative}`;
   }

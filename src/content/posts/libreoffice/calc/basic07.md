@@ -1,21 +1,21 @@
 ---
-title: "ツールメニューの説明"
-slug: "basic07"
-permalink: "/libreoffice/calc/basic07/"
-pubDate: "2010-02-07T09:00:29+09:00"
-updatedDate: "2019-10-09T10:24:00+09:00"
-firstImage: "/images/uploads/calc-guide/basic-07.jpg"
+title: 'ツールメニューの説明'
+slug: 'basic07'
+permalink: '/libreoffice/calc/basic07/'
+pubDate: '2010-02-07T09:00:29+09:00'
+updatedDate: '2019-10-09T10:24:00+09:00'
+firstImage: '/images/uploads/calc-guide/basic-07.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "ツールメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: 'ツールメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 recommend: true
 ---
 

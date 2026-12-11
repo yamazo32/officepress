@@ -10,11 +10,7 @@ interface Props {
   rotateMode?: 'random' | 'cycle';
 }
 
-const {
-  parentCategorySlug,
-  carousel = false,
-  rotateMode = 'cycle',
-} = Astro.props;
+const { parentCategorySlug, carousel = false, rotateMode = 'cycle' } = Astro.props;
 
 interface CatchConfig {
   key: string;
@@ -69,19 +65,13 @@ const CATCH_MAP: Record<string, CatchConfig> = Object.fromEntries(
   CATCH_ITEMS.map((item) => [item.key, item]),
 );
 
-const singleConfig = parentCategorySlug
-  ? CATCH_MAP[parentCategorySlug]
-  : undefined;
+const singleConfig = parentCategorySlug ? CATCH_MAP[parentCategorySlug] : undefined;
 ---
 
 {carousel ? (
   <div class="catch-switcher" data-rotate-mode={rotateMode}>
     {CATCH_ITEMS.map((item, idx) => (
-      <div
-        class="catch-switcher-item"
-        data-catch-index={String(idx)}
-        hidden={idx !== 0}
-      >
+      <div class="catch-switcher-item" data-catch-index={String(idx)} hidden={idx !== 0}>
         <div class={`catch-bg ${item.modifier}`}>
           <div class="container">
             <div class="catch">
@@ -118,10 +108,7 @@ const singleConfig = parentCategorySlug
             <h1>{singleConfig.heading}</h1>
             <h2>{singleConfig.subHeading}</h2>
             <div>
-              <img
-                src={withBase(singleConfig.image)}
-                alt={singleConfig.heading}
-              />
+              <img src={withBase(singleConfig.image)} alt={singleConfig.heading} />
             </div>
             <h3>{singleConfig.lead}</h3>
             <p>
@@ -147,9 +134,7 @@ const singleConfig = parentCategorySlug
     const containers = document.querySelectorAll('.catch-switcher');
 
     containers.forEach((container) => {
-      const items = Array.from(
-        container.querySelectorAll('.catch-switcher-item'),
-      );
+      const items = Array.from(container.querySelectorAll('.catch-switcher-item'));
       if (items.length === 0) return;
 
       const mode = container.getAttribute('data-rotate-mode') || 'cycle';
@@ -163,17 +148,11 @@ const singleConfig = parentCategorySlug
           if (items.length === 1) {
             nextIndex = 0;
           } else {
-            const candidates = items
-              .map((_, i) => i)
-              .filter((i) => i !== prevIndex);
-            nextIndex =
-              candidates[Math.floor(Math.random() * candidates.length)];
+            const candidates = items.map((_, i) => i).filter((i) => i !== prevIndex);
+            nextIndex = candidates[Math.floor(Math.random() * candidates.length)];
           }
         } else {
-          nextIndex =
-            Number.isNaN(prevIndex) || prevIndex < 0
-              ? 0
-              : (prevIndex + 1) % items.length;
+          nextIndex = Number.isNaN(prevIndex) || prevIndex < 0 ? 0 : (prevIndex + 1) % items.length;
         }
 
         window.sessionStorage.setItem(STORAGE_KEY, String(nextIndex));

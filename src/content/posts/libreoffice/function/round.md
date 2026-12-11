@@ -1,22 +1,22 @@
 ---
-title: "ROUND｜数値を四捨五入する"
-slug: "round"
-permalink: "/libreoffice/function/round/"
-pubDate: "2010-12-22T09:00:12+09:00"
-updatedDate: "2021-10-17T18:10:28+09:00"
-firstImage: "/images/uploads/calc/calc-round-qes.jpg"
+title: 'ROUND｜数値を四捨五入する'
+slug: 'round'
+permalink: '/libreoffice/function/round/'
+pubDate: '2010-12-22T09:00:12+09:00'
+updatedDate: '2021-10-17T18:10:28+09:00'
+firstImage: '/images/uploads/calc/calc-round-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "ROUND｜数値を四捨五入する【LibreOffice,OpenOffice】"
-  keywords: "ROUND,数値を四捨五入,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ROUND｜数値を四捨五入する【LibreOffice,OpenOffice】'
+  keywords: 'ROUND,数値を四捨五入,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### ROUND(数値, 桁数)
 
--   数値：四捨五入したい数値。
--   桁数：四捨五入した後の桁数。
-    -   桁数が正の数の場合、そのひとつ下の桁を四捨五入。
-    -   桁数が負の数の場合、その桁の数を四捨五入。
+- 数値：四捨五入したい数値。
+- 桁数：四捨五入した後の桁数。
+  - 桁数が正の数の場合、そのひとつ下の桁を四捨五入。
+  - 桁数が負の数の場合、その桁の数を四捨五入。
 
 ## 問題
 
@@ -50,5 +50,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-round-rlt.jpg) 
+![](/images/uploads/calc/calc-round-rlt.jpg)
 <span>※桁数には負の値も指定できますが、その場合、値は小数点の左側の指定した桁数で丸められます。</span>

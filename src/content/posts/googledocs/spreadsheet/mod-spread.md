@@ -1,22 +1,22 @@
 ---
-title: "MOD｜数値を除数で割った余り（剰余演算子）"
-slug: "mod-spread"
-permalink: "/googledocs/function-spread/mod-spread/"
-pubDate: "2014-12-19T09:00:28+09:00"
-updatedDate: "2018-04-02T20:10:37+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-mod-qes.jpg"
+title: 'MOD｜数値を除数で割った余り（剰余演算子）'
+slug: 'mod-spread'
+permalink: '/googledocs/function-spread/mod-spread/'
+pubDate: '2014-12-19T09:00:28+09:00'
+updatedDate: '2018-04-02T20:10:37+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-mod-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "MOD｜剰余演算子【スプレッドシート,GoogleDocs】"
-  keywords: "MOD,剰余演算子"
+  title: 'MOD｜剰余演算子【スプレッドシート,GoogleDocs】'
+  keywords: 'MOD,剰余演算子'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MOD(被除数, 除数)
 
--   被除数 - 剰余を求める除算の割られる方の数値です。
--   除数 - 割る方の数値です。
+- 被除数 - 剰余を求める除算の割られる方の数値です。
+- 除数 - 割る方の数値です。
 
 ## 問題
 

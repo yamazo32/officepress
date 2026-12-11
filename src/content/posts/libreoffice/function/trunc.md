@@ -1,22 +1,22 @@
 ---
-title: "TRUNC｜任意の桁数で数値を切り捨てる"
-slug: "trunc"
-permalink: "/libreoffice/function/trunc/"
-pubDate: "2011-01-11T09:00:07+09:00"
-updatedDate: "2021-10-17T18:00:01+09:00"
-firstImage: "/images/uploads/calc/calc-trunc-qes.jpg"
+title: 'TRUNC｜任意の桁数で数値を切り捨てる'
+slug: 'trunc'
+permalink: '/libreoffice/function/trunc/'
+pubDate: '2011-01-11T09:00:07+09:00'
+updatedDate: '2021-10-17T18:00:01+09:00'
+firstImage: '/images/uploads/calc/calc-trunc-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "TRUNC｜任意の桁数で数値を切り捨てる【LibreOffice,OpenOffice】"
-  keywords: "TRUNC,任意の桁数を切り捨て,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'TRUNC｜任意の桁数で数値を切り捨てる【LibreOffice,OpenOffice】'
+  keywords: 'TRUNC,任意の桁数を切り捨て,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### TRUNC(数値, 桁数)
 
--   数値：切り捨て対象となる数値。
--   桁数：切捨てを行った後の桁数。
+- 数値：切り捨て対象となる数値。
+- 桁数：切捨てを行った後の桁数。
 
 ## 問題
 

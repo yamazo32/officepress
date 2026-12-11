@@ -1,22 +1,22 @@
 ---
-title: "SUBSTITUTE｜文字を検索し置換する"
-slug: "substitute"
-permalink: "/libreoffice/function/substitute/"
-pubDate: "2011-01-01T09:00:58+09:00"
-updatedDate: "2021-10-17T18:05:28+09:00"
-firstImage: "/images/uploads/calc/calc-substitute-qes.jpg"
+title: 'SUBSTITUTE｜文字を検索し置換する'
+slug: 'substitute'
+permalink: '/libreoffice/function/substitute/'
+pubDate: '2011-01-01T09:00:58+09:00'
+updatedDate: '2021-10-17T18:05:28+09:00'
+firstImage: '/images/uploads/calc/calc-substitute-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "SUBSTITUTE｜文字を検索し置換する【LibreOffice,OpenOffice】"
-  keywords: "SUBSTITUTE,文字,置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SUBSTITUTE｜文字を検索し置換する【LibreOffice,OpenOffice】'
+  keywords: 'SUBSTITUTE,文字,置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### SUBSTITUTE(“テキスト“; “検索文字列“; “置換文字列“; 置換対象)
 
--   テキスト：置換される文字を含む文字列。
--   検索文字列：置換される文字列。
--   置換文字列：検索文字列と置換文字列。
--   置換対象：何番目の該当文字列を置換文字列に置き換えるかを指定します。このパラメータがない場合は、検索テキストが最初から最後まで置換されます。
+- テキスト：置換される文字を含む文字列。
+- 検索文字列：置換される文字列。
+- 置換文字列：検索文字列と置換文字列。
+- 置換対象：何番目の該当文字列を置換文字列に置き換えるかを指定します。このパラメータがない場合は、検索テキストが最初から最後まで置換されます。
 
 ## 問題
 

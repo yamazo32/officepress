@@ -1,22 +1,22 @@
 ---
-title: "COUNT｜範囲内の数値の個数"
-slug: "count-spread"
-permalink: "/googledocs/function-spread/count-spread/"
-pubDate: "2014-11-05T09:00:14+09:00"
-updatedDate: "2018-04-04T16:44:49+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-count-qes.jpg"
+title: 'COUNT｜範囲内の数値の個数'
+slug: 'count-spread'
+permalink: '/googledocs/function-spread/count-spread/'
+pubDate: '2014-11-05T09:00:14+09:00'
+updatedDate: '2018-04-04T16:44:49+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-count-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "COUNT｜範囲内の数値の個数【スプレッドシート,GoogleDocs】"
-  keywords: "COUNT,データセット,個数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'COUNT｜範囲内の数値の個数【スプレッドシート,GoogleDocs】'
+  keywords: 'COUNT,データセット,個数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### COUNT(値1, \[値2, ...\])
 
--   値1：個数を数える最初の値または範囲です。
--   \[値2, ...\]：個数を数える追加の値または範囲です。
+- 値1：個数を数える最初の値または範囲です。
+- \[値2, ...\]：個数を数える追加の値または範囲です。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "LOG｜指定した数値を底とする対数を求める"
-slug: "log-spread"
-permalink: "/googledocs/function-spread/log-spread/"
-pubDate: "2014-12-09T09:00:05+09:00"
-updatedDate: "2018-04-02T19:56:42+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-log-qes.jpg"
+title: 'LOG｜指定した数値を底とする対数を求める'
+slug: 'log-spread'
+permalink: '/googledocs/function-spread/log-spread/'
+pubDate: '2014-12-09T09:00:05+09:00'
+updatedDate: '2018-04-02T19:56:42+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-log-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "LOG｜指定した数を底とする対数【スプレッドシート,GoogleDocs】"
-  keywords: "LOG,対数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LOG｜指定した数を底とする対数【スプレッドシート,GoogleDocs】'
+  keywords: 'LOG,対数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LOG(値, 底)
 
--   値：指定した数を底とする対数を求める値です。
--   底：対数の計算に使用する底です。
+- 値：指定した数を底とする対数を求める値です。
+- 底：対数の計算に使用する底です。
 
 ## 問題
 

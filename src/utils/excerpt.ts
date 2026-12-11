@@ -1,7 +1,4 @@
-export function createExcerpt(
-  rawBody: string | undefined,
-  maxLength = 120,
-): string {
+export function createExcerpt(rawBody: string | undefined, maxLength = 120): string {
   if (!rawBody) return '';
 
   let text = rawBody

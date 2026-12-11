@@ -1,22 +1,22 @@
 ---
-title: "COUNTA｜空白でないセルの個数"
-slug: "counta-excel"
-permalink: "/msoffice/function-excel/counta-excel/"
-pubDate: "2015-06-17T09:00:04+09:00"
-updatedDate: "2021-10-17T20:30:48+09:00"
-firstImage: "/images/uploads/excel/excel-counta-qes.jpg"
+title: 'COUNTA｜空白でないセルの個数'
+slug: 'counta-excel'
+permalink: '/msoffice/function-excel/counta-excel/'
+pubDate: '2015-06-17T09:00:04+09:00'
+updatedDate: '2021-10-17T20:30:48+09:00'
+firstImage: '/images/uploads/excel/excel-counta-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "COUNTA｜空白でないセルの個数【EXCEL】"
-  keywords: "COUNTA,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'COUNTA｜空白でないセルの個数【EXCEL】'
+  keywords: 'COUNTA,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### COUNTA(値1, \[値2\], ...)
 
--   値1：計算対象として含める値を表す 1 つ目の引数。
--   \[値2\], ...：計算対象として含める値を表す追加の引数。引数は、最大 255 個まで指定できます。
+- 値1：計算対象として含める値を表す 1 つ目の引数。
+- \[値2\], ...：計算対象として含める値を表す追加の引数。引数は、最大 255 個まで指定できます。
 
 ## 問題
 

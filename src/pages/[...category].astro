@@ -45,9 +45,7 @@ export async function getStaticPaths() {
 
   for (const post of sortedPosts) {
     const parentCat = post.data.parentCategory;
-    const parentSlug = parentCat?.slug
-      ? normalizeSlug(parentCat.slug)
-      : undefined;
+    const parentSlug = parentCat?.slug ? normalizeSlug(parentCat.slug) : undefined;
     const childCat = post.data.childCategory;
     const childSlug = childCat?.slug ? normalizeSlug(childCat.slug) : undefined;
 
@@ -63,9 +61,7 @@ export async function getStaticPaths() {
           routePath,
           slug: childSlug,
           name: childCat.name,
-          parentCategory: parentCat
-            ? { name: parentCat.name, slug: parentSlug! }
-            : undefined,
+          parentCategory: parentCat ? { name: parentCat.name, slug: parentSlug! } : undefined,
           parentCategorySlug: parentSlug,
           posts: [post],
         });
@@ -110,14 +106,7 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const {
-  slug,
-  name,
-  parentCategory,
-  parentCategorySlug,
-  posts,
-  isFunctionList,
-} = Astro.props;
+const { slug, name, parentCategory, parentCategorySlug, posts, isFunctionList } = Astro.props;
 
 const getInitialLetter = (title: string): string => {
   const match = title.trim().match(/[A-Za-z]/);
@@ -139,9 +128,7 @@ const groupedFunctions = (() => {
     groups.set(initial, list);
   }
 
-  return Array.from(groups.entries()).sort(([a], [b]) =>
-    a.localeCompare(b, 'en'),
-  );
+  return Array.from(groups.entries()).sort(([a], [b]) => a.localeCompare(b, 'en'));
 })();
 ---
 

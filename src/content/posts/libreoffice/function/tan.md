@@ -1,22 +1,22 @@
 ---
-title: "TAN｜ラジアンで指定した角度の正接値"
-slug: "tan"
-permalink: "/libreoffice/function/tan/"
-pubDate: "2011-01-05T09:00:49+09:00"
-updatedDate: "2021-10-17T18:03:22+09:00"
-firstImage: "/images/uploads/calc/calc-tan-qes.jpg"
+title: 'TAN｜ラジアンで指定した角度の正接値'
+slug: 'tan'
+permalink: '/libreoffice/function/tan/'
+pubDate: '2011-01-05T09:00:49+09:00'
+updatedDate: '2021-10-17T18:03:22+09:00'
+firstImage: '/images/uploads/calc/calc-tan-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "TAN｜ラジアンで指定した角度の正接値【LibreOffice,OpenOffice】"
-  keywords: "TAN,正接値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'TAN｜ラジアンで指定した角度の正接値【LibreOffice,OpenOffice】'
+  keywords: 'TAN,正接値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TAN(数値)
 
--   数値：角度をラジアンで指定します。
+- 数値：角度をラジアンで指定します。
 
 <span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

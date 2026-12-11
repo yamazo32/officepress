@@ -1,21 +1,21 @@
 ---
-title: "印刷をする（項目を繰り返し挿入）"
-slug: "basic38"
-permalink: "/libreoffice/calc/basic38/"
-pubDate: "2010-03-10T09:00:43+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
-firstImage: "/images/uploads/calc-guide/basic38-1.jpg"
+title: '印刷をする（項目を繰り返し挿入）'
+slug: 'basic38'
+permalink: '/libreoffice/calc/basic38/'
+pubDate: '2010-03-10T09:00:43+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
+firstImage: '/images/uploads/calc-guide/basic38-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "印刷をする（項目を繰り返し挿入）,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '印刷をする（項目を繰り返し挿入）,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>印刷タイトル（項目）で行・列を固定</p>

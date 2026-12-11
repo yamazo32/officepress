@@ -1,22 +1,22 @@
 ---
-title: "SECOND｜指定された時刻に対する「秒」"
-slug: "second"
-permalink: "/libreoffice/function/second/"
-pubDate: "2010-12-27T09:00:05+09:00"
-updatedDate: "2021-10-17T18:07:45+09:00"
-firstImage: "/images/uploads/calc/calc-second-qes.jpg"
+title: 'SECOND｜指定された時刻に対する「秒」'
+slug: 'second'
+permalink: '/libreoffice/function/second/'
+pubDate: '2010-12-27T09:00:05+09:00'
+updatedDate: '2021-10-17T18:07:45+09:00'
+firstImage: '/images/uploads/calc/calc-second-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "SECOND｜指定された時刻に対する「秒」 【LibreOffice,OpenOffice】"
-  keywords: "SECOND,シリアル値に対する秒,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SECOND｜指定された時刻に対する「秒」 【LibreOffice,OpenOffice】'
+  keywords: 'SECOND,シリアル値に対する秒,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SECOND(数値)
 
--   数値：時間のシリアル値。
+- 数値：時間のシリアル値。
 
 ## 問題
 

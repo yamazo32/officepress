@@ -1,22 +1,22 @@
 ---
-title: "TRIM｜先頭と末尾のスペースを削除（半角のみ）"
-slug: "trim-spread"
-permalink: "/googledocs/function-spread/trim-spread/"
-pubDate: "2015-01-25T09:00:32+09:00"
-updatedDate: "2018-04-03T08:51:41+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-trim-qes.jpg"
+title: 'TRIM｜先頭と末尾のスペースを削除（半角のみ）'
+slug: 'trim-spread'
+permalink: '/googledocs/function-spread/trim-spread/'
+pubDate: '2015-01-25T09:00:32+09:00'
+updatedDate: '2018-04-03T08:51:41+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-trim-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "TRIM｜先頭と末尾のスペースを削除【スプレッドシート,GoogleDocs】"
-  keywords: "TRIM,先頭と末尾のスペースを削除,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TRIM｜先頭と末尾のスペースを削除【スプレッドシート,GoogleDocs】'
+  keywords: 'TRIM,先頭と末尾のスペースを削除,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TRIM(テキスト)
 
--   テキスト：スペースを削除する文字列または文字列を含むセルへの参照です。
+- テキスト：スペースを削除する文字列または文字列を含むセルへの参照です。
 
 ## 問題
 

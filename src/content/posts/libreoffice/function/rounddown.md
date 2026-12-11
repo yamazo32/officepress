@@ -1,22 +1,22 @@
 ---
-title: "ROUNDDOWN｜数値を切り捨てる"
-slug: "rounddown"
-permalink: "/libreoffice/function/rounddown/"
-pubDate: "2010-12-23T09:00:42+09:00"
-updatedDate: "2021-10-17T18:09:55+09:00"
-firstImage: "/images/uploads/calc/calc-rounddown-qes.jpg"
+title: 'ROUNDDOWN｜数値を切り捨てる'
+slug: 'rounddown'
+permalink: '/libreoffice/function/rounddown/'
+pubDate: '2010-12-23T09:00:42+09:00'
+updatedDate: '2021-10-17T18:09:55+09:00'
+firstImage: '/images/uploads/calc/calc-rounddown-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "ROUNDDOWN｜数値を切り捨てる【LibreOffice,OpenOffice】"
-  keywords: "ROUNDDOWN,数値を切り捨て,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ROUNDDOWN｜数値を切り捨てる【LibreOffice,OpenOffice】'
+  keywords: 'ROUNDDOWN,数値を切り捨て,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: true
 ---
 
@@ -26,10 +26,10 @@ recommend: true
 
 #### ROUNDDOWN(数値, 桁数)
 
--   数値：切り捨て対象となる数値。
--   桁数：切捨てした後の桁数。
-    -   桁数が正の数の場合、そのひとつ下の桁を切捨て。
-    -   桁数が負の数の場合、その桁の数を切捨て。
+- 数値：切り捨て対象となる数値。
+- 桁数：切捨てした後の桁数。
+  - 桁数が正の数の場合、そのひとつ下の桁を切捨て。
+  - 桁数が負の数の場合、その桁の数を切捨て。
 
 ## 問題
 

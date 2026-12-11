@@ -1,22 +1,22 @@
 ---
-title: "LOG｜指定した数値を底とする対数を求める"
-slug: "log"
-permalink: "/libreoffice/function/log/"
-pubDate: "2010-11-22T09:00:00+09:00"
-updatedDate: "2021-10-17T18:26:14+09:00"
-firstImage: "/images/uploads/calc/calc-log-qes.jpg"
+title: 'LOG｜指定した数値を底とする対数を求める'
+slug: 'log'
+permalink: '/libreoffice/function/log/'
+pubDate: '2010-11-22T09:00:00+09:00'
+updatedDate: '2021-10-17T18:26:14+09:00'
+firstImage: '/images/uploads/calc/calc-log-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "LOG｜指定した数値を底とする対数を求める【LibreOffice,OpenOffice】"
-  keywords: "LOG,数値を底,対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'LOG｜指定した数値を底とする対数を求める【LibreOffice,OpenOffice】'
+  keywords: 'LOG,数値を底,対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LOG(数値; 基数)
 
--   数値：対数を求める正の実数。
--   基数：対数の鵜。省略すると、底は10とみなされます。
+- 数値：対数を求める正の実数。
+- 基数：対数の鵜。省略すると、底は10とみなされます。
 
 ## 問題
 

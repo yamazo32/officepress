@@ -1,22 +1,22 @@
 ---
-title: "EDATE｜起算日から数ヶ月前または後ろの日付"
-slug: "edate"
-permalink: "/libreoffice/function/edate/"
-pubDate: "2010-10-30T09:00:54+09:00"
-updatedDate: "2021-10-17T18:36:34+09:00"
-firstImage: "/images/uploads/calc/calc-edate-qes.jpg"
+title: 'EDATE｜起算日から数ヶ月前または後ろの日付'
+slug: 'edate'
+permalink: '/libreoffice/function/edate/'
+pubDate: '2010-10-30T09:00:54+09:00'
+updatedDate: '2021-10-17T18:36:34+09:00'
+firstImage: '/images/uploads/calc/calc-edate-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "EDATE｜起算日から数ヶ月前または後ろの日付【LibreOffice,OpenOffice】"
-  keywords: "EDATE,日付,月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'EDATE｜起算日から数ヶ月前または後ろの日付【LibreOffice,OpenOffice】'
+  keywords: 'EDATE,日付,月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EDATE(開始日; 月)
 
--   開始日：起算日を表す日付。
--   月：開始日から起算した前または後の月数。
+- 開始日：起算日を表す日付。
+- 月：開始日から起算した前または後の月数。
 
 ## 問題
 

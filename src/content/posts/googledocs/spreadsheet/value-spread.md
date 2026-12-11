@@ -1,22 +1,22 @@
 ---
-title: "VALUE｜文字列を数値に変換する"
-slug: "value-spread"
-permalink: "/googledocs/function-spread/value-spread/"
-pubDate: "2015-01-28T09:00:52+09:00"
-updatedDate: "2018-04-02T20:46:47+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-value-qes.jpg"
+title: 'VALUE｜文字列を数値に変換する'
+slug: 'value-spread'
+permalink: '/googledocs/function-spread/value-spread/'
+pubDate: '2015-01-28T09:00:52+09:00'
+updatedDate: '2018-04-02T20:46:47+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-value-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "VALUE｜文字列を数値に変換する【スプレッドシート,GoogleDocs】"
-  keywords: "VALUE,文字列を数値に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'VALUE｜文字列を数値に変換する【スプレッドシート,GoogleDocs】'
+  keywords: 'VALUE,文字列を数値に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### VALUE(テキスト)
 
--   テキスト：変換する値を含む文字列です。
+- テキスト：変換する値を含む文字列です。
 
 ## 問題
 

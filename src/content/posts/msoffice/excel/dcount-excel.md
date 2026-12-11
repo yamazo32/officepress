@@ -1,22 +1,22 @@
 ---
-title: "DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数"
-slug: "dcount-excel"
-permalink: "/msoffice/function-excel/dcount-excel/"
-pubDate: "2015-06-25T09:00:13+09:00"
-updatedDate: "2021-10-17T20:25:36+09:00"
-firstImage: "/images/uploads/excel/excel-dcount-qes.jpg"
+title: 'DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数'
+slug: 'dcount-excel'
+permalink: '/msoffice/function-excel/dcount-excel/'
+pubDate: '2015-06-25T09:00:13+09:00'
+updatedDate: '2021-10-17T20:25:36+09:00'
+firstImage: '/images/uploads/excel/excel-dcount-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "データベース｜excel"
-    slug: "db-excel"
+  - name: 'データベース｜excel'
+    slug: 'db-excel'
 seo:
-  title: "DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数【EXCEL】"
-  keywords: "DCOUNT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数【EXCEL】'
+  keywords: 'DCOUNT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DCOUNT(データベース, フィールド, 検索条件)
 
--   データベース：リストまたはデータベースを構成するセル範囲を指定します。
--   フィールド：関数の中で使用する列を指定します。
--   条件：指定した条件が設定されているセル範囲を指定します。
+- データベース：リストまたはデータベースを構成するセル範囲を指定します。
+- フィールド：関数の中で使用する列を指定します。
+- 条件：指定した条件が設定されているセル範囲を指定します。
 
 ## 問題
 

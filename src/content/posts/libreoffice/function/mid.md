@@ -1,22 +1,22 @@
 ---
-title: "MID｜文字列の位置を指定し、指定した文字数だけ取り出す"
-slug: "mid"
-permalink: "/libreoffice/function/mid/"
-pubDate: "2010-11-29T09:00:17+09:00"
-updatedDate: "2021-10-17T18:23:17+09:00"
-firstImage: "/images/uploads/calc/calc-mid-qes.jpg"
+title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す'
+slug: 'mid'
+permalink: '/libreoffice/function/mid/'
+pubDate: '2010-11-29T09:00:17+09:00'
+updatedDate: '2021-10-17T18:23:17+09:00'
+firstImage: '/images/uploads/calc/calc-mid-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "MID｜文字列の位置を指定し、指定した文字数だけ取り出す【LibreOffice,OpenOffice】"
-  keywords: "MID,文字列,位置,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
+  keywords: 'MID,文字列,位置,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### MID(“テキスト“; 開始位置; 数値)
 
--   テキスト：取り出す文字を含む文字列。
--   開始位置：文字列から取り出す先頭文字の位置（文字番号）。
--   数値：取り出す文字数。
+- テキスト：取り出す文字を含む文字列。
+- 開始位置：文字列から取り出す先頭文字の位置（文字番号）。
+- 数値：取り出す文字数。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "ISBLANK｜参照セルが空白であるかを検証"
-slug: "isblank-spread"
-permalink: "/googledocs/function-spread/isblank-spread/"
-pubDate: "2014-11-29T09:00:09+09:00"
-updatedDate: "2018-04-02T19:45:27+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-isblank-qes.jpg"
+title: 'ISBLANK｜参照セルが空白であるかを検証'
+slug: 'isblank-spread'
+permalink: '/googledocs/function-spread/isblank-spread/'
+pubDate: '2014-11-29T09:00:09+09:00'
+updatedDate: '2018-04-02T19:45:27+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-isblank-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "情報｜spread"
-    slug: "information-spread"
+  - name: '情報｜spread'
+    slug: 'information-spread'
 seo:
-  title: "ISBLANK｜参照セルが空白であるかを検証【スプレッドシート,GoogleDocs】"
-  keywords: "ISBLANK,参照セルが空白,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ISBLANK｜参照セルが空白であるかを検証【スプレッドシート,GoogleDocs】'
+  keywords: 'ISBLANK,参照セルが空白,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 recommend: true
 ---
 
@@ -26,7 +26,7 @@ recommend: true
 
 #### ISBLANK(値)
 
--   値：空白を判定するセルへの参照です。
+- 値：空白を判定するセルへの参照です。
 
 ## 問題
 

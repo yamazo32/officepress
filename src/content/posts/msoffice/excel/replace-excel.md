@@ -1,22 +1,22 @@
 ---
-title: "REPLACE｜指定された文字数の文字を置換する"
-slug: "replace-excel"
-permalink: "/msoffice/function-excel/replace-excel/"
-pubDate: "2015-08-21T09:00:10+09:00"
-updatedDate: "2021-10-17T19:43:42+09:00"
-firstImage: "/images/uploads/excel/excel-replace-qes.jpg"
+title: 'REPLACE｜指定された文字数の文字を置換する'
+slug: 'replace-excel'
+permalink: '/msoffice/function-excel/replace-excel/'
+pubDate: '2015-08-21T09:00:10+09:00'
+updatedDate: '2021-10-17T19:43:42+09:00'
+firstImage: '/images/uploads/excel/excel-replace-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "REPLACE｜指定された文字数の文字を置換する"
-  keywords: "REPLACE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'REPLACE｜指定された文字数の文字を置換する'
+  keywords: 'REPLACE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### REPLACE(文字列, 開始位置, 文字数, 置換文字列)
 
--   文字列：一部で置換を行うテキストです。
--   開始位置：置換の開始位置です（1 から開始）。
--   文字数：置換されるテキスト内の文字数です。
--   置換文字列：元のテキストに挿入されるテキストです。
+- 文字列：一部で置換を行うテキストです。
+- 開始位置：置換の開始位置です（1 から開始）。
+- 文字数：置換されるテキスト内の文字数です。
+- 置換文字列：元のテキストに挿入されるテキストです。
 
 ## 問題
 

@@ -1,21 +1,21 @@
 ---
-title: "セルの罫線の変更"
-slug: "basic19"
-permalink: "/libreoffice/calc/basic19/"
-pubDate: "2010-02-19T09:00:12+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic19-1.jpg"
+title: 'セルの罫線の変更'
+slug: 'basic19'
+permalink: '/libreoffice/calc/basic19/'
+pubDate: '2010-02-19T09:00:12+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic19-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セルの罫線の変更,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セルの罫線の変更,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>セルの罫線は、表計算ソフトで必須の機能ですが・・・</p>

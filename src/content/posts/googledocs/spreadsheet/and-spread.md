@@ -1,22 +1,22 @@
 ---
-title: "AND｜ANDの論理演算子"
-slug: "and-spread"
-permalink: "/googledocs/function-spread/and-spread/"
-pubDate: "2014-10-22T09:00:40+09:00"
-updatedDate: "2018-04-04T14:49:26+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-and-qes.jpg"
+title: 'AND｜ANDの論理演算子'
+slug: 'and-spread'
+permalink: '/googledocs/function-spread/and-spread/'
+pubDate: '2014-10-22T09:00:40+09:00'
+updatedDate: '2018-04-04T14:49:26+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-and-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "論理｜spread"
-    slug: "logic-spread"
+  - name: '論理｜spread'
+    slug: 'logic-spread'
 seo:
-  title: "AND｜ANDの論理演算子【スプレッドシート,GoogleDocs】"
-  keywords: "AND,論理演算子,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'AND｜ANDの論理演算子【スプレッドシート,GoogleDocs】'
+  keywords: 'AND,論理演算子,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### AND(論理式1, \[論理式2, ...\])
 
--   論理式1 - 式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
--   \[論理式2, ...\] - 追加の式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
+- 論理式1 - 式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
+- \[論理式2, ...\] - 追加の式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
 
 ※数字の 0 は論理的に FALSE であり、その他のすべての数字（負の数を含む）は論理的に TRUE となります。
 

@@ -1,22 +1,22 @@
 ---
-title: "FACT｜数値の階乗"
-slug: "fact-excel"
-permalink: "/msoffice/function-excel/fact-excel/"
-pubDate: "2015-07-05T09:00:44+09:00"
-updatedDate: "2021-10-17T20:16:18+09:00"
-firstImage: "/images/uploads/excel/excel-fact-qes.jpg"
+title: 'FACT｜数値の階乗'
+slug: 'fact-excel'
+permalink: '/msoffice/function-excel/fact-excel/'
+pubDate: '2015-07-05T09:00:44+09:00'
+updatedDate: '2021-10-17T20:16:18+09:00'
+firstImage: '/images/uploads/excel/excel-fact-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "FACT｜数値の階乗【EXCEL】"
-  keywords: "FACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'FACT｜数値の階乗【EXCEL】'
+  keywords: 'FACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### FACT(数値)
 
--   数値：階乗を求める正の数値を指定します。 数値が整数でない場合は、小数点以下が切り捨てられます。
+- 数値：階乗を求める正の数値を指定します。 数値が整数でない場合は、小数点以下が切り捨てられます。
 
 ## 問題
 

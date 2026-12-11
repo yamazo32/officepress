@@ -1,22 +1,22 @@
 ---
-title: "MOD｜数値を除数で割った余り（剰余演算子）"
-slug: "mod"
-permalink: "/libreoffice/function/mod/"
-pubDate: "2010-12-02T09:00:05+09:00"
-updatedDate: "2021-10-17T18:21:52+09:00"
-firstImage: "/images/uploads/calc/calc-mod-qes.jpg"
+title: 'MOD｜数値を除数で割った余り（剰余演算子）'
+slug: 'mod'
+permalink: '/libreoffice/function/mod/'
+pubDate: '2010-12-02T09:00:05+09:00'
+updatedDate: '2021-10-17T18:21:52+09:00'
+firstImage: '/images/uploads/calc/calc-mod-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "MOD｜数値を除数で割った余り【LibreOffice,OpenOffice】"
-  keywords: "MOD,数値を除数で割った余り,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MOD｜数値を除数で割った余り【LibreOffice,OpenOffice】'
+  keywords: 'MOD,数値を除数で割った余り,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MOD(被除数;除数)
 
--   被除数：割られる数
--   除数：割る数
+- 被除数：割られる数
+- 除数：割る数
 
 ## 問題
 

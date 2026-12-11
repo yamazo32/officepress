@@ -1,22 +1,22 @@
 ---
-title: "UPPER｜英字を大文字に変換"
-slug: "upper-spread"
-permalink: "/googledocs/function-spread/upper-spread/"
-pubDate: "2015-01-27T09:00:36+09:00"
-updatedDate: "2018-04-02T20:45:23+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-upper-qes.jpg"
+title: 'UPPER｜英字を大文字に変換'
+slug: 'upper-spread'
+permalink: '/googledocs/function-spread/upper-spread/'
+pubDate: '2015-01-27T09:00:36+09:00'
+updatedDate: '2018-04-02T20:45:23+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-upper-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "UPPER｜英字を大文字に変換 【スプレッドシート,GoogleDocs】"
-  keywords: "UPPER,大文字に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'UPPER｜英字を大文字に変換 【スプレッドシート,GoogleDocs】'
+  keywords: 'UPPER,大文字に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### UPPER(テキスト)
 
--   テキスト：大文字に変換する文字列です。
+- テキスト：大文字に変換する文字列です。
 
 ## 問題
 

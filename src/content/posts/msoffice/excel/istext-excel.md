@@ -1,22 +1,22 @@
 ---
-title: "ISTEXT｜値がテキストであるかを検証"
-slug: "istext-excel"
-permalink: "/msoffice/function-excel/istext-excel/"
-pubDate: "2015-07-20T09:00:43+09:00"
-updatedDate: "2021-10-17T20:00:51+09:00"
-firstImage: "/images/uploads/excel/excel-istext-qes.jpg"
+title: 'ISTEXT｜値がテキストであるかを検証'
+slug: 'istext-excel'
+permalink: '/msoffice/function-excel/istext-excel/'
+pubDate: '2015-07-20T09:00:43+09:00'
+updatedDate: '2021-10-17T20:00:51+09:00'
+firstImage: '/images/uploads/excel/excel-istext-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "情報｜excel"
-    slug: "information-excel"
+  - name: '情報｜excel'
+    slug: 'information-excel'
 seo:
-  title: "ISTEXT｜値がテキストであるかを検証【EXCEL】"
-  keywords: "ISTEXT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ISTEXT｜値がテキストであるかを検証【EXCEL】'
+  keywords: 'ISTEXT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISTEXT(テストの対象)
 
--   テストの対象：テキストであるかを検証する値を指定します。
+- テストの対象：テキストであるかを検証する値を指定します。
 
 ## 問題
 

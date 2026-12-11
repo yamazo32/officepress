@@ -1,22 +1,22 @@
 ---
-title: "COUNTBLANK｜指定した範囲内の空白セルの個数"
-slug: "countblank"
-permalink: "/libreoffice/function/countblank/"
-pubDate: "2010-10-17T09:00:44+09:00"
-updatedDate: "2021-10-17T18:46:02+09:00"
-firstImage: "/images/uploads/calc/calc-countblank-qes.jpg"
+title: 'COUNTBLANK｜指定した範囲内の空白セルの個数'
+slug: 'countblank'
+permalink: '/libreoffice/function/countblank/'
+pubDate: '2010-10-17T09:00:44+09:00'
+updatedDate: '2021-10-17T18:46:02+09:00'
+firstImage: '/images/uploads/calc/calc-countblank-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "COUNTBLANK｜指定した範囲内の空白セルの個数【LibreOffice,OpenOffice】"
-  keywords: "COUNTBLANK,空白セル,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'COUNTBLANK｜指定した範囲内の空白セルの個数【LibreOffice,OpenOffice】'
+  keywords: 'COUNTBLANK,空白セル,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### COUNTBLANK(範囲)
 
--   範囲：空白セルの数を数える範囲。
+- 範囲：空白セルの数を数える範囲。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "MINUTE｜指定された時刻に対する「分」"
-slug: "minute"
-permalink: "/libreoffice/function/minute/"
-pubDate: "2010-12-01T09:00:48+09:00"
-updatedDate: "2021-10-17T18:22:22+09:00"
-firstImage: "/images/uploads/calc/calc-minute-qes.jpg"
+title: 'MINUTE｜指定された時刻に対する「分」'
+slug: 'minute'
+permalink: '/libreoffice/function/minute/'
+pubDate: '2010-12-01T09:00:48+09:00'
+updatedDate: '2021-10-17T18:22:22+09:00'
+firstImage: '/images/uploads/calc/calc-minute-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "MINUTE｜シリアル値に対する分【LibreOffice,OpenOffice】"
-  keywords: "MINUTE,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MINUTE｜シリアル値に対する分【LibreOffice,OpenOffice】'
+  keywords: 'MINUTE,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MINUTE(数値)
 
--   数値：時間のシリアル値。
+- 数値：時間のシリアル値。
 
 ## 問題
 

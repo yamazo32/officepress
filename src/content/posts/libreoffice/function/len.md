@@ -1,22 +1,22 @@
 ---
-title: "LEN｜文字列の長さを求める"
-slug: "len"
-permalink: "/libreoffice/function/len/"
-pubDate: "2010-11-21T09:00:12+09:00"
-updatedDate: "2021-10-17T18:26:44+09:00"
-firstImage: "/images/uploads/calc/calc-len-qes.jpg"
+title: 'LEN｜文字列の長さを求める'
+slug: 'len'
+permalink: '/libreoffice/function/len/'
+pubDate: '2010-11-21T09:00:12+09:00'
+updatedDate: '2021-10-17T18:26:44+09:00'
+firstImage: '/images/uploads/calc/calc-len-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "LEN｜文字列の長さを求める【LibreOffice,OpenOffice】"
-  keywords: "LEN,文字列の長さ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'LEN｜文字列の長さを求める【LibreOffice,OpenOffice】'
+  keywords: 'LEN,文字列の長さ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LEN(“テキスト“)
 
--   テキスト：文字数またはバイト数を調べる文字列。
+- テキスト：文字数またはバイト数を調べる文字列。
 
 ※空白文字や非印刷可能な文字も含めたすべての文字をカウントします。
 

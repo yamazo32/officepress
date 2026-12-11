@@ -1,22 +1,22 @@
 ---
-title: "MAX｜データ範囲における数値の最大値"
-slug: "max-spread"
-permalink: "/googledocs/function-spread/max-spread/"
-pubDate: "2014-12-13T09:00:15+09:00"
-updatedDate: "2018-04-04T20:07:33+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-max-qes.jpg"
+title: 'MAX｜データ範囲における数値の最大値'
+slug: 'max-spread'
+permalink: '/googledocs/function-spread/max-spread/'
+pubDate: '2014-12-13T09:00:15+09:00'
+updatedDate: '2018-04-04T20:07:33+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-max-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "MAX｜数値のデータセットにおける最大値【スプレッドシート,GoogleDocs】"
-  keywords: "MAX,最大値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'MAX｜数値のデータセットにおける最大値【スプレッドシート,GoogleDocs】'
+  keywords: 'MAX,最大値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MAX(値1, \[値2, ...\])
 
--   値1：最大値の計算対象となる最初の値または範囲です。
--   \[値2, ...\]： 最大値の計算対象となる追加の値または範囲です。
+- 値1：最大値の計算対象となる最初の値または範囲です。
+- \[値2, ...\]： 最大値の計算対象となる追加の値または範囲です。
 
 ## 問題
 

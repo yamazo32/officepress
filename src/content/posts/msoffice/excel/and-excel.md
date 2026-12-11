@@ -1,22 +1,22 @@
 ---
-title: "AND｜ANDの論理演算子"
-slug: "and-excel"
-permalink: "/msoffice/function-excel/and-excel/"
-pubDate: "2015-06-05T09:00:09+09:00"
-updatedDate: "2021-10-17T20:36:22+09:00"
-firstImage: "/images/uploads/excel/excel-and-qes.jpg"
+title: 'AND｜ANDの論理演算子'
+slug: 'and-excel'
+permalink: '/msoffice/function-excel/and-excel/'
+pubDate: '2015-06-05T09:00:09+09:00'
+updatedDate: '2021-10-17T20:36:22+09:00'
+firstImage: '/images/uploads/excel/excel-and-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "論理｜excel"
-    slug: "logic-excel"
+  - name: '論理｜excel'
+    slug: 'logic-excel'
 seo:
-  title: "AND｜ANDの論理演算子【EXCEL】"
-  keywords: "AND,論理演算子,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'AND｜ANDの論理演算子【EXCEL】'
+  keywords: 'AND,論理演算子,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### AND(論理式1, \[論理式2\], ...)
 
--   論理式1：TRUE または FALSE になる論理式を指定できます。引数には論理値、配列、または参照を指定します。
--   \[論理式2\], ...：TRUE または FALSE になる最大 225 個の論理式を指定できます。引数には論理値、配列、または参照を指定します。
+- 論理式1：TRUE または FALSE になる論理式を指定できます。引数には論理値、配列、または参照を指定します。
+- \[論理式2\], ...：TRUE または FALSE になる最大 225 個の論理式を指定できます。引数には論理値、配列、または参照を指定します。
 
 ## 問題
 

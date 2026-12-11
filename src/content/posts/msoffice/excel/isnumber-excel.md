@@ -1,22 +1,22 @@
 ---
-title: "ISNUMBER｜値が数値であるかを検証"
-slug: "isnumber-excel"
-permalink: "/msoffice/function-excel/isnumber-excel/"
-pubDate: "2015-07-18T09:00:34+09:00"
-updatedDate: "2021-10-17T20:02:04+09:00"
-firstImage: "/images/uploads/excel/excel-isnumber-qes.jpg"
+title: 'ISNUMBER｜値が数値であるかを検証'
+slug: 'isnumber-excel'
+permalink: '/msoffice/function-excel/isnumber-excel/'
+pubDate: '2015-07-18T09:00:34+09:00'
+updatedDate: '2021-10-17T20:02:04+09:00'
+firstImage: '/images/uploads/excel/excel-isnumber-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "情報｜excel"
-    slug: "information-excel"
+  - name: '情報｜excel'
+    slug: 'information-excel'
 seo:
-  title: "ISNUMBER｜値が数値であるかを検証【EXCEL】"
-  keywords: "ISNUMBER,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ISNUMBER｜値が数値であるかを検証【EXCEL】'
+  keywords: 'ISNUMBER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISNUMBER(テストの対象)
 
--   テストの対象：数値であるかを検証する値を指定します。
+- テストの対象：数値であるかを検証する値を指定します。
 
 ## 問題
 

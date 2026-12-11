@@ -1,22 +1,22 @@
 ---
-title: "HLOOKUP｜検索条件に対応する値を返す（横方向）"
-slug: "hlookup"
-permalink: "/libreoffice/function/hlookup/"
-pubDate: "2010-11-06T09:00:00+09:00"
-updatedDate: "2021-10-17T18:33:27+09:00"
-firstImage: "/images/uploads/calc/calc-hlookup-qes.jpg"
+title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）'
+slug: 'hlookup'
+permalink: '/libreoffice/function/hlookup/'
+pubDate: '2010-11-06T09:00:00+09:00'
+updatedDate: '2021-10-17T18:33:27+09:00'
+firstImage: '/images/uploads/calc/calc-hlookup-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "HLOOKUP｜検索条件に対応する値を返す（横方向）【LibreOffice,OpenOffice】"
-  keywords: "HLOOKUP,検索条件,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【LibreOffice,OpenOffice】'
+  keywords: 'HLOOKUP,検索条件,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### HLOOKUP(検索値; 配列; インデックス; データ順序)
 
--   検索値：1行目で検索する値。
--   配列：関数の対象となる範囲。
--   インデックス：範囲内での行番号。
--   データ順序：指定なし、あるいはTRUEを指定するには1行目のデータが昇順に並んでいる必要があります。
+- 検索値：1行目で検索する値。
+- 配列：関数の対象となる範囲。
+- インデックス：範囲内での行番号。
+- データ順序：指定なし、あるいはTRUEを指定するには1行目のデータが昇順に並んでいる必要があります。
 
 ## 問題
 

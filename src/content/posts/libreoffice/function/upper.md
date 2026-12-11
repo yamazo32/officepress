@@ -1,22 +1,22 @@
 ---
-title: "UPPER｜英字を大文字に変換"
-slug: "upper"
-permalink: "/libreoffice/function/upper/"
-pubDate: "2011-01-12T09:00:24+09:00"
-updatedDate: "2021-10-17T17:59:28+09:00"
-firstImage: "/images/uploads/calc/calc-upper-qes.jpg"
+title: 'UPPER｜英字を大文字に変換'
+slug: 'upper'
+permalink: '/libreoffice/function/upper/'
+pubDate: '2011-01-12T09:00:24+09:00'
+updatedDate: '2021-10-17T17:59:28+09:00'
+firstImage: '/images/uploads/calc/calc-upper-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "UPPER｜英字を大文字に変換 【LibreOffice,OpenOffice】"
-  keywords: "UPPER,アルファベット文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'UPPER｜英字を大文字に変換 【LibreOffice,OpenOffice】'
+  keywords: 'UPPER,アルファベット文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### UPPER(“文字列“)
 
--   文字列：変換対象になる文字列。
+- 文字列：変換対象になる文字列。
 
 ## 問題
 

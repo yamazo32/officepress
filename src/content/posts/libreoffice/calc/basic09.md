@@ -1,21 +1,21 @@
 ---
-title: "ウィンドウメニューの説明"
-slug: "basic09"
-permalink: "/libreoffice/calc/basic09/"
-pubDate: "2010-02-09T09:00:16+09:00"
-updatedDate: "2019-10-09T10:24:49+09:00"
-firstImage: "/images/uploads/calc-guide/basic-09.jpg"
+title: 'ウィンドウメニューの説明'
+slug: 'basic09'
+permalink: '/libreoffice/calc/basic09/'
+pubDate: '2010-02-09T09:00:16+09:00'
+updatedDate: '2019-10-09T10:24:49+09:00'
+firstImage: '/images/uploads/calc-guide/basic-09.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "ウィンドウメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: 'ウィンドウメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ### ウィンドウに関するメニュー

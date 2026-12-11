@@ -1,21 +1,21 @@
 ---
-title: "セルの挿入・削除"
-slug: "basic17"
-permalink: "/libreoffice/calc/basic17/"
-pubDate: "2010-02-17T09:00:28+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic17-1.jpg"
+title: 'セルの挿入・削除'
+slug: 'basic17'
+permalink: '/libreoffice/calc/basic17/'
+pubDate: '2010-02-17T09:00:28+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic17-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セルの挿入・削除,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セルの挿入・削除,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>セルの挿入・削除は右クリックからが操作は楽。<br>

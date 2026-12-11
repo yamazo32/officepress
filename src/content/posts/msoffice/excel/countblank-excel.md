@@ -1,22 +1,22 @@
 ---
-title: "COUNTBLANK｜指定した範囲内の空白セルの個数"
-slug: "countblank-excel"
-permalink: "/msoffice/function-excel/countblank-excel/"
-pubDate: "2015-06-18T09:00:59+09:00"
-updatedDate: "2021-10-17T20:30:17+09:00"
-firstImage: "/images/uploads/excel/excel-countblank-qes.jpg"
+title: 'COUNTBLANK｜指定した範囲内の空白セルの個数'
+slug: 'countblank-excel'
+permalink: '/msoffice/function-excel/countblank-excel/'
+pubDate: '2015-06-18T09:00:59+09:00'
+updatedDate: '2021-10-17T20:30:17+09:00'
+firstImage: '/images/uploads/excel/excel-countblank-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
   title: "\tCOUNTBLANK｜指定した範囲内の空白セルの個数【EXCEL】"
-  keywords: "COUNTBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  keywords: 'COUNTBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: true
 ---
 
@@ -26,7 +26,7 @@ recommend: true
 
 #### COUNTBLANK(範囲)
 
--   範囲：空白セルの個数を求めるセル範囲を指定します。
+- 範囲：空白セルの個数を求めるセル範囲を指定します。
 
 ## 問題
 

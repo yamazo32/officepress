@@ -1,22 +1,22 @@
 ---
-title: "TAN｜ラジアンで指定した角度の正接値"
-slug: "tan-spread"
-permalink: "/googledocs/function-spread/tan-spread/"
-pubDate: "2015-01-20T09:00:28+09:00"
-updatedDate: "2018-04-05T12:48:47+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-tan-qes.jpg"
+title: 'TAN｜ラジアンで指定した角度の正接値'
+slug: 'tan-spread'
+permalink: '/googledocs/function-spread/tan-spread/'
+pubDate: '2015-01-20T09:00:28+09:00'
+updatedDate: '2018-04-05T12:48:47+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-tan-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "TAN｜ラジアンで指定した角度の正接値【スプレッドシート,GoogleDocs】"
-  keywords: "TAN,角度,タンジェント,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TAN｜ラジアンで指定した角度の正接値【スプレッドシート,GoogleDocs】'
+  keywords: 'TAN,角度,タンジェント,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TAN(角度)
 
--   角度：角度をラジアンで指定します。
+- 角度：角度をラジアンで指定します。
 
 <span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

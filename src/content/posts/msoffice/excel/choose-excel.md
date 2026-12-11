@@ -1,22 +1,22 @@
 ---
-title: "CHOOSE｜リストの中から特定の値を取り出す"
-slug: "choose-excel"
-permalink: "/msoffice/function-excel/choose-excel/"
-pubDate: "2015-06-11T09:00:22+09:00"
-updatedDate: "2021-10-17T20:33:29+09:00"
-firstImage: "/images/uploads/excel/excel-choose-qes.jpg"
+title: 'CHOOSE｜リストの中から特定の値を取り出す'
+slug: 'choose-excel'
+permalink: '/msoffice/function-excel/choose-excel/'
+pubDate: '2015-06-11T09:00:22+09:00'
+updatedDate: '2021-10-17T20:33:29+09:00'
+firstImage: '/images/uploads/excel/excel-choose-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "CHOOSE｜リストの中から特定の値を取り出す【EXCEL】"
-  keywords: "CHOOSE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'CHOOSE｜リストの中から特定の値を取り出す【EXCEL】'
+  keywords: 'CHOOSE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### CHOOSE(インデックス, 値1, \[値2\], ...)
 
--   インデックス：どの値引数が選択されるかを指定します。
--   値1：1 ～ 254 個の値引数を指定します。
--   \[値2\]：リスト内の追加の値です。
+- インデックス：どの値引数が選択されるかを指定します。
+- 値1：1 ～ 254 個の値引数を指定します。
+- \[値2\]：リスト内の追加の値です。
 
 ## 問題
 

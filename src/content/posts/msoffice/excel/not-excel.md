@@ -1,22 +1,22 @@
 ---
-title: "NOT｜指定した論理値の逆を返します"
-slug: "not-excel"
-permalink: "/msoffice/function-excel/not-excel/"
-pubDate: "2015-08-08T09:00:13+09:00"
-updatedDate: "2021-10-17T19:51:40+09:00"
-firstImage: "/images/uploads/excel/excel-not-qes.jpg"
+title: 'NOT｜指定した論理値の逆を返します'
+slug: 'not-excel'
+permalink: '/msoffice/function-excel/not-excel/'
+pubDate: '2015-08-08T09:00:13+09:00'
+updatedDate: '2021-10-17T19:51:40+09:00'
+firstImage: '/images/uploads/excel/excel-not-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "論理｜excel"
-    slug: "logic-excel"
+  - name: '論理｜excel'
+    slug: 'logic-excel'
 seo:
-  title: "NOT｜指定した論理値の逆を返します【Excel】"
-  keywords: "NOT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'NOT｜指定した論理値の逆を返します【Excel】'
+  keywords: 'NOT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### NOT(論理式)
 
--   論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
+- 論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
 
 ## 問題
 

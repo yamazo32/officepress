@@ -1,21 +1,21 @@
 ---
-title: "新しいウィンドウ（分身？）"
-slug: "basic33"
-permalink: "/libreoffice/calc/basic33/"
-pubDate: "2010-03-05T09:00:24+09:00"
-updatedDate: "2017-03-11T23:24:32+09:00"
-firstImage: "/images/uploads/calc-guide/basic33-1.jpg"
+title: '新しいウィンドウ（分身？）'
+slug: 'basic33'
+permalink: '/libreoffice/calc/basic33/'
+pubDate: '2010-03-05T09:00:24+09:00'
+updatedDate: '2017-03-11T23:24:32+09:00'
+firstImage: '/images/uploads/calc-guide/basic33-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "新しいウィンドウ（分身？）,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '新しいウィンドウ（分身？）,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>作成中のファイルの分身がつくれる？何に使うの？</p>

@@ -1,22 +1,22 @@
 ---
-title: "WEEKNUM｜日付がその年の第何週目に当たるか"
-slug: "weeknum"
-permalink: "/libreoffice/function/weeknum/"
-pubDate: "2011-01-16T09:00:15+09:00"
-updatedDate: "2021-10-17T17:56:58+09:00"
-firstImage: "/images/uploads/calc/calc-weeknum-qes.jpg"
+title: 'WEEKNUM｜日付がその年の第何週目に当たるか'
+slug: 'weeknum'
+permalink: '/libreoffice/function/weeknum/'
+pubDate: '2011-01-16T09:00:15+09:00'
+updatedDate: '2021-10-17T17:56:58+09:00'
+firstImage: '/images/uploads/calc/calc-weeknum-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "WEEKNUM｜日付がその年の第何週目に当たるか【LibreOffice,OpenOffice】"
-  keywords: "WEEKNUM,日付がその年の第何週目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'WEEKNUM｜日付がその年の第何週目に当たるか【LibreOffice,OpenOffice】'
+  keywords: 'WEEKNUM,日付がその年の第何週目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### WEEKNUM(数値; モード)
 
--   数値：日付のシリアル値。
--   モード：週の開始曜日。1=日曜日、1以外=月曜日。
+- 数値：日付のシリアル値。
+- モード：週の開始曜日。1=日曜日、1以外=月曜日。
 
 ## 問題
 

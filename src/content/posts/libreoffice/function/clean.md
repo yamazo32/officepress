@@ -1,22 +1,22 @@
 ---
-title: "CLEAN｜印刷できない文字を削除"
-slug: "clean"
-permalink: "/libreoffice/function/clean/"
-pubDate: "2010-10-10T08:00:03+09:00"
-updatedDate: "2021-10-17T18:53:42+09:00"
-firstImage: "/images/uploads/calc/calc-clean-qes.jpg"
+title: 'CLEAN｜印刷できない文字を削除'
+slug: 'clean'
+permalink: '/libreoffice/function/clean/'
+pubDate: '2010-10-10T08:00:03+09:00'
+updatedDate: '2021-10-17T18:53:42+09:00'
+firstImage: '/images/uploads/calc/calc-clean-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "CLEAN｜改行を削除する【LibreOffice,OpenOffice】"
-  keywords: "CLEAN,改行削除,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'CLEAN｜改行を削除する【LibreOffice,OpenOffice】'
+  keywords: 'CLEAN,改行削除,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### CLEAN(“テキスト“)
 
--   テキスト：印刷されない文列を削除する文字列。
+- テキスト：印刷されない文列を削除する文字列。
 
 ## 問題
 

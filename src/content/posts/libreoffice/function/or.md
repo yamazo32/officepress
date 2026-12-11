@@ -1,22 +1,22 @@
 ---
-title: "OR｜ORの論理演算子"
-slug: "or"
-permalink: "/libreoffice/function/or/"
-pubDate: "2010-12-10T09:00:30+09:00"
-updatedDate: "2021-10-17T18:18:16+09:00"
-firstImage: "/images/uploads/calc/calc-or-qes.jpg"
+title: 'OR｜ORの論理演算子'
+slug: 'or'
+permalink: '/libreoffice/function/or/'
+pubDate: '2010-12-10T09:00:30+09:00'
+updatedDate: '2021-10-17T18:18:16+09:00'
+firstImage: '/images/uploads/calc/calc-or-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "論理｜Calc"
-    slug: "logic-calc"
+  - name: '論理｜Calc'
+    slug: 'logic-calc'
 seo:
-  title: "OR｜ORの論理演算子【LibreOffice,OpenOffice】"
-  keywords: "OR,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'OR｜ORの論理演算子【LibreOffice,OpenOffice】'
+  keywords: 'OR,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### OR(論理値1; 論理値2 …論理値30)
 
--   理論値：TRUEかFALSEかを調べる0～30までの条件。
+- 理論値：TRUEかFALSEかを調べる0～30までの条件。
 
 ## 問題
 

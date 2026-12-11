@@ -1,22 +1,22 @@
 ---
-title: "RADIANS｜度（°）をラジアンに変換する"
-slug: "radians-spread"
-permalink: "/googledocs/function-spread/radians-spread/"
-pubDate: "2015-01-01T09:00:06+09:00"
-updatedDate: "2018-04-03T08:08:35+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-radians-qes.jpg"
+title: 'RADIANS｜度（°）をラジアンに変換する'
+slug: 'radians-spread'
+permalink: '/googledocs/function-spread/radians-spread/'
+pubDate: '2015-01-01T09:00:06+09:00'
+updatedDate: '2018-04-03T08:08:35+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-radians-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "RADIANS｜度（°）をラジアンに変換する【スプレッドシート,GoogleDocs】"
-  keywords: "RADIANS,角度,ラジアン,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'RADIANS｜度（°）をラジアンに変換する【スプレッドシート,GoogleDocs】'
+  keywords: 'RADIANS,角度,ラジアン,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### RADIANS(角度)
 
--   角度：度数からラジアンに変換する角度です。
+- 角度：度数からラジアンに変換する角度です。
 
 ## 問題
 

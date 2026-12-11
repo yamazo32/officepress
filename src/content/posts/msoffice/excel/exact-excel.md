@@ -1,22 +1,22 @@
 ---
-title: "EXACT｜２つの文字列が同一であるか検証"
-slug: "exact-excel"
-permalink: "/msoffice/function-excel/exact-excel/"
-pubDate: "2015-07-03T09:00:10+09:00"
-updatedDate: "2021-10-17T20:18:54+09:00"
-firstImage: "/images/uploads/excel/excel-exact-qes.jpg"
+title: 'EXACT｜２つの文字列が同一であるか検証'
+slug: 'exact-excel'
+permalink: '/msoffice/function-excel/exact-excel/'
+pubDate: '2015-07-03T09:00:10+09:00'
+updatedDate: '2021-10-17T20:18:54+09:00'
+firstImage: '/images/uploads/excel/excel-exact-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "EXACT｜２つの文字列が同一であるか検証【EXCEL】"
-  keywords: "EXACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'EXACT｜２つの文字列が同一であるか検証【EXCEL】'
+  keywords: 'EXACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EXACT(文字列1, 文字列2)
 
--   文字列1：一方の文字列を指定します。
--   文字列2：もう一方の文字列を指定します。
+- 文字列1：一方の文字列を指定します。
+- 文字列2：もう一方の文字列を指定します。
 
 ## 問題
 

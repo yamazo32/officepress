@@ -1,22 +1,22 @@
 ---
-title: "POWER｜指数でべき乗した数値"
-slug: "power"
-permalink: "/libreoffice/function/power/"
-pubDate: "2010-12-13T09:00:10+09:00"
-updatedDate: "2021-10-17T18:16:50+09:00"
-firstImage: "/images/uploads/calc/calc-power-qes.jpg"
+title: 'POWER｜指数でべき乗した数値'
+slug: 'power'
+permalink: '/libreoffice/function/power/'
+pubDate: '2010-12-13T09:00:10+09:00'
+updatedDate: '2021-10-17T18:16:50+09:00'
+firstImage: '/images/uploads/calc/calc-power-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "POWER｜数値のべき乗を求める【LibreOffice,OpenOffice】"
-  keywords: "POWER,数値のべき乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'POWER｜数値のべき乗を求める【LibreOffice,OpenOffice】'
+  keywords: 'POWER,数値のべき乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### POWER(基数; 指数)
 
--   基数：べき乗の底となる数値。
--   指数：べき乗の指数となる数値。
+- 基数：べき乗の底となる数値。
+- 指数：べき乗の指数となる数値。
 
 指数演算子 ^ を使用しても同じ結果を得られます。
 

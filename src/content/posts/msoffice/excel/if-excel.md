@@ -1,22 +1,22 @@
 ---
-title: "IF｜論理式に応じて値を返します"
-slug: "if-excel"
-permalink: "/msoffice/function-excel/if-excel/"
-pubDate: "2015-07-11T09:00:07+09:00"
-updatedDate: "2021-10-17T20:06:41+09:00"
-firstImage: "/images/uploads/excel/excel-if-qes.jpg"
+title: 'IF｜論理式に応じて値を返します'
+slug: 'if-excel'
+permalink: '/msoffice/function-excel/if-excel/'
+pubDate: '2015-07-11T09:00:07+09:00'
+updatedDate: '2021-10-17T20:06:41+09:00'
+firstImage: '/images/uploads/excel/excel-if-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "論理｜excel"
-    slug: "logic-excel"
+  - name: '論理｜excel'
+    slug: 'logic-excel'
 seo:
-  title: "IF｜論理式に応じて値を返します【EXCEL】"
-  keywords: "IF,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'IF｜論理式に応じて値を返します【EXCEL】'
+  keywords: 'IF,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### IF(論理式, \[真の場合\], \[偽の場合\])
 
--   論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
--   \[真の場合\]：論理式が TRUE の場合に返される値です。
--   \[偽の場合\]：論理式が FALSE の場合に返される値です。
+- 論理式：式、または論理値 TRUE か FALSE を表す式を含むセルへの参照です。
+- \[真の場合\]：論理式が TRUE の場合に返される値です。
+- \[偽の場合\]：論理式が FALSE の場合に返される値です。
 
 ## 問題
 

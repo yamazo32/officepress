@@ -1,22 +1,22 @@
 ---
-title: "IF｜論理式に応じて値を返します"
-slug: "if"
-permalink: "/libreoffice/function/if/"
-pubDate: "2010-11-08T09:00:16+09:00"
-updatedDate: "2021-10-17T18:32:34+09:00"
-firstImage: "/images/uploads/calc/calc-if-qes.jpg"
+title: 'IF｜論理式に応じて値を返します'
+slug: 'if'
+permalink: '/libreoffice/function/if/'
+pubDate: '2010-11-08T09:00:16+09:00'
+updatedDate: '2021-10-17T18:32:34+09:00'
+firstImage: '/images/uploads/calc/calc-if-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "論理｜Calc"
-    slug: "logic-calc"
+  - name: '論理｜Calc'
+    slug: 'logic-calc'
 seo:
-  title: "IF｜論理式に応じて値を返します【LibreOffice,OpenOffice】"
-  keywords: "IF,条件判定,分岐,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'IF｜論理式に応じて値を返します【LibreOffice,OpenOffice】'
+  keywords: 'IF,条件判定,分岐,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: 2
 ---
 
@@ -26,9 +26,9 @@ recommend: 2
 
 #### IF(論理式; TRUEの場合; FALSEの場合)
 
--   論理式：結果がTRUEまたはFALSEとなる値または式。
--   TRUEの場合：論理式の結果がTRUEのときに返す値。
--   FALSEの場合：論理式の結果がFALSEのときに返す値。
+- 論理式：結果がTRUEまたはFALSEとなる値または式。
+- TRUEの場合：論理式の結果がTRUEのときに返す値。
+- FALSEの場合：論理式の結果がFALSEのときに返す値。
 
 ## 問題
 

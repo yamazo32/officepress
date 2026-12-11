@@ -1,22 +1,22 @@
 ---
-title: "SQRT｜正の平方根を求める"
-slug: "sqrt"
-permalink: "/libreoffice/function/sqrt/"
-pubDate: "2010-12-31T09:00:29+09:00"
-updatedDate: "2021-10-17T18:06:01+09:00"
-firstImage: "/images/uploads/calc/calc-sqrt-qes.jpg"
+title: 'SQRT｜正の平方根を求める'
+slug: 'sqrt'
+permalink: '/libreoffice/function/sqrt/'
+pubDate: '2010-12-31T09:00:29+09:00'
+updatedDate: '2021-10-17T18:06:01+09:00'
+firstImage: '/images/uploads/calc/calc-sqrt-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "SQRT｜正の平方根を求める【LibreOffice,OpenOffice】"
-  keywords: "SQRT,正の平方根,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SQRT｜正の平方根を求める【LibreOffice,OpenOffice】'
+  keywords: 'SQRT,正の平方根,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SQRT(数値)
 
--   数値：平方根を求める星の数値。
+- 数値：平方根を求める星の数値。
 
 ## 問題
 

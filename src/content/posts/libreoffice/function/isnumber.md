@@ -1,22 +1,22 @@
 ---
-title: "ISNUMBER｜値が数値であるかを検証"
-slug: "isnumber"
-permalink: "/libreoffice/function/isnumber/"
-pubDate: "2010-11-15T09:00:51+09:00"
-updatedDate: "2021-10-17T18:29:35+09:00"
-firstImage: "/images/uploads/calc/calc-isnumber-qes.jpg"
+title: 'ISNUMBER｜値が数値であるかを検証'
+slug: 'isnumber'
+permalink: '/libreoffice/function/isnumber/'
+pubDate: '2010-11-15T09:00:51+09:00'
+updatedDate: '2021-10-17T18:29:35+09:00'
+firstImage: '/images/uploads/calc/calc-isnumber-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "情報｜calc"
-    slug: "information-calc"
+  - name: '情報｜calc'
+    slug: 'information-calc'
 seo:
-  title: "ISNUMBER｜値が数値であるかを検証【LibreOffice,OpenOffice】"
-  keywords: "ISNUMBER,数値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ISNUMBER｜値が数値であるかを検証【LibreOffice,OpenOffice】'
+  keywords: 'ISNUMBER,数値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISNUMBER(値)
 
--   値：検査対象となる値。
+- 値：検査対象となる値。
 
 ## 問題
 

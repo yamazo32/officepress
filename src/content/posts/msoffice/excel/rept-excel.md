@@ -1,22 +1,22 @@
 ---
-title: "REPT｜指定した回数だけテキストを繰り返します"
-slug: "rept-excel"
-permalink: "/msoffice/function-excel/rept-excel/"
-pubDate: "2015-08-22T09:00:23+09:00"
-updatedDate: "2021-10-17T19:43:16+09:00"
-firstImage: "/images/uploads/excel/excel-rept-qes.jpg"
+title: 'REPT｜指定した回数だけテキストを繰り返します'
+slug: 'rept-excel'
+permalink: '/msoffice/function-excel/rept-excel/'
+pubDate: '2015-08-22T09:00:23+09:00'
+updatedDate: '2021-10-17T19:43:16+09:00'
+firstImage: '/images/uploads/excel/excel-rept-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "REPT｜指定した回数だけテキストを繰り返します【Excel】"
-  keywords: "REPT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'REPT｜指定した回数だけテキストを繰り返します【Excel】'
+  keywords: 'REPT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### REPT(文字列, 繰り返し回数)
 
--   文字列：繰り返す文字列を指定します。
--   繰り返し回数：文字列を繰り返す回数を、正の数値で指定します。
+- 文字列：繰り返す文字列を指定します。
+- 繰り返し回数：文字列を繰り返す回数を、正の数値で指定します。
 
 ## 問題
 

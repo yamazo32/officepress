@@ -1,22 +1,22 @@
 ---
-title: "LOG10｜10を底とする数値の常用対数を求める"
-slug: "log10-spread"
-permalink: "/googledocs/function-spread/log10-spread/"
-pubDate: "2014-12-08T09:00:35+09:00"
-updatedDate: "2018-04-02T19:55:20+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-log10-qes.jpg"
+title: 'LOG10｜10を底とする数値の常用対数を求める'
+slug: 'log10-spread'
+permalink: '/googledocs/function-spread/log10-spread/'
+pubDate: '2014-12-08T09:00:35+09:00'
+updatedDate: '2018-04-02T19:55:20+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-log10-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "LOG10｜10を底とする数値の対数【スプレッドシート,GoogleDocs】"
-  keywords: "LOG10,10を底とする対数,常用対数,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LOG10｜10を底とする数値の対数【スプレッドシート,GoogleDocs】'
+  keywords: 'LOG10,10を底とする対数,常用対数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LOG10(値)
 
--   値：10 を底とする対数を求める値です。
+- 値：10 を底とする対数を求める値です。
 
 ## 問題
 

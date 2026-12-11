@@ -1,22 +1,22 @@
 ---
-title: "FACTDOUBLE｜数値の2重階乗"
-slug: "factdouble"
-permalink: "/libreoffice/function/factdouble/"
-pubDate: "2010-11-02T09:00:16+09:00"
-updatedDate: "2021-10-17T18:35:17+09:00"
-firstImage: "/images/uploads/calc/calc-factdouble-qes.jpg"
+title: 'FACTDOUBLE｜数値の2重階乗'
+slug: 'factdouble'
+permalink: '/libreoffice/function/factdouble/'
+pubDate: '2010-11-02T09:00:16+09:00'
+updatedDate: '2021-10-17T18:35:17+09:00'
+firstImage: '/images/uploads/calc/calc-factdouble-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "アドイン｜calc"
-    slug: "addin-calc"
+  - name: 'アドイン｜calc'
+    slug: 'addin-calc'
 seo:
-  title: "FACTDOUBLE｜数値の2重階乗【LibreOffice,OpenOffice】"
-  keywords: "FACTDOUBLE,二重階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'FACTDOUBLE｜数値の2重階乗【LibreOffice,OpenOffice】'
+  keywords: 'FACTDOUBLE,二重階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### FACTDOUBLE(数値)
 
--   数値：二重階乗を求めたい数値を指定。
+- 数値：二重階乗を求めたい数値を指定。
 
 ## 問題
 

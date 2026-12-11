@@ -1,22 +1,22 @@
 ---
-title: "ISBLANK｜参照セルが空白であるかを検証"
-slug: "isblank-excel"
-permalink: "/msoffice/function-excel/isblank-excel/"
-pubDate: "2015-07-15T09:00:35+09:00"
-updatedDate: "2021-10-17T20:04:12+09:00"
-firstImage: "/images/uploads/excel/excel-isblank-qes.jpg"
+title: 'ISBLANK｜参照セルが空白であるかを検証'
+slug: 'isblank-excel'
+permalink: '/msoffice/function-excel/isblank-excel/'
+pubDate: '2015-07-15T09:00:35+09:00'
+updatedDate: '2021-10-17T20:04:12+09:00'
+firstImage: '/images/uploads/excel/excel-isblank-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "情報｜excel"
-    slug: "information-excel"
+  - name: '情報｜excel'
+    slug: 'information-excel'
 seo:
-  title: "ISBLANK｜参照セルが空白であるかを検証【EXCEL】"
-  keywords: "ISBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ISBLANK｜参照セルが空白であるかを検証【EXCEL】'
+  keywords: 'ISBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ISBLANK(テストの対象)
 
--   テストの対象：空白を判定するセルへの参照です。
+- テストの対象：空白を判定するセルへの参照です。
 
 ## 問題
 

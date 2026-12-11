@@ -1,21 +1,21 @@
 ---
-title: "セルへの入力"
-slug: "basic12"
-permalink: "/libreoffice/calc/basic12/"
-pubDate: "2010-02-11T09:00:30+09:00"
-updatedDate: "2017-03-11T23:24:46+09:00"
-firstImage: "/images/uploads/calc-guide/basic12-1.jpg"
+title: 'セルへの入力'
+slug: 'basic12'
+permalink: '/libreoffice/calc/basic12/'
+pubDate: '2010-02-11T09:00:30+09:00'
+updatedDate: '2017-03-11T23:24:46+09:00'
+firstImage: '/images/uploads/calc-guide/basic12-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "セルへの入力,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'セルへの入力,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>一般的には、セルをアクティブにし入力・編集しますが、<br>

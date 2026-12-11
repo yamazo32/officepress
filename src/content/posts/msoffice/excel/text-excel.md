@@ -1,22 +1,22 @@
 ---
-title: "TEXT｜数値を文字列に変換する"
-slug: "text-excel"
-permalink: "/msoffice/function-excel/text-excel/"
-pubDate: "2015-09-08T09:00:20+09:00"
-updatedDate: "2021-10-17T19:31:37+09:00"
-firstImage: "/images/uploads/excel/excel-text-qes.jpg"
+title: 'TEXT｜数値を文字列に変換する'
+slug: 'text-excel'
+permalink: '/msoffice/function-excel/text-excel/'
+pubDate: '2015-09-08T09:00:20+09:00'
+updatedDate: '2021-10-17T19:31:37+09:00'
+firstImage: '/images/uploads/excel/excel-text-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "TEXT｜数値を文字列に変換する【Excel】"
-  keywords: "TEXT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'TEXT｜数値を文字列に変換する【Excel】'
+  keywords: 'TEXT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### TEXT(値, 表示形式)
 
--   値：数値、数値に評価される数式、または数値を含むセルへの参照を指定します。
--   表示形式：数値書式を、"m/d/yyyy" や "#,##0.00" など、引用符で囲んだテキスト文字列として指定します。
+- 値：数値、数値に評価される数式、または数値を含むセルへの参照を指定します。
+- 表示形式：数値書式を、"m/d/yyyy" や "#,##0.00" など、引用符で囲んだテキスト文字列として指定します。
 
 ## 問題
 

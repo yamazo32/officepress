@@ -1,22 +1,22 @@
 ---
-title: "DAYS｜経過日数を求める"
-slug: "days-excel"
-permalink: "/msoffice/function-excel/days-excel/"
-pubDate: "2015-06-22T09:00:14+09:00"
-updatedDate: "2021-10-17T20:27:46+09:00"
-firstImage: "/images/uploads/excel/excel-days-qes.jpg"
+title: 'DAYS｜経過日数を求める'
+slug: 'days-excel'
+permalink: '/msoffice/function-excel/days-excel/'
+pubDate: '2015-06-22T09:00:14+09:00'
+updatedDate: '2021-10-17T20:27:46+09:00'
+firstImage: '/images/uploads/excel/excel-days-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "DAYS｜経過日数を求める【EXCEL】"
-  keywords: "DAYS,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DAYS｜経過日数を求める【EXCEL】'
+  keywords: 'DAYS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### DAYS(終了日, 開始日)
 
--   終了日：開始日と終了日を指定し、その間の日数を求めます。
--   開始日：開始日と終了日を指定し、その間の日数を求めます。
+- 終了日：開始日と終了日を指定し、その間の日数を求めます。
+- 開始日：開始日と終了日を指定し、その間の日数を求めます。
 
 ## 問題
 

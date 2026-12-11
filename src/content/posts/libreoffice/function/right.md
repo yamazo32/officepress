@@ -1,22 +1,22 @@
 ---
-title: "RIGHT｜文字列の右端から指定した文字数だけ取り出す"
-slug: "right"
-permalink: "/libreoffice/function/right/"
-pubDate: "2010-12-21T09:00:16+09:00"
-updatedDate: "2021-10-17T18:12:06+09:00"
-firstImage: "/images/uploads/calc/calc-right-qes.jpg"
+title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す'
+slug: 'right'
+permalink: '/libreoffice/function/right/'
+pubDate: '2010-12-21T09:00:16+09:00'
+updatedDate: '2021-10-17T18:12:06+09:00'
+firstImage: '/images/uploads/calc/calc-right-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "RIGHT｜文字列の右端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】"
-  keywords: "RIGHT,右端,取り出す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
+  keywords: 'RIGHT,右端,取り出す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### RIGHT(“テキスト“; 数値)
 
--   テキスト：取り出す文字を含む文字列。
--   数値：取り出す文字数（右からの文字数）。
+- テキスト：取り出す文字を含む文字列。
+- 数値：取り出す文字数（右からの文字数）。
 
 ## 問題
 

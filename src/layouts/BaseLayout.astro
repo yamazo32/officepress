@@ -53,10 +53,7 @@ const {
   isArticle = false,
 } = Astro.props;
 
-const canonicalUrl = new URL(
-  Astro.url.pathname,
-  Astro.site ?? Astro.url.origin,
-).toString();
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).toString();
 ---
 
 <!doctype html>
@@ -99,37 +96,25 @@ const canonicalUrl = new URL(
     {ogpImage && (
       <meta
         property="og:image"
-        content={new URL(
-          withBase(ogpImage),
-          Astro.site ?? Astro.url.origin,
-        ).toString()}
+        content={new URL(withBase(ogpImage), Astro.site ?? Astro.url.origin).toString()}
       />
     )}
 
     <!-- X (Twitter) -->
-    <meta
-      name="twitter:card"
-      content={ogpImage ? 'summary_large_image' : 'summary'}
-    />
+    <meta name="twitter:card" content={ogpImage ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={title} />
     {description && <meta name="twitter:description" content={description} />}
     {ogpImage && (
       <meta
         name="twitter:image"
-        content={new URL(
-          withBase(ogpImage),
-          Astro.site ?? Astro.url.origin,
-        ).toString()}
+        content={new URL(withBase(ogpImage), Astro.site ?? Astro.url.origin).toString()}
       />
     )}
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css?family=Roboto|Material+Icons|Suez+One"
     />
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
-    />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
   </head>
   <body id="top" class={bodyClass}>
     <!-- Google Tag Manager (noscript) -->

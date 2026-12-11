@@ -1,21 +1,21 @@
 ---
-title: "データメニューの説明"
-slug: "basic08"
-permalink: "/libreoffice/calc/basic08/"
-pubDate: "2010-02-08T09:00:53+09:00"
-updatedDate: "2019-10-09T10:24:26+09:00"
-firstImage: "/images/uploads/calc-guide/basic-08.jpg"
+title: 'データメニューの説明'
+slug: 'basic08'
+permalink: '/libreoffice/calc/basic08/'
+pubDate: '2010-02-08T09:00:53+09:00'
+updatedDate: '2019-10-09T10:24:26+09:00'
+firstImage: '/images/uploads/calc-guide/basic-08.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "データメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: 'データメニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ### 現在のシート内のデータを編集に関するメニュー

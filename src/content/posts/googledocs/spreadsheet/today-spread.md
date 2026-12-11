@@ -1,22 +1,22 @@
 ---
-title: "TODAY()｜現在の日付の表示"
-slug: "today-spread"
-permalink: "/googledocs/function-spread/today-spread/"
-pubDate: "2015-01-23T09:00:03+09:00"
-updatedDate: "2018-04-03T08:50:10+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-today-qes.jpg"
+title: 'TODAY()｜現在の日付の表示'
+slug: 'today-spread'
+permalink: '/googledocs/function-spread/today-spread/'
+pubDate: '2015-01-23T09:00:03+09:00'
+updatedDate: '2018-04-03T08:50:10+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-today-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "TODAY()｜現在の日付の表示【スプレッドシート,GoogleDocs】"
-  keywords: "TODAY,現在の日付,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'TODAY()｜現在の日付の表示【スプレッドシート,GoogleDocs】'
+  keywords: 'TODAY,現在の日付,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TODAY()
 
--   引数は必要ない
+- 引数は必要ない
 
 ## 問題
 

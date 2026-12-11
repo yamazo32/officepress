@@ -1,19 +1,19 @@
 ---
-title: "時間表示がおかしい？"
-slug: "basic47"
-permalink: "/libreoffice/calc/basic47/"
-pubDate: "2018-04-16T10:18:49+09:00"
-updatedDate: "2019-11-21T16:33:01+09:00"
-firstImage: "/images/uploads/calc-guide/basic08_1.jpg"
+title: '時間表示がおかしい？'
+slug: 'basic47'
+permalink: '/libreoffice/calc/basic47/'
+pubDate: '2018-04-16T10:18:49+09:00'
+updatedDate: '2019-11-21T16:33:01+09:00'
+firstImage: '/images/uploads/calc-guide/basic08_1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
 ---
 
@@ -28,7 +28,7 @@ seo:
 
 <p>「数」タブを選択し、「分類」は時刻、「書式」はお好みで！</p>
 
- ![](/images/uploads/calc-guide/basic08_2.jpg)
+![](/images/uploads/calc-guide/basic08_2.jpg)
 
 ### 【補足】
 
@@ -37,4 +37,3 @@ seo:
 <p>該当セル上で右クリック。<br>
 メニュー「書式」-「セル」の順でクリック。<br>
 「Ctrl」キーを押しながら「1」キーをポン！っと押す。</p>
-

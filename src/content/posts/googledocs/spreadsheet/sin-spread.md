@@ -1,22 +1,22 @@
 ---
-title: "SIN｜ラジアンで指定した角度の正弦値"
-slug: "sin-spread"
-permalink: "/googledocs/function-spread/sin-spread/"
-pubDate: "2015-01-13T09:00:56+09:00"
-updatedDate: "2018-04-05T12:41:19+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-sin-qes.jpg"
+title: 'SIN｜ラジアンで指定した角度の正弦値'
+slug: 'sin-spread'
+permalink: '/googledocs/function-spread/sin-spread/'
+pubDate: '2015-01-13T09:00:56+09:00'
+updatedDate: '2018-04-05T12:41:19+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-sin-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "SIN｜ラジアンで指定した角度の正弦値【スプレッドシート,GoogleDocs】"
-  keywords: "SIN,ラジアン,サイン,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'SIN｜ラジアンで指定した角度の正弦値【スプレッドシート,GoogleDocs】'
+  keywords: 'SIN,ラジアン,サイン,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SIN(角度)
 
--   角度：角度をラジアンで指定します。
+- 角度：角度をラジアンで指定します。
 
 <span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

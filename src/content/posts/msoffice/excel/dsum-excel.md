@@ -1,22 +1,22 @@
 ---
-title: "DSUM｜複数の条件を満たすセルの合計"
-slug: "dsum-excel"
-permalink: "/msoffice/function-excel/dsum-excel/"
-pubDate: "2015-06-30T09:00:08+09:00"
-updatedDate: "2021-10-17T20:23:06+09:00"
-firstImage: "/images/uploads/excel/excel-dsum-qes.jpg"
+title: 'DSUM｜複数の条件を満たすセルの合計'
+slug: 'dsum-excel'
+permalink: '/msoffice/function-excel/dsum-excel/'
+pubDate: '2015-06-30T09:00:08+09:00'
+updatedDate: '2021-10-17T20:23:06+09:00'
+firstImage: '/images/uploads/excel/excel-dsum-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "データベース｜excel"
-    slug: "db-excel"
+  - name: 'データベース｜excel'
+    slug: 'db-excel'
 seo:
-  title: "DSUM｜複数の条件を満たすセルの合計【EXCEL】"
-  keywords: "DSUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DSUM｜複数の条件を満たすセルの合計【EXCEL】'
+  keywords: 'DSUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DSUM(データベース, フィールド, 条件)
 
--   データベース：リストまたはデータベースを構成するセル範囲を指定します。
--   フィールド：関数の中で使用する列を指定します。
--   条件：指定した条件が設定されているセル範囲を指定します。
+- データベース：リストまたはデータベースを構成するセル範囲を指定します。
+- フィールド：関数の中で使用する列を指定します。
+- 条件：指定した条件が設定されているセル範囲を指定します。
 
 ## 問題
 

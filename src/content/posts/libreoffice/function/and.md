@@ -1,22 +1,22 @@
 ---
-title: "AND｜ANDの論理演算子"
-slug: "and"
-permalink: "/libreoffice/function/and/"
-pubDate: "2010-10-03T08:10:16+09:00"
-updatedDate: "2021-10-17T18:56:41+09:00"
-firstImage: "/images/uploads/calc/calc-and-qes.jpg"
+title: 'AND｜ANDの論理演算子'
+slug: 'and'
+permalink: '/libreoffice/function/and/'
+pubDate: '2010-10-03T08:10:16+09:00'
+updatedDate: '2021-10-17T18:56:41+09:00'
+firstImage: '/images/uploads/calc/calc-and-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "論理｜Calc"
-    slug: "logic-calc"
+  - name: '論理｜Calc'
+    slug: 'logic-calc'
 seo:
-  title: "AND｜ANDの論理演算子【LibreOffice,OpenOffice】"
-  keywords: "AND,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'AND｜ANDの論理演算子【LibreOffice,OpenOffice】'
+  keywords: 'AND,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### AND(論理値1; 論理値2 …論理値30)
 
--   論理値1; 論理値2 …論理値30：TRUEかFALSEかを評価する1から30個までの理論値。
+- 論理値1; 論理値2 …論理値30：TRUEかFALSEかを評価する1から30個までの理論値。
 
 ## 問題
 

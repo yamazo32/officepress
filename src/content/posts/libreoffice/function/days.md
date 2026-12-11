@@ -1,22 +1,22 @@
 ---
-title: "DAYS｜経過日数を求める"
-slug: "days"
-permalink: "/libreoffice/function/days/"
-pubDate: "2010-10-21T09:00:23+09:00"
-updatedDate: "2021-10-17T18:43:36+09:00"
-firstImage: "/images/uploads/calc/calc-days-qes.jpg"
+title: 'DAYS｜経過日数を求める'
+slug: 'days'
+permalink: '/libreoffice/function/days/'
+pubDate: '2010-10-21T09:00:23+09:00'
+updatedDate: '2021-10-17T18:43:36+09:00'
+firstImage: '/images/uploads/calc/calc-days-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "DAYS｜経過日数を求める【LibreOffice,OpenOffice】"
-  keywords: "DAYS,経過日数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DAYS｜経過日数を求める【LibreOffice,OpenOffice】'
+  keywords: 'DAYS,経過日数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### DAYS(日付2; 日付1)
 
--   日付2：日数計算のための後の数値。
--   日付1：日数計算のためのはじめの数値。
+- 日付2：日数計算のための後の数値。
+- 日付1：日数計算のためのはじめの数値。
 
 ## 問題
 
@@ -48,5 +48,5 @@ seo:
 
 ## 結果
 
-![](/images/uploads/calc/calc-days-rlt.jpg) 
+![](/images/uploads/calc/calc-days-rlt.jpg)
 <span class="text-danger">※「セル書式設定」-「表示形式」にて設定変更が必要な場合があります。</span>

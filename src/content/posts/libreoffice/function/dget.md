@@ -1,22 +1,22 @@
 ---
-title: "DGET｜データベースから指定した条件を満たす1つの値"
-slug: "dget"
-permalink: "/libreoffice/function/dget/"
-pubDate: "2010-10-25T09:00:25+09:00"
-updatedDate: "2021-10-17T18:39:01+09:00"
-firstImage: "/images/uploads/calc/calc-dget-qes.jpg"
+title: 'DGET｜データベースから指定した条件を満たす1つの値'
+slug: 'dget'
+permalink: '/libreoffice/function/dget/'
+pubDate: '2010-10-25T09:00:25+09:00'
+updatedDate: '2021-10-17T18:39:01+09:00'
+firstImage: '/images/uploads/calc/calc-dget-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "データベース｜calc"
-    slug: "db-calc"
+  - name: 'データベース｜calc'
+    slug: 'db-calc'
 seo:
-  title: "DGET｜データベースから指定した条件を満たす1つの値【LibreOffice,OpenOffice】"
-  keywords: "DGET,データベース,条件を満たす値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DGET｜データベースから指定した条件を満たす1つの値【LibreOffice,OpenOffice】'
+  keywords: 'DGET,データベース,条件を満たす値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -27,9 +27,9 @@ DGET は、検索条件に一致する、データベース内の 1 つのセル
 
 #### DGET(データベース; データベースフィールド; 検索条件)
 
--   データベース：データのあるセル範囲。
--   データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
--   検索条件は、検索条件含むセル範囲。
+- データベース：データのあるセル範囲。
+- データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
+- 検索条件は、検索条件含むセル範囲。
 
 ## 問題
 

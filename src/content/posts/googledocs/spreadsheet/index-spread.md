@@ -1,22 +1,22 @@
 ---
-title: "INDEX｜行・列番号を指定しデータを取り出す"
-slug: "index-spread"
-permalink: "/googledocs/function-spread/index-spread/"
-pubDate: "2014-11-26T09:00:04+09:00"
-updatedDate: "2018-04-04T19:32:07+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-index-qes.jpg"
+title: 'INDEX｜行・列番号を指定しデータを取り出す'
+slug: 'index-spread'
+permalink: '/googledocs/function-spread/index-spread/'
+pubDate: '2014-11-26T09:00:04+09:00'
+updatedDate: '2018-04-04T19:32:07+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-index-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "参照｜spread"
-    slug: "reference-spread"
+  - name: '参照｜spread'
+    slug: 'reference-spread'
 seo:
-  title: "INDEX｜行・列番号を指定しデータを取り出す【スプレッドシート,GoogleDocs】"
-  keywords: "INDEX,行・列のオフセット,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'INDEX｜行・列番号を指定しデータを取り出す【スプレッドシート,GoogleDocs】'
+  keywords: 'INDEX,行・列のオフセット,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### INDEX(参照, 行, 列, \[範囲\])
 
--   参照：オフセットされるセルの配列です。
--   行：オフセット行数です。
--   列：オフセット列数です。
--   \[範囲\]：Google スプレッドシートの現バージョンでは無視されます。（デフォルトは 1）
+- 参照：オフセットされるセルの配列です。
+- 行：オフセット行数です。
+- 列：オフセット列数です。
+- \[範囲\]：Google スプレッドシートの現バージョンでは無視されます。（デフォルトは 1）
 
 ## 問題
 

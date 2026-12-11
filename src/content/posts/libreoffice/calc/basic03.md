@@ -1,21 +1,21 @@
 ---
-title: "編集メニューの説明"
-slug: "basic03"
-permalink: "/libreoffice/calc/basic03/"
-pubDate: "2010-02-03T09:00:14+09:00"
-updatedDate: "2019-10-09T10:22:20+09:00"
-firstImage: "/images/uploads/calc-guide/basic-03.jpg"
+title: '編集メニューの説明'
+slug: 'basic03'
+permalink: '/libreoffice/calc/basic03/'
+pubDate: '2010-02-03T09:00:14+09:00'
+updatedDate: '2019-10-09T10:22:20+09:00'
+firstImage: '/images/uploads/calc-guide/basic-03.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "編集メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス"
+  keywords: '編集メニュー,calc,libreoffice,カルク,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ### 作成中のファイルの編集に関するメニュー

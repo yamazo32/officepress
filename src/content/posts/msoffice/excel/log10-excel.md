@@ -1,22 +1,22 @@
 ---
-title: "LOG10｜10を底とする数値の常用対数を求める"
-slug: "log10-excel"
-permalink: "/msoffice/function-excel/log10-excel/"
-pubDate: "2015-07-25T09:00:05+09:00"
-updatedDate: "2021-10-17T19:58:11+09:00"
-firstImage: "/images/uploads/excel/excel-log10-qes.jpg"
+title: 'LOG10｜10を底とする数値の常用対数を求める'
+slug: 'log10-excel'
+permalink: '/msoffice/function-excel/log10-excel/'
+pubDate: '2015-07-25T09:00:05+09:00'
+updatedDate: '2021-10-17T19:58:11+09:00'
+firstImage: '/images/uploads/excel/excel-log10-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "LOG10｜10を底とする数値の常用対数を求める【Excel】"
-  keywords: "LOG10,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LOG10｜10を底とする数値の常用対数を求める【Excel】'
+  keywords: 'LOG10,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LOG10(数値)
 
--   数値：10 を底とする対数 (常用対数) を求める正の実数を指定します。
+- 数値：10 を底とする対数 (常用対数) を求める正の実数を指定します。
 
 ## 問題
 

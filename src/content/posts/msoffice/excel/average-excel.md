@@ -1,22 +1,22 @@
 ---
-title: "AVERAGE｜数値の平均値"
-slug: "average-excel"
-permalink: "/msoffice/function-excel/average-excel/"
-pubDate: "2015-06-08T09:00:51+09:00"
-updatedDate: "2021-10-17T20:35:05+09:00"
-firstImage: "/images/uploads/excel/excel-average-qes.jpg"
+title: 'AVERAGE｜数値の平均値'
+slug: 'average-excel'
+permalink: '/msoffice/function-excel/average-excel/'
+pubDate: '2015-06-08T09:00:51+09:00'
+updatedDate: '2021-10-17T20:35:05+09:00'
+firstImage: '/images/uploads/excel/excel-average-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "AVERAGE｜数値の平均値【Excel】"
-  keywords: "AVERAGE,平均値,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'AVERAGE｜数値の平均値【Excel】'
+  keywords: 'AVERAGE,平均値,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: true
 ---
 
@@ -26,8 +26,8 @@ recommend: true
 
 #### AVERAGE(数値1, \[数値2\], ...)
 
--   数値1：平均を算出する1つ目の数値、セル参照、またはセル範囲を指定します。
--   \[数値2\], ...：平均を求めるその他の数値、セル参照、またはセル範囲を指定します。引数は最大 255 個まで指定できます。
+- 数値1：平均を算出する1つ目の数値、セル参照、またはセル範囲を指定します。
+- \[数値2\], ...：平均を求めるその他の数値、セル参照、またはセル範囲を指定します。引数は最大 255 個まで指定できます。
 
 ## 問題
 

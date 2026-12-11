@@ -1,21 +1,21 @@
 ---
-title: "一段おきのボーダー背景(MODの応用編)"
-slug: "technic01"
-permalink: "/libreoffice/calc/technic01/"
-pubDate: "2010-03-16T09:00:19+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
-firstImage: "/images/uploads/calc-guide/technic01-1.jpg"
+title: '一段おきのボーダー背景(MODの応用編)'
+slug: 'technic01'
+permalink: '/libreoffice/calc/technic01/'
+pubDate: '2010-03-16T09:00:19+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
+firstImage: '/images/uploads/calc-guide/technic01-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "応用｜calc"
-    slug: "technic-calc"
+  - name: '応用｜calc'
+    slug: 'technic-calc'
 seo:
-  keywords: "一段おきのボーダー背景,MOD,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '一段おきのボーダー背景,MOD,calc,libreoffice,カルク,リブレオフィス'
 recommend: 2
 ---
 

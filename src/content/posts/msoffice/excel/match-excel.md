@@ -1,22 +1,22 @@
 ---
-title: "MATCH｜検索値に対する位置を求める"
-slug: "match-excel"
-permalink: "/msoffice/function-excel/match-excel/"
-pubDate: "2015-07-29T09:00:59+09:00"
-updatedDate: "2021-10-17T19:56:07+09:00"
-firstImage: "/images/uploads/excel/excel-match-qes.jpg"
+title: 'MATCH｜検索値に対する位置を求める'
+slug: 'match-excel'
+permalink: '/msoffice/function-excel/match-excel/'
+pubDate: '2015-07-29T09:00:59+09:00'
+updatedDate: '2021-10-17T19:56:07+09:00'
+firstImage: '/images/uploads/excel/excel-match-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "MATCH｜検索値に対する位置を求める【Excel】"
-  keywords: "MATCH,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MATCH｜検索値に対する位置を求める【Excel】'
+  keywords: 'MATCH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: 4
 ---
 
@@ -26,12 +26,12 @@ recommend: 4
 
 #### MATCH(検査値, 検査範囲, \[照合の型\])
 
--   検査値：検査範囲の中で検索する値を指定します。
--   検査範囲：検索するセルの範囲を指定します。
--   \[照合の型\]：1、0、1 の数値のいずれかを指定します。（デフォルトは 1）
-    -   1 を指定すると、範囲が昇順で並べ替えられていると想定し、検査値以下の最も大きい値を返します。
-    -   0 は完全一致を示し、範囲が並べ替えられていない場合に必須の値です。
-    -   \-1 を指定すると、範囲が降順で並べ替えられていると想定し、検査値以上の最も小さい値を返します。
+- 検査値：検査範囲の中で検索する値を指定します。
+- 検査範囲：検索するセルの範囲を指定します。
+- \[照合の型\]：1、0、1 の数値のいずれかを指定します。（デフォルトは 1）
+  - 1 を指定すると、範囲が昇順で並べ替えられていると想定し、検査値以下の最も大きい値を返します。
+  - 0 は完全一致を示し、範囲が並べ替えられていない場合に必須の値です。
+  - \-1 を指定すると、範囲が降順で並べ替えられていると想定し、検査値以上の最も小さい値を返します。
 
 ## 問題
 

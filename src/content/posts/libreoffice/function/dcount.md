@@ -1,22 +1,22 @@
 ---
-title: "DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数"
-slug: "dcount"
-permalink: "/libreoffice/function/dcount/"
-pubDate: "2010-10-22T09:00:13+09:00"
-updatedDate: "2021-10-17T18:43:01+09:00"
-firstImage: "/images/uploads/calc/calc-dcount-qes.jpg"
+title: 'DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数'
+slug: 'dcount'
+permalink: '/libreoffice/function/dcount/'
+pubDate: '2010-10-22T09:00:13+09:00'
+updatedDate: '2021-10-17T18:43:01+09:00'
+firstImage: '/images/uploads/calc/calc-dcount-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "データベース｜calc"
-    slug: "db-calc"
+  - name: 'データベース｜calc'
+    slug: 'db-calc'
 seo:
-  title: "DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数【LibreOffice,OpenOffice】"
-  keywords: "DCOUNT,データベース,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数【LibreOffice,OpenOffice】'
+  keywords: 'DCOUNT,データベース,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DCOUNT(データベース; データベースフィールド; 検索条件)
 
--   データベース：データのあるセル範囲。
--   データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
--   検索条件は、検索条件含むセル範囲。
+- データベース：データのあるセル範囲。
+- データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
+- 検索条件は、検索条件含むセル範囲。
 
 ## 問題
 

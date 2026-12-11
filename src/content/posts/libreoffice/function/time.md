@@ -1,22 +1,22 @@
 ---
-title: "TIME｜時・分・秒を時刻に変換する"
-slug: "time"
-permalink: "/libreoffice/function/time/"
-pubDate: "2011-01-06T09:00:08+09:00"
-updatedDate: "2021-10-17T18:02:56+09:00"
-firstImage: "/images/uploads/calc/calc-time-qes.jpg"
+title: 'TIME｜時・分・秒を時刻に変換する'
+slug: 'time'
+permalink: '/libreoffice/function/time/'
+pubDate: '2011-01-06T09:00:08+09:00'
+updatedDate: '2021-10-17T18:02:56+09:00'
+firstImage: '/images/uploads/calc/calc-time-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "TIME｜時・分・秒を時刻に変換する【LibreOffice,OpenOffice】"
-  keywords: "TIME,時刻,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'TIME｜時・分・秒を時刻に変換する【LibreOffice,OpenOffice】'
+  keywords: 'TIME,時刻,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### TIME(時, 分, 秒)
 
--   時：0～23の数値。
--   分：0～59の数値。
--   秒：0～59の数値。
+- 時：0～23の数値。
+- 分：0～59の数値。
+- 秒：0～59の数値。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "QUOTIENT｜除算の商の整数部"
-slug: "quotient"
-permalink: "/libreoffice/function/quotient/"
-pubDate: "2010-12-16T09:00:34+09:00"
-updatedDate: "2021-10-17T18:14:20+09:00"
-firstImage: "/images/uploads/calc/calc-quotient-qes.jpg"
+title: 'QUOTIENT｜除算の商の整数部'
+slug: 'quotient'
+permalink: '/libreoffice/function/quotient/'
+pubDate: '2010-12-16T09:00:34+09:00'
+updatedDate: '2021-10-17T18:14:20+09:00'
+firstImage: '/images/uploads/calc/calc-quotient-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "QUOTIENT｜除算の商の整数部【LibreOffice,OpenOffice】"
-  keywords: "QUOTIENT,除算の商の整数部,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'QUOTIENT｜除算の商の整数部【LibreOffice,OpenOffice】'
+  keywords: 'QUOTIENT,除算の商の整数部,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### QUOTIENT(分子; 分母)
 
--   分子：割られる数値。
--   分母：割る数値。
+- 分子：割られる数値。
+- 分母：割る数値。
 
 ## 問題
 

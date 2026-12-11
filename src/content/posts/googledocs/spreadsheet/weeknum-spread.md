@@ -1,22 +1,22 @@
 ---
-title: "WEEKNUM｜日付がその年の第何週目に当たるか"
-slug: "weeknum-spread"
-permalink: "/googledocs/function-spread/weeknum-spread/"
-pubDate: "2015-02-01T09:00:42+09:00"
-updatedDate: "2018-04-04T20:47:01+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-weeknum-qes.jpg"
+title: 'WEEKNUM｜日付がその年の第何週目に当たるか'
+slug: 'weeknum-spread'
+permalink: '/googledocs/function-spread/weeknum-spread/'
+pubDate: '2015-02-01T09:00:42+09:00'
+updatedDate: '2018-04-04T20:47:01+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-weeknum-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "WEEKNUM｜日付がその年の第何週目に当たるか【スプレッドシート,GoogleDocs】"
-  keywords: "WEEKNUM,年間の週番号,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'WEEKNUM｜日付がその年の第何週目に当たるか【スプレッドシート,GoogleDocs】'
+  keywords: 'WEEKNUM,年間の週番号,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### WEEKNUM(日付, \[種類\])
 
--   日付：何週目に当たるかを決定する日付です。日付、日付の種類を返す関数、または数字を含むセルが参照先になっている必要があります。
--   \[種類\]：週の最初の曜日を表す数字と、その年の最初の週を決定するために使用するシステムを表します。（デフォルトは 1 ）
+- 日付：何週目に当たるかを決定する日付です。日付、日付の種類を返す関数、または数字を含むセルが参照先になっている必要があります。
+- \[種類\]：週の最初の曜日を表す数字と、その年の最初の週を決定するために使用するシステムを表します。（デフォルトは 1 ）
 
 ## 問題
 

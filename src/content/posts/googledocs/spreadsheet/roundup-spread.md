@@ -1,22 +1,22 @@
 ---
-title: "ROUNDUP｜数値を切り上げる"
-slug: "roundup-spread"
-permalink: "/googledocs/function-spread/roundup-spread/"
-pubDate: "2015-01-07T09:00:23+09:00"
-updatedDate: "2018-04-05T13:01:08+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-roundup-qes.jpg"
+title: 'ROUNDUP｜数値を切り上げる'
+slug: 'roundup-spread'
+permalink: '/googledocs/function-spread/roundup-spread/'
+pubDate: '2015-01-07T09:00:23+09:00'
+updatedDate: '2018-04-05T13:01:08+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-roundup-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "ROUNDUP｜数値を切り上げる【スプレッドシート,GoogleDocs】"
-  keywords: "ROUNDUP,切り上げ,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ROUNDUP｜数値を切り上げる【スプレッドシート,GoogleDocs】'
+  keywords: 'ROUNDUP,切り上げ,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### ROUNDUP(数値, \[桁数\])
 
--   数値：切り上げ対象となる数値。
--   \[桁数\]：切り上げした後の桁数。省略可（デフォルトは 0）
-    -   桁数が正の数の場合、そのひとつ下の桁を切り上げ。
-    -   桁数が負の数の場合、その桁の数を切り上げ。
+- 数値：切り上げ対象となる数値。
+- \[桁数\]：切り上げした後の桁数。省略可（デフォルトは 0）
+  - 桁数が正の数の場合、そのひとつ下の桁を切り上げ。
+  - 桁数が負の数の場合、その桁の数を切り上げ。
 
 ## 問題
 

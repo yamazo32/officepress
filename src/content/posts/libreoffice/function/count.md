@@ -1,22 +1,22 @@
 ---
-title: "COUNT｜範囲内の数値の個数"
-slug: "count"
-permalink: "/libreoffice/function/count/"
-pubDate: "2010-10-15T09:00:51+09:00"
-updatedDate: "2021-10-17T18:47:20+09:00"
-firstImage: "/images/uploads/calc/calc-count-qes.jpg"
+title: 'COUNT｜範囲内の数値の個数'
+slug: 'count'
+permalink: '/libreoffice/function/count/'
+pubDate: '2010-10-15T09:00:51+09:00'
+updatedDate: '2021-10-17T18:47:20+09:00'
+firstImage: '/images/uploads/calc/calc-count-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "COUNT｜範囲内の数値の個数【LibreOffice,OpenOffice】"
-  keywords: "COUNT,数値,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィスープンオフィス"
+  title: 'COUNT｜範囲内の数値の個数【LibreOffice,OpenOffice】'
+  keywords: 'COUNT,数値,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィスープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### COUNT(値1; 値2; … 値30)
 
--   値 1; 値 2, …値30：数えられる値。
+- 値 1; 値 2, …値30：数えられる値。
 
 ## 問題
 

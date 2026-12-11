@@ -41,17 +41,12 @@ const getSummary = (rel: RelatedItem): string => {
           <dl class="media">
             <dt>
               <a href={withBase(rel.permalink)}>
-                <img
-                  class="img-thumbnail"
-                  src={toThumb150Src(rel.thumbnail)}
-                  alt={rel.title}
-                />
+                <img class="img-thumbnail" src={toThumb150Src(rel.thumbnail)} alt={rel.title} />
               </a>
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
-                {rel.dateLabel}
+                <i class="fas fa-sync-alt" aria-hidden="true"></i> {rel.dateLabel}
               </p>
               <h3 class="entry-title">
                 <a href={withBase(rel.permalink)}>{rel.title}</a>

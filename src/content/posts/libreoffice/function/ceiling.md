@@ -1,22 +1,22 @@
 ---
-title: "CEILING｜数値を最も近い基準値の倍数に切り上げ"
-slug: "ceiling"
-permalink: "/libreoffice/function/ceiling/"
-pubDate: "2010-10-07T08:00:01+09:00"
-updatedDate: "2021-10-17T18:55:02+09:00"
-firstImage: "/images/uploads/calc/calc-ceiling-qes.jpg"
+title: 'CEILING｜数値を最も近い基準値の倍数に切り上げ'
+slug: 'ceiling'
+permalink: '/libreoffice/function/ceiling/'
+pubDate: '2010-10-07T08:00:01+09:00'
+updatedDate: '2021-10-17T18:55:02+09:00'
+firstImage: '/images/uploads/calc/calc-ceiling-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "CEILING｜数値を最も近い基準値の倍数に切り上げ【LibreOffice,OpenOffice】"
-  keywords: "CEILING,切上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'CEILING｜数値を最も近い基準値の倍数に切り上げ【LibreOffice,OpenOffice】'
+  keywords: 'CEILING,切上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### CEILING(数値; 基準値; モード)
 
--   数値：計算の対象となる数値。
--   基準値：倍数の基準となる数値。
--   モード：対象が負の数の場合、ここに0以外の数値を入力すると、数値を挟む基準値の倍数のうち、小さい方の値を返します。
+- 数値：計算の対象となる数値。
+- 基準値：倍数の基準となる数値。
+- モード：対象が負の数の場合、ここに0以外の数値を入力すると、数値を挟む基準値の倍数のうち、小さい方の値を返します。
 
 ## 問題
 

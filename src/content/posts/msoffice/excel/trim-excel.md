@@ -1,22 +1,22 @@
 ---
-title: "TRIM｜スペースを削除"
-slug: "trim-excel"
-permalink: "/msoffice/function-excel/trim-excel/"
-pubDate: "2015-09-12T09:00:48+09:00"
-updatedDate: "2021-10-17T19:29:30+09:00"
-firstImage: "/images/uploads/excel/excel-trim-qes.jpg"
+title: 'TRIM｜スペースを削除'
+slug: 'trim-excel'
+permalink: '/msoffice/function-excel/trim-excel/'
+pubDate: '2015-09-12T09:00:48+09:00'
+updatedDate: '2021-10-17T19:29:30+09:00'
+firstImage: '/images/uploads/excel/excel-trim-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "TRIM｜スペースを削除【Excel】"
-  keywords: "TRIM,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'TRIM｜スペースを削除【Excel】'
+  keywords: 'TRIM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### TRIM(文字列)
 
--   文字列：余分なスペースを削除するテキストを指定します。
+- 文字列：余分なスペースを削除するテキストを指定します。
 
 ## 問題
 

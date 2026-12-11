@@ -1,22 +1,22 @@
 ---
-title: "VLOOKUP｜検索条件に対応する値を返す（縦方向）"
-slug: "vlookup-excel"
-permalink: "/msoffice/function-excel/vlookup-excel/"
-pubDate: "2015-09-16T09:00:57+09:00"
-updatedDate: "2021-10-17T19:28:02+09:00"
-firstImage: "/images/uploads/excel/excel-vlookup-qes.jpg"
+title: 'VLOOKUP｜検索条件に対応する値を返す（縦方向）'
+slug: 'vlookup-excel'
+permalink: '/msoffice/function-excel/vlookup-excel/'
+pubDate: '2015-09-16T09:00:57+09:00'
+updatedDate: '2021-10-17T19:28:02+09:00'
+firstImage: '/images/uploads/excel/excel-vlookup-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "VLOOKUP｜検索条件に対応する値を返す（縦方向）【Excel】"
-  keywords: "VLOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'VLOOKUP｜検索条件に対応する値を返す（縦方向）【Excel】'
+  keywords: 'VLOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: 3
 ---
 
@@ -26,10 +26,10 @@ recommend: 3
 
 #### VLOOKUP(検索値, 範囲, 列番号, \[検索の型\])
 
--   検索値：検索の対象となる値。この値は、範囲で指定したセル範囲の左端の列に入っていなければなりません。
--   範囲：検索値と戻り値を検索するセル範囲。
--   列番号：戻り値を含む列の番号。
--   \[検索の型\]：検索対象の列（指定した範囲の先頭列）が並べ替え済みであるかを指定します。 （デフォルトは TRUE）
+- 検索値：検索の対象となる値。この値は、範囲で指定したセル範囲の左端の列に入っていなければなりません。
+- 範囲：検索値と戻り値を検索するセル範囲。
+- 列番号：戻り値を含む列の番号。
+- \[検索の型\]：検索対象の列（指定した範囲の先頭列）が並べ替え済みであるかを指定します。 （デフォルトは TRUE）
 
 ## 問題
 

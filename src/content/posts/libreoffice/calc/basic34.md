@@ -1,21 +1,21 @@
 ---
-title: "ページ設定 印刷の用紙"
-slug: "basic34"
-permalink: "/libreoffice/calc/basic34/"
-pubDate: "2010-03-06T09:00:46+09:00"
-updatedDate: "2017-03-11T23:24:32+09:00"
-firstImage: "/images/uploads/calc-guide/basic34-1.jpg"
+title: 'ページ設定 印刷の用紙'
+slug: 'basic34'
+permalink: '/libreoffice/calc/basic34/'
+pubDate: '2010-03-06T09:00:46+09:00'
+updatedDate: '2017-03-11T23:24:32+09:00'
+firstImage: '/images/uploads/calc-guide/basic34-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "ページ設定 印刷の用紙,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'ページ設定 印刷の用紙,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>印刷の用紙は？向きは？余白は？など印刷に関する各種設定が可能。</p>

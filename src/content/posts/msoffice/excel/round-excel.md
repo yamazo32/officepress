@@ -1,22 +1,22 @@
 ---
-title: "ROUND｜数値を四捨五入する"
-slug: "round-excel"
-permalink: "/msoffice/function-excel/round-excel/"
-pubDate: "2015-08-26T09:00:45+09:00"
-updatedDate: "2021-10-17T19:40:56+09:00"
-firstImage: "/images/uploads/excel/excel-round-qes.jpg"
+title: 'ROUND｜数値を四捨五入する'
+slug: 'round-excel'
+permalink: '/msoffice/function-excel/round-excel/'
+pubDate: '2015-08-26T09:00:45+09:00'
+updatedDate: '2021-10-17T19:40:56+09:00'
+firstImage: '/images/uploads/excel/excel-round-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "ROUND｜数値を四捨五入する【Excel】"
-  keywords: "ROUND,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ROUND｜数値を四捨五入する【Excel】'
+  keywords: 'ROUND,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### ROUND(数値, 桁数)
 
--   数値：四捨五入したい数値。
--   桁数：四捨五入した後の桁数。
-    -   桁数が正の数の場合、そのひとつ下の桁を四捨五入。
-    -   桁数が負の数の場合、その桁の数を四捨五入。
+- 数値：四捨五入したい数値。
+- 桁数：四捨五入した後の桁数。
+  - 桁数が正の数の場合、そのひとつ下の桁を四捨五入。
+  - 桁数が負の数の場合、その桁の数を四捨五入。
 
 ## 問題
 

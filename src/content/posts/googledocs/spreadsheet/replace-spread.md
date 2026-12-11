@@ -1,22 +1,22 @@
 ---
-title: "REPLACE｜指定された文字数の文字を置換する"
-slug: "replace-spread"
-permalink: "/googledocs/function-spread/replace-spread/"
-pubDate: "2015-01-03T09:00:59+09:00"
-updatedDate: "2018-04-03T08:11:14+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-replace-qes.jpg"
+title: 'REPLACE｜指定された文字数の文字を置換する'
+slug: 'replace-spread'
+permalink: '/googledocs/function-spread/replace-spread/'
+pubDate: '2015-01-03T09:00:59+09:00'
+updatedDate: '2018-04-03T08:11:14+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-replace-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "REPLACE｜指定された文字数の文字を置換する【スプレッドシート,GoogleDocs】"
-  keywords: "REPLACE,置換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'REPLACE｜指定された文字数の文字を置換する【スプレッドシート,GoogleDocs】'
+  keywords: 'REPLACE,置換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### REPLACE(テキスト, 位置, 長さ, 新規テキスト)
 
--   テキスト：一部で置換を行うテキストです。
--   位置：置換の開始位置です（1 から開始）。
--   長さ：置換されるテキスト内の文字数です。
--   新規テキスト：元のテキストに挿入されるテキストです。
+- テキスト：一部で置換を行うテキストです。
+- 位置：置換の開始位置です（1 から開始）。
+- 長さ：置換されるテキスト内の文字数です。
+- 新規テキスト：元のテキストに挿入されるテキストです。
 
 ## 問題
 

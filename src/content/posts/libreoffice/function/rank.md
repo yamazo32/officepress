@@ -1,22 +1,22 @@
 ---
-title: "RANK｜データの中の順位"
-slug: "rank"
-permalink: "/libreoffice/function/rank/"
-pubDate: "2010-12-18T09:00:45+09:00"
-updatedDate: "2021-10-17T18:13:28+09:00"
-firstImage: "/images/uploads/calc/calc-rank-qes.jpg"
+title: 'RANK｜データの中の順位'
+slug: 'rank'
+permalink: '/libreoffice/function/rank/'
+pubDate: '2010-12-18T09:00:45+09:00'
+updatedDate: '2021-10-17T18:13:28+09:00'
+firstImage: '/images/uploads/calc/calc-rank-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "RANK｜データの中の順位【LibreOffice,OpenOffice】"
-  keywords: "RANK,データの中の順位,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'RANK｜データの中の順位【LibreOffice,OpenOffice】'
+  keywords: 'RANK,データの中の順位,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: true
 ---
 
@@ -26,9 +26,9 @@ recommend: true
 
 #### RANK(値, データ, タイプ)
 
--   値：順位を特定する値です。
--   データ：データが入力されているセル範囲。
--   タイプ：0を指定するか省略すると降順。0以外の値を指定すると昇順。
+- 値：順位を特定する値です。
+- データ：データが入力されているセル範囲。
+- タイプ：0を指定するか省略すると降順。0以外の値を指定すると昇順。
 
 ## 問題
 

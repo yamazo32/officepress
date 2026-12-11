@@ -1,22 +1,22 @@
 ---
-title: "RIGHT｜文字列の右端から指定した文字数だけ取り出す"
-slug: "right-spread"
-permalink: "/googledocs/function-spread/right-spread/"
-pubDate: "2015-01-05T09:00:27+09:00"
-updatedDate: "2018-04-05T09:26:49+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-right-qes.jpg"
+title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す'
+slug: 'right-spread'
+permalink: '/googledocs/function-spread/right-spread/'
+pubDate: '2015-01-05T09:00:27+09:00'
+updatedDate: '2018-04-05T09:26:49+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-right-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "RIGHT｜文字列の右端から指定した文字数だけ取り出す【スプレッドシート,GoogleDocs】"
-  keywords: "RIGHT,末尾,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す【スプレッドシート,GoogleDocs】'
+  keywords: 'RIGHT,末尾,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### RIGHT(文字列, \[文字数\])
 
--   文字列：末尾部分を返す元の文字列です。
--   \[文字数\]：文字列の末尾から返される文字数です。（デフォルトは 1）
+- 文字列：末尾部分を返す元の文字列です。
+- \[文字数\]：文字列の末尾から返される文字数です。（デフォルトは 1）
 
 ## 問題
 

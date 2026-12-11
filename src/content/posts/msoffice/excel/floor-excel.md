@@ -1,22 +1,22 @@
 ---
-title: "FLOOR.MATH｜数値を最も近い整数の倍数に切り捨てます"
-slug: "floor-excel"
-permalink: "/msoffice/function-excel/floor-excel/"
-pubDate: "2015-07-07T09:00:32+09:00"
-updatedDate: "2021-10-17T20:14:10+09:00"
-firstImage: "/images/uploads/excel/excel-floormath-qes.jpg"
+title: 'FLOOR.MATH｜数値を最も近い整数の倍数に切り捨てます'
+slug: 'floor-excel'
+permalink: '/msoffice/function-excel/floor-excel/'
+pubDate: '2015-07-07T09:00:32+09:00'
+updatedDate: '2021-10-17T20:14:10+09:00'
+firstImage: '/images/uploads/excel/excel-floormath-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "FLOOR.MATH｜数値を最も近い整数の倍数に切り捨てます【EXCEL】"
-  keywords: "FLOOR.MATH,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'FLOOR.MATH｜数値を最も近い整数の倍数に切り捨てます【EXCEL】'
+  keywords: 'FLOOR.MATH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### FLOOR.MATH(数値, 基準値, \[モード\])
 
--   数値：切り捨ての対象となる数値を指定します。
--   基準値：倍数の基準となる数値を指定します。
--   \[モード\]：負の数値を、0 に向かう方向または 0 とは逆の方向に丸めます。
+- 数値：切り捨ての対象となる数値を指定します。
+- 基準値：倍数の基準となる数値を指定します。
+- \[モード\]：負の数値を、0 に向かう方向または 0 とは逆の方向に丸めます。
 
 ## 問題
 

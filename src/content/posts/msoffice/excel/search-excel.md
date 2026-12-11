@@ -1,22 +1,22 @@
 ---
-title: "SEARCH｜検索文字が何番目にあるか"
-slug: "search-excel"
-permalink: "/msoffice/function-excel/search-excel/"
-pubDate: "2015-08-28T09:00:13+09:00"
-updatedDate: "2021-10-17T19:39:27+09:00"
-firstImage: "/images/uploads/excel/excel-search-qes.jpg"
+title: 'SEARCH｜検索文字が何番目にあるか'
+slug: 'search-excel'
+permalink: '/msoffice/function-excel/search-excel/'
+pubDate: '2015-08-28T09:00:13+09:00'
+updatedDate: '2021-10-17T19:39:27+09:00'
+firstImage: '/images/uploads/excel/excel-search-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "SEARCH｜検索文字が何番目にあるか【Excel】"
-  keywords: "SEARCH,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SEARCH｜検索文字が何番目にあるか【Excel】'
+  keywords: 'SEARCH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### SEARCH(検索文字列,対象,\[開始位置\])
 
--   検索文字列：検索する文字列。
--   対象：検索文字列を含む文字列。
--   \[開始位置\]：検索を開始する位置。省略可。
+- 検索文字列：検索する文字列。
+- 対象：検索文字列を含む文字列。
+- \[開始位置\]：検索を開始する位置。省略可。
 
 ## 問題
 

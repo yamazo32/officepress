@@ -1,22 +1,22 @@
 ---
-title: "FLOOR｜数値を最も近い整数の倍数に切り捨てます"
-slug: "floor-spread"
-permalink: "/googledocs/function-spread/floor-spread/"
-pubDate: "2014-11-21T09:00:28+09:00"
-updatedDate: "2018-04-04T18:58:07+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-floor-qes.jpg"
+title: 'FLOOR｜数値を最も近い整数の倍数に切り捨てます'
+slug: 'floor-spread'
+permalink: '/googledocs/function-spread/floor-spread/'
+pubDate: '2014-11-21T09:00:28+09:00'
+updatedDate: '2018-04-04T18:58:07+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-floor-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "FLOOR｜数値を最も近い整数の倍数に切り捨てます【スプレッドシート,GoogleDocs】"
-  keywords: "FLOOR,倍数に切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'FLOOR｜数値を最も近い整数の倍数に切り捨てます【スプレッドシート,GoogleDocs】'
+  keywords: 'FLOOR,倍数に切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 recommend: true
 ---
 
@@ -26,8 +26,8 @@ recommend: true
 
 #### FLOOR(値, \[基準値\])
 
--   値：基準値の最も近い整数の倍数に切り捨てる値です。
--   \[基準値\]：値を切り捨てて求める倍数の基準値です。（デフォルトは 1）
+- 値：基準値の最も近い整数の倍数に切り捨てる値です。
+- \[基準値\]：値を切り捨てて求める倍数の基準値です。（デフォルトは 1）
 
 ## 問題
 

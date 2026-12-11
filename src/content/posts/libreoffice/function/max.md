@@ -1,22 +1,22 @@
 ---
-title: "MAX｜データ範囲における数値の最大値"
-slug: "max"
-permalink: "/libreoffice/function/max/"
-pubDate: "2010-11-27T09:00:36+09:00"
-updatedDate: "2021-10-17T18:24:06+09:00"
-firstImage: "/images/uploads/calc/calc-max-qes.jpg"
+title: 'MAX｜データ範囲における数値の最大値'
+slug: 'max'
+permalink: '/libreoffice/function/max/'
+pubDate: '2010-11-27T09:00:36+09:00'
+updatedDate: '2021-10-17T18:24:06+09:00'
+firstImage: '/images/uploads/calc/calc-max-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "MAX｜数値の最大値【LibreOffice,OpenOffice】"
-  keywords: "MAX,最大値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MAX｜数値の最大値【LibreOffice,OpenOffice】'
+  keywords: 'MAX,最大値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MAX(数値1; 数値2; …数値30)
 
--   数値1;数値2;…数値30 ：対象となる30個までの数値。
+- 数値1;数値2;…数値30 ：対象となる30個までの数値。
 
 ## 問題
 

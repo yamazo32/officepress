@@ -1,22 +1,22 @@
 ---
-title: "PRODUCT｜指定した数値の積"
-slug: "product-excel"
-permalink: "/msoffice/function-excel/product-excel/"
-pubDate: "2015-08-15T09:00:19+09:00"
-updatedDate: "2021-10-17T19:46:20+09:00"
-firstImage: "/images/uploads/excel/excel-product-qes.jpg"
+title: 'PRODUCT｜指定した数値の積'
+slug: 'product-excel'
+permalink: '/msoffice/function-excel/product-excel/'
+pubDate: '2015-08-15T09:00:19+09:00'
+updatedDate: '2021-10-17T19:46:20+09:00'
+firstImage: '/images/uploads/excel/excel-product-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "PRODUCT｜指定した数値の積【Excel】"
-  keywords: "PRODUCT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'PRODUCT｜指定した数値の積【Excel】'
+  keywords: 'PRODUCT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### PRODUCT(数値1, \[数値2\], ...)
 
--   因数1：積を計算する最初の数値または範囲を指定します。
--   \[因数2\] ... 因数30：積を計算する 2 番目以降の数値または範囲を指定します 。引数は 1 ～ 255 個まで指定できます。
+- 因数1：積を計算する最初の数値または範囲を指定します。
+- \[因数2\] ... 因数30：積を計算する 2 番目以降の数値または範囲を指定します 。引数は 1 ～ 255 個まで指定できます。
 
 ## 問題
 

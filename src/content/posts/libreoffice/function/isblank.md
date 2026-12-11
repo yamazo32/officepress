@@ -1,22 +1,22 @@
 ---
-title: "ISBLANK｜参照セルが空白であるかを検証"
-slug: "isblank"
-permalink: "/libreoffice/function/isblank/"
-pubDate: "2010-11-12T09:00:17+09:00"
-updatedDate: "2021-10-17T18:31:04+09:00"
-firstImage: "/images/uploads/calc/calc-isblank-qes.jpg"
+title: 'ISBLANK｜参照セルが空白であるかを検証'
+slug: 'isblank'
+permalink: '/libreoffice/function/isblank/'
+pubDate: '2010-11-12T09:00:17+09:00'
+updatedDate: '2021-10-17T18:31:04+09:00'
+firstImage: '/images/uploads/calc/calc-isblank-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "情報｜calc"
-    slug: "information-calc"
+  - name: '情報｜calc'
+    slug: 'information-calc'
 seo:
-  title: "ISBLANK｜参照セルが空白であるかを検証【LibreOffice,OpenOffice】"
-  keywords: "ISBLANK,セルが空白,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'ISBLANK｜参照セルが空白であるかを検証【LibreOffice,OpenOffice】'
+  keywords: 'ISBLANK,セルが空白,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: 5
 ---
 
@@ -28,7 +28,7 @@ recommend: 5
 
 #### ISBLANK(値)
 
--   値：検査の対象となる値。
+- 値：検査の対象となる値。
 
 ## 問題
 

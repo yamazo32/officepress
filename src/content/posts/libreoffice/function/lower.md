@@ -1,22 +1,22 @@
 ---
-title: "LOWER｜英字を小文字に変換"
-slug: "lower"
-permalink: "/libreoffice/function/lower/"
-pubDate: "2010-11-25T09:00:01+09:00"
-updatedDate: "2021-10-17T18:24:55+09:00"
-firstImage: "/images/uploads/calc/calc-lower-qes.jpg"
+title: 'LOWER｜英字を小文字に変換'
+slug: 'lower'
+permalink: '/libreoffice/function/lower/'
+pubDate: '2010-11-25T09:00:01+09:00'
+updatedDate: '2021-10-17T18:24:55+09:00'
+firstImage: '/images/uploads/calc/calc-lower-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "LOWER｜アルファベット文字を小文字に【LibreOffice,OpenOffice】"
-  keywords: "LOWER,アルファベット文字,小文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'LOWER｜アルファベット文字を小文字に【LibreOffice,OpenOffice】'
+  keywords: 'LOWER,アルファベット文字,小文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LOWER(“テキスト“)
 
--   テキスト：変換対象になる文字列。
+- テキスト：変換対象になる文字列。
 
 ## 問題
 

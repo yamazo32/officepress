@@ -1,22 +1,22 @@
 ---
-title: "MATCH｜検索値に対する位置を求める"
-slug: "match"
-permalink: "/libreoffice/function/match/"
-pubDate: "2010-11-26T09:00:52+09:00"
-updatedDate: "2021-10-17T18:24:27+09:00"
-firstImage: "/images/uploads/calc/calc-match-qes.jpg"
+title: 'MATCH｜検索値に対する位置を求める'
+slug: 'match'
+permalink: '/libreoffice/function/match/'
+pubDate: '2010-11-26T09:00:52+09:00'
+updatedDate: '2021-10-17T18:24:27+09:00'
+firstImage: '/images/uploads/calc/calc-match-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "MATCH｜検索値に対する位置（行/列）を求める【LibreOffice,OpenOffice】"
-  keywords: "MATCH,検索値に対する位置（行/列）,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MATCH｜検索値に対する位置（行/列）を求める【LibreOffice,OpenOffice】'
+  keywords: 'MATCH,検索値に対する位置（行/列）,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: true
 ---
 
@@ -26,9 +26,9 @@ recommend: true
 
 #### MATCH(検索基準; 検査範囲; タイプ)
 
--   検索基準：比較に使用する値。
--   検査範囲：検査の対象となるセル範囲。ルックアップ行列は、単一行、単一列、または単一行や単一列の一部の場合があります。
--   タイプ：1、0、または-1のいずれかの値を指定し、検査範囲の中で検査値を探す方法を指定します。タイプ=0 の場合、完全一致だけが検出されます。検索条件が複数回検出された場合、関数は最初に一致した値のインデックスを返します。
+- 検索基準：比較に使用する値。
+- 検査範囲：検査の対象となるセル範囲。ルックアップ行列は、単一行、単一列、または単一行や単一列の一部の場合があります。
+- タイプ：1、0、または-1のいずれかの値を指定し、検査範囲の中で検査値を探す方法を指定します。タイプ=0 の場合、完全一致だけが検出されます。検索条件が複数回検出された場合、関数は最初に一致した値のインデックスを返します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "MINUTE｜指定された時刻に対する「分」"
-slug: "minute-excel"
-permalink: "/msoffice/function-excel/minute-excel/"
-pubDate: "2015-08-02T09:00:14+09:00"
-updatedDate: "2021-10-17T19:54:19+09:00"
-firstImage: "/images/uploads/excel/excel-minute-qes.jpg"
+title: 'MINUTE｜指定された時刻に対する「分」'
+slug: 'minute-excel'
+permalink: '/msoffice/function-excel/minute-excel/'
+pubDate: '2015-08-02T09:00:14+09:00'
+updatedDate: '2021-10-17T19:54:19+09:00'
+firstImage: '/images/uploads/excel/excel-minute-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "MINUTE｜指定された時刻に対する「分」【Excel】"
-  keywords: "MINUTE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MINUTE｜指定された時刻に対する「分」【Excel】'
+  keywords: 'MINUTE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MINUTE(シリアル値)
 
--   シリアル値：時間のシリアル値。
+- シリアル値：時間のシリアル値。
 
 ## 問題
 

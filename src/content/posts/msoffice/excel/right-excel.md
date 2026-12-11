@@ -1,22 +1,22 @@
 ---
-title: "RIGHT｜文字列の右端から指定した文字数だけ取り出す"
-slug: "right-excel"
-permalink: "/msoffice/function-excel/right-excel/"
-pubDate: "2015-08-23T09:00:52+09:00"
-updatedDate: "2021-10-17T19:42:53+09:00"
-firstImage: "/images/uploads/excel/excel-right-qes.jpg"
+title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す'
+slug: 'right-excel'
+permalink: '/msoffice/function-excel/right-excel/'
+pubDate: '2015-08-23T09:00:52+09:00'
+updatedDate: '2021-10-17T19:42:53+09:00'
+firstImage: '/images/uploads/excel/excel-right-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "RIGHT｜文字列の右端から指定した文字数だけ取り出す【Excel】"
-  keywords: "RIGHT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す【Excel】'
+  keywords: 'RIGHT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### RIGHT(文字列, \[文字数\])
 
--   文字列：取り出す文字を含む文字列を指定します。
--   \[文字数\]：取り出す文字数 (文字列の末尾からの文字数) を指定します。
+- 文字列：取り出す文字を含む文字列を指定します。
+- \[文字数\]：取り出す文字数 (文字列の末尾からの文字数) を指定します。
 
 ## 問題
 

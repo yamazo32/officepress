@@ -1,22 +1,22 @@
 ---
-title: "DMIN｜データベースから指定した条件を満たす最小値"
-slug: "dmin"
-permalink: "/libreoffice/function/dmin/"
-pubDate: "2010-10-27T09:00:22+09:00"
-updatedDate: "2021-10-17T18:38:11+09:00"
-firstImage: "/images/uploads/calc/calc-dmin-qes.jpg"
+title: 'DMIN｜データベースから指定した条件を満たす最小値'
+slug: 'dmin'
+permalink: '/libreoffice/function/dmin/'
+pubDate: '2010-10-27T09:00:22+09:00'
+updatedDate: '2021-10-17T18:38:11+09:00'
+firstImage: '/images/uploads/calc/calc-dmin-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "データベース｜calc"
-    slug: "db-calc"
+  - name: 'データベース｜calc'
+    slug: 'db-calc'
 seo:
-  title: "DMIN｜データベースから指定した条件を満たす最小値【LibreOffice,OpenOffice】"
-  keywords: "DMIN,データベース,指定した条件を満たす最小値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'DMIN｜データベースから指定した条件を満たす最小値【LibreOffice,OpenOffice】'
+  keywords: 'DMIN,データベース,指定した条件を満たす最小値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DMIN(データベース; データベースフィールド; 検索条件)
 
--   データベース：データのあるセル範囲。
--   データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
--   検索条件は、検索条件含むセル範囲。
+- データベース：データのあるセル範囲。
+- データベースフィールド：検索条件をあてはめるデータベースフィールド（列）。
+- 検索条件は、検索条件含むセル範囲。
 
 ## 問題
 

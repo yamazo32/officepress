@@ -1,22 +1,22 @@
 ---
-title: "ROUND｜数値を四捨五入する"
-slug: "round-spread"
-permalink: "/googledocs/function-spread/round-spread/"
-pubDate: "2015-01-08T09:00:12+09:00"
-updatedDate: "2018-04-16T16:09:57+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-round-qes.jpg"
+title: 'ROUND｜数値を四捨五入する'
+slug: 'round-spread'
+permalink: '/googledocs/function-spread/round-spread/'
+pubDate: '2015-01-08T09:00:12+09:00'
+updatedDate: '2018-04-16T16:09:57+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-round-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "ROUND｜数値を四捨五入する【スプレッドシート,GoogleDocs】"
-  keywords: "ROUND,四捨五入,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ROUND｜数値を四捨五入する【スプレッドシート,GoogleDocs】'
+  keywords: 'ROUND,四捨五入,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### ROUND(値, \[桁数\])
 
--   値：四捨五入したい数値。
--   \[桁数\]：四捨五入した後の桁数。省略可（デフォルトは 0）
-    -   桁数が正の数の場合、そのひとつ下の桁を四捨五入。
-    -   桁数が負の数の場合、その桁の数を四捨五入。
+- 値：四捨五入したい数値。
+- \[桁数\]：四捨五入した後の桁数。省略可（デフォルトは 0）
+  - 桁数が正の数の場合、そのひとつ下の桁を四捨五入。
+  - 桁数が負の数の場合、その桁の数を四捨五入。
 
 ## 問題
 

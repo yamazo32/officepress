@@ -1,22 +1,22 @@
 ---
-title: "INT｜最も近い整数に数値を切り捨てます"
-slug: "int-excel"
-permalink: "/msoffice/function-excel/int-excel/"
-pubDate: "2015-07-14T09:00:21+09:00"
-updatedDate: "2021-10-17T20:05:03+09:00"
-firstImage: "/images/uploads/excel/excel-int-qes.jpg"
+title: 'INT｜最も近い整数に数値を切り捨てます'
+slug: 'int-excel'
+permalink: '/msoffice/function-excel/int-excel/'
+pubDate: '2015-07-14T09:00:21+09:00'
+updatedDate: '2021-10-17T20:05:03+09:00'
+firstImage: '/images/uploads/excel/excel-int-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "INT｜最も近い整数に数値を切り捨てます【EXCEL】"
-  keywords: "INT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'INT｜最も近い整数に数値を切り捨てます【EXCEL】'
+  keywords: 'INT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### INT(数値)
 
--   数値：切り捨てて整数にする実数を指定します。
+- 数値：切り捨てて整数にする実数を指定します。
 
 ## 問題
 

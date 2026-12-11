@@ -1,22 +1,22 @@
 ---
-title: "EOMONTH｜起算日の前または後の月の最終日"
-slug: "eomonth-spread"
-permalink: "/googledocs/function-spread/eomonth-spread/"
-pubDate: "2014-11-16T09:00:24+09:00"
-updatedDate: "2018-04-04T18:23:55+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-eomonth-qes.jpg"
+title: 'EOMONTH｜起算日の前または後の月の最終日'
+slug: 'eomonth-spread'
+permalink: '/googledocs/function-spread/eomonth-spread/'
+pubDate: '2014-11-16T09:00:24+09:00'
+updatedDate: '2018-04-04T18:23:55+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-eomonth-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "EOMONTH｜起算日の前または後の月の最終日【スプレッドシート,GoogleDocs】"
-  keywords: "EOMONTH,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'EOMONTH｜起算日の前または後の月の最終日【スプレッドシート,GoogleDocs】'
+  keywords: 'EOMONTH,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### EOMONTH(開始日, 月数)
 
--   開始日：結果を計算するための起点となる日付です。
--   月数：開始日の前（負）または後ろ（正）の計算対象となる月数です。計算結果の月の最後の暦日が返されます。
+- 開始日：結果を計算するための起点となる日付です。
+- 月数：開始日の前（負）または後ろ（正）の計算対象となる月数です。計算結果の月の最後の暦日が返されます。
 
 ## 問題
 

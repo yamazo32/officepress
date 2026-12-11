@@ -1,22 +1,22 @@
 ---
-title: "FACT｜数値の階乗"
-slug: "fact-spread"
-permalink: "/googledocs/function-spread/fact-spread/"
-pubDate: "2014-11-19T09:00:36+09:00"
-updatedDate: "2019-10-08T17:00:59+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-fact-qes.jpg"
+title: 'FACT｜数値の階乗'
+slug: 'fact-spread'
+permalink: '/googledocs/function-spread/fact-spread/'
+pubDate: '2014-11-19T09:00:36+09:00'
+updatedDate: '2019-10-08T17:00:59+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-fact-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "FACT｜数値の階乗【スプレッドシート,GoogleDocs】"
-  keywords: "FACT,数値の階乗,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'FACT｜数値の階乗【スプレッドシート,GoogleDocs】'
+  keywords: 'FACT,数値の階乗,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### FACT(値)
 
--   値： 階乗を計算する数値または数値の参照です。
+- 値： 階乗を計算する数値または数値の参照です。
 
 ## 問題
 

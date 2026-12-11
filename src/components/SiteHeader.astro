@@ -14,11 +14,7 @@ const logoUrl = withBase('/images/logo.svg');
   <div class="container">
     <header class="site-header">
       <div class="navbar">
-        <a
-          class="navbar-brand"
-          href={withBase('/')}
-          style={`--logo-url: url('${logoUrl}');`}
-        >
+        <a class="navbar-brand" href={withBase('/')} style={`--logo-url: url('${logoUrl}');`}>
           officepress.net
         </a>
 
@@ -37,12 +33,7 @@ const logoUrl = withBase('/images/logo.svg');
         <div class="collapse navbar-collapse" id="site-header-menu">
           <ul id="menu-header-nav" class="navbar-nav">
             <li>
-              <a
-                href="#"
-                onclick="return false;"
-                role="button"
-                aria-haspopup="true"
-              >
+              <a href="#" onclick="return false;" role="button" aria-haspopup="true">
                 LibreOffice
               </a>
               <ul class="sub-menu">
@@ -55,36 +46,22 @@ const logoUrl = withBase('/images/logo.svg');
               </ul>
             </li>
             <li>
-              <a
-                href="#"
-                onclick="return false;"
-                role="button"
-                aria-haspopup="true"
-              >
+              <a href="#" onclick="return false;" role="button" aria-haspopup="true">
                 MicrosoftOffice
               </a>
               <ul class="sub-menu">
                 <li>
-                  <a href={withBase('/msoffice/function-excel/')}>
-                    エクセル関数
-                  </a>
+                  <a href={withBase('/msoffice/function-excel/')}>エクセル関数</a>
                 </li>
               </ul>
             </li>
             <li>
-              <a
-                href="#"
-                onclick="return false;"
-                role="button"
-                aria-haspopup="true"
-              >
+              <a href="#" onclick="return false;" role="button" aria-haspopup="true">
                 GoogleDocs
               </a>
               <ul class="sub-menu">
                 <li>
-                  <a href={withBase('/googledocs/function-spread/')}>
-                    スプレッドシート関数
-                  </a>
+                  <a href={withBase('/googledocs/function-spread/')}>スプレッドシート関数</a>
                 </li>
               </ul>
             </li>
@@ -130,9 +107,7 @@ const logoUrl = withBase('/images/logo.svg');
           <script>
             document.addEventListener('click', (event) => {
               const target =
-                event.target instanceof Element
-                  ? event.target.closest('.js-twitter-share')
-                  : null;
+                event.target instanceof Element ? event.target.closest('.js-twitter-share') : null;
               if (!target) return;
 
               event.preventDefault();

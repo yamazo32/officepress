@@ -1,22 +1,22 @@
 ---
-title: "WEEKNUM｜日付がその年の第何週目に当たるか"
-slug: "weeknum-excel"
-permalink: "/msoffice/function-excel/weeknum-excel/"
-pubDate: "2015-09-18T09:00:37+09:00"
-updatedDate: "2021-10-17T19:27:02+09:00"
-firstImage: "/images/uploads/excel/excel-weeknum-qes.jpg"
+title: 'WEEKNUM｜日付がその年の第何週目に当たるか'
+slug: 'weeknum-excel'
+permalink: '/msoffice/function-excel/weeknum-excel/'
+pubDate: '2015-09-18T09:00:37+09:00'
+updatedDate: '2021-10-17T19:27:02+09:00'
+firstImage: '/images/uploads/excel/excel-weeknum-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "WEEKNUM｜日付がその年の第何週目に当たるか【Excel】"
-  keywords: "WEEKNUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'WEEKNUM｜日付がその年の第何週目に当たるか【Excel】'
+  keywords: 'WEEKNUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### WEEKNUM(シリアル値,\[週の基準\])
 
--   シリアル値：日付を指定します。 日付は、DATE 関数を使って入力するか、他の数式または他の関数の結果として指定します。
--   \[週の基準\]：週の始まりを何曜日とするかを数値で指定します。 （デフォルトは 1 ）
+- シリアル値：日付を指定します。 日付は、DATE 関数を使って入力するか、他の数式または他の関数の結果として指定します。
+- \[週の基準\]：週の始まりを何曜日とするかを数値で指定します。 （デフォルトは 1 ）
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "ROW｜指定したセルの行番号を取り出す"
-slug: "row-excel"
-permalink: "/msoffice/function-excel/row-excel/"
-pubDate: "2015-08-27T09:00:40+09:00"
-updatedDate: "2021-10-17T19:40:10+09:00"
-firstImage: "/images/uploads/excel/excel-row-qes.jpg"
+title: 'ROW｜指定したセルの行番号を取り出す'
+slug: 'row-excel'
+permalink: '/msoffice/function-excel/row-excel/'
+pubDate: '2015-08-27T09:00:40+09:00'
+updatedDate: '2021-10-17T19:40:10+09:00'
+firstImage: '/images/uploads/excel/excel-row-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "ROW｜指定したセルの行番号を取り出す 【Excel】"
-  keywords: "ROW,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ROW｜指定したセルの行番号を取り出す 【Excel】'
+  keywords: 'ROW,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ROW(\[範囲\])
 
--   \[範囲\]：行番号を調べるセルまたはセル範囲。省略可。（デフォルトは数式を入力したセル）
+- \[範囲\]：行番号を調べるセルまたはセル範囲。省略可。（デフォルトは数式を入力したセル）
 
 ## 問題
 

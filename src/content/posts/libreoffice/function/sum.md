@@ -1,22 +1,22 @@
 ---
-title: "SUM｜数値の合計値"
-slug: "sum"
-permalink: "/libreoffice/function/sum/"
-pubDate: "2011-01-02T09:00:26+09:00"
-updatedDate: "2021-10-17T18:04:55+09:00"
-firstImage: "/images/uploads/calc/calc-sum-qes.jpg"
+title: 'SUM｜数値の合計値'
+slug: 'sum'
+permalink: '/libreoffice/function/sum/'
+pubDate: '2011-01-02T09:00:26+09:00'
+updatedDate: '2021-10-17T18:04:55+09:00'
+firstImage: '/images/uploads/calc/calc-sum-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "SUM｜数値の合計値【LibreOffice,OpenOffice】"
-  keywords: "SUM,合計値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SUM｜数値の合計値【LibreOffice,OpenOffice】'
+  keywords: 'SUM,合計値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SUM(数値1; 数値2; …; 数値30)
 
--   数値1から数値30：合計を求める１～30個までの引数。
+- 数値1から数値30：合計を求める１～30個までの引数。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "LOG｜指定した数値を底とする対数を求める"
-slug: "log-excel"
-permalink: "/msoffice/function-excel/log-excel/"
-pubDate: "2015-07-26T09:00:23+09:00"
-updatedDate: "2021-10-17T19:57:38+09:00"
-firstImage: "/images/uploads/excel/excel-log-qes.jpg"
+title: 'LOG｜指定した数値を底とする対数を求める'
+slug: 'log-excel'
+permalink: '/msoffice/function-excel/log-excel/'
+pubDate: '2015-07-26T09:00:23+09:00'
+updatedDate: '2021-10-17T19:57:38+09:00'
+firstImage: '/images/uploads/excel/excel-log-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "LOG｜指定した数値を底とする対数を求める【Excel】"
-  keywords: "LOG,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LOG｜指定した数値を底とする対数を求める【Excel】'
+  keywords: 'LOG,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### LOG(数値, \[底\])
 
--   数値：対数を求める正の実数を指定します。
--   \[底\]：対数の底を指定します。 底を省略すると、10を指定したと見なされます。
+- 数値：対数を求める正の実数を指定します。
+- \[底\]：対数の底を指定します。 底を省略すると、10を指定したと見なされます。
 
 ## 問題
 

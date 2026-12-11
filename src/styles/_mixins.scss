@@ -1,5 +1,5 @@
-@use "sass:map";
-@use "functions" as fn;
+@use 'sass:map';
+@use 'functions' as fn;
 
 // min-width: (sm: 576px, md: 768px, lg: 1024px)
 @mixin mq-up($name) {

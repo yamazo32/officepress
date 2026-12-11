@@ -1,22 +1,22 @@
 ---
-title: "CHOOSE｜リストの中から特定の値を取り出す"
-slug: "choose"
-permalink: "/libreoffice/function/choose/"
-pubDate: "2010-10-09T08:00:14+09:00"
-updatedDate: "2021-10-17T18:54:09+09:00"
-firstImage: "/images/uploads/calc/calc-choose-qes.jpg"
+title: 'CHOOSE｜リストの中から特定の値を取り出す'
+slug: 'choose'
+permalink: '/libreoffice/function/choose/'
+pubDate: '2010-10-09T08:00:14+09:00'
+updatedDate: '2021-10-17T18:54:09+09:00'
+firstImage: '/images/uploads/calc/calc-choose-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "CHOOSE｜リストの中から特定の値を取り出す【LibreOffice,OpenOffice】"
-  keywords: "CHOOSE,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'CHOOSE｜リストの中から特定の値を取り出す【LibreOffice,OpenOffice】'
+  keywords: 'CHOOSE,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### CHOOSE(インデックス; 値1; …; 値30)
 
--   インデックス：選択した値（1~30のインデックス）。
--   値1;値2; …;値30：引数リストの項目で、インデックスで選択する値。
+- インデックス：選択した値（1~30のインデックス）。
+- 値1;値2; …;値30：引数リストの項目で、インデックスで選択する値。
 
 ## 問題
 

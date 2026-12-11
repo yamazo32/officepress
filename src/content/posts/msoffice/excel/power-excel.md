@@ -1,22 +1,22 @@
 ---
-title: "POWER｜指数でべき乗した数値"
-slug: "power-excel"
-permalink: "/msoffice/function-excel/power-excel/"
-pubDate: "2015-08-14T09:00:12+09:00"
-updatedDate: "2021-10-17T19:46:55+09:00"
-firstImage: "/images/uploads/excel/excel-power-qes.jpg"
+title: 'POWER｜指数でべき乗した数値'
+slug: 'power-excel'
+permalink: '/msoffice/function-excel/power-excel/'
+pubDate: '2015-08-14T09:00:12+09:00'
+updatedDate: '2021-10-17T19:46:55+09:00'
+firstImage: '/images/uploads/excel/excel-power-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "POWER｜指数でべき乗した数値【Excel】"
-  keywords: "POWER,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'POWER｜指数でべき乗した数値【Excel】'
+  keywords: 'POWER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### POWER(数値, 指数)
 
--   数値：べき乗の底を指定します。 数値には任意の実数を指定することができます。
--   指数：数値を底とするべき乗の指数を指定します。
+- 数値：べき乗の底を指定します。 数値には任意の実数を指定することができます。
+- 指数：数値を底とするべき乗の指数を指定します。
 
 ## 問題
 

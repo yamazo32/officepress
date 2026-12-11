@@ -1,22 +1,22 @@
 ---
-title: "SECOND｜指定された時刻に対する「秒」"
-slug: "second-excel"
-permalink: "/msoffice/function-excel/second-excel/"
-pubDate: "2015-08-29T09:00:51+09:00"
-updatedDate: "2021-10-17T19:38:48+09:00"
-firstImage: "/images/uploads/excel/excel-second-qes.jpg"
+title: 'SECOND｜指定された時刻に対する「秒」'
+slug: 'second-excel'
+permalink: '/msoffice/function-excel/second-excel/'
+pubDate: '2015-08-29T09:00:51+09:00'
+updatedDate: '2021-10-17T19:38:48+09:00'
+firstImage: '/images/uploads/excel/excel-second-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "SECOND｜指定された時刻に対する「秒」 【Excel】"
-  keywords: "SECOND,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SECOND｜指定された時刻に対する「秒」 【Excel】'
+  keywords: 'SECOND,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SECOND(時刻)
 
--   時刻：時間のシリアル値。
+- 時刻：時間のシリアル値。
 
 ## 問題
 

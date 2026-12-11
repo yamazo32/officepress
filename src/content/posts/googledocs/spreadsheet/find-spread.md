@@ -1,22 +1,22 @@
 ---
-title: "FIND｜検索文字が何番目にあるか"
-slug: "find-spread"
-permalink: "/googledocs/function-spread/find-spread/"
-pubDate: "2014-11-20T09:00:36+09:00"
-updatedDate: "2018-04-05T10:14:29+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-find-qes.jpg"
+title: 'FIND｜検索文字が何番目にあるか'
+slug: 'find-spread'
+permalink: '/googledocs/function-spread/find-spread/'
+pubDate: '2014-11-20T09:00:36+09:00'
+updatedDate: '2018-04-05T10:14:29+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-find-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "FIND｜文字列がテキスト内で最初に現れる位置【スプレッドシート,GoogleDocs】"
-  keywords: "FIND,位置,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'FIND｜文字列がテキスト内で最初に現れる位置【スプレッドシート,GoogleDocs】'
+  keywords: 'FIND,位置,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### FIND(検索文字列, 検索対象のテキスト, \[開始位置\])
 
--   検索文字列：検索する文字列。
--   検索対象のテキスト：検索の対象となる文字列。
--   \[開始位置\]：文字列で検索する開始位置。省略可。（デフォルトは 1）
+- 検索文字列：検索する文字列。
+- 検索対象のテキスト：検索の対象となる文字列。
+- \[開始位置\]：文字列で検索する開始位置。省略可。（デフォルトは 1）
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "DEGREES｜ラジアンを度（°）に変換する"
-slug: "degrees-spread"
-permalink: "/googledocs/function-spread/degrees-spread/"
-pubDate: "2014-11-10T09:00:49+09:00"
-updatedDate: "2018-04-02T18:13:43+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-degrees-qes.jpg"
+title: 'DEGREES｜ラジアンを度（°）に変換する'
+slug: 'degrees-spread'
+permalink: '/googledocs/function-spread/degrees-spread/'
+pubDate: '2014-11-10T09:00:49+09:00'
+updatedDate: '2018-04-02T18:13:43+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-degrees-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "DEGREES｜角度の値をラジアンから度数に変換します【スプレッドシート,GoogleDocs】"
-  keywords: "DEGREES,ラジアン,変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'DEGREES｜角度の値をラジアンから度数に変換します【スプレッドシート,GoogleDocs】'
+  keywords: 'DEGREES,ラジアン,変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### DEGREES(角度)
 
--   角度：ラジアンから度数に変換する角度です。
+- 角度：ラジアンから度数に変換する角度です。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "SUM｜数値の合計値"
-slug: "sum-excel"
-permalink: "/msoffice/function-excel/sum-excel/"
-pubDate: "2015-09-06T09:00:08+09:00"
-updatedDate: "2021-10-17T19:34:28+09:00"
-firstImage: "/images/uploads/excel/excel-sum-qes.jpg"
+title: 'SUM｜数値の合計値'
+slug: 'sum-excel'
+permalink: '/msoffice/function-excel/sum-excel/'
+pubDate: '2015-09-06T09:00:08+09:00'
+updatedDate: '2021-10-17T19:34:28+09:00'
+firstImage: '/images/uploads/excel/excel-sum-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "SUM｜数値の合計値【Excel】"
-  keywords: "SUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SUM｜数値の合計値【Excel】'
+  keywords: 'SUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### SUM(数値1,\[数値2\],...)
 
--   値1：合計する最初の数値または範囲です。
--   \[値2\], ...：値1 に足す追加の数値または範囲です。省略可。
+- 値1：合計する最初の数値または範囲です。
+- \[値2\], ...：値1 に足す追加の数値または範囲です。省略可。
 
 ## 問題
 

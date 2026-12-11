@@ -1,22 +1,22 @@
 ---
-title: "DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数"
-slug: "dcounta-excel"
-permalink: "/msoffice/function-excel/dcounta-excel/"
-pubDate: "2015-06-24T09:00:14+09:00"
-updatedDate: "2021-10-17T20:26:01+09:00"
-firstImage: "/images/uploads/excel/excel-dcounta-qes.jpg"
+title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数'
+slug: 'dcounta-excel'
+permalink: '/msoffice/function-excel/dcounta-excel/'
+pubDate: '2015-06-24T09:00:14+09:00'
+updatedDate: '2021-10-17T20:26:01+09:00'
+firstImage: '/images/uploads/excel/excel-dcounta-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "データベース｜excel"
-    slug: "db-excel"
+  - name: 'データベース｜excel'
+    slug: 'db-excel'
 seo:
-  title: "DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【EXCEL】"
-  keywords: "DCOUNTA,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【EXCEL】'
+  keywords: 'DCOUNTA,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DCOUNTA(データベース, フィールド, 検索条件)
 
--   データベース：リストまたはデータベースを構成するセル範囲を指定します。
--   フィールド：関数の中で使用する列を指定します。
--   条件：指定した条件が設定されているセル範囲を指定します。
+- データベース：リストまたはデータベースを構成するセル範囲を指定します。
+- フィールド：関数の中で使用する列を指定します。
+- 条件：指定した条件が設定されているセル範囲を指定します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "PROPER｜アルファベットの先頭文字を大文字に"
-slug: "proper-spread"
-permalink: "/googledocs/function-spread/proper-spread/"
-pubDate: "2014-12-30T09:00:50+09:00"
-updatedDate: "2018-04-02T20:42:20+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-proper-qes.jpg"
+title: 'PROPER｜アルファベットの先頭文字を大文字に'
+slug: 'proper-spread'
+permalink: '/googledocs/function-spread/proper-spread/'
+pubDate: '2014-12-30T09:00:50+09:00'
+updatedDate: '2018-04-02T20:42:20+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-proper-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "PROPER｜アルファベットの先頭文字を大文字に【スプレッドシート,GoogleDocs】"
-  keywords: "PROPER,最初の文字を大文字,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'PROPER｜アルファベットの先頭文字を大文字に【スプレッドシート,GoogleDocs】'
+  keywords: 'PROPER,最初の文字を大文字,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### PROPER(大文字変換するテキスト)
 
--   大文字変換するテキスト：各単語の最初の文字を大文字にし、残りの文字を小文字のままにするテキストです。
+- 大文字変換するテキスト：各単語の最初の文字を大文字にし、残りの文字を小文字のままにするテキストです。
 
 ## 問題
 

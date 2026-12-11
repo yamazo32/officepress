@@ -1,22 +1,22 @@
 ---
-title: "RADIANS｜度（°）をラジアンに変換する"
-slug: "radians"
-permalink: "/libreoffice/function/radians/"
-pubDate: "2010-12-17T09:00:39+09:00"
-updatedDate: "2021-10-17T18:13:57+09:00"
-firstImage: "/images/uploads/calc/calc-radians-qes.jpg"
+title: 'RADIANS｜度（°）をラジアンに変換する'
+slug: 'radians'
+permalink: '/libreoffice/function/radians/'
+pubDate: '2010-12-17T09:00:39+09:00'
+updatedDate: '2021-10-17T18:13:57+09:00'
+firstImage: '/images/uploads/calc/calc-radians-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "RADIANS｜度（°）をラジアンに変換する【LibreOffice,OpenOffice】"
-  keywords: "RADIANS,ラジアンに変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'RADIANS｜度（°）をラジアンに変換する【LibreOffice,OpenOffice】'
+  keywords: 'RADIANS,ラジアンに変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### RADIANS(数値)
 
--   数値は、ラジアンに変換する角度の度で指定。
+- 数値は、ラジアンに変換する角度の度で指定。
 
 ## 問題
 

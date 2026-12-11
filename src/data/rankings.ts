@@ -136,10 +136,7 @@ export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = {
   ],
 };
 
-export const categoryRankingsByPeriod: Record<
-  RankingPeriod,
-  Record<string, RankingEntry[]>
-> = {
+export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, RankingEntry[]>> = {
   weekly: {
     function: [
       {
@@ -564,8 +561,7 @@ export const categoryRankingsByPeriod: Record<
   },
 };
 
-export const siteRanking: RankingEntry[] =
-  siteRankingsByPeriod[DEFAULT_RANKING_PERIOD];
+export const siteRanking: RankingEntry[] = siteRankingsByPeriod[DEFAULT_RANKING_PERIOD];
 
 export const categoryRankings: Record<string, RankingEntry[]> =
   categoryRankingsByPeriod[DEFAULT_RANKING_PERIOD];

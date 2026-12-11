@@ -1,22 +1,22 @@
 ---
-title: "SMALL｜指定されたデータの中でN番目に小さい要素"
-slug: "small-excel"
-permalink: "/msoffice/function-excel/small-excel/"
-pubDate: "2015-09-01T09:00:11+09:00"
-updatedDate: "2021-10-17T19:37:06+09:00"
-firstImage: "/images/uploads/excel/excel-small-qes.jpg"
+title: 'SMALL｜指定されたデータの中でN番目に小さい要素'
+slug: 'small-excel'
+permalink: '/msoffice/function-excel/small-excel/'
+pubDate: '2015-09-01T09:00:11+09:00'
+updatedDate: '2021-10-17T19:37:06+09:00'
+firstImage: '/images/uploads/excel/excel-small-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "SMALL｜指定されたデータの中でK番目に小さい要素【Excel】"
-  keywords: "SMALL,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SMALL｜指定されたデータの中でK番目に小さい要素【Excel】'
+  keywords: 'SMALL,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### SMALL(範囲,  順位)
 
--   範囲：データが入力されているセル範囲。
--   順位：小さい方から数えたときの順位。
+- 範囲：データが入力されているセル範囲。
+- 順位：小さい方から数えたときの順位。
 
 ## 問題
 

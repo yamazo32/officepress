@@ -1,22 +1,22 @@
 ---
-title: "RANK.AVG｜データの中の順位"
-slug: "rank-avg-excel"
-permalink: "/msoffice/function-excel/rank-avg-excel/"
-pubDate: "2015-08-19T09:00:59+09:00"
-updatedDate: "2021-10-17T19:44:27+09:00"
-firstImage: "/images/uploads/excel/excel-rankavg-qes.jpg"
+title: 'RANK.AVG｜データの中の順位'
+slug: 'rank-avg-excel'
+permalink: '/msoffice/function-excel/rank-avg-excel/'
+pubDate: '2015-08-19T09:00:59+09:00'
+updatedDate: '2021-10-17T19:44:27+09:00'
+firstImage: '/images/uploads/excel/excel-rankavg-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "RANK.AVG｜データの中の順位【Excel】"
-  keywords: "RANK.AVG,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'RANK.AVG｜データの中の順位【Excel】'
+  keywords: 'RANK.AVG,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### RANK.AVG(数値, 範囲, \[順序\])
 
--   数値：順位を特定する値です。
--   範囲：データが入力されているセル範囲。 範囲に含まれる数値以外の値は無視されます。
--   \[順序\]：0を指定するか省略すると降順。0以外の値を指定すると昇順。省略可。
+- 数値：順位を特定する値です。
+- 範囲：データが入力されているセル範囲。 範囲に含まれる数値以外の値は無視されます。
+- \[順序\]：0を指定するか省略すると降順。0以外の値を指定すると昇順。省略可。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "MINUTE｜指定された時刻に対する「分」"
-slug: "minute-spread"
-permalink: "/googledocs/function-spread/minute-spread/"
-pubDate: "2014-12-16T09:00:51+09:00"
-updatedDate: "2018-04-05T12:25:09+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-minute-qes.jpg"
+title: 'MINUTE｜指定された時刻に対する「分」'
+slug: 'minute-spread'
+permalink: '/googledocs/function-spread/minute-spread/'
+pubDate: '2014-12-16T09:00:51+09:00'
+updatedDate: '2018-04-05T12:25:09+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-minute-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "MINUTE｜指定された時刻の分【スプレッドシート,GoogleDocs】"
-  keywords: "MINUTE,時刻,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'MINUTE｜指定された時刻の分【スプレッドシート,GoogleDocs】'
+  keywords: 'MINUTE,時刻,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### MINUTE(時刻)
 
--   時刻：時間のシリアル値。
+- 時刻：時間のシリアル値。
 
 ## 問題
 

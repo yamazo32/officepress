@@ -1,22 +1,22 @@
 ---
-title: "OR｜ORの論理演算子"
-slug: "or-spread"
-permalink: "/googledocs/function-spread/or-spread/"
-pubDate: "2014-12-25T09:00:08+09:00"
-updatedDate: "2018-04-04T20:25:07+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-or-qes.jpg"
+title: 'OR｜ORの論理演算子'
+slug: 'or-spread'
+permalink: '/googledocs/function-spread/or-spread/'
+pubDate: '2014-12-25T09:00:08+09:00'
+updatedDate: '2018-04-04T20:25:07+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-or-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "論理｜spread"
-    slug: "logic-spread"
+  - name: '論理｜spread'
+    slug: 'logic-spread'
 seo:
-  title: "OR｜ORの論理演算子【スプレッドシート,GoogleDocs】"
-  keywords: "OR,論理演算子,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'OR｜ORの論理演算子【スプレッドシート,GoogleDocs】'
+  keywords: 'OR,論理演算子,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### OR(論理式1, \[論理式2, ...\])
 
--   論理式1：式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
--   \[論理式2, ...\]：追加の式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
+- 論理式1：式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
+- \[論理式2, ...\]：追加の式、論理値 TRUE か FALSE を表す式を含むセルへの参照、または論理値に強制変換できる式です。
 
 ## 問題
 

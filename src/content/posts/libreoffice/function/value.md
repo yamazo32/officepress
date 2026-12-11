@@ -1,22 +1,22 @@
 ---
-title: "VALUE｜文字列を数値に変換する"
-slug: "value"
-permalink: "/libreoffice/function/value/"
-pubDate: "2011-01-13T09:00:33+09:00"
-updatedDate: "2021-10-17T17:59:00+09:00"
-firstImage: "/images/uploads/calc/calc-value-qes.jpg"
+title: 'VALUE｜文字列を数値に変換する'
+slug: 'value'
+permalink: '/libreoffice/function/value/'
+pubDate: '2011-01-13T09:00:33+09:00'
+updatedDate: '2021-10-17T17:59:00+09:00'
+firstImage: '/images/uploads/calc/calc-value-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "VALUE｜文字列を数値に変換する【LibreOffice,OpenOffice】"
-  keywords: "VALUE,文字列を数値に変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'VALUE｜文字列を数値に変換する【LibreOffice,OpenOffice】'
+  keywords: 'VALUE,文字列を数値に変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### VALUE(“テキスト“)
 
--   テキスト：数値に変換する文字列。
+- テキスト：数値に変換する文字列。
 
 ## 問題
 

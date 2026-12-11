@@ -1,22 +1,22 @@
 ---
-title: "INT｜最も近い整数に数値を切り捨てます"
-slug: "int-spread"
-permalink: "/googledocs/function-spread/int-spread/"
-pubDate: "2014-11-28T09:00:18+09:00"
-updatedDate: "2018-04-02T19:43:49+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-int-qes.jpg"
+title: 'INT｜最も近い整数に数値を切り捨てます'
+slug: 'int-spread'
+permalink: '/googledocs/function-spread/int-spread/'
+pubDate: '2014-11-28T09:00:18+09:00'
+updatedDate: '2018-04-02T19:43:49+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-int-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "INT｜最も近い整数に数値を切り捨てます【スプレッドシート,GoogleDocs】"
-  keywords: "INT,整数に切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'INT｜最も近い整数に数値を切り捨てます【スプレッドシート,GoogleDocs】'
+  keywords: 'INT,整数に切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### INT(値)
 
--   値：最も近い整数に切り捨てる値です。
+- 値：最も近い整数に切り捨てる値です。
 
 ## 問題
 

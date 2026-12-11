@@ -1,22 +1,22 @@
 ---
-title: "ROUNDUP｜数値を切り上げる"
-slug: "roundup-excel"
-permalink: "/msoffice/function-excel/roundup-excel/"
-pubDate: "2015-08-25T09:00:42+09:00"
-updatedDate: "2021-10-17T19:41:25+09:00"
-firstImage: "/images/uploads/excel/excel-roundup-qes.jpg"
+title: 'ROUNDUP｜数値を切り上げる'
+slug: 'roundup-excel'
+permalink: '/msoffice/function-excel/roundup-excel/'
+pubDate: '2015-08-25T09:00:42+09:00'
+updatedDate: '2021-10-17T19:41:25+09:00'
+firstImage: '/images/uploads/excel/excel-roundup-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "ROUNDUP｜数値を切り上げる【Excel】"
-  keywords: "ROUNDUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ROUNDUP｜数値を切り上げる【Excel】'
+  keywords: 'ROUNDUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### ROUNDUP(数値, 桁数)
 
--   数値：切り上げ対象となる数値。
--   桁数：切り上げした後の桁数。
-    -   桁数が正の数の場合、そのひとつ下の桁を切り上げ。
-    -   桁数が負の数の場合、その桁の数を切り上げ。
+- 数値：切り上げ対象となる数値。
+- 桁数：切り上げした後の桁数。
+  - 桁数が正の数の場合、そのひとつ下の桁を切り上げ。
+  - 桁数が負の数の場合、その桁の数を切り上げ。
 
 ## 問題
 

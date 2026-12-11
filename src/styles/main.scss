@@ -1,20 +1,20 @@
-@use "functions" as fn;
-@use "mixins" as mx;
+@use 'functions' as fn;
+@use 'mixins' as mx;
 
-@import "bootstrap/scss/functions";
-@import "bootstrap/scss/variables";
-@import "bootstrap/scss/variables-dark";
-@import "bootstrap/scss/maps";
-@import "bootstrap/scss/mixins";
-@import "bootstrap/scss/reboot";
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/variables-dark';
+@import 'bootstrap/scss/maps';
+@import 'bootstrap/scss/mixins';
+@import 'bootstrap/scss/reboot';
 
 // --------------------------------------------
 // bootstrap reboot 上書き
 // --------------------------------------------
 body {
   font-family:
-    -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", Meiryo,
-    "Helvetica Neue", Helvetica, sans-serif;
+    -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', Meiryo, 'Helvetica Neue',
+    Helvetica, sans-serif;
   font-size: fn.rem(15);
   line-height: 1.7;
   color: #495057;
@@ -29,8 +29,8 @@ h6 {
   margin-bottom: 1rem;
   color: inherit;
   font-family:
-    "Noto Sans Japanese", "Yu Gothic", YuGothic, "Hiragino Kaku Gothic Pro",
-    Meiryo, Osaka, "MS PGothic", sans-serif;
+    'Noto Sans Japanese', 'Yu Gothic', YuGothic, 'Hiragino Kaku Gothic Pro', Meiryo, Osaka,
+    'MS PGothic', sans-serif;
   font-weight: 500;
   line-height: 1.2;
 }
@@ -140,9 +140,7 @@ table {
 }
 
 kbd {
-  font-family:
-    SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
-    monospace;
+  font-family: SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
   margin: 0 0.1rem;
   padding: 0.1rem 0.4rem;
   border-radius: 3px;
@@ -359,9 +357,9 @@ kbd {
       }
 
       &:before {
-        content: "- ";
+        content: '- ';
         @include mx.mq-up(lg) {
-          content: "";
+          content: '';
         }
       }
       &:hover {
@@ -402,7 +400,7 @@ kbd {
       background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
       background-size: 130% 130%;
       vertical-align: middle;
-      content: "";
+      content: '';
     }
   }
 }
@@ -564,12 +562,7 @@ kbd {
     h3 {
       display: inline;
       padding: 0.625rem 0;
-      background: linear-gradient(
-        transparent 30%,
-        #fff98f 40%,
-        #fff98f 75%,
-        #fff 80%
-      );
+      background: linear-gradient(transparent 30%, #fff98f 40%, #fff98f 75%, #fff 80%);
       font-size: 1.25rem;
       font-weight: 600;
     }
@@ -681,14 +674,8 @@ kbd {
         color-stop(80%, #dc3545),
         to(#dc3545)
       );
-      background: linear-gradient(
-        to left,
-        #cfcfcd 0%,
-        #cfcfcd 80%,
-        #dc3545 80%,
-        #dc3545 100%
-      );
-      content: "";
+      background: linear-gradient(to left, #cfcfcd 0%, #cfcfcd 80%, #dc3545 80%, #dc3545 100%);
+      content: '';
     }
   }
 
@@ -748,31 +735,31 @@ kbd {
         transform: skew(-10deg);
         background-color: #3f3f3d;
         color: #fff;
-        font-family: "Roboto", sans-serif;
+        font-family: 'Roboto', sans-serif;
         font-weight: bold;
       }
       &:nth-child(1):after {
-        content: "1";
+        content: '1';
         background-color: #dc3545;
       }
       &:nth-child(2):after {
-        content: "2";
+        content: '2';
       }
       &:nth-child(3):after {
-        content: "3";
+        content: '3';
       }
       &:nth-child(4):after {
-        content: "4";
+        content: '4';
       }
       &:nth-child(5):after {
-        content: "5";
+        content: '5';
       }
     }
     .views:before {
-      content: "[";
+      content: '[';
     }
     .views::after {
-      content: "]";
+      content: ']';
     }
   }
 }
@@ -896,7 +883,7 @@ kbd {
     @include mx.mq-up(md) {
       display: block;
       margin-bottom: 0;
-      font-family: "Suez One", serif;
+      font-family: 'Suez One', serif;
       font-size: 2.25rem;
       text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
     }
@@ -909,7 +896,7 @@ kbd {
     @include mx.mq-up(md) {
       display: block;
       margin-bottom: 0.5rem;
-      font-family: "Mplus 1p";
+      font-family: 'Mplus 1p';
       font-size: 1.375rem;
       text-shadow: 1px 1px 3px;
     }
@@ -981,7 +968,7 @@ kbd {
       padding-right: 0.5rem;
       padding-left: 0.5rem;
       color: inherit;
-      content: "/";
+      content: '/';
     }
     & + li {
       &:hover {

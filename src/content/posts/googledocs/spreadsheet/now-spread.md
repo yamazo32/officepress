@@ -1,22 +1,22 @@
 ---
-title: "NOW()｜現在の時刻を表示"
-slug: "now-spread"
-permalink: "/googledocs/function-spread/now-spread/"
-pubDate: "2014-12-23T09:00:30+09:00"
-updatedDate: "2018-04-02T20:24:31+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-now-qes.jpg"
+title: 'NOW()｜現在の時刻を表示'
+slug: 'now-spread'
+permalink: '/googledocs/function-spread/now-spread/'
+pubDate: '2014-12-23T09:00:30+09:00'
+updatedDate: '2018-04-02T20:24:31+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-now-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "NOW｜現在の日付と時刻に対するシリアル値【スプレッドシート,GoogleDocs】"
-  keywords: "NOW,日付と時刻,シリアル値,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'NOW｜現在の日付と時刻に対するシリアル値【スプレッドシート,GoogleDocs】'
+  keywords: 'NOW,日付と時刻,シリアル値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### NOW()
 
--   引数は必要ない。
+- 引数は必要ない。
 
 ## 問題
 

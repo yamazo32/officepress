@@ -1,22 +1,22 @@
 ---
-title: "COUNT｜範囲内の数値の個数"
-slug: "count-excel"
-permalink: "/msoffice/function-excel/count-excel/"
-pubDate: "2015-06-20T09:00:17+09:00"
-updatedDate: "2021-10-17T20:28:43+09:00"
-firstImage: "/images/uploads/excel/excel-count-qes.jpg"
+title: 'COUNT｜範囲内の数値の個数'
+slug: 'count-excel'
+permalink: '/msoffice/function-excel/count-excel/'
+pubDate: '2015-06-20T09:00:17+09:00'
+updatedDate: '2021-10-17T20:28:43+09:00'
+firstImage: '/images/uploads/excel/excel-count-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "COUNT｜範囲内の数値の個数【EXCEL】"
-  keywords: "COUNT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'COUNT｜範囲内の数値の個数【EXCEL】'
+  keywords: 'COUNT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### COUNT(値 1, \[値 2\], ...)
 
--   値1：数値の個数を調べる 1 つ目の項目、セル参照、またはセル範囲。
--   \[値2\], ...：数値の個数を調べる追加の項目、セル参照、またはセル範囲。 引数は最大 255 個まで指定できます。
+- 値1：数値の個数を調べる 1 つ目の項目、セル参照、またはセル範囲。
+- \[値2\], ...：数値の個数を調べる追加の項目、セル参照、またはセル範囲。 引数は最大 255 個まで指定できます。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "YEARS｜経過年数を求める"
-slug: "years"
-permalink: "/libreoffice/function/years/"
-pubDate: "2011-01-20T09:00:48+09:00"
-updatedDate: "2021-10-17T17:54:02+09:00"
-firstImage: "/images/uploads/calc/calc-years-qes.jpg"
+title: 'YEARS｜経過年数を求める'
+slug: 'years'
+permalink: '/libreoffice/function/years/'
+pubDate: '2011-01-20T09:00:48+09:00'
+updatedDate: '2021-10-17T17:54:02+09:00'
+firstImage: '/images/uploads/calc/calc-years-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "YEARS｜経過年数を求める【LibreOffice,OpenOffice】"
-  keywords: "YEARS,経過年数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'YEARS｜経過年数を求める【LibreOffice,OpenOffice】'
+  keywords: 'YEARS,経過年数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### YEARS(開始日; 終了日; 単位)
 
--   開始日：期間の開始日。
--   終了日：期間の終了日。
--   単位：戻り値の単位種類。単位=0は期間内の年数。単位=1はカレンダーの年。
+- 開始日：期間の開始日。
+- 終了日：期間の終了日。
+- 単位：戻り値の単位種類。単位=0は期間内の年数。単位=1はカレンダーの年。
 
 ## 問題
 

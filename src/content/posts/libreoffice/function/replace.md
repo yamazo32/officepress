@@ -1,22 +1,22 @@
 ---
-title: "REPLACE｜指定された文字数の文字を置換する"
-slug: "replace"
-permalink: "/libreoffice/function/replace/"
-pubDate: "2010-12-19T09:00:32+09:00"
-updatedDate: "2021-10-17T18:13:02+09:00"
-firstImage: "/images/uploads/calc/calc-replace-qes.jpg"
+title: 'REPLACE｜指定された文字数の文字を置換する'
+slug: 'replace'
+permalink: '/libreoffice/function/replace/'
+pubDate: '2010-12-19T09:00:32+09:00'
+updatedDate: '2021-10-17T18:13:02+09:00'
+firstImage: '/images/uploads/calc/calc-replace-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "REPLACE｜指定された文字数の文字を置換する【LibreOffice,OpenOffice】"
-  keywords: "REPLACE,文字を置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'REPLACE｜指定された文字数の文字を置換する【LibreOffice,OpenOffice】'
+  keywords: 'REPLACE,文字を置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,10 +25,10 @@ seo:
 
 #### REPLACE(“文字列“; 開始位置; 文字数; “置換文字列“)
 
--   文字列：その一部を置き換える文字列。
--   開始位置：置換文字列を置き換える先頭文字の位置（文字番号）。
--   文字数：置換文字列と置き換える文字列の中の文字数。
--   置換文字列：文字列の一部と置き換える文字列。
+- 文字列：その一部を置き換える文字列。
+- 開始位置：置換文字列を置き換える先頭文字の位置（文字番号）。
+- 文字数：置換文字列と置き換える文字列の中の文字数。
+- 置換文字列：文字列の一部と置き換える文字列。
 
 ## 問題
 

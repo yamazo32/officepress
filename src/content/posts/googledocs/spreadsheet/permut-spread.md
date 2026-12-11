@@ -1,22 +1,22 @@
 ---
-title: "PERMUT｜順列の組合せの数を求める"
-slug: "permut-spread"
-permalink: "/googledocs/function-spread/permut-spread/"
-pubDate: "2014-12-26T09:00:32+09:00"
-updatedDate: "2018-04-02T20:38:42+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-permut-qes.jpg"
+title: 'PERMUT｜順列の組合せの数を求める'
+slug: 'permut-spread'
+permalink: '/googledocs/function-spread/permut-spread/'
+pubDate: '2014-12-26T09:00:32+09:00'
+updatedDate: '2018-04-02T20:38:42+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-permut-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "統計｜spread"
-    slug: "statistics-spread"
+  - name: '統計｜spread'
+    slug: 'statistics-spread'
 seo:
-  title: "PERMUT｜特定の個数の標本からの順列の数【スプレッドシート,GoogleDocs】"
-  keywords: "PERMUT,順列,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'PERMUT｜特定の個数の標本からの順列の数【スプレッドシート,GoogleDocs】'
+  keywords: 'PERMUT,順列,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### PERMUT(n, k)
 
--   n：選択元の標本の数です。
--   k：選択する標本の数です。
+- n：選択元の標本の数です。
+- k：選択する標本の数です。
 
 ## 問題
 

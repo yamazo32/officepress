@@ -1,22 +1,22 @@
 ---
-title: "PERMUT｜順列の組合せの数を求める"
-slug: "permut-excel"
-permalink: "/msoffice/function-excel/permut-excel/"
-pubDate: "2015-08-12T09:00:01+09:00"
-updatedDate: "2021-10-17T19:48:04+09:00"
-firstImage: "/images/uploads/excel/excel-permut-qes.jpg"
+title: 'PERMUT｜順列の組合せの数を求める'
+slug: 'permut-excel'
+permalink: '/msoffice/function-excel/permut-excel/'
+pubDate: '2015-08-12T09:00:01+09:00'
+updatedDate: '2021-10-17T19:48:04+09:00'
+firstImage: '/images/uploads/excel/excel-permut-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "PERMUT｜順列の組合せの数を求める【Excel】"
-  keywords: "PERMUT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'PERMUT｜順列の組合せの数を求める【Excel】'
+  keywords: 'PERMUT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### PERMUT(標本数, 抜き取り数)
 
--   標本数：対象の総数を整数で指定します。
--   抜き取り数：順列計算のために選択する対象の個数を整数で指定します。
+- 標本数：対象の総数を整数で指定します。
+- 抜き取り数：順列計算のために選択する対象の個数を整数で指定します。
 
 ## 問題
 

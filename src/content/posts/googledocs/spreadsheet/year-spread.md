@@ -1,22 +1,22 @@
 ---
-title: "YEAR｜指定された日付に対応する「年」"
-slug: "year-spread"
-permalink: "/googledocs/function-spread/year-spread/"
-pubDate: "2015-02-03T09:00:24+09:00"
-updatedDate: "2018-04-02T20:54:20+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-year-qes.jpg"
+title: 'YEAR｜指定された日付に対応する「年」'
+slug: 'year-spread'
+permalink: '/googledocs/function-spread/year-spread/'
+pubDate: '2015-02-03T09:00:24+09:00'
+updatedDate: '2018-04-02T20:54:20+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-year-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "日付｜spread"
-    slug: "date-spread"
+  - name: '日付｜spread'
+    slug: 'date-spread'
 seo:
-  title: "YEAR｜指定された日付に対応する「年」 【スプレッドシート,GoogleDocs】"
-  keywords: "YEAR,年,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'YEAR｜指定された日付に対応する「年」 【スプレッドシート,GoogleDocs】'
+  keywords: 'YEAR,年,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### YEAR(日付)
 
--   日付：年を計算するための起点となる日付です。日付を含むセルへの参照、日付の種類を返す関数、または数値を指定する必要があります。
+- 日付：年を計算するための起点となる日付です。日付を含むセルへの参照、日付の種類を返す関数、または数値を指定する必要があります。
 
 ## 問題
 

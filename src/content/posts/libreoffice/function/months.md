@@ -1,22 +1,22 @@
 ---
-title: "MONTHS｜経過月数を求める"
-slug: "months"
-permalink: "/libreoffice/function/months/"
-pubDate: "2010-12-04T09:00:47+09:00"
-updatedDate: "2021-10-17T18:20:25+09:00"
-firstImage: "/images/uploads/calc/calc-months-qes.jpg"
+title: 'MONTHS｜経過月数を求める'
+slug: 'months'
+permalink: '/libreoffice/function/months/'
+pubDate: '2010-12-04T09:00:47+09:00'
+updatedDate: '2021-10-17T18:20:25+09:00'
+firstImage: '/images/uploads/calc/calc-months-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "日付と時刻｜calc"
-    slug: "date-calc"
+  - name: '日付と時刻｜calc'
+    slug: 'date-calc'
 seo:
-  title: "MONTHS｜経過月数を求める【LibreOffice,OpenOffice】"
-  keywords: "MONTHS,経過月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'MONTHS｜経過月数を求める【LibreOffice,OpenOffice】'
+  keywords: 'MONTHS,経過月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### MONTHS(開始日; 終了日; 単位)
 
--   開始日は、期間の開始日。
--   終了日は、期間の終了日。
--   単位：戻り値の単位種類。単位=0は期間内の年数。単位=1はカレンダーの年。
+- 開始日は、期間の開始日。
+- 終了日は、期間の終了日。
+- 単位：戻り値の単位種類。単位=0は期間内の年数。単位=1はカレンダーの年。
 
 ## 問題
 

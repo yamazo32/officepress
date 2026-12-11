@@ -1,22 +1,22 @@
 ---
-title: "MID｜文字列の位置を指定し、指定した文字数だけ取り出す"
-slug: "mid-spread"
-permalink: "/googledocs/function-spread/mid-spread/"
-pubDate: "2014-12-15T09:00:16+09:00"
-updatedDate: "2018-04-02T20:06:30+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-mid-qes.jpg"
+title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す'
+slug: 'mid-spread'
+permalink: '/googledocs/function-spread/mid-spread/'
+pubDate: '2014-12-15T09:00:16+09:00'
+updatedDate: '2018-04-02T20:06:30+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-mid-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "MID｜文字列のセグメント【スプレッドシート,GoogleDocs】"
-  keywords: "MID,文字列,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'MID｜文字列のセグメント【スプレッドシート,GoogleDocs】'
+  keywords: 'MID,文字列,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### MID(文字列, 開始位置, セグメントの長さ)
 
--   文字列：セグメントの取り出し元の文字列です。
--   開始位置：取り出しの開始位置を文字列の先頭から何文字目かを指定します。文字列の最初の文字の場合は 1 とします。
--   セグメントの長さ：取り出すセグメントの長さです。
+- 文字列：セグメントの取り出し元の文字列です。
+- 開始位置：取り出しの開始位置を文字列の先頭から何文字目かを指定します。文字列の最初の文字の場合は 1 とします。
+- セグメントの長さ：取り出すセグメントの長さです。
 
 ## 問題
 

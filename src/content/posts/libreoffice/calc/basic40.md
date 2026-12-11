@@ -1,20 +1,20 @@
 ---
-title: "良く使う操作一覧"
-slug: "basic40"
-permalink: "/libreoffice/calc/basic40/"
-pubDate: "2010-03-12T09:00:21+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
+title: '良く使う操作一覧'
+slug: 'basic40'
+permalink: '/libreoffice/calc/basic40/'
+pubDate: '2010-03-12T09:00:21+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "良く使う操作一覧,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '良く使う操作一覧,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>エクセルから乗り換える人が多いと思いますが、操作の違いをご紹介</p>

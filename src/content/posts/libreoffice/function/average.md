@@ -1,22 +1,22 @@
 ---
-title: "AVERAGE｜数値の平均値"
-slug: "average"
-permalink: "/libreoffice/function/average/"
-pubDate: "2010-10-05T08:00:34+09:00"
-updatedDate: "2021-10-17T18:55:53+09:00"
-firstImage: "/images/uploads/calc/calc-average-qes.jpg"
+title: 'AVERAGE｜数値の平均値'
+slug: 'average'
+permalink: '/libreoffice/function/average/'
+pubDate: '2010-10-05T08:00:34+09:00'
+updatedDate: '2021-10-17T18:55:53+09:00'
+firstImage: '/images/uploads/calc/calc-average-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "AVERAGE｜数値の平均値【LibreOffice,OpenOffice】"
-  keywords: "AVERAGE,平均値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'AVERAGE｜数値の平均値【LibreOffice,OpenOffice】'
+  keywords: 'AVERAGE,平均値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 recommend: 1
 ---
 
@@ -26,7 +26,7 @@ recommend: 1
 
 #### AVERAGE(数値1; 数値2; …数値30)
 
--   数値1から数値30：算術平均値を求める30個までの引数。
+- 数値1から数値30：算術平均値を求める30個までの引数。
 
 ## 問題
 

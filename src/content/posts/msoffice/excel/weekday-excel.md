@@ -1,22 +1,22 @@
 ---
-title: "WEEKDAY｜指定した日付に対応する曜日"
-slug: "weekday-excel"
-permalink: "/msoffice/function-excel/weekday-excel/"
-pubDate: "2015-09-17T09:00:27+09:00"
-updatedDate: "2021-10-17T19:27:35+09:00"
-firstImage: "/images/uploads/excel/excel-weekday-qes.jpg"
+title: 'WEEKDAY｜指定した日付に対応する曜日'
+slug: 'weekday-excel'
+permalink: '/msoffice/function-excel/weekday-excel/'
+pubDate: '2015-09-17T09:00:27+09:00'
+updatedDate: '2021-10-17T19:27:35+09:00'
+firstImage: '/images/uploads/excel/excel-weekday-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "WEEKDAY｜指定した日付に対応する曜日【Excel】"
-  keywords: "WEEKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'WEEKDAY｜指定した日付に対応する曜日【Excel】'
+  keywords: 'WEEKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,11 +25,11 @@ seo:
 
 #### WEEKDAY(シリアル値,\[週の基準\])
 
--   シリアル値：検索する日付のシリアル値を指定します。
--   \[週の基準\]： 戻り値の種類を数値で指定します。（デフォルトは 1）
-    -   種類が 1 の場合、曜日を日曜日から数え始めて日曜日の値を 1 とするため、土曜日の値は 7 となります。
-    -   種類が 2 の場合、曜日を月曜日から数え始めて月曜日の値を 1 とするため、日曜日の値は 7 となります。
-    -   種類が 3 の場合、曜日を月曜日から数え初めて月曜日の値を 0 とするため、日曜日の値は 6 となります。
+- シリアル値：検索する日付のシリアル値を指定します。
+- \[週の基準\]： 戻り値の種類を数値で指定します。（デフォルトは 1）
+  - 種類が 1 の場合、曜日を日曜日から数え始めて日曜日の値を 1 とするため、土曜日の値は 7 となります。
+  - 種類が 2 の場合、曜日を月曜日から数え始めて月曜日の値を 1 とするため、日曜日の値は 7 となります。
+  - 種類が 3 の場合、曜日を月曜日から数え初めて月曜日の値を 0 とするため、日曜日の値は 6 となります。
 
 ## 問題
 

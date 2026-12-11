@@ -1,22 +1,22 @@
 ---
-title: "DGET｜データベースから指定した条件を満たす1つの値"
-slug: "dget-excel"
-permalink: "/msoffice/function-excel/dget-excel/"
-pubDate: "2015-06-27T09:00:42+09:00"
-updatedDate: "2021-10-17T20:24:35+09:00"
-firstImage: "/images/uploads/excel/excel-dget-qes.jpg"
+title: 'DGET｜データベースから指定した条件を満たす1つの値'
+slug: 'dget-excel'
+permalink: '/msoffice/function-excel/dget-excel/'
+pubDate: '2015-06-27T09:00:42+09:00'
+updatedDate: '2021-10-17T20:24:35+09:00'
+firstImage: '/images/uploads/excel/excel-dget-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "データベース｜excel"
-    slug: "db-excel"
+  - name: 'データベース｜excel'
+    slug: 'db-excel'
 seo:
-  title: "DGET｜データベースから指定した条件を満たす1つの値【EXCEL】"
-  keywords: "DGET,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DGET｜データベースから指定した条件を満たす1つの値【EXCEL】'
+  keywords: 'DGET,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DGET(データベース, フィールド, 条件)
 
--   データベース：リストまたはデータベースを構成するセル範囲を指定します。
--   フィールド：関数の中で使用する列を指定します。
--   条件：指定した条件が設定されているセル範囲を指定します。
+- データベース：リストまたはデータベースを構成するセル範囲を指定します。
+- フィールド：関数の中で使用する列を指定します。
+- 条件：指定した条件が設定されているセル範囲を指定します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "REPT｜指定した回数だけテキストを繰り返します"
-slug: "rept"
-permalink: "/libreoffice/function/rept/"
-pubDate: "2010-12-20T09:00:05+09:00"
-updatedDate: "2021-10-17T18:12:30+09:00"
-firstImage: "/images/uploads/calc/calc-rept-qes.jpg"
+title: 'REPT｜指定した回数だけテキストを繰り返します'
+slug: 'rept'
+permalink: '/libreoffice/function/rept/'
+pubDate: '2010-12-20T09:00:05+09:00'
+updatedDate: '2021-10-17T18:12:30+09:00'
+firstImage: '/images/uploads/calc/calc-rept-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "REPT｜文字列を指定数だけ繰り返す【LibreOffice,OpenOffice】"
-  keywords: "REPT,繰り返す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'REPT｜文字列を指定数だけ繰り返す【LibreOffice,OpenOffice】'
+  keywords: 'REPT,繰り返す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### REPT(“テキスト“; 数値)
 
--   テキスト：繰り数値文字列。
--   数値：文字列を繰り返す回数。
+- テキスト：繰り数値文字列。
+- 数値：文字列を繰り返す回数。
 
 ## 問題
 

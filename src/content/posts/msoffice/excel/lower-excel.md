@@ -1,22 +1,22 @@
 ---
-title: "LOWER｜英字を小文字に変換"
-slug: "lower-excel"
-permalink: "/msoffice/function-excel/lower-excel/"
-pubDate: "2015-07-28T09:00:54+09:00"
-updatedDate: "2021-10-17T19:56:34+09:00"
-firstImage: "/images/uploads/excel/excel-lower-qes.jpg"
+title: 'LOWER｜英字を小文字に変換'
+slug: 'lower-excel'
+permalink: '/msoffice/function-excel/lower-excel/'
+pubDate: '2015-07-28T09:00:54+09:00'
+updatedDate: '2021-10-17T19:56:34+09:00'
+firstImage: '/images/uploads/excel/excel-lower-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "LOWER｜英字を小文字に変換【Excel】"
-  keywords: "LOWER,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'LOWER｜英字を小文字に変換【Excel】'
+  keywords: 'LOWER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LOWER(文字列)
 
--   文字列：小文字に変換する文字列を指定します。それ以外の文字は変換されません。
+- 文字列：小文字に変換する文字列を指定します。それ以外の文字は変換されません。
 
 ## 問題
 

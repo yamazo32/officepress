@@ -1,22 +1,22 @@
 ---
-title: "ROW｜指定したセルの行番号を取り出す"
-slug: "row-spread"
-permalink: "/googledocs/function-spread/row-spread/"
-pubDate: "2015-01-09T09:00:29+09:00"
-updatedDate: "2018-04-05T09:57:52+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-row-qes.jpg"
+title: 'ROW｜指定したセルの行番号を取り出す'
+slug: 'row-spread'
+permalink: '/googledocs/function-spread/row-spread/'
+pubDate: '2015-01-09T09:00:29+09:00'
+updatedDate: '2018-04-05T09:57:52+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-row-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "参照｜spread"
-    slug: "reference-spread"
+  - name: '参照｜spread'
+    slug: 'reference-spread'
 seo:
-  title: "ROW｜指定したセルの行番号を取り出す 【スプレッドシート,GoogleDocs】"
-  keywords: "ROW,行番号,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'ROW｜指定したセルの行番号を取り出す 【スプレッドシート,GoogleDocs】'
+  keywords: 'ROW,行番号,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### ROW(\[セル参照\])
 
--   \[セル参照\]：行番号を調べるセルまたはセル範囲。省略可。（デフォルトは数式を入力したセル）
+- \[セル参照\]：行番号を調べるセルまたはセル範囲。省略可。（デフォルトは数式を入力したセル）
 
 ## 問題
 

@@ -1,21 +1,21 @@
 ---
-title: "シートの移動・コピー"
-slug: "basic25"
-permalink: "/libreoffice/calc/basic25/"
-pubDate: "2010-02-25T09:00:37+09:00"
-updatedDate: "2017-03-11T23:24:33+09:00"
-firstImage: "/images/uploads/calc-guide/basic25-1.jpg"
+title: 'シートの移動・コピー'
+slug: 'basic25'
+permalink: '/libreoffice/calc/basic25/'
+pubDate: '2010-02-25T09:00:37+09:00'
+updatedDate: '2017-03-11T23:24:33+09:00'
+firstImage: '/images/uploads/calc-guide/basic25-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "シートの移動・コピー,calc,libreoffice,カルク,リブレオフィス"
+  keywords: 'シートの移動・コピー,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>シートをドラックするのが簡単。右クリックメニューでの操作可能。</p>
@@ -37,4 +37,3 @@ seo:
 「シートを移動またはコピー」の小窓が開きますので、移動先などを指定し「OK」。</p>
 
 <p>※コピーの場合は、「コピー」にチェックを入れる。</p>
-

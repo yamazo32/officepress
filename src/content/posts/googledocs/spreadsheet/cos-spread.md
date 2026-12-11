@@ -1,22 +1,22 @@
 ---
-title: "COS｜ラジアンで指定した角度の余弦値"
-slug: "cos-spread"
-permalink: "/googledocs/function-spread/cos-spread/"
-pubDate: "2014-11-01T09:00:38+09:00"
-updatedDate: "2018-04-05T12:48:45+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-cos-qes.jpg"
+title: 'COS｜ラジアンで指定した角度の余弦値'
+slug: 'cos-spread'
+permalink: '/googledocs/function-spread/cos-spread/'
+pubDate: '2014-11-01T09:00:38+09:00'
+updatedDate: '2018-04-05T12:48:45+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-cos-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "COS｜ラジアンで指定した角度の余弦値【スプレッドシート,GoogleDocs】"
-  keywords: "COS,ラジアン,コサイン,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'COS｜ラジアンで指定した角度の余弦値【スプレッドシート,GoogleDocs】'
+  keywords: 'COS,ラジアン,コサイン,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### COS(角度)
 
--   角度：角度をラジアンで指定します。
+- 角度：角度をラジアンで指定します。
 
- <span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
+<span class="text-danger">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 
 ## 問題
 

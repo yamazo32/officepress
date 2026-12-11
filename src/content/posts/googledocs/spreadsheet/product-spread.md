@@ -1,22 +1,22 @@
 ---
-title: "PRODUCT｜一連の数値の乗算の積"
-slug: "product-spread"
-permalink: "/googledocs/function-spread/product-spread/"
-pubDate: "2014-12-29T09:00:33+09:00"
-updatedDate: "2018-04-04T20:32:37+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-product-qes.jpg"
+title: 'PRODUCT｜一連の数値の乗算の積'
+slug: 'product-spread'
+permalink: '/googledocs/function-spread/product-spread/'
+pubDate: '2014-12-29T09:00:33+09:00'
+updatedDate: '2018-04-04T20:32:37+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-product-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "数学｜spread"
-    slug: "math-spread"
+  - name: '数学｜spread'
+    slug: 'math-spread'
 seo:
-  title: "PRODUCT｜指定した数値の積【スプレッドシート,GoogleDocs】"
-  keywords: "PRODUCT,乗算の積,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'PRODUCT｜指定した数値の積【スプレッドシート,GoogleDocs】'
+  keywords: 'PRODUCT,乗算の積,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### PRODUCT(因数1, \[因数2, ...\])
 
--   因数1：積を求める最初の数値または範囲です。
--   \[因数2, ...\]： 因数30：積を求める追加の値です。
+- 因数1：積を求める最初の数値または範囲です。
+- \[因数2, ...\]： 因数30：積を求める追加の値です。
 
 ## 問題
 

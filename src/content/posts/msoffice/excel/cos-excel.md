@@ -1,22 +1,22 @@
 ---
-title: "COS｜ラジアンで指定した角度の余弦値"
-slug: "cos-excel"
-permalink: "/msoffice/function-excel/cos-excel/"
-pubDate: "2015-06-16T09:00:34+09:00"
-updatedDate: "2021-10-17T20:31:10+09:00"
-firstImage: "/images/uploads/excel/excel-cos-qes.jpg"
+title: 'COS｜ラジアンで指定した角度の余弦値'
+slug: 'cos-excel'
+permalink: '/msoffice/function-excel/cos-excel/'
+pubDate: '2015-06-16T09:00:34+09:00'
+updatedDate: '2021-10-17T20:31:10+09:00'
+firstImage: '/images/uploads/excel/excel-cos-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "COS｜ラジアンで指定した角度の余弦値【EXCEL】"
-  keywords: "COS,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'COS｜ラジアンで指定した角度の余弦値【EXCEL】'
+  keywords: 'COS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### COS(数値)
 
--   数値：角度をラジアンで指定します。
+- 数値：角度をラジアンで指定します。
 
 ※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。
 

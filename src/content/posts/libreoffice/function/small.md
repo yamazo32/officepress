@@ -1,22 +1,22 @@
 ---
-title: "SMALL｜指定されたデータの中でN番目に小さい要素"
-slug: "small"
-permalink: "/libreoffice/function/small/"
-pubDate: "2010-12-30T09:00:02+09:00"
-updatedDate: "2021-10-17T18:06:24+09:00"
-firstImage: "/images/uploads/calc/calc-small-qes.jpg"
+title: 'SMALL｜指定されたデータの中でN番目に小さい要素'
+slug: 'small'
+permalink: '/libreoffice/function/small/'
+pubDate: '2010-12-30T09:00:02+09:00'
+updatedDate: '2021-10-17T18:06:24+09:00'
+firstImage: '/images/uploads/calc/calc-small-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "SMALL｜指定されたデータの中でK番目に小さい要素【LibreOffice,OpenOffice】"
-  keywords: "SMALL,データの中でn番目に小さなデータ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SMALL｜指定されたデータの中でK番目に小さい要素【LibreOffice,OpenOffice】'
+  keywords: 'SMALL,データの中でn番目に小さなデータ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### SMALL(データ, ｎ)
 
--   データ：データが入力されているセル範囲。
--   ｎ：小さい方から数えたときの順位。
+- データ：データが入力されているセル範囲。
+- ｎ：小さい方から数えたときの順位。
 
 ## 問題
 

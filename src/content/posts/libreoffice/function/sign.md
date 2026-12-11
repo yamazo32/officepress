@@ -1,23 +1,23 @@
 ---
-title: "SIGN｜正負の符号を調べる"
-slug: "sign"
-permalink: "/libreoffice/function/sign/"
-pubDate: "2010-12-28T09:00:37+09:00"
-updatedDate: "2021-10-17T18:07:19+09:00"
-firstImage: "/images/uploads/calc/calc-sign-qes.jpg"
+title: 'SIGN｜正負の符号を調べる'
+slug: 'sign'
+permalink: '/libreoffice/function/sign/'
+pubDate: '2010-12-28T09:00:37+09:00'
+updatedDate: '2021-10-17T18:07:19+09:00'
+firstImage: '/images/uploads/calc/calc-sign-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "数学｜calc"
-    slug: "math-calc"
+  - name: '数学｜calc'
+    slug: 'math-calc'
 seo:
-  title: "SIGN｜正負の符号を調べる【LibreOffice,OpenOffice】"
-  description: "【カルク関数：sign(数値)】数値の正負の符号を調べたいときはSIGN関数を使います。SIGN関数では、指定した数値が正の数なら「1」、負の数なら「-1」、0なら「0」を返します。"
-  keywords: "SIGN,正負の符号,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'SIGN｜正負の符号を調べる【LibreOffice,OpenOffice】'
+  description: '【カルク関数：sign(数値)】数値の正負の符号を調べたいときはSIGN関数を使います。SIGN関数では、指定した数値が正の数なら「1」、負の数なら「-1」、0なら「0」を返します。'
+  keywords: 'SIGN,正負の符号,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -28,7 +28,7 @@ seo:
 
 #### SIGN(数値)
 
--   数値：正負の符号を調べたい数値
+- 数値：正負の符号を調べたい数値
 
 ## 問題
 

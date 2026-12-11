@@ -1,22 +1,22 @@
 ---
-title: "CONCATENATE｜文字列を結合し1つにまとめる"
-slug: "concatenate"
-permalink: "/libreoffice/function/concatenate/"
-pubDate: "2010-10-13T09:00:14+09:00"
-updatedDate: "2021-10-17T18:51:35+09:00"
-firstImage: "/images/uploads/calc/calc-concatenate-qes.jpg"
+title: 'CONCATENATE｜文字列を結合し1つにまとめる'
+slug: 'concatenate'
+permalink: '/libreoffice/function/concatenate/'
+pubDate: '2010-10-13T09:00:14+09:00'
+updatedDate: '2021-10-17T18:51:35+09:00'
+firstImage: '/images/uploads/calc/calc-concatenate-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "CONCATENATE｜文字列を結合し1つにまとめる【LibreOffice,OpenOffice】"
-  keywords: "CONCATENATE,文字列,結合,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'CONCATENATE｜文字列を結合し1つにまとめる【LibreOffice,OpenOffice】'
+  keywords: 'CONCATENATE,文字列,結合,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### CONCATENATE(“文字列1“; …; “文字列30″)
 
--   文字列1から文字列30：結合する文字列。
+- 文字列1から文字列30：結合する文字列。
 
 ## 問題
 

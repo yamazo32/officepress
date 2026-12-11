@@ -1,21 +1,21 @@
 ---
-title: "印刷をする"
-slug: "basic37"
-permalink: "/libreoffice/calc/basic37/"
-pubDate: "2010-03-09T09:00:50+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
-firstImage: "/images/uploads/calc-guide/basic37-1.jpg"
+title: '印刷をする'
+slug: 'basic37'
+permalink: '/libreoffice/calc/basic37/'
+pubDate: '2010-03-09T09:00:50+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
+firstImage: '/images/uploads/calc-guide/basic37-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "印刷をする,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '印刷をする,calc,libreoffice,カルク,リブレオフィス'
 recommend: true
 ---
 
@@ -30,4 +30,3 @@ recommend: true
 ![basic37-1](/images/uploads/calc-guide/basic37-1.jpg)
 
 <p>※ショートカットキーは、「Ctrl + P」となります。</p>
-

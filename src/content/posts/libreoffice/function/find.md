@@ -1,22 +1,22 @@
 ---
-title: "FIND｜検索文字が何番目にあるか"
-slug: "find"
-permalink: "/libreoffice/function/find/"
-pubDate: "2010-11-03T09:00:10+09:00"
-updatedDate: "2021-10-17T18:34:34+09:00"
-firstImage: "/images/uploads/calc/calc-find-qes.jpg"
+title: 'FIND｜検索文字が何番目にあるか'
+slug: 'find'
+permalink: '/libreoffice/function/find/'
+pubDate: '2010-11-03T09:00:10+09:00'
+updatedDate: '2021-10-17T18:34:34+09:00'
+firstImage: '/images/uploads/calc/calc-find-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "文字列｜calc"
-    slug: "string-calc"
+  - name: '文字列｜calc'
+    slug: 'string-calc'
 seo:
-  title: "FIND｜検索文字が何番目にあるか【LibreOffice,OpenOffice】"
-  keywords: "FIND,検索文字,何番目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'FIND｜検索文字が何番目にあるか【LibreOffice,OpenOffice】'
+  keywords: 'FIND,検索文字,何番目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### FIND(“検索文字列“; “テキスト“; 開始位置)
 
--   検索文字列：検索する文字列。
--   テキスト：検索の対象となる文字列。
--   開始位置：文字列で検索する開始位置。
+- 検索文字列：検索する文字列。
+- テキスト：検索の対象となる文字列。
+- 開始位置：文字列で検索する開始位置。
 
 ## 問題
 

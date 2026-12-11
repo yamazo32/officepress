@@ -1,22 +1,22 @@
 ---
-title: "NOT｜指定した論理値の逆を返します"
-slug: "not"
-permalink: "/libreoffice/function/not/"
-pubDate: "2010-12-07T09:00:54+09:00"
-updatedDate: "2021-10-17T18:19:33+09:00"
-firstImage: "/images/uploads/calc/calc-not-qes.jpg"
+title: 'NOT｜指定した論理値の逆を返します'
+slug: 'not'
+permalink: '/libreoffice/function/not/'
+pubDate: '2010-12-07T09:00:54+09:00'
+updatedDate: '2021-10-17T18:19:33+09:00'
+firstImage: '/images/uploads/calc/calc-not-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "論理｜Calc"
-    slug: "logic-calc"
+  - name: '論理｜Calc'
+    slug: 'logic-calc'
 seo:
-  title: "NOT｜指定した論理値の逆を返します【LibreOffice,OpenOffice】"
-  keywords: "NOT,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'NOT｜指定した論理値の逆を返します【LibreOffice,OpenOffice】'
+  keywords: 'NOT,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### NOT(論理値)
 
--   論理値：論理値あるいは結果がTRUEまたはFALSEになる論理式。
+- 論理値：論理値あるいは結果がTRUEまたはFALSEになる論理式。
 
 ## 問題
 

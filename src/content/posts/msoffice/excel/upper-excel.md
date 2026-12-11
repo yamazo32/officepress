@@ -1,22 +1,22 @@
 ---
-title: "UPPER｜英字を大文字に変換"
-slug: "upper-excel"
-permalink: "/msoffice/function-excel/upper-excel/"
-pubDate: "2015-09-14T09:00:55+09:00"
-updatedDate: "2021-10-17T19:28:46+09:00"
-firstImage: "/images/uploads/excel/excel-upper-qes.jpg"
+title: 'UPPER｜英字を大文字に変換'
+slug: 'upper-excel'
+permalink: '/msoffice/function-excel/upper-excel/'
+pubDate: '2015-09-14T09:00:55+09:00'
+updatedDate: '2021-10-17T19:28:46+09:00'
+firstImage: '/images/uploads/excel/excel-upper-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "UPPER｜英字を大文字に変換 【Excel】"
-  keywords: "UPPER,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'UPPER｜英字を大文字に変換 【Excel】'
+  keywords: 'UPPER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### UPPER(文字列)
 
--   文字列：大文字に変換する文字列を指定します。
+- 文字列：大文字に変換する文字列を指定します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "YEAR｜指定された日付に対応する「年」"
-slug: "year-excel"
-permalink: "/msoffice/function-excel/year-excel/"
-pubDate: "2015-09-20T09:00:23+09:00"
-updatedDate: "2021-10-17T19:25:49+09:00"
-firstImage: "/images/uploads/excel/excel-year-qes.jpg"
+title: 'YEAR｜指定された日付に対応する「年」'
+slug: 'year-excel'
+permalink: '/msoffice/function-excel/year-excel/'
+pubDate: '2015-09-20T09:00:23+09:00'
+updatedDate: '2021-10-17T19:25:49+09:00'
+firstImage: '/images/uploads/excel/excel-year-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "YEAR｜指定された日付に対応する「年」 【Excel】"
-  keywords: "YEAR,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'YEAR｜指定された日付に対応する「年」 【Excel】'
+  keywords: 'YEAR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### YEAR(シリアル値)
 
--   シリアル値：検索する年の日付を指定します。
+- シリアル値：検索する年の日付を指定します。
 
 ## 問題
 

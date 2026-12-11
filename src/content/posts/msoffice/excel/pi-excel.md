@@ -1,22 +1,22 @@
 ---
-title: "PI()｜円周率の値を返す"
-slug: "pi-excel"
-permalink: "/msoffice/function-excel/pi-excel/"
-pubDate: "2015-08-13T09:00:28+09:00"
-updatedDate: "2021-10-17T19:47:36+09:00"
-firstImage: "/images/uploads/excel/excel-pi-qes.jpg"
+title: 'PI()｜円周率の値を返す'
+slug: 'pi-excel'
+permalink: '/msoffice/function-excel/pi-excel/'
+pubDate: '2015-08-13T09:00:28+09:00'
+updatedDate: '2021-10-17T19:47:36+09:00'
+firstImage: '/images/uploads/excel/excel-pi-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "PI（）｜円周率の値を返す【Excel】"
-  keywords: "PI,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'PI（）｜円周率の値を返す【Excel】'
+  keywords: 'PI,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### PI()
 
--   引数は必要ない
+- 引数は必要ない
 
 ## 問題
 

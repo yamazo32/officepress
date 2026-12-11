@@ -1,22 +1,22 @@
 ---
-title: "AVERAGEA｜空白セル以外の値の平均値"
-slug: "averagea"
-permalink: "/libreoffice/function/averagea/"
-pubDate: "2010-10-06T08:00:15+09:00"
-updatedDate: "2021-10-17T18:55:28+09:00"
-firstImage: "/images/uploads/calc/calc-averagea-qes.jpg"
+title: 'AVERAGEA｜空白セル以外の値の平均値'
+slug: 'averagea'
+permalink: '/libreoffice/function/averagea/'
+pubDate: '2010-10-06T08:00:15+09:00'
+updatedDate: '2021-10-17T18:55:28+09:00'
+firstImage: '/images/uploads/calc/calc-averagea-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "統計｜calc"
-    slug: "statistics-calc"
+  - name: '統計｜calc'
+    slug: 'statistics-calc'
 seo:
-  title: "AVERAGEA｜空白セル以外の平均値【LibreOffice,OpenOffice】"
-  keywords: "AVERAGEA,平均値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'AVERAGEA｜空白セル以外の平均値【LibreOffice,OpenOffice】'
+  keywords: 'AVERAGEA,平均値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### AVERAGEA(値1; 値2; … 値30)
 
--   数値1から数値30：算術平均値を求める30個までの引数。
+- 数値1から数値30：算術平均値を求める30個までの引数。
 
 ## 問題
 

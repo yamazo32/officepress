@@ -1,22 +1,22 @@
 ---
-title: "LOWER｜英字を小文字に変換"
-slug: "lower-spread"
-permalink: "/googledocs/function-spread/lower-spread/"
-pubDate: "2014-12-11T09:00:30+09:00"
-updatedDate: "2018-04-02T19:59:50+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-lower-qes.jpg"
+title: 'LOWER｜英字を小文字に変換'
+slug: 'lower-spread'
+permalink: '/googledocs/function-spread/lower-spread/'
+pubDate: '2014-12-11T09:00:30+09:00'
+updatedDate: '2018-04-02T19:59:50+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-lower-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "LOWER｜指定した文字列を小文字に変換します【スプレッドシート,GoogleDocs】"
-  keywords: "LOWER,小文字に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'LOWER｜指定した文字列を小文字に変換します【スプレッドシート,GoogleDocs】'
+  keywords: 'LOWER,小文字に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### LOWER(テキスト)
 
--   テキスト：小文字に変換する文字列です。
+- テキスト：小文字に変換する文字列です。
 
 ## 問題
 

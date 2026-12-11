@@ -1,22 +1,22 @@
 ---
-title: "INDIRECT｜文字列で指定したセル参照"
-slug: "indirect-excel"
-permalink: "/msoffice/function-excel/indirect-excel/"
-pubDate: "2015-07-13T09:00:59+09:00"
-updatedDate: "2021-10-17T20:05:33+09:00"
-firstImage: "/images/uploads/excel/excel-indirect-qes.jpg"
+title: 'INDIRECT｜文字列で指定したセル参照'
+slug: 'indirect-excel'
+permalink: '/msoffice/function-excel/indirect-excel/'
+pubDate: '2015-07-13T09:00:59+09:00'
+updatedDate: '2021-10-17T20:05:33+09:00'
+firstImage: '/images/uploads/excel/excel-indirect-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "INDIRECT｜文字列で指定したセル参照【EXCEL】"
-  keywords: "INDIRECT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'INDIRECT｜文字列で指定したセル参照【EXCEL】'
+  keywords: 'INDIRECT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### INDIRECT(参照文字列, \[参照形式\])
 
--   参照文字列：A1 形式、R1C1 形式の参照、参照として定義されている名前が入力されているセルへの参照、または文字列としてのセルへの参照を指定します。
--   \[参照形式\]：参照文字列で指定されたセルに含まれるセル参照の種類を、論理値で指定します。
+- 参照文字列：A1 形式、R1C1 形式の参照、参照として定義されている名前が入力されているセルへの参照、または文字列としてのセルへの参照を指定します。
+- \[参照形式\]：参照文字列で指定されたセルに含まれるセル参照の種類を、論理値で指定します。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "SIN｜ラジアンで指定した角度の正弦値"
-slug: "sin-excel"
-permalink: "/msoffice/function-excel/sin-excel/"
-pubDate: "2015-08-31T09:00:47+09:00"
-updatedDate: "2021-10-17T19:37:48+09:00"
-firstImage: "/images/uploads/excel/excel-sin-qes.jpg"
+title: 'SIN｜ラジアンで指定した角度の正弦値'
+slug: 'sin-excel'
+permalink: '/msoffice/function-excel/sin-excel/'
+pubDate: '2015-08-31T09:00:47+09:00'
+updatedDate: '2021-10-17T19:37:48+09:00'
+firstImage: '/images/uploads/excel/excel-sin-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "SIN｜ラジアンで指定した角度の正弦値【Excel】"
-  keywords: "SIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SIN｜ラジアンで指定した角度の正弦値【Excel】'
+  keywords: 'SIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### SIN(数値)
 
--   数値：角度をラジアンで指定します。
+- 数値：角度をラジアンで指定します。
 
 <span style="color: #dc3545;">※角度が度で表されている場合は、角度に PI()/180 を掛けるか、または RADIANS 関数を使用して角度をラジアンに変換します。</span>
 

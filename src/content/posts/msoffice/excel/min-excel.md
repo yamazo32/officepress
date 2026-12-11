@@ -1,22 +1,22 @@
 ---
-title: "MIN｜データ範囲における数値の最小値"
-slug: "min-excel"
-permalink: "/msoffice/function-excel/min-excel/"
-pubDate: "2015-08-03T09:00:21+09:00"
-updatedDate: "2021-10-17T19:53:58+09:00"
-firstImage: "/images/uploads/excel/excel-min-qes.jpg"
+title: 'MIN｜データ範囲における数値の最小値'
+slug: 'min-excel'
+permalink: '/msoffice/function-excel/min-excel/'
+pubDate: '2015-08-03T09:00:21+09:00'
+updatedDate: '2021-10-17T19:53:58+09:00'
+firstImage: '/images/uploads/excel/excel-min-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "統計｜excel"
-    slug: "statistics-excel"
+  - name: '統計｜excel'
+    slug: 'statistics-excel'
 seo:
-  title: "MIN｜データ範囲における数値の最小値【Excel】"
-  keywords: "MIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'MIN｜データ範囲における数値の最小値【Excel】'
+  keywords: 'MIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### MIN(数値 1, \[数値 2\], ...)
 
--   値1：最大値を見つける対象となる最初の値または範囲です。
--   \[値2\], ...：最大値を見つける対象となる追加の値または範囲です。最大255個まで指定できます。
+- 値1：最大値を見つける対象となる最初の値または範囲です。
+- \[値2\], ...：最大値を見つける対象となる追加の値または範囲です。最大255個まで指定できます。
 
 ## 問題
 

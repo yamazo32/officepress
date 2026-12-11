@@ -1,35 +1,35 @@
-import fs from "node:fs/promises";
-import os from "node:os";
-import path from "node:path";
-import { BetaAnalyticsDataClient } from "@google-analytics/data";
-import { GoogleAuth } from "google-auth-library";
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { BetaAnalyticsDataClient } from '@google-analytics/data';
+import { GoogleAuth } from 'google-auth-library';
 
-const PROPERTY_ID = "397082497";
+const PROPERTY_ID = '397082497';
 const KEY_FILE = path.join(
   os.homedir(),
-  ".secrets/officepress-ga4-reader",
-  "officepress-ga4-ranking-ad7a4c3a7868.json",
+  '.secrets/officepress-ga4-reader',
+  'officepress-ga4-ranking-ad7a4c3a7868.json',
 );
 const TOP_N = 10;
 
-const CATEGORIES = ["function", "function-excel", "function-spread", "calc"];
+const CATEGORIES = ['function', 'function-excel', 'function-spread', 'calc'];
 
 const PERIOD_CONFIGS = [
-  { key: "weekly", startDate: "7daysAgo" },
-  { key: "monthly", startDate: "30daysAgo" },
-  { key: "annual", startDate: "365daysAgo" },
+  { key: 'weekly', startDate: '7daysAgo' },
+  { key: 'monthly', startDate: '30daysAgo' },
+  { key: 'annual', startDate: '365daysAgo' },
 ];
 
 function isExcludedPath(pagePath) {
-  if (!pagePath || pagePath === "/") return true;
+  if (!pagePath || pagePath === '/') return true;
 
   const segments = pagePath
-    .replace(/^\/+|\/+$/g, "")
-    .split("/")
+    .replace(/^\/+|\/+$/g, '')
+    .split('/')
     .filter(Boolean);
   if (segments.length === 0) return true;
 
-  if (segments[0] === "tag" || segments.includes("page")) return true;
+  if (segments[0] === 'tag' || segments.includes('page')) return true;
   if (segments.length < 2) return true;
 
   const lastSegment = segments.at(-1);
@@ -40,8 +40,8 @@ function isExcludedPath(pagePath) {
 
 function detectCategory(pagePath) {
   const segments = pagePath
-    .replace(/^\/+|\/+$/g, "")
-    .split("/")
+    .replace(/^\/+|\/+$/g, '')
+    .split('/')
     .filter(Boolean);
   for (const cat of CATEGORIES) {
     const idx = segments.indexOf(cat);
@@ -54,15 +54,15 @@ function detectCategory(pagePath) {
 
 function extractSlug(pagePath) {
   const segments = pagePath
-    .replace(/^\/+|\/+$/g, "")
-    .split("/")
+    .replace(/^\/+|\/+$/g, '')
+    .split('/')
     .filter(Boolean);
-  return segments.at(-1) ?? "";
+  return segments.at(-1) ?? '';
 }
 
 const auth = new GoogleAuth({
   keyFilename: KEY_FILE,
-  scopes: ["https://www.googleapis.com/auth/analytics.readonly"],
+  scopes: ['https://www.googleapis.com/auth/analytics.readonly'],
 });
 
 const analyticsDataClient = new BetaAnalyticsDataClient({ auth });
@@ -70,19 +70,17 @@ const analyticsDataClient = new BetaAnalyticsDataClient({ auth });
 async function fetchPeriodRanking(startDate) {
   const [response] = await analyticsDataClient.runReport({
     property: `properties/${PROPERTY_ID}`,
-    dateRanges: [{ startDate, endDate: "today" }],
-    dimensions: [{ name: "pagePath" }],
-    metrics: [{ name: "screenPageViews" }],
+    dateRanges: [{ startDate, endDate: 'today' }],
+    dimensions: [{ name: 'pagePath' }],
+    metrics: [{ name: 'screenPageViews' }],
     limit: 200,
   });
 
   const siteMap = new Map();
-  const categoryMaps = Object.fromEntries(
-    CATEGORIES.map((c) => [c, new Map()]),
-  );
+  const categoryMaps = Object.fromEntries(CATEGORIES.map((c) => [c, new Map()]));
 
   for (const row of response.rows ?? []) {
-    const pagePath = row.dimensionValues?.[0]?.value ?? "";
+    const pagePath = row.dimensionValues?.[0]?.value ?? '';
     const views = Number(row.metricValues?.[0]?.value ?? 0);
 
     if (isExcludedPath(pagePath)) continue;
@@ -107,9 +105,7 @@ async function fetchPeriodRanking(startDate) {
 
   return {
     site: toEntries(siteMap),
-    categories: Object.fromEntries(
-      CATEGORIES.map((cat) => [cat, toEntries(categoryMaps[cat])]),
-    ),
+    categories: Object.fromEntries(CATEGORIES.map((cat) => [cat, toEntries(categoryMaps[cat])])),
   };
 }
 
@@ -123,7 +119,7 @@ async function run() {
     categoryRankingsByPeriod[key] = result.categories;
   }
 
-  const outPath = path.resolve("src/data/rankings.ts");
+  const outPath = path.resolve('src/data/rankings.ts');
   await fs.mkdir(path.dirname(outPath), { recursive: true });
 
   const content = `export type RankingPeriod = "weekly" | "monthly" | "annual";
@@ -144,10 +140,8 @@ export const siteRanking: RankingEntry[] = siteRankingsByPeriod[DEFAULT_RANKING_
 export const categoryRankings: Record<string, RankingEntry[]> = categoryRankingsByPeriod[DEFAULT_RANKING_PERIOD];
 `;
 
-  await fs.writeFile(outPath, content, "utf8");
-  console.log(
-    "Updated src/data/rankings.ts with weekly, monthly, and annual rankings.",
-  );
+  await fs.writeFile(outPath, content, 'utf8');
+  console.log('Updated src/data/rankings.ts with weekly, monthly, and annual rankings.');
 }
 
 run().catch((err) => {

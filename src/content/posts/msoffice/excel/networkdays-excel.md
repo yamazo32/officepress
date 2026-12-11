@@ -1,22 +1,22 @@
 ---
-title: "NETWORKDAYS｜指定された2つの日付から営業日数を求める"
-slug: "networkdays-excel"
-permalink: "/msoffice/function-excel/networkdays-excel/"
-pubDate: "2015-08-07T09:00:41+09:00"
-updatedDate: "2021-10-17T19:50:46+09:00"
-firstImage: "/images/uploads/excel/excel-networkdays-qes.jpg"
+title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める'
+slug: 'networkdays-excel'
+permalink: '/msoffice/function-excel/networkdays-excel/'
+pubDate: '2015-08-07T09:00:41+09:00'
+updatedDate: '2021-10-17T19:50:46+09:00'
+firstImage: '/images/uploads/excel/excel-networkdays-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "NETWORKDAYS｜指定された2つの日付から営業日数を求める【Excel】"
-  keywords: "NETWORKDAYS,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める【Excel】'
+  keywords: 'NETWORKDAYS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### NETWORKDAYS(開始日, 終了日, \[祭日\])
 
--   開始日：対象期間の最終日を表す日付を指定します。
--   終了日：対象期間の最終日を表す日付を指定します。
--   \[祭日\]：国民の祝日や夏期休暇など、稼動日数の計算から除外する日付の任意の範囲を指定します。日付を含む一連のセルか、日付を示すシリアル値の配列定数を指定できます。
+- 開始日：対象期間の最終日を表す日付を指定します。
+- 終了日：対象期間の最終日を表す日付を指定します。
+- \[祭日\]：国民の祝日や夏期休暇など、稼動日数の計算から除外する日付の任意の範囲を指定します。日付を含む一連のセルか、日付を示すシリアル値の配列定数を指定できます。
 
 ## 問題
 

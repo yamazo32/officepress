@@ -1,22 +1,22 @@
 ---
-title: "CLEAN｜印刷できない文字を削除"
-slug: "clean-spread"
-permalink: "/googledocs/function-spread/clean-spread/"
-pubDate: "2014-10-28T09:00:16+09:00"
-updatedDate: "2018-04-02T17:51:51+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-clean-qes.jpg"
+title: 'CLEAN｜印刷できない文字を削除'
+slug: 'clean-spread'
+permalink: '/googledocs/function-spread/clean-spread/'
+pubDate: '2014-10-28T09:00:16+09:00'
+updatedDate: '2018-04-02T17:51:51+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-clean-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "テキスト｜spread"
-    slug: "text-spread"
+  - name: 'テキスト｜spread'
+    slug: 'text-spread'
 seo:
-  title: "CLEAN｜テキストの一部から印刷不可能な文字を削除します【スプレッドシート,GoogleDocs】"
-  keywords: "CLEAN,印刷不可能,削除,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'CLEAN｜テキストの一部から印刷不可能な文字を削除します【スプレッドシート,GoogleDocs】'
+  keywords: 'CLEAN,印刷不可能,削除,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### CLEAN(テキスト)
 
--   テキスト：印刷不可能な文字を削除するテキストです。
+- テキスト：印刷不可能な文字を削除するテキストです。
 
 印刷不可能な ASCII 文字のみを削除します。 ASCII に含まれない印刷不可能な Unicode 文字は削除されません。
 

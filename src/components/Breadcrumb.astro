@@ -24,8 +24,7 @@ const {
   showBreadcrumb = true,
 } = Astro.props;
 
-const hasBreadcrumb =
-  showBreadcrumb && Boolean(parentCategory || childCategory || currentTitle);
+const hasBreadcrumb = showBreadcrumb && Boolean(parentCategory || childCategory || currentTitle);
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
@@ -38,15 +37,9 @@ const stripSlashes = (value: string) => {
   return result;
 };
 
-const parentSlug = parentCategory?.slug
-  ? stripSlashes(parentCategory.slug)
-  : undefined;
-const childSlug = childCategory?.slug
-  ? stripSlashes(childCategory.slug)
-  : undefined;
-const childHref = childSlug
-  ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug}/`
-  : undefined;
+const parentSlug = parentCategory?.slug ? stripSlashes(parentCategory.slug) : undefined;
+const childSlug = childCategory?.slug ? stripSlashes(childCategory.slug) : undefined;
+const childHref = childSlug ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug}/` : undefined;
 ---
 
 {hasBreadcrumb && (

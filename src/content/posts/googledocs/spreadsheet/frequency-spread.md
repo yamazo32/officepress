@@ -1,22 +1,22 @@
 ---
-title: "FREQUENCY｜配列の度数分布"
-slug: "frequency-spread"
-permalink: "/googledocs/function-spread/frequency-spread/"
-pubDate: "2014-11-22T09:00:15+09:00"
-updatedDate: "2018-04-02T18:37:08+09:00"
-firstImage: "/images/uploads/spreadsheet/spread-frequency-qes.jpg"
+title: 'FREQUENCY｜配列の度数分布'
+slug: 'frequency-spread'
+permalink: '/googledocs/function-spread/frequency-spread/'
+pubDate: '2014-11-22T09:00:15+09:00'
+updatedDate: '2018-04-02T18:37:08+09:00'
+firstImage: '/images/uploads/spreadsheet/spread-frequency-qes.jpg'
 parentCategory:
-  name: "GoogleDocs"
-  slug: "googledocs"
+  name: 'GoogleDocs'
+  slug: 'googledocs'
 childCategory:
-  name: "スプレッドシート関数"
-  slug: "function-spread"
+  name: 'スプレッドシート関数'
+  slug: 'function-spread'
 tags:
-  - name: "配列｜spread"
-    slug: "arrangement-spread"
+  - name: '配列｜spread'
+    slug: 'arrangement-spread'
 seo:
-  title: "FREQUENCY｜配列の度数分布【スプレッドシート,GoogleDocs】"
-  keywords: "FREQUENCY,配列の度数分布,spreadsheet,googledocs,スプレッドシート,グーグルドック"
+  title: 'FREQUENCY｜配列の度数分布【スプレッドシート,GoogleDocs】'
+  keywords: 'FREQUENCY,配列の度数分布,spreadsheet,googledocs,スプレッドシート,グーグルドック'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### FREQUENCY(データ, クラス)
 
--   データ：カウントする値を含む配列または範囲です。
--   クラス：クラスのセットを含む配列または範囲です。
+- データ：カウントする値を含む配列または範囲です。
+- クラス：クラスのセットを含む配列または範囲です。
 
 ## 問題
 

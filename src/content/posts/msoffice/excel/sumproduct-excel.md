@@ -1,22 +1,22 @@
 ---
-title: "SUMPRODUCT｜2つの配列の要素の積の合計"
-slug: "sumproduct-excel"
-permalink: "/msoffice/function-excel/sumproduct-excel/"
-pubDate: "2015-09-05T09:00:42+09:00"
-updatedDate: "2021-10-17T19:33:04+09:00"
-firstImage: "/images/uploads/excel/excel-sumproduct-qes.jpg"
+title: 'SUMPRODUCT｜2つの配列の要素の積の合計'
+slug: 'sumproduct-excel'
+permalink: '/msoffice/function-excel/sumproduct-excel/'
+pubDate: '2015-09-05T09:00:42+09:00'
+updatedDate: '2021-10-17T19:33:04+09:00'
+firstImage: '/images/uploads/excel/excel-sumproduct-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "数学・三角｜excel"
-    slug: "math-excel"
+  - name: '数学・三角｜excel'
+    slug: 'math-excel'
 seo:
-  title: "SUMPRODUCT｜2つの配列の要素の積の合計【EXCEL】"
-  keywords: "SUMPRODUCT,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'SUMPRODUCT｜2つの配列の要素の積の合計【EXCEL】'
+  keywords: 'SUMPRODUCT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: 2
 ---
 
@@ -26,8 +26,8 @@ recommend: 2
 
 #### SUMPRODUCT(配列1, \[配列2\], ...)
 
--   配列1：計算の対象となる要素を含む最初の配列引数を指定します。
--   \[配列2\]：計算の対象となる要素を含む配列引数を指定します。引数は 2 ～ 255 個まで指定できます。省略可。
+- 配列1：計算の対象となる要素を含む最初の配列引数を指定します。
+- \[配列2\]：計算の対象となる要素を含む配列引数を指定します。引数は 2 ～ 255 個まで指定できます。省略可。
 
 ## 問題
 

@@ -1,22 +1,22 @@
 ---
-title: "ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得"
-slug: "address-excel"
-permalink: "/msoffice/function-excel/address-excel/"
-pubDate: "2015-06-04T09:00:23+09:00"
-updatedDate: "2021-10-17T20:36:48+09:00"
-firstImage: "/images/uploads/excel/excel-address-qes.jpg"
+title: 'ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得'
+slug: 'address-excel'
+permalink: '/msoffice/function-excel/address-excel/'
+pubDate: '2015-06-04T09:00:23+09:00'
+updatedDate: '2021-10-17T20:36:48+09:00'
+firstImage: '/images/uploads/excel/excel-address-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "検索・行列｜excel"
-    slug: "procession-excel"
+  - name: '検索・行列｜excel'
+    slug: 'procession-excel'
 seo:
-  title: "ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得【Excel】"
-  keywords: "ADDRESS,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得【Excel】'
+  keywords: 'ADDRESS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,17 +25,17 @@ seo:
 
 #### ADDRESS(行番号, 列番号, \[参照の種類\], \[参照形式\], \[シート名\])
 
--   行番号：セル参照に使用する行番号を指定する数値。
--   列番号：セル参照に使用する列番号を指定する数値。
--   \[参照の種類\]：返される参照の種類を指定する数値。
-    1.  行と列の絶対参照である場合
-    2.  行の絶対参照で列の相対参照である場合
-    3.  行の相対参照で列の絶対参照である場合
-    4.  行と列の相対参照である場合
--   \[参照形式\]：A1 か R1C1 の参照形式を指定する論理値です。
-    -   A1の場合は、「true」（デフォルト）
-    -   R1C1の場合は、「false」
--   \[シート名\]：外部参照として使用するワークシートの名前を指定する文字列値です。
+- 行番号：セル参照に使用する行番号を指定する数値。
+- 列番号：セル参照に使用する列番号を指定する数値。
+- \[参照の種類\]：返される参照の種類を指定する数値。
+  1.  行と列の絶対参照である場合
+  2.  行の絶対参照で列の相対参照である場合
+  3.  行の相対参照で列の絶対参照である場合
+  4.  行と列の相対参照である場合
+- \[参照形式\]：A1 か R1C1 の参照形式を指定する論理値です。
+  - A1の場合は、「true」（デフォルト）
+  - R1C1の場合は、「false」
+- \[シート名\]：外部参照として使用するワークシートの名前を指定する文字列値です。
 
 ※\[引数\]は、引数を省略可。
 

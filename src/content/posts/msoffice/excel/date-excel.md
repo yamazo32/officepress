@@ -1,22 +1,22 @@
 ---
-title: "DATE｜年月日に対応するシリアル値"
-slug: "date-excel"
-permalink: "/msoffice/function-excel/date-excel/"
-pubDate: "2015-06-21T09:00:20+09:00"
-updatedDate: "2021-10-17T20:28:15+09:00"
-firstImage: "/images/uploads/excel/excel-date-qes.jpg"
+title: 'DATE｜年月日に対応するシリアル値'
+slug: 'date-excel'
+permalink: '/msoffice/function-excel/date-excel/'
+pubDate: '2015-06-21T09:00:20+09:00'
+updatedDate: '2021-10-17T20:28:15+09:00'
+firstImage: '/images/uploads/excel/excel-date-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "日付・時刻｜excel"
-    slug: "date-excel"
+  - name: '日付・時刻｜excel'
+    slug: 'date-excel'
 seo:
-  title: "DATE｜年月日に対応するシリアル値【EXCEL】"
-  keywords: "DATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'DATE｜年月日に対応するシリアル値【EXCEL】'
+  keywords: 'DATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,9 +25,9 @@ seo:
 
 #### DATE(年, 月, 日)
 
--   年：年引数には、1 ～ 4 桁で年を指定します。
--   月：月を表す正または負の整数を指定します。
--   日：日を表す正または負の整数を指定します。
+- 年：年引数には、1 ～ 4 桁で年を指定します。
+- 月：月を表す正または負の整数を指定します。
+- 日：日を表す正または負の整数を指定します。
 
 ## 問題
 

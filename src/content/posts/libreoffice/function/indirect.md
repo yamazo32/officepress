@@ -1,22 +1,22 @@
 ---
-title: "INDIRECT｜文字列で指定したセル参照"
-slug: "indirect"
-permalink: "/libreoffice/function/indirect/"
-pubDate: "2010-11-10T09:00:17+09:00"
-updatedDate: "2021-10-17T18:31:45+09:00"
-firstImage: "/images/uploads/calc/calc-indirect-qes.jpg"
+title: 'INDIRECT｜文字列で指定したセル参照'
+slug: 'indirect'
+permalink: '/libreoffice/function/indirect/'
+pubDate: '2010-11-10T09:00:17+09:00'
+updatedDate: '2021-10-17T18:31:45+09:00'
+firstImage: '/images/uploads/calc/calc-indirect-qes.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク関数"
-  slug: "function"
+  name: 'カルク関数'
+  slug: 'function'
 tags:
-  - name: "表｜calc"
-    slug: "table-calc"
+  - name: '表｜calc'
+    slug: 'table-calc'
 seo:
-  title: "INDIRECT｜他のセルの参照文字列を介し間接的にセルを指定【LibreOffice,OpenOffice】"
-  keywords: "INDIRECT,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス"
+  title: 'INDIRECT｜他のセルの参照文字列を介し間接的にセルを指定【LibreOffice,OpenOffice】'
+  keywords: 'INDIRECT,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
 ---
 
 ## 構文
@@ -25,8 +25,8 @@ seo:
 
 #### INDIRECT(参照; A1)
 
--   参照：セル参照が文字列で入力されている文字を”A1″の形式で指定。
--   A1：参照スタイルが0またはFALSEの場合、R1C1スタイル。 他の値または省略の場合、A1スタイル。
+- 参照：セル参照が文字列で入力されている文字を”A1″の形式で指定。
+- A1：参照スタイルが0またはFALSEの場合、R1C1スタイル。 他の値または省略の場合、A1スタイル。
 
 ## 問題
 

@@ -1,21 +1,21 @@
 ---
-title: "単独セルの移動"
-slug: "basic39"
-permalink: "/libreoffice/calc/basic39/"
-pubDate: "2010-03-11T09:00:20+09:00"
-updatedDate: "2017-03-11T23:24:21+09:00"
-firstImage: "/images/uploads/calc-guide/basic39-1.jpg"
+title: '単独セルの移動'
+slug: 'basic39'
+permalink: '/libreoffice/calc/basic39/'
+pubDate: '2010-03-11T09:00:20+09:00'
+updatedDate: '2017-03-11T23:24:21+09:00'
+firstImage: '/images/uploads/calc-guide/basic39-1.jpg'
 parentCategory:
-  name: "LibreOffice"
-  slug: "libreoffice"
+  name: 'LibreOffice'
+  slug: 'libreoffice'
 childCategory:
-  name: "カルク（calc）"
-  slug: "calc"
+  name: 'カルク（calc）'
+  slug: 'calc'
 tags:
-  - name: "基本｜calc"
-    slug: "basic-calc"
+  - name: '基本｜calc'
+    slug: 'basic-calc'
 seo:
-  keywords: "単独セルの移動,calc,libreoffice,カルク,リブレオフィス"
+  keywords: '単独セルの移動,calc,libreoffice,カルク,リブレオフィス'
 ---
 
 <p>Calcを使い始めて最初にぶつかった小さな壁。慣れるまでちょっと面倒</p>

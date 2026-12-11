@@ -1,22 +1,22 @@
 ---
-title: "JIS｜半角の文字列を全角の文字に変換"
-slug: "jis-excel"
-permalink: "/msoffice/function-excel/jis-excel/"
-pubDate: "2015-07-21T09:00:25+09:00"
-updatedDate: "2021-10-17T20:00:13+09:00"
-firstImage: "/images/uploads/excel/excel-jis-qes.jpg"
+title: 'JIS｜半角の文字列を全角の文字に変換'
+slug: 'jis-excel'
+permalink: '/msoffice/function-excel/jis-excel/'
+pubDate: '2015-07-21T09:00:25+09:00'
+updatedDate: '2021-10-17T20:00:13+09:00'
+firstImage: '/images/uploads/excel/excel-jis-qes.jpg'
 parentCategory:
-  name: "MicrosoftOffice"
-  slug: "msoffice"
+  name: 'MicrosoftOffice'
+  slug: 'msoffice'
 childCategory:
-  name: "エクセル関数"
-  slug: "function-excel"
+  name: 'エクセル関数'
+  slug: 'function-excel'
 tags:
-  - name: "文字列操作｜excel"
-    slug: "string-excel"
+  - name: '文字列操作｜excel'
+    slug: 'string-excel'
 seo:
-  title: "JIS｜半角の文字列を全角の文字に変換【EXCEL】"
-  keywords: "JIS,excel,microsoftoffice,エクセル,マイクロソフトオフィス"
+  title: 'JIS｜半角の文字列を全角の文字に変換【EXCEL】'
+  keywords: 'JIS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 ---
 
 ## 構文
@@ -25,7 +25,7 @@ seo:
 
 #### JIS(文字列)
 
--   文字列：変換するテキスト
+- 文字列：変換するテキスト
 
 ## 問題
 
