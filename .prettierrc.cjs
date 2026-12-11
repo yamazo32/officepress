@@ -1,9 +1,11 @@
 module.exports = {
   // Astro用プラグイン
-  plugins: ["prettier-plugin-astro"],
+  plugins: ['prettier-plugin-astro'],
 
   // JavaScriptの文字列はシングルクォーテーション
   singleQuote: true,
+  jsxSingleQuote: false,
+  semi: true,
 
   // インデントはスペース2つ
   tabWidth: 2,
@@ -12,7 +14,10 @@ module.exports = {
   useTabs: false,
 
   // 改行コードはLF
-  endOfLine: "lf",
+  endOfLine: 'lf',
+
+  // 1行あたりの最大文字数
+  printWidth: 100,
 };
 
 // ----------------------------------------
@@ -46,8 +51,8 @@ module.exports = {
 // 既存ファイルの一括整形
 // ----------------------------------------
 //
-// プロジェクトルートで実行
-//
+// プロジェクトルートでチェック。実行
+// npx prettier --check "src/**/*.{astro,js,ts,jsx,tsx,css,json}"
 // npx prettier --write "src/**/*.{astro,js,ts,jsx,tsx,css,json}"
 //
 // ----------------------------------------
