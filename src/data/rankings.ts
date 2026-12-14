@@ -11,14 +11,18 @@ export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = {
   weekly: [
     {
       slug: 'vlookup-spread',
-      views: 10,
+      views: 11,
+    },
+    {
+      slug: 'vlookup',
+      views: 8,
     },
     {
       slug: 'frequency',
       views: 6,
     },
     {
-      slug: 'basic47',
+      slug: 'technic02',
       views: 4,
     },
     {
@@ -26,34 +30,34 @@ export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = {
       views: 3,
     },
     {
-      slug: 'and-excel',
-      views: 3,
-    },
-    {
-      slug: 'hour-excel',
-      views: 3,
-    },
-    {
-      slug: 'count-spread',
-      views: 2,
-    },
-    {
-      slug: 'quotient-spread',
-      views: 2,
-    },
-    {
-      slug: 'basic02',
-      views: 2,
-    },
-    {
       slug: 'basic04',
-      views: 2,
+      views: 3,
+    },
+    {
+      slug: 'basic12',
+      views: 3,
+    },
+    {
+      slug: 'basic22',
+      views: 3,
+    },
+    {
+      slug: 'basic39',
+      views: 3,
+    },
+    {
+      slug: 'asc-excel',
+      views: 3,
     },
   ],
   monthly: [
     {
       slug: 'vlookup-spread',
-      views: 10,
+      views: 11,
+    },
+    {
+      slug: 'vlookup',
+      views: 8,
     },
     {
       slug: 'basic47',
@@ -68,6 +72,14 @@ export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = {
       views: 6,
     },
     {
+      slug: 'basic01',
+      views: 5,
+    },
+    {
+      slug: 'technic02',
+      views: 4,
+    },
+    {
       slug: 'and-excel',
       views: 4,
     },
@@ -76,34 +88,22 @@ export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = {
       views: 4,
     },
     {
-      slug: 'year-spread',
-      views: 3,
-    },
-    {
-      slug: 'basic01',
-      views: 3,
-    },
-    {
-      slug: 'hour-excel',
-      views: 3,
-    },
-    {
-      slug: 'workday-excel',
+      slug: 'countif-spread',
       views: 3,
     },
   ],
   annual: [
     {
       slug: 'vlookup',
-      views: 499,
+      views: 504,
     },
     {
       slug: 'countif',
-      views: 432,
+      views: 430,
     },
     {
       slug: 'text',
-      views: 349,
+      views: 341,
     },
     {
       slug: 'count-spread',
@@ -111,27 +111,27 @@ export const siteRankingsByPeriod: Record<RankingPeriod, RankingEntry[]> = {
     },
     {
       slug: 'indirect',
-      views: 289,
+      views: 284,
     },
     {
       slug: 'lookup',
-      views: 269,
-    },
-    {
-      slug: 'sumif',
       views: 267,
     },
     {
+      slug: 'sumif',
+      views: 263,
+    },
+    {
       slug: 'basic35',
-      views: 238,
+      views: 236,
     },
     {
       slug: 'weekday',
-      views: 237,
+      views: 236,
     },
     {
       slug: 'counta-spread',
-      views: 232,
+      views: 233,
     },
   ],
 };
@@ -140,8 +140,32 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
   weekly: {
     function: [
       {
+        slug: 'vlookup',
+        views: 8,
+      },
+      {
         slug: 'frequency',
         views: 6,
+      },
+      {
+        slug: 'choose',
+        views: 2,
+      },
+      {
+        slug: 'len',
+        views: 2,
+      },
+      {
+        slug: 'match',
+        views: 2,
+      },
+      {
+        slug: 'sumproduct',
+        views: 2,
+      },
+      {
+        slug: 'time',
+        views: 2,
       },
       {
         slug: 'upper',
@@ -152,37 +176,13 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 1,
       },
       {
-        slug: 'choose',
-        views: 1,
-      },
-      {
-        slug: 'fact',
-        views: 1,
-      },
-      {
-        slug: 'hlookup',
-        views: 1,
-      },
-      {
-        slug: 'indirect',
-        views: 1,
-      },
-      {
-        slug: 'len',
-        views: 1,
-      },
-      {
-        slug: 'match',
-        views: 1,
-      },
-      {
-        slug: 'sumif',
+        slug: 'asc',
         views: 1,
       },
     ],
     'function-excel': [
       {
-        slug: 'and-excel',
+        slug: 'asc-excel',
         views: 3,
       },
       {
@@ -190,11 +190,15 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 3,
       },
       {
-        slug: 'abs-excel',
+        slug: 'and-excel',
         views: 2,
       },
       {
-        slug: 'ceiling-math-excel',
+        slug: 'countif-excel',
+        views: 2,
+      },
+      {
+        slug: 'log10-excel',
         views: 2,
       },
       {
@@ -202,33 +206,49 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 2,
       },
       {
-        slug: 'address-excel',
+        slug: 'weekday-excel',
+        views: 2,
+      },
+      {
+        slug: 'abs-excel',
         views: 1,
       },
       {
-        slug: 'asc-excel',
+        slug: 'address-excel',
         views: 1,
       },
       {
         slug: 'average-excel',
         views: 1,
       },
-      {
-        slug: 'cell-excel',
-        views: 1,
-      },
-      {
-        slug: 'count-excel',
-        views: 1,
-      },
     ],
     'function-spread': [
       {
         slug: 'vlookup-spread',
-        views: 10,
+        views: 11,
+      },
+      {
+        slug: 'and-spread',
+        views: 2,
+      },
+      {
+        slug: 'average-spread',
+        views: 2,
       },
       {
         slug: 'count-spread',
+        views: 2,
+      },
+      {
+        slug: 'countif-spread',
+        views: 2,
+      },
+      {
+        slug: 'dcount-spread',
+        views: 2,
+      },
+      {
+        slug: 'eomonth-spread',
         views: 2,
       },
       {
@@ -236,37 +256,17 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 2,
       },
       {
-        slug: 'and-spread',
-        views: 1,
+        slug: 'right-spread',
+        views: 2,
       },
       {
-        slug: 'clean-spread',
-        views: 1,
-      },
-      {
-        slug: 'concatenate-spread',
-        views: 1,
-      },
-      {
-        slug: 'eomonth-spread',
-        views: 1,
-      },
-      {
-        slug: 'hlookup-spread',
-        views: 1,
-      },
-      {
-        slug: 'iseven-spread',
-        views: 1,
-      },
-      {
-        slug: 'log-spread',
-        views: 1,
+        slug: 'search-spread',
+        views: 2,
       },
     ],
     calc: [
       {
-        slug: 'basic47',
+        slug: 'technic02',
         views: 4,
       },
       {
@@ -274,41 +274,45 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 3,
       },
       {
+        slug: 'basic04',
+        views: 3,
+      },
+      {
+        slug: 'basic12',
+        views: 3,
+      },
+      {
+        slug: 'basic22',
+        views: 3,
+      },
+      {
+        slug: 'basic39',
+        views: 3,
+      },
+      {
         slug: 'basic02',
         views: 2,
       },
       {
-        slug: 'basic04',
+        slug: 'basic05',
         views: 2,
       },
       {
-        slug: 'basic10',
+        slug: 'basic08',
         views: 2,
       },
       {
-        slug: 'basic11',
-        views: 2,
-      },
-      {
-        slug: 'basic12',
-        views: 2,
-      },
-      {
-        slug: 'basic37',
-        views: 2,
-      },
-      {
-        slug: 'basic39',
-        views: 2,
-      },
-      {
-        slug: 'technic01',
+        slug: 'basic09',
         views: 2,
       },
     ],
   },
   monthly: {
     function: [
+      {
+        slug: 'vlookup',
+        views: 8,
+      },
       {
         slug: 'abs',
         views: 6,
@@ -318,35 +322,31 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 6,
       },
       {
+        slug: 'choose',
+        views: 2,
+      },
+      {
+        slug: 'len',
+        views: 2,
+      },
+      {
+        slug: 'match',
+        views: 2,
+      },
+      {
+        slug: 'sumproduct',
+        views: 2,
+      },
+      {
+        slug: 'time',
+        views: 2,
+      },
+      {
         slug: 'upper',
         views: 2,
       },
       {
         slug: 'and',
-        views: 1,
-      },
-      {
-        slug: 'choose',
-        views: 1,
-      },
-      {
-        slug: 'fact',
-        views: 1,
-      },
-      {
-        slug: 'hlookup',
-        views: 1,
-      },
-      {
-        slug: 'indirect',
-        views: 1,
-      },
-      {
-        slug: 'len',
-        views: 1,
-      },
-      {
-        slug: 'match',
         views: 1,
       },
     ],
@@ -358,6 +358,10 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
       {
         slug: 'year-excel',
         views: 4,
+      },
+      {
+        slug: 'asc-excel',
+        views: 3,
       },
       {
         slug: 'hour-excel',
@@ -376,33 +380,49 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 2,
       },
       {
+        slug: 'countif-excel',
+        views: 2,
+      },
+      {
+        slug: 'log10-excel',
+        views: 2,
+      },
+      {
         slug: 'mode-single-excel',
         views: 2,
-      },
-      {
-        slug: 'substitute-excel',
-        views: 2,
-      },
-      {
-        slug: 'address-excel',
-        views: 1,
-      },
-      {
-        slug: 'asc-excel',
-        views: 1,
       },
     ],
     'function-spread': [
       {
         slug: 'vlookup-spread',
-        views: 10,
+        views: 11,
+      },
+      {
+        slug: 'countif-spread',
+        views: 3,
       },
       {
         slug: 'year-spread',
         views: 3,
       },
       {
+        slug: 'and-spread',
+        views: 2,
+      },
+      {
+        slug: 'average-spread',
+        views: 2,
+      },
+      {
         slug: 'count-spread',
+        views: 2,
+      },
+      {
+        slug: 'dcount-spread',
+        views: 2,
+      },
+      {
+        slug: 'eomonth-spread',
         views: 2,
       },
       {
@@ -410,28 +430,8 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 2,
       },
       {
-        slug: 'abs-spread',
-        views: 1,
-      },
-      {
-        slug: 'and-spread',
-        views: 1,
-      },
-      {
-        slug: 'clean-spread',
-        views: 1,
-      },
-      {
-        slug: 'concatenate-spread',
-        views: 1,
-      },
-      {
-        slug: 'countif-spread',
-        views: 1,
-      },
-      {
-        slug: 'eomonth-spread',
-        views: 1,
+        slug: 'right-spread',
+        views: 2,
       },
     ],
     calc: [
@@ -441,6 +441,30 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
       },
       {
         slug: 'basic01',
+        views: 5,
+      },
+      {
+        slug: 'technic02',
+        views: 4,
+      },
+      {
+        slug: 'basic04',
+        views: 3,
+      },
+      {
+        slug: 'basic12',
+        views: 3,
+      },
+      {
+        slug: 'basic22',
+        views: 3,
+      },
+      {
+        slug: 'basic39',
+        views: 3,
+      },
+      {
+        slug: 'technic01',
         views: 3,
       },
       {
@@ -448,31 +472,7 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
         views: 2,
       },
       {
-        slug: 'basic04',
-        views: 2,
-      },
-      {
-        slug: 'basic10',
-        views: 2,
-      },
-      {
-        slug: 'basic11',
-        views: 2,
-      },
-      {
-        slug: 'basic12',
-        views: 2,
-      },
-      {
-        slug: 'basic37',
-        views: 2,
-      },
-      {
-        slug: 'basic39',
-        views: 2,
-      },
-      {
-        slug: 'technic01',
+        slug: 'basic05',
         views: 2,
       },
     ],
@@ -481,49 +481,49 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
     function: [
       {
         slug: 'vlookup',
-        views: 499,
+        views: 504,
       },
       {
         slug: 'countif',
-        views: 432,
+        views: 430,
       },
       {
         slug: 'text',
-        views: 349,
+        views: 341,
       },
       {
         slug: 'indirect',
-        views: 289,
+        views: 284,
       },
       {
         slug: 'lookup',
-        views: 269,
-      },
-      {
-        slug: 'sumif',
         views: 267,
       },
       {
+        slug: 'sumif',
+        views: 263,
+      },
+      {
         slug: 'weekday',
-        views: 237,
+        views: 236,
       },
       {
         slug: 'concatenate',
-        views: 222,
+        views: 219,
       },
       {
         slug: 'if',
-        views: 214,
+        views: 212,
       },
       {
         slug: 'index8',
-        views: 211,
+        views: 210,
       },
     ],
     'function-excel': [
       {
         slug: 'log10-excel',
-        views: 46,
+        views: 47,
       },
       {
         slug: 'index-excel',
@@ -531,26 +531,26 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
       },
       {
         slug: 'log-excel',
-        views: 41,
+        views: 42,
       },
       {
         slug: 'sign-excel',
         views: 34,
       },
       {
-        slug: 'degrees-excel',
-        views: 32,
+        slug: 'countif-excel',
+        views: 31,
       },
       {
         slug: 'weekday-excel',
         views: 31,
       },
       {
-        slug: 'edate-excel',
-        views: 30,
+        slug: 'degrees-excel',
+        views: 29,
       },
       {
-        slug: 'countif-excel',
+        slug: 'edate-excel',
         views: 29,
       },
       {
@@ -565,45 +565,45 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
       },
       {
         slug: 'counta-spread',
-        views: 232,
+        views: 233,
       },
       {
         slug: 'countif-spread',
-        views: 227,
+        views: 229,
       },
       {
         slug: 'and-spread',
-        views: 211,
+        views: 212,
       },
       {
         slug: 'sumif-spread',
-        views: 168,
+        views: 164,
       },
       {
         slug: 'index-spread',
-        views: 155,
+        views: 151,
       },
       {
         slug: 'if-spread',
-        views: 148,
-      },
-      {
-        slug: 'offset-spread',
-        views: 136,
+        views: 147,
       },
       {
         slug: 'countblank-spread',
         views: 134,
       },
       {
-        slug: 'rounddown-spread',
-        views: 116,
+        slug: 'offset-spread',
+        views: 134,
+      },
+      {
+        slug: 'not-spread',
+        views: 115,
       },
     ],
     calc: [
       {
         slug: 'basic35',
-        views: 238,
+        views: 236,
       },
       {
         slug: 'basic23',
@@ -611,19 +611,19 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
       },
       {
         slug: 'basic19',
-        views: 159,
+        views: 152,
       },
       {
         slug: 'basic34',
-        views: 123,
+        views: 119,
       },
       {
         slug: 'technic02',
-        views: 107,
+        views: 108,
       },
       {
         slug: 'basic21',
-        views: 98,
+        views: 97,
       },
       {
         slug: 'basic30',
@@ -631,15 +631,15 @@ export const categoryRankingsByPeriod: Record<RankingPeriod, Record<string, Rank
       },
       {
         slug: 'basic43',
-        views: 80,
+        views: 81,
       },
       {
         slug: 'basic22',
-        views: 74,
+        views: 73,
       },
       {
         slug: 'basic27',
-        views: 74,
+        views: 73,
       },
     ],
   },
