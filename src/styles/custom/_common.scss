@@ -7,16 +7,6 @@
   }
 }
 
-// breadcrumb
-
-// pagination
-.pagination {
-  display: flex;
-  justify-content: center;
-  margin-top: 3rem;
-  margin-bottom: 3rem;
-}
-
 // ========================================
 // content
 // ========================================
@@ -145,6 +135,40 @@
 // ========================================
 // components
 // ========================================
+// breadcrumb
+.breadcrumb {
+  &-bg {
+    background-color: #f7f7f7;
+  }
+}
+
+.breadcrumb-sticky {
+  z-index: 100;
+  background-color: #f7f7f5;
+  transition: background-color 0.2s;
+  position: sticky;
+  top: 0;
+  &.is-sticky .breadcrumb-bg {
+    color: #fff;
+    opacity: 0.9;
+    background-color: #3f3f3d;
+    transition: all 0.2s ease-in-out;
+  }
+  &.is-sticky a {
+    color: #fff;
+  }
+  &.is-sticky a:hover {
+    color: #dc3545;
+  }
+  @at-root .sticky-sentinel {
+    height: 1px;
+    margin-bottom: -1px;
+  }
+  @at-root .breadcrumb-item + .breadcrumb-item::before {
+    color: #ffffff;
+  }
+}
+
 // media
 .media {
   display: flex;
@@ -171,4 +195,12 @@
       width: 120px;
     }
   }
+}
+
+// pagination
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
 }
