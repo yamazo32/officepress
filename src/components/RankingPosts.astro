@@ -85,7 +85,7 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
               {(cat || hasViews) && (
                 <div class="entry-meta">
                   {cat && (
-                    <>
+                    <span class="entry-meta-cat">
                       <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                       {categoryUrl ? (
                         <a href={categoryUrl} rel="category tag">
@@ -94,11 +94,10 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
                       ) : (
                         <span>{cat.name}</span>
                       )}
-                    </>
+                    </span>
                   )}
-                  {cat && hasViews && <br />}
                   {hasViews && (
-                    <span class="views" aria-hidden="true">
+                    <span class="entry-meta-views" aria-hidden="true">
                       {views.toLocaleString()}views
                     </span>
                   )}

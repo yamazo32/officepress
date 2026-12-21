@@ -63,7 +63,7 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
               {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {cat && (
-                  <>
+                  <span class="entry-meta-cat">
                     <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                     {categoryUrl ? (
                       <a href={categoryUrl} rel="category tag">
@@ -73,15 +73,15 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
                       <span>{cat.name}</span>
                     )}
                     <br />
-                  </>
+                  </span>
                 )}
                 {tag && (
-                  <>
+                  <span class="entry-meta-tag">
                     <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
                     <a href={withBase(`/tag/${tag.slug}/`)} rel="tag">
                       {tag.name}
                     </a>
-                  </>
+                  </span>
                 )}
               </div>
             </dd>

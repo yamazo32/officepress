@@ -1,0 +1,72 @@
+#site-bottom {
+  background-color: #efefef;
+  color: #afafaf;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+
+  .manager {
+    margin-bottom: 0.5rem;
+    font-size: rem(12);
+    font-weight: 700;
+  }
+
+  .copyright {
+    font-size: rem(11);
+  }
+}
+
+// pagetop
+.pagetop {
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.25s,
+    visibility 0.25s;
+  position: fixed;
+  bottom: 2rem;
+  right: 1rem;
+
+  @include media-breakpoint-up(lg) {
+    bottom: 6rem;
+  }
+
+  &.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  a {
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    transition:
+      opacity 0.2s ease-in-out,
+      background-color 0.2s ease-in-out;
+    display: flex;
+    &:hover,
+    &:focus {
+      opacity: 0.8;
+    }
+  }
+
+  .go-top {
+    opacity: 0.9;
+    background-color: #3f3f3d;
+    padding-top: 0.3125rem;
+    &:hover {
+      background-color: #ff6823;
+    }
+  }
+
+  .go-home {
+    opacity: 0.9;
+    background-color: #73736f;
+    &:hover {
+      background-color: var(--bs-link-color);
+    }
+  }
+}

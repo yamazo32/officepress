@@ -54,7 +54,7 @@ const getSummary = (rel: RelatedItem): string => {
               {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {rel.category && (
-                  <>
+                  <span class="entry-meta-cat">
                     <i class="fas fa-folder" aria-hidden="true"></i>{' '}
                     {rel.category.href ? (
                       <a href={rel.category.href} rel="category tag">
@@ -64,15 +64,15 @@ const getSummary = (rel: RelatedItem): string => {
                       <span>{rel.category.name}</span>
                     )}
                     <br />
-                  </>
+                  </span>
                 )}
                 {rel.tag && (
-                  <>
+                  <span class="entry-meta-tag">
                     <i class="fas fa-tags" aria-hidden="true"></i>{' '}
                     <a href={rel.tag.href} rel="tag">
                       {rel.tag.name}
                     </a>
-                  </>
+                  </span>
                 )}
               </div>
             </dd>

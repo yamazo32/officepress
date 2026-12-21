@@ -45,17 +45,17 @@ const childHref = childSlug ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug
 {hasBreadcrumb && (
   <div class="breadcrumb-sticky">
     <div class="breadcrumb-bg">
-      <div class="container">
+      <div class="container site-container">
         <nav aria-label="パンくずリスト">
-          <ul class="breadcrumb">
-            <li>
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item">
               <a href={withBase('/')}>
                 <i class="fas fa-home" aria-hidden="true"></i>
               </a>
             </li>
-            {parentCategory && <li>{parentCategory.name}</li>}
+            {parentCategory && <li class="breadcrumb-item">{parentCategory.name}</li>}
             {childCategory && childCategory.slug !== parentCategory?.slug && (
-              <li>
+              <li class="breadcrumb-item">
                 {linkChildCategory && childHref ? (
                   <a href={withBase(childHref)}>{childCategory.name}</a>
                 ) : (
@@ -63,8 +63,8 @@ const childHref = childSlug ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug
                 )}
               </li>
             )}
-            {currentTitle && <li>{currentTitle}</li>}
-          </ul>
+            {currentTitle && <li class="breadcrumb-item">{currentTitle}</li>}
+          </ol>
         </nav>
       </div>
     </div>
