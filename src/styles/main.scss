@@ -77,10 +77,8 @@ $pagination-font-size: rem(12);
 // 7. Custom Styles
 // ========================================
 @import './custom/functions';
-@import './custom/variables';
-@import './custom/layout';
 @import './custom/common';
-// @import './custom/header';
+@import './custom/header';
 @import './custom/footer';
 // @import './custom/side-area';
 @import './custom/article';
