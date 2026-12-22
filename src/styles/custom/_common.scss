@@ -8,6 +8,102 @@
 }
 
 // ========================================
+// catch
+// ========================================
+.catch-bg {
+  background-color: #e9ecef;
+  &.libreoffice {
+    background-color: #00a500;
+  }
+  &.googledocs {
+    background-color: #4285f4;
+  }
+  &.msoffice {
+    background-color: #ea3e23;
+  }
+}
+
+.catch {
+  align-items: center;
+  height: 100px;
+  display: flex;
+  @include media-breakpoint-up(md) {
+    height: 200px;
+  }
+  @include media-breakpoint-up(lg) {
+    height: 300px;
+  }
+
+  &-body {
+    color: #fff;
+    flex: 1;
+  }
+
+  h1 {
+    display: none;
+    @include media-breakpoint-up(md) {
+      text-shadow: 1px 1px 3px #00000080;
+      margin-bottom: 0;
+      font-family:
+        Suez One,
+        serif;
+      font-size: 2.25rem;
+      display: block;
+    }
+    @include media-breakpoint-up(lg) {
+      font-size: 2.5rem;
+    }
+  }
+
+  h2 {
+    display: none;
+    @include media-breakpoint-up(md) {
+      text-shadow: 1px 1px 3px;
+      margin-bottom: 0.5rem;
+      font-family: 'Mplus 1p';
+      font-size: 1.375rem;
+      display: block;
+      span {
+        font-size: 1.125rem;
+      }
+    }
+  }
+
+  h3 {
+    display: none;
+    @include media-breakpoint-up(lg) {
+      margin-bottom: 0.3rem;
+      font-size: 1rem;
+      font-weight: 600;
+      display: block;
+      span {
+        color: #fff100;
+      }
+    }
+  }
+
+  p {
+    display: none;
+    @include media-breakpoint-up(lg) {
+      margin-bottom: 0;
+      font-size: 0.75rem;
+      line-height: 1.4;
+      display: block;
+      span {
+        color: #fff100;
+      }
+    }
+  }
+
+  img {
+    max-width: 100%;
+    @include media-breakpoint-up(lg) {
+      margin-bottom: 2rem;
+    }
+  }
+}
+
+// ========================================
 // content
 // ========================================
 #content-area,
@@ -148,24 +244,26 @@
   transition: background-color 0.2s;
   position: sticky;
   top: 0;
-  &.is-sticky .breadcrumb-bg {
-    color: #fff;
-    opacity: 0.9;
-    background-color: #3f3f3d;
-    transition: all 0.2s ease-in-out;
-  }
-  &.is-sticky a {
-    color: #fff;
-  }
-  &.is-sticky a:hover {
-    color: #dc3545;
+  &.is-sticky {
+    & .breadcrumb-bg {
+      color: #fff;
+      opacity: 0.9;
+      background-color: #3f3f3d;
+      transition: all 0.2s ease-in-out;
+    }
+    & a {
+      color: #fff;
+    }
+    & a:hover {
+      color: #dc3545;
+    }
+    & .breadcrumb-item + .breadcrumb-item::before {
+      color: #ffffff;
+    }
   }
   @at-root .sticky-sentinel {
     height: 1px;
     margin-bottom: -1px;
-  }
-  @at-root .breadcrumb-item + .breadcrumb-item::before {
-    color: #ffffff;
   }
 }
 
