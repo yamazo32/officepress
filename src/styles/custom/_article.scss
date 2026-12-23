@@ -11,6 +11,7 @@
   .entry-meta,
   .entry-date {
     font-size: rem(14);
+
     span + span {
       margin-left: 1rem;
     }
@@ -18,33 +19,38 @@
 
   .entry-content-function {
     h2 {
-      border-left: 5px solid #dc3545;
       padding: 0.625rem 0 0.625rem 1.5625rem;
       margin-block: 3rem 2rem;
       font-weight: normal;
+      border-left: 5px solid #dc3545;
     }
+
     h3 {
       display: inline;
       padding: 0.625rem 0;
-      background: linear-gradient(#0000 30%, #fff98f 40% 75%, #fff 80%);
       font-size: 1.25rem;
       font-weight: 600;
+      background: linear-gradient(#0000 30%, #fff98f 40% 75%, #fff 80%);
     }
+
     h4 {
-      color: #dc3545;
       font-size: 1.5rem;
       font-weight: 600;
+      color: #dc3545;
     }
+
     h4,
     h5,
     h6 {
       margin-block: 2rem 1rem;
     }
+
     img {
       @extend .img-thumbnail;
-      border-radius: 0%;
-      margin-bottom: 0.5rem;
+
       padding: 0.5rem;
+      margin-bottom: 0.5rem;
+      border-radius: 0%;
     }
   }
 }

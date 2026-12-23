@@ -2,9 +2,9 @@
 // footer
 // ========================================
 #site-bottom {
-  background-color: #efefef;
-  color: #afafaf;
   padding-block: 3rem 2rem;
+  color: #afafaf;
+  background-color: #efefef;
 
   .manager {
     margin-bottom: 0.5rem;
@@ -20,12 +20,12 @@
 // pagetop
 .pagetop {
   position: fixed;
-  bottom: 2rem;
   right: 1rem;
+  bottom: 2rem;
   z-index: 2000;
-  opacity: 0;
   visibility: hidden;
   pointer-events: none;
+  opacity: 0;
   transition:
     opacity 0.25s,
     visibility 0.25s;
@@ -35,14 +35,15 @@
   }
 
   &.is-visible {
-    opacity: 1;
     visibility: visible;
     pointer-events: auto;
+    opacity: 1;
   }
+
   a {
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     width: 2.5rem;
     height: 2.5rem;
     color: #fff;
@@ -50,6 +51,7 @@
     transition:
       opacity 0.2s ease-in-out,
       background-color 0.2s ease-in-out;
+
     &:hover,
     &:focus {
       opacity: 0.8;
@@ -58,6 +60,7 @@
 
   .go-top {
     background-color: #3f3f3d;
+
     &:hover {
       background-color: #ff6823;
     }
@@ -65,12 +68,14 @@
 
   .go-home {
     background-color: #73736f;
+
     &:hover {
       background-color: var(--bs-link-color);
     }
   }
-  .fa-house-chimney,
-  .fa-jet-fighter-up {
+
+  .go-top,
+  .go-home {
     font-size: 1.3rem;
   }
 }
