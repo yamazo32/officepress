@@ -41,22 +41,6 @@
   }
 })();
 
-// jQuery(function() {
-//     var pagetop = jQuery('.pagetop');
-//     jQuery(window).scroll(function () {
-//         if (jQuery(window).scrollTop() > 500) {
-//             pagetop.fadeIn();
-//         } else {
-//             pagetop.fadeOut();
-//         }
-//     });
-//     var gotop = jQuery('.go-top');
-//     gotop.click(function () {
-//         jQuery('body, html').animate({ scrollTop: 0 }, 500);
-//         return false;
-//     });
-// });
-
 //
 // ぱんくずが上部に張り付く用
 //

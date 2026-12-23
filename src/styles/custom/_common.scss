@@ -18,56 +18,12 @@ $layout-gap: 30px;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: $layout-gap;
+  padding-block: 1rem;
 
   @include media-breakpoint-up(lg) {
     grid-template-columns: minmax(0, 1fr) $sidebar-width-lg;
     align-items: start;
-  }
-}
-
-#content-area {
-  min-width: 0;
-}
-
-#side-area {
-  min-width: 0;
-
-  @include media-breakpoint-up(lg) {
-    width: $sidebar-width-lg;
-  }
-}
-
-// ========================================
-// content
-// ========================================
-#content-area,
-#side-area {
-  .function-list {
-    padding-top: 0;
-    font-size: rem(15);
-    dt {
-      margin-top: 1rem;
-    }
-    dd {
-      margin-bottom: 0;
-    }
-    a {
-      display: block;
-      @extend .text-truncate;
-    }
-  }
-}
-
-#content-area {
-  // margin-bottom: 0rem;
-}
-
-#site-middle {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-  @include media-breakpoint-up(lg) {
-    padding-top: 3rem;
-    padding-bottom: 2rem;
+    padding-block: 3rem 2rem;
   }
 
   svg {
@@ -75,10 +31,37 @@ $layout-gap: 30px;
   }
 }
 
+#content-area,
+#side-area {
+  min-width: 0;
+
+  .function-list {
+    padding-top: 0;
+    font-size: rem(15);
+
+    dt {
+      margin-top: 1rem;
+    }
+
+    dd {
+      margin-bottom: 0;
+    }
+
+    a {
+      display: block;
+      @extend .text-truncate;
+    }
+  }
+}
+
+// ========================================
+// content
+// ========================================
 .archive-title,
 .page-title {
   font-weight: normal;
   margin-bottom: 1rem;
+
   @include media-breakpoint-up(lg) {
     margin-bottom: 2rem;
   }
@@ -91,9 +74,9 @@ $layout-gap: 30px;
   margin-bottom: 3rem;
 
   dl {
-    padding-top: 1rem;
-    padding-bottom: 1rem;
+    padding-block: 1rem;
     margin-bottom: 0;
+
     &:not(:last-child) {
       border-bottom: 1px solid #dfdfdf;
     }
@@ -106,37 +89,39 @@ $layout-gap: 30px;
   &-title {
     margin-bottom: 1rem;
     font-size: 1rem;
-    // font-weight: 800;
-    &:before {
+
+    &::before {
       content: '';
-      background: linear-gradient(270deg, #cfcfcf 0% 80%, #dc3545 80% 100%);
+      display: block;
       height: 3px;
       margin-bottom: 1rem;
-      display: block;
+      background: linear-gradient(270deg, #cfcfcf 0% 80%, #dc3545 80% 100%);
     }
   }
 
   .entry-date {
-    font-size: rem(13);
     margin-bottom: 0;
+    font-size: rem(13);
 
     #content-area & {
       margin-bottom: 0.5rem;
     }
+  }
 
-    #content-area &-post,
-    #content-area &-updated {
+  #content-area {
+    .entry-date-post,
+    .entry-date-updated {
       display: inline-block;
     }
 
-    #content-area &-updated {
+    .entry-date-updated {
       margin-left: 0.5rem;
     }
   }
 
   .entry-title {
-    font-size: rem(15);
     margin-bottom: 1rem;
+    font-size: rem(15);
   }
 
   .entry-summary {
@@ -156,6 +141,7 @@ $layout-gap: 30px;
     &-tag,
     &-views {
       display: block;
+
       #content-area & {
         display: inline-block;
       }
@@ -168,11 +154,12 @@ $layout-gap: 30px;
     }
 
     &-views {
-      &:after {
-        content: ']';
-      }
-      &:before {
+      &::before {
         content: '[';
+      }
+
+      &::after {
+        content: ']';
       }
     }
   }
@@ -182,7 +169,6 @@ $layout-gap: 30px;
 // catch
 // ========================================
 .catch-bg {
-  background-color: #e9ecef;
   &.libreoffice {
     background-color: #00a500;
   }
@@ -195,32 +181,36 @@ $layout-gap: 30px;
 }
 
 .catch {
+  display: flex;
   align-items: center;
   height: 100px;
-  display: flex;
+
   @include media-breakpoint-up(md) {
     height: 200px;
   }
+
   @include media-breakpoint-up(lg) {
     height: 300px;
   }
 
   &-body {
-    color: #fff;
     flex: 1;
+    color: #fff;
   }
 
   h1 {
     display: none;
+
     @include media-breakpoint-up(md) {
-      text-shadow: 1px 1px 3px #00000080;
+      display: block;
       margin-bottom: 0;
       font-family:
         Suez One,
         serif;
       font-size: 2.25rem;
-      display: block;
+      text-shadow: 1px 1px 3px #00000080;
     }
+
     @include media-breakpoint-up(lg) {
       font-size: 2.5rem;
     }
@@ -228,12 +218,14 @@ $layout-gap: 30px;
 
   h2 {
     display: none;
+
     @include media-breakpoint-up(md) {
-      text-shadow: 1px 1px 3px;
+      display: block;
       margin-bottom: 0.5rem;
       font-family: 'Mplus 1p';
       font-size: 1.375rem;
-      display: block;
+      text-shadow: 1px 1px 3px #00000080;
+
       span {
         font-size: 1.125rem;
       }
@@ -242,32 +234,31 @@ $layout-gap: 30px;
 
   h3 {
     display: none;
+
     @include media-breakpoint-up(lg) {
+      display: block;
       margin-bottom: 0.3rem;
       font-size: 1rem;
       font-weight: 600;
-      display: block;
-      span {
-        color: #fff100;
-      }
+      text-shadow: 1px 1px 3px #00000080;
     }
   }
 
   p {
     display: none;
+
     @include media-breakpoint-up(lg) {
+      display: block;
       margin-bottom: 0;
       font-size: 0.75rem;
       line-height: 1.4;
-      display: block;
-      span {
-        color: #fff100;
-      }
     }
   }
 
   img {
     max-width: 100%;
+    height: auto;
+
     @include media-breakpoint-up(lg) {
       margin-bottom: 2rem;
     }
@@ -279,43 +270,49 @@ $layout-gap: 30px;
 // ========================================
 // breadcrumb
 .breadcrumb {
-  padding-top: 0.1rem;
-  padding-bottom: 0.2rem;
   flex-wrap: nowrap;
+  padding-block: 0.1rem 0.2rem;
+
   &-bg {
     background-color: #f7f7f7;
+    transition: background-color 0.2s ease-in-out;
   }
+
   &-item {
     white-space: nowrap;
+
     &:last-child {
       @extend .text-truncate;
+      min-width: 0;
     }
   }
 }
 
 .breadcrumb-sticky {
-  z-index: 100;
-  background-color: #f7f7f5;
-  transition: background-color 0.2s;
   position: sticky;
   top: 0;
+  z-index: 100;
+
   &.is-sticky {
+    background-color: transparent;
     & .breadcrumb-bg {
       color: #fff;
-      opacity: 0.9;
-      background-color: #3f3f3d;
-      transition: all 0.2s ease-in-out;
+      background-color: rgb(63 63 61 / 80%);
     }
+
     & a {
       color: #fff;
     }
+
     & a:hover {
-      color: #dc3545;
+      color: #ff6823;
     }
+
     & .breadcrumb-item + .breadcrumb-item::before {
       color: #ffffff;
     }
   }
+
   @at-root .sticky-sentinel {
     height: 1px;
     margin-bottom: -1px;
@@ -334,11 +331,10 @@ $layout-gap: 30px;
   }
 
   img {
-    border-radius: 0;
-    flex-shrink: 0; // 指定した幅100pxを維持する
-
+    flex-shrink: 0;
     width: 100px;
     height: auto;
+    border-radius: 0;
   }
 
   #content-area & {
@@ -354,12 +350,28 @@ $layout-gap: 30px;
 .pagination {
   display: flex;
   justify-content: center;
-  margin-top: 3rem;
-  margin-bottom: 3rem;
-  .page-link span {
-    display: none;
-    @include media-breakpoint-up(md) {
-      display: inline-block;
+  margin-block: 3rem;
+
+  .page-link {
+    span {
+      display: none;
+
+      @include media-breakpoint-up(md) {
+        display: inline-block;
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--bs-primary);
+      outline-offset: 2px;
     }
   }
+}
+
+// ========================================
+// others
+// ========================================
+:focus-visible {
+  outline: 2px solid var(--bs-primary);
+  outline-offset: 2px;
 }

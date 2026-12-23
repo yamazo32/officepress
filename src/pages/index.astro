@@ -76,12 +76,11 @@ const getSummary = (post: (typeof posts)[number]): string => {
           <dd class="media-body">
             <p class="entry-date">
               <span class="entry-date-post">
-                <i class="far fa-calendar-alt" aria-hidden="true"></i>{' '}
-                {formatDate(post.data.pubDate)}
+                <i class="fa-regular fa-calendar-days"></i> {formatDate(post.data.pubDate)}
               </span>
               {post.data.updatedDate && (
                 <span class="entry-date-updated">
-                  &nbsp;<i class="fas fa-sync-alt" aria-hidden="true"></i>{' '}
+                  &nbsp;<i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>{' '}
                   {formatDate(post.data.updatedDate)}
                 </span>
               )}
@@ -93,7 +92,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
             <div class="entry-meta">
               {childCat && catHref && (
                 <span class="entry-meta-cat">
-                  <i class="fas fa-folder" aria-hidden="true"></i>{' '}
+                  <i class="fa-solid fa-folder" aria-hidden="true"></i>{' '}
                   <a href={withBase(catHref)} rel="category tag">
                     {childCat.name}
                   </a>
@@ -101,7 +100,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
               )}
               {tag && (
                 <span class="entry-meta-tag">
-                  &nbsp;<i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+                  &nbsp;<i class="fa-solid fa-tags" aria-hidden="true"></i>&nbsp;
                   <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
                     {tag.name}
                   </a>

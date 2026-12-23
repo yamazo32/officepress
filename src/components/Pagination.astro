@@ -104,35 +104,3 @@ const items = buildItems();
     </ul>
   </nav>
 )}
-
-<!-- {totalPages > 1 && (
-  <div class="pagination">
-    {currentPage > 1 && (
-      <a class="prev page-numbers" href={withBase(getPageUrl(currentPage - 1))}>
-        &laquo; 前へ
-      </a>
-    )}
-
-    {items.map((item) =>
-      item.type === 'dots' ? (
-        <span class="page-numbers dots">&hellip;</span>
-      ) : item.page === currentPage ? (
-        <span aria-current="page" class="page-numbers current">
-          <span class="visually-hidden">Page </span>
-          {item.page}
-        </span>
-      ) : (
-        <a class="page-numbers" href={withBase(getPageUrl(item.page))}>
-          <span class="visually-hidden">Page </span>
-          {item.page}
-        </a>
-      ),
-    )}
-
-    {currentPage < totalPages && (
-      <a class="next page-numbers" href={withBase(getPageUrl(currentPage + 1))}>
-        次へ &raquo;
-      </a>
-    )}
-  </div>
-)} -->

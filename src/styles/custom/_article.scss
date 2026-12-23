@@ -8,44 +8,37 @@
     font-weight: normal;
   }
 
+  .entry-meta,
   .entry-date {
     font-size: rem(14);
     span + span {
       margin-left: 1rem;
     }
   }
-  .entry-meta {
-    font-size: rem(14);
-    span + span {
-      margin-left: 1rem;
-    }
-  }
+
   .entry-content-function {
     h2 {
       border-left: 5px solid #dc3545;
-      margin-top: 3rem;
-      margin-bottom: 2rem;
       padding: 0.625rem 0 0.625rem 1.5625rem;
+      margin-block: 3rem 2rem;
       font-weight: normal;
     }
     h3 {
-      background: linear-gradient(#0000 30%, #fff98f 40% 75%, #fff 80%);
+      display: inline;
       padding: 0.625rem 0;
+      background: linear-gradient(#0000 30%, #fff98f 40% 75%, #fff 80%);
       font-size: 1.25rem;
       font-weight: 600;
-      display: inline;
     }
     h4 {
       color: #dc3545;
       font-size: 1.5rem;
       font-weight: 600;
     }
-    h3,
     h4,
     h5,
     h6 {
-      margin-top: 2rem;
-      margin-bottom: 1rem;
+      margin-block: 2rem 1rem;
     }
     img {
       @extend .img-thumbnail;
