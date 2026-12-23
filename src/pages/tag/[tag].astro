@@ -63,11 +63,17 @@ export async function getStaticPaths() {
 
   return Array.from(tagMap.values()).map((entry) => {
     const totalPages = Math.max(1, Math.ceil(entry.posts.length / PAGE_SIZE));
+
+    const parentCategorySlug = entry.posts[0]?.data.parentCategory?.slug
+      ? stripSlashes(entry.posts[0].data.parentCategory.slug)
+      : undefined;
+
     return {
       params: { tag: entry.slug },
       props: {
         tagName: entry.name,
         tagSlug: entry.slug,
+        parentCategorySlug,
         posts: entry.posts.slice(0, PAGE_SIZE),
         currentPage: 1,
         totalPages,
@@ -76,7 +82,7 @@ export async function getStaticPaths() {
   });
 }
 
-const { tagName, tagSlug, posts, currentPage, totalPages } = Astro.props;
+const { tagName, tagSlug, parentCategorySlug, posts, currentPage, totalPages } = Astro.props;
 
 const getPageUrl = (page: number) =>
   page === 1 ? `/tag/${tagSlug}/` : `/tag/${tagSlug}/page/${page}/`;
@@ -97,7 +103,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
   description={`「${tagName}」タグの記事一覧（${currentPage}ページ目）`}
   bodyClass="archive tag"
   showRecentPosts={true}
-  carousel={true}
+  parentCategorySlug={parentCategorySlug}
   showRanking={true}
 >
   <h1 class="page-title">タグ: {tagName}</h1>
