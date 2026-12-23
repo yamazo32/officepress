@@ -13,7 +13,6 @@ $grid-breakpoints: (
   md: 768px,
   lg: 1024px,
 );
-
 $container-max-widths: (
   sm: 540px,
   md: 730px,
@@ -37,6 +36,7 @@ $pagination-font-size: rem(12);
 // 3. Bootstrap Definitions （上書きを反映させる）
 // ========================================
 @import 'bootstrap/scss/variables';
+
 // @import 'bootstrap/scss/variables-dark';
 @import 'bootstrap/scss/maps';
 @import 'bootstrap/scss/mixins';
@@ -56,9 +56,11 @@ $pagination-font-size: rem(12);
 // ========================================
 @import './bootstrap/layout';
 @import './bootstrap/content';
+
 // @import './bootstrap/forms';
 @import './bootstrap/components';
 @import './bootstrap/helpers';
+
 // @import './bootstrap/utilities';
 
 // ========================================
@@ -67,6 +69,7 @@ $pagination-font-size: rem(12);
 @import './custom/common';
 @import './custom/header';
 @import './custom/footer';
+
 // @import './custom/side-area';
 @import './custom/article';
 @import './custom/ads';

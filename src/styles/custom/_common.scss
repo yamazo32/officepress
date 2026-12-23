@@ -49,6 +49,7 @@ $layout-gap: 30px;
 
     a {
       display: block;
+
       @extend .text-truncate;
     }
   }
@@ -59,8 +60,8 @@ $layout-gap: 30px;
 // ========================================
 .archive-title,
 .page-title {
-  font-weight: normal;
   margin-bottom: 1rem;
+  font-weight: normal;
 
   @include media-breakpoint-up(lg) {
     margin-bottom: 2rem;
@@ -91,10 +92,10 @@ $layout-gap: 30px;
     font-size: 1rem;
 
     &::before {
-      content: '';
       display: block;
       height: 3px;
       margin-bottom: 1rem;
+      content: '';
       background: linear-gradient(270deg, #cfcfcf 0% 80%, #dc3545 80% 100%);
     }
   }
@@ -172,9 +173,11 @@ $layout-gap: 30px;
   &.libreoffice {
     background-color: #00a500;
   }
+
   &.googledocs {
     background-color: #4285f4;
   }
+
   &.msoffice {
     background-color: #ea3e23;
   }
@@ -204,9 +207,7 @@ $layout-gap: 30px;
     @include media-breakpoint-up(md) {
       display: block;
       margin-bottom: 0;
-      font-family:
-        Suez One,
-        serif;
+      font-family: 'Suez One', serif;
       font-size: 2.25rem;
       text-shadow: 1px 1px 3px #00000080;
     }
@@ -283,6 +284,7 @@ $layout-gap: 30px;
 
     &:last-child {
       @extend .text-truncate;
+
       min-width: 0;
     }
   }
@@ -295,6 +297,7 @@ $layout-gap: 30px;
 
   &.is-sticky {
     background-color: transparent;
+
     & .breadcrumb-bg {
       color: #fff;
       background-color: rgb(63 63 61 / 80%);
@@ -309,7 +312,7 @@ $layout-gap: 30px;
     }
 
     & .breadcrumb-item + .breadcrumb-item::before {
-      color: #ffffff;
+      color: #fff;
     }
   }
 
@@ -322,8 +325,8 @@ $layout-gap: 30px;
 // media
 .media {
   display: flex;
-  align-items: flex-start;
   gap: 0.5rem;
+  align-items: flex-start;
 
   &-body {
     flex: 1;
@@ -349,6 +352,7 @@ $layout-gap: 30px;
 // pagination
 .pagination {
   --bs-pagination-focus-box-shadow: none;
+
   display: flex;
   justify-content: center;
   margin-block: 3rem;
