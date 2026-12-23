@@ -106,7 +106,7 @@
       @include media-breakpoint-up(lg) {
         background-color: #3f3f3d;
       }
-      &:bofore {
+      &:before {
         content: '- ';
         @include media-breakpoint-up(lg) {
           content: '';

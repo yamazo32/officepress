@@ -59,15 +59,12 @@ $layout-gap: 30px;
 }
 
 #content-area {
-  margin-bottom: 2rem;
-  @include media-breakpoint-up(lg) {
-    margin-bottom: 0;
-  }
+  // margin-bottom: 0rem;
 }
 
 #site-middle {
-  padding-top: 2rem;
-  padding-bottom: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
   @include media-breakpoint-up(lg) {
     padding-top: 3rem;
     padding-bottom: 2rem;
@@ -75,6 +72,15 @@ $layout-gap: 30px;
 
   svg {
     color: #cfcfcf;
+  }
+}
+
+.archive-title,
+.page-title {
+  font-weight: normal;
+  margin-bottom: 1rem;
+  @include media-breakpoint-up(lg) {
+    margin-bottom: 2rem;
   }
 }
 
@@ -273,8 +279,17 @@ $layout-gap: 30px;
 // ========================================
 // breadcrumb
 .breadcrumb {
+  padding-top: 0.1rem;
+  padding-bottom: 0.2rem;
+  flex-wrap: nowrap;
   &-bg {
     background-color: #f7f7f7;
+  }
+  &-item {
+    white-space: nowrap;
+    &:last-child {
+      @extend .text-truncate;
+    }
   }
 }
 
@@ -341,4 +356,10 @@ $layout-gap: 30px;
   justify-content: center;
   margin-top: 3rem;
   margin-bottom: 3rem;
+  .page-link span {
+    display: none;
+    @include media-breakpoint-up(md) {
+      display: inline-block;
+    }
+  }
 }

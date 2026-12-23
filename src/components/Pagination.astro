@@ -67,7 +67,7 @@ const items = buildItems();
       {currentPage > 1 && (
         <li class="page-item">
           <a class="page-link prev page-numbers" href={withBase(getPageUrl(currentPage - 1))}>
-            &laquo; 前へ
+            &laquo;<span> 前へ</span>
           </a>
         </li>
       )}
@@ -97,7 +97,7 @@ const items = buildItems();
       {currentPage < totalPages && (
         <li class="page-item">
           <a class="page-link next page-numbers" href={withBase(getPageUrl(currentPage + 1))}>
-            次へ &raquo;
+            <span>次へ </span>&raquo;
           </a>
         </li>
       )}
