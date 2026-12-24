@@ -10,10 +10,10 @@ const feedlyHref = `https://feedly.com/i/subscription/feed%2F${encodeURIComponen
 const logoUrl = withBase('/images/logo.svg');
 ---
 
-<div class="container site-container">
-  <div id="site-top">
+<div id="top" class="top-bg">
+  <div class="container site-container">
     <header class="site-header">
-      <div class="navbar">
+      <nav class="navbar" aria-label="グローバルメニュー">
         <a class="navbar-brand" href={withBase('/')} style={`--logo-url: url('${logoUrl}');`}>
           officepress.net
         </a>
@@ -123,7 +123,7 @@ const logoUrl = withBase('/images/logo.svg');
             });
           </script>
         </div>
-      </div>
+      </nav>
     </header>
   </div>
 </div>

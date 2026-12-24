@@ -1,11 +1,13 @@
 // ========================================
 // footer
 // ========================================
-#site-bottom {
+.bottom-bg {
   padding-block: 3rem 2rem;
   color: #afafaf;
   background-color: #efefef;
+}
 
+.site-footer {
   .manager {
     margin-bottom: 0.5rem;
     font-size: rem(12);

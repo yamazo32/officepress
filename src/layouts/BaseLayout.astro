@@ -145,20 +145,22 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       showBreadcrumb={showBreadcrumb}
     />
 
-    <div class="container site-container">
-      <div id="site-middle">
-        <main id="content-area">
-          <slot />
-        </main>
-        <Sidebar
-          parentCategorySlug={parentCategorySlug}
-          childCategorySlug={childCategorySlug}
-          currentPermalink={currentPermalink}
-          showRecommend={showRecommend}
-          showFunctionList={showFunctionList}
-          showRecentPosts={showRecentPosts}
-          showRanking={showRanking}
-        />
+    <div id="middle" class="middle-bg">
+      <div class="container site-container">
+        <div class="site-middle">
+          <main id="content-area">
+            <slot />
+          </main>
+          <Sidebar
+            parentCategorySlug={parentCategorySlug}
+            childCategorySlug={childCategorySlug}
+            currentPermalink={currentPermalink}
+            showRecommend={showRecommend}
+            showFunctionList={showFunctionList}
+            showRecentPosts={showRecentPosts}
+            showRanking={showRanking}
+          />
+        </div>
       </div>
     </div>
 

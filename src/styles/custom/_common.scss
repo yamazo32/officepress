@@ -14,7 +14,7 @@ $layout-gap: 30px;
   }
 }
 
-#site-middle {
+.site-middle {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: $layout-gap;
@@ -298,7 +298,7 @@ $layout-gap: 30px;
   &.is-sticky {
     background-color: transparent;
 
-    & .breadcrumb-bg {
+    &.breadcrumb-bg {
       color: #fff;
       background-color: rgb(63 63 61 / 80%);
     }
