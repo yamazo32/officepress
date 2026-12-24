@@ -17,7 +17,6 @@ tags:
 seo:
   title: 'COUNTBLANK｜指定した範囲内の空白セルの個数【EXCEL】'
   keywords: 'COUNTBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
-recommend: false
 recommend: true
 ---
 
