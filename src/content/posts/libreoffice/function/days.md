@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-days-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRlFwTVFpbVBDelU/view?usp=sharing&resourcekey=0-EXMhYRbSY-Kbm7Nr8R_2uQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 二つの年月日から経過日数を求める。
 

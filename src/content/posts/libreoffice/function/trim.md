@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-trim-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVFVDRHJobVVRbEk/view?usp=sharing&resourcekey=0-m7chM2tm0O_TG3p39twhVQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 語頭の余分なスペースを削除する。
 

@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-countblank-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRTRhN04tNllZaFk/view?usp=sharing&resourcekey=0-OydWQjQnPGuMFM0eQ43H5g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 仕入のない業者の数を求める。
 

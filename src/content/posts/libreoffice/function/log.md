@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-log-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZkdHTjVtaDBSTzA/view?usp=sharing&resourcekey=0-7SMbjirtXvQPLSmRi8j5vw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の、底を4としたときの対数を求める。
 

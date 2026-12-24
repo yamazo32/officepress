@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-cos-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRkRJZExtS2VqLWc/view?usp=sharing&resourcekey=0-JgkyF4j5Xvhl7utcrAqlSA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
 

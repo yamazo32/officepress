@@ -35,7 +35,7 @@ recommend: 3
 
 ![](/images/uploads/excel/excel-vlookup-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYVhNZGtyRXZ2WEk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-PHSf21tc1w_g4nWUJR8Vew&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 商品ID：1003の商品名と価格を抜き出す。
 

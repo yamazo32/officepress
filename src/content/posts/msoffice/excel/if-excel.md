@@ -33,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-if-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWG45VU1iZzhCTE0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-JbJ_QCwme99znT70h8w4SQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 合計点が400点以上の場合は「合格」、それ以外は「不合格」の判定をする。
 

@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-max-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNHhSb2ZKQVBONjA/view?usp=sharing&resourcekey=0-CL-FUpqlp61Kwae64CposQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 テスト結果から各教科の最高点（最大値）を求める。
 

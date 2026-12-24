@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-time-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlscGtnT0ZuR05TbGs/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5h1oox0Qoq3CgcWTSfIGCg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 時・分・秒から時刻（time）を表示する。
 

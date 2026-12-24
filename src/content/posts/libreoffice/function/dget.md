@@ -36,7 +36,7 @@ DGET は、検索条件に一致する、データベース内の 1 つのセル
 
 ![](/images/uploads/calc/calc-dget-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsU0ZBN0k5VHVGQUU/view?usp=sharing&resourcekey=0-dWk6qWRKDoe1QYRJioKwtQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 データベースの中から「佐藤健介」の各科目の点数を取り出す。
 

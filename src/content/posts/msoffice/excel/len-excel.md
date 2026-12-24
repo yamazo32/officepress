@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-len-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdVBZQzRwa3Q3Vm8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-0iLWcrwM25xAUj-RWop-3A&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各文字列の文字数を求める。
 

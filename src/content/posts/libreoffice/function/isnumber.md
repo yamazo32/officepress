@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-isnumber-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQ0xnSDMwVHVkU0k/view?usp=sharing&resourcekey=0-SBaGpHYV_zqPMDt1JC7Teg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 値が、数値であるのか調べる。
 

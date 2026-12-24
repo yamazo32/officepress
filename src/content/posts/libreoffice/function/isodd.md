@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-isodd-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsS3NqSzdFaWdUZFk/view?usp=sharing&resourcekey=0-XbwZmCmkE1kk3l0O4hAdXQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 値が、奇数であるか調べる。
 

@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-row-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSEc0eWUxSU42MWs/view?usp=sharing&resourcekey=0-4aZF2DP4c0EwRymilq04TA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルの行番号を調べる。
 

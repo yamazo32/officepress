@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-jis-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsa2p4VGpyM242OWc/view?usp=sharing&resourcekey=0-El7bfFFP6yAgE7PfLtx9EQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 半角文字を全角文字に変換する。
 

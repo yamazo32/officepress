@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-text-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMlZ6WWw5bnBhUGM/view?usp=sharing&resourcekey=0-d-BUhZiPix_7OjbWEyrnBg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値を、文字列に変換する
 

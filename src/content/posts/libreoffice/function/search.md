@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-search-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsTTZ5WVJIQVpJNW8/view?usp=sharing&resourcekey=0-91UJu3NcS5fkzIai-IYMhw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列「県」は何番目に出現するか調べる。
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。 文字列「県」は何番目に出現するか調べる。
 
 ## 回答
 

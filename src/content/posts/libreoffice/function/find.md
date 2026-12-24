@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-find-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS12SEFBOFVkNHM/view?usp=sharing&resourcekey=0-cJsm2J4yTbM9x2bCOPkXwA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 "客"は何番目に出現するか調べる。
 

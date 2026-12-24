@@ -44,7 +44,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-address-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseVk4UUZUNFZKeTg/view?usp=sharing&resourcekey=0-Zw2XDO0FER4jn1r8IMJDEA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 8行2列にあるセル「B8」の番地を文字列で表す。
 

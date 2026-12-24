@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-lookup-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVzI4bGlCUXM0blE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-sAdVL_F-6kSahaBksabO-A&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 商品管理表のIDに対する商品名と価格を求める。
 

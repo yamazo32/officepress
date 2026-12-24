@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-iseven-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbGs3blFZQlg4Y2s/view?usp=sharing&resourcekey=0-Z9MZAORFBRQ__yCwbDOI5g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 値が、偶数であるか調べる。
 

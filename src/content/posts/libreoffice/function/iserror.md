@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-iserror-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT0hVbmNWa3VhVXM/view?usp=sharing&resourcekey=0-UkY2bMW_88xezBaTj_1K7g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルの値が、エラーかどうかを調べる。
 

@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-upper-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdTRnOGNtSHN2RFE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-6no5qgB1P_m8b3iw5MU7ew&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 アルファベットをすべて大文字表示にする。
 

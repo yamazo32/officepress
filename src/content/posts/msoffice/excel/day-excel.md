@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-day-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSU94UWR5dDN4QUE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-ULNrqQYP2MSut9YNFAldtQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 生年月日から日（day）を抽出する。
 

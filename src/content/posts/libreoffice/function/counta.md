@@ -32,7 +32,7 @@ recommend: 3
 
 ![](/images/uploads/calc/calc-counta-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVUJMNjZHRWdjdlU/view?usp=sharing&resourcekey=0-xTx6oFU6FsZeSrXchnPgAw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品を仕入れた業者の数を求める。
 

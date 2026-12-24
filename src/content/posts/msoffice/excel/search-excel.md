@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-search-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseklQOHBSSDVvTDg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-edTZDy1Nr3xGQ3m1OFqzLA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 文字列「県」は何番目に出現するか調べる。
 

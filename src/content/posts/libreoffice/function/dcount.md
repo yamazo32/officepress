@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-dcount-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscGhnZHBGUk9fYVE/view?usp=sharing&resourcekey=0-0Yg6RbteG6mjpFrOTkMg9g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 身長が170cm以上の人数を調べる。
 

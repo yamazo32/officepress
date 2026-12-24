@@ -33,7 +33,7 @@ recommend: false
 
   ![](/images/uploads/calc/calc-combin-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscUZRWXVkX25RWjA/view?usp=sharing&resourcekey=0-roYN3sV0SNxDO60P8tS6mw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各総数から抜取数分とるときの組合せの数を求める。
 

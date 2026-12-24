@@ -34,7 +34,7 @@ recommend: true
 
 ![](/images/uploads/calc/calc-match-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdFZMYnZCWUhqMEU/view?usp=sharing&resourcekey=0-alaSyxFL6ae702pkobLCRw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品名「ステテコ」の行番号を求める。
 

@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-value-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaVk5M2l1akoxOFk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-BuzgX5lyJIU3rrHlnCORrg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各文字列を、数値に変換する。
 

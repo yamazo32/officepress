@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-lower-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseTJralVzQ3BIekE/view?usp=sharing&resourcekey=0-VqTmRivk61eM7KmHb4vQbg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各アルファベットをすべて小文字表示にする。
 

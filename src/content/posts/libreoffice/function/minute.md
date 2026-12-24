@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-minute-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc2MtVXkzbnA2T3M/view?usp=sharing&resourcekey=0-UlXRKiyGQN3G7vgBXyrlYw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 時間から分（minute）を抽出する。
 

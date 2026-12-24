@@ -36,7 +36,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-countif-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbkd0b29NcTJCWmc/view?usp=sharing&resourcekey=0-o7Kq0QMHb6sRynAMiLrIqQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 仕入額が10000円以上の業者の数を求める。
 

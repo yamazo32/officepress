@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-now-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdEpsNXBTY0g4UTg/view?usp=sharing&resourcekey=0-3wBD8NqCdvNe67fvbassOg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 現在の日付を取得する。
 

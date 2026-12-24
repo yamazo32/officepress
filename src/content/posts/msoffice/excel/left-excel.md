@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-left-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTklZNHQwMG45YUE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-Xh_sVPPxTjA3xdyklZv3oA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 文字列の左端から、3文字を取り出す。
 

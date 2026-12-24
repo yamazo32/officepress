@@ -32,7 +32,7 @@ recommend: 5
 
 ![](/images/uploads/excel/excel-iserror-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWTNEcEJ6NTBHNkE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5Y-s7MqExaJvlgdpNBgNrQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各セルの値が、エラーかどうかを調べる。
 

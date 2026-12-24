@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-left-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMXQ3Vy16amZ0a2M/view?usp=sharing&resourcekey=0-pM_aT_SvOUTyNgT1mJA4Xg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 文字列の左端から、3文字を取り出す。
 

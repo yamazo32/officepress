@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-transpose-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseEJlVjdQNjY0bnc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-JqNg97CkT_Pkexgs9JPoOA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 データの行と列を入替える。
 

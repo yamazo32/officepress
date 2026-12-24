@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-factdouble-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbHJ4NmNGUGUyR2s/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-10iTk3h9q1OZr8UGeaXuRQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 各数値の二重階乗を求める。
 

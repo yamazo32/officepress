@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-asc-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsRzVNYTZFcnpBeUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-SkrtjO5Qpi8kISaUCqYTzA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 全角文字を半角文字に変換する。
 

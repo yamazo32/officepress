@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-count-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZ3RXcUxJS1BETlU/view?usp=sharing&resourcekey=0-nyb_L3TCNXCI2YTnAqGE8w)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品を仕入れた業者の数を求める。
 

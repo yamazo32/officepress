@@ -35,7 +35,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-index-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWko1RERzLXRFLVU/view?usp=sharing&resourcekey=0-61Y3j2x2AKAOoMSV8fnGQw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 行・列を指定し、商品管理表からデータを取り出す。
 

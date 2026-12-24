@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-trim-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsUW1rR0NPZXpSbFk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-F65ENF35sSG5w3RM3djJMg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 先頭と末尾の余分なスペースを削除する。
 

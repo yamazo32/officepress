@@ -32,7 +32,7 @@ recommend: false
 
 ![](/images/uploads/calc/calc-month-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUjR6VGYwaUdyU28/view?usp=sharing&resourcekey=0-HJjdt7QA9sghAuG_q1zHcA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 生年月日から月（month）を抽出する。
 

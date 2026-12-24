@@ -37,7 +37,7 @@ recommend: 6
 
 ![](/images/uploads/calc/calc-sumif-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdUxZeDhIVG1VNHM/view?usp=sharing&resourcekey=0-erw3Dly9q0upw0hlMxVXag)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 売り上げたステテコの合計を求める。
 

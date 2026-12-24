@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-large-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsNkRuaWZ5MDE3TFk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-1WAqxwF44jcJUrxgLeeCmw&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
 
 テスト結果から各教科の（大きい方から）2番目の点数を抜き出す。
 
