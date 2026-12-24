@@ -13,7 +13,7 @@ interface Props {
   childCategorySlug?: string;
 }
 
-const { heading = 'おすすめ記事', limit = 10, parentCategorySlug, childCategorySlug } = Astro.props;
+const { heading = 'おすすめ記事', limit = 5, parentCategorySlug, childCategorySlug } = Astro.props;
 
 const stripSlashes = (value?: string) => {
   if (!value) return undefined;
