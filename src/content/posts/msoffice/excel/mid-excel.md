@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す【Excel】'
   keywords: 'MID,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'YEAR｜指定された日付に対応する「年」 【スプレッドシート,GoogleDocs】'
   keywords: 'YEAR,年,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

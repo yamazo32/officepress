@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MAX｜データ範囲における数値の最大値【Excel】'
   keywords: 'MAX,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

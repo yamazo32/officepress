@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DAY｜指定された日付に対応する「日」【EXCEL】'
   keywords: 'DAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PROPER｜アルファベットの先頭文字を大文字に【Excel】'
   keywords: 'PROPER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

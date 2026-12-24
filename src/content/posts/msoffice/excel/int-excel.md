@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INT｜最も近い整数に数値を切り捨てます【EXCEL】'
   keywords: 'INT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

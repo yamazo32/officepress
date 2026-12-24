@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PROPER｜アルファベットの先頭文字を大文字に【スプレッドシート,GoogleDocs】'
   keywords: 'PROPER,最初の文字を大文字,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

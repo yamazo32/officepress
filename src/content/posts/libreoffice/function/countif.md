@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTIF｜範囲内の条件に一致する要素の個数【LibreOffice,OpenOffice】'
   keywords: 'COUNTIF,条件に合う値の数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

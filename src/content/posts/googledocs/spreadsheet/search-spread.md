@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SEARCH｜検索文字が何番目にあるか【スプレッドシート,GoogleDocs】'
   keywords: 'SEARCH,最初に現れる位置,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

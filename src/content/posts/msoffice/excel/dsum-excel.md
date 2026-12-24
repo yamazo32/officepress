@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DSUM｜複数の条件を満たすセルの合計【EXCEL】'
   keywords: 'DSUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

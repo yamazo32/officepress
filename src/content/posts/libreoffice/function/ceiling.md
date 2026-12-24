@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CEILING｜数値を最も近い基準値の倍数に切り上げ【LibreOffice,OpenOffice】'
   keywords: 'CEILING,切上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

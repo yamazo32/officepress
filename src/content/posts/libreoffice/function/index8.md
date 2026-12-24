@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INDEX｜行・列番号を指定しデータを取り出す【LibreOffice,OpenOffice】'
   keywords: 'INDEX,行・列番号,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

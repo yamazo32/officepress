@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EXACT｜２つの文字列が同一であるか検証【EXCEL】'
   keywords: 'EXACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

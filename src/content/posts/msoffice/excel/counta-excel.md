@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTA｜空白でないセルの個数【EXCEL】'
   keywords: 'COUNTA,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

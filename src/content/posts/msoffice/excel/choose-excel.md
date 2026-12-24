@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CHOOSE｜リストの中から特定の値を取り出す【EXCEL】'
   keywords: 'CHOOSE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

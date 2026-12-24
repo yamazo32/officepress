@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RADIANS｜度（°）をラジアンに変換する【LibreOffice,OpenOffice】'
   keywords: 'RADIANS,ラジアンに変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CLEAN｜改行を削除する【LibreOffice,OpenOffice】'
   keywords: 'CLEAN,改行削除,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

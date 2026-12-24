@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'YEARS｜経過年数を求める【LibreOffice,OpenOffice】'
   keywords: 'YEARS,経過年数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

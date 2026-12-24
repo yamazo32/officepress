@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PRODUCT｜指定した数値の積【LibreOffice,OpenOffice】'
   keywords: 'PRODUCT,積,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

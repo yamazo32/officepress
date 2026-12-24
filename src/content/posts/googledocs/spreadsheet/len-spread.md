@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LEN｜文字列の長さ【スプレッドシート,GoogleDocs】'
   keywords: 'LEN,文字列の長さ,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

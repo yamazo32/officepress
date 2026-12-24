@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【EXCEL】'
   keywords: 'DCOUNTA,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

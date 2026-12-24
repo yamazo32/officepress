@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISTEXT｜値がテキストであるかを検証【EXCEL】'
   keywords: 'ISTEXT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

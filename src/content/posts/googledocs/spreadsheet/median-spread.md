@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MEDIAN｜数値のデータセットにおける中央値【スプレッドシート,GoogleDocs】'
   keywords: 'MEDIAN,中央値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

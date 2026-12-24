@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISODD｜指定した値が奇数であるか検証【EXCEL】'
   keywords: 'ISODD,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'VALUE｜文字列を数値に変換する【LibreOffice,OpenOffice】'
   keywords: 'VALUE,文字列を数値に変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

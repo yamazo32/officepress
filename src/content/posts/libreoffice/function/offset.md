@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【LibreOffice,OpenOffice】'
   keywords: 'OFFSET,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

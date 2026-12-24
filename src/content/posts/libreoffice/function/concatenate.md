@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CONCATENATE｜文字列を結合し1つにまとめる【LibreOffice,OpenOffice】'
   keywords: 'CONCATENATE,文字列,結合,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

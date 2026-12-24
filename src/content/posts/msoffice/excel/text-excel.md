@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TEXT｜数値を文字列に変換する【Excel】'
   keywords: 'TEXT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

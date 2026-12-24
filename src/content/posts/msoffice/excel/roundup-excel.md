@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUNDUP｜数値を切り上げる【Excel】'
   keywords: 'ROUNDUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKNUM｜日付がその年の第何週目に当たるか【LibreOffice,OpenOffice】'
   keywords: 'WEEKNUM,日付がその年の第何週目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

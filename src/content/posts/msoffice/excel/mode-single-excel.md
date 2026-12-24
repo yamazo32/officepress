@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MODE.SINGLE｜データ範囲における最頻値【Excel】'
   keywords: 'MODE.SINGLE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

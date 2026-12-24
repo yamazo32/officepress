@@ -15,8 +15,9 @@ tags:
   - name: '統計｜excel'
     slug: 'statistics-excel'
 seo:
-  title: "\tCOUNTBLANK｜指定した範囲内の空白セルの個数【EXCEL】"
+  title: 'COUNTBLANK｜指定した範囲内の空白セルの個数【EXCEL】'
   keywords: 'COUNTBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 recommend: true
 ---
 

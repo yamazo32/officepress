@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MINUTE｜指定された時刻に対する「分」【Excel】'
   keywords: 'MINUTE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

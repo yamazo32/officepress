@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TODAY()｜現在の日付の表示【Excel】'
   keywords: 'TODAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

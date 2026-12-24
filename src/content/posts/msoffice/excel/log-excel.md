@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG｜指定した数値を底とする対数を求める【Excel】'
   keywords: 'LOG,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

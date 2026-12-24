@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SECOND｜指定された時刻に対する「秒」 【スプレッドシート,GoogleDocs】'
   keywords: 'SECOND,秒,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

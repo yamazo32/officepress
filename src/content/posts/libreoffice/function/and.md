@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'AND｜ANDの論理演算子【LibreOffice,OpenOffice】'
   keywords: 'AND,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

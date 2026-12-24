@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ADDRESS｜指定した行・列番号に対応するセルの番地を文字列で表す【LibreOffice,OpenOffice】'
   keywords: 'ADDRESS,列番号,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INDIRECT｜他のセルの参照文字列を介し間接的にセルを指定【LibreOffice,OpenOffice】'
   keywords: 'INDIRECT,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

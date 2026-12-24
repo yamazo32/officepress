@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FIND｜検索文字が何番目にあるか【EXCEL】'
   keywords: 'FIND,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

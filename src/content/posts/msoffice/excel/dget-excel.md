@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DGET｜データベースから指定した条件を満たす1つの値【EXCEL】'
   keywords: 'DGET,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMAX｜データベースから指定した条件を満たす最大値【LibreOffice,OpenOffice】'
   keywords: 'DMAX,データベース,条件を満たす最大値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

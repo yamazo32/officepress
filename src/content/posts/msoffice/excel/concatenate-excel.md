@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CONCATENATE｜文字列を結合し1つにまとめる【EXCEL】'
   keywords: 'CONCATENATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

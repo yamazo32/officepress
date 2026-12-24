@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACT｜数値の階乗【LibreOffice,OpenOffice】'
   keywords: 'FACT,数値の階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

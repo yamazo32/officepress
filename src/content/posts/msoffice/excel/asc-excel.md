@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ASC｜全角の文字列を半角の文字に変換【EXCEL】'
   keywords: 'ASC,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

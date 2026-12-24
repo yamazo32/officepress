@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MONTH｜指定された日付に対応する「月」【Excel】'
   keywords: 'MONTH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TODAY()｜現在の日付の表示【スプレッドシート,GoogleDocs】'
   keywords: 'TODAY,現在の日付,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISNUMBER｜値が数値であるかを検証【スプレッドシート,GoogleDocs】'
   keywords: 'ISNUMBER,値が数値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

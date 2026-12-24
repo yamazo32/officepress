@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LARGE｜データの中でk番目に大きなデータ【LibreOffice,OpenOffice】'
   keywords: 'LARGE,番目,大きなデータ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

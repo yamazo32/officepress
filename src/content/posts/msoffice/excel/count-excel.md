@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNT｜範囲内の数値の個数【EXCEL】'
   keywords: 'COUNT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

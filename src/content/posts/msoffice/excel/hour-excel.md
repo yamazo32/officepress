@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HOUR｜指定された時刻に対する「時」【EXCEL】'
   keywords: 'HOUR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LARGE｜指定されたデータの中でK番目に大きい要素【Excel】'
   keywords: 'LARGE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

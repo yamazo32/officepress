@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SMALL｜指定されたデータの中でK番目に小さい要素【Excel】'
   keywords: 'SMALL,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

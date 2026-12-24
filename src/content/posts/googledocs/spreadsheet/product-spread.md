@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PRODUCT｜指定した数値の積【スプレッドシート,GoogleDocs】'
   keywords: 'PRODUCT,乗算の積,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

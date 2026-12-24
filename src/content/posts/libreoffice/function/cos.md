@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COS｜ラジアンで指定した角度の余弦値【LibreOffice,OpenOffice】'
   keywords: 'COS,余弦値,コサイン,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

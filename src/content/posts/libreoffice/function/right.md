@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
   keywords: 'RIGHT,右端,取り出す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

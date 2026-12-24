@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISODD｜指定した値が奇数であるか検証【LibreOffice,OpenOffice】'
   keywords: 'ISODD,奇数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

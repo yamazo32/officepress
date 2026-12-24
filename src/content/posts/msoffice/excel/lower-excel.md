@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOWER｜英字を小文字に変換【Excel】'
   keywords: 'LOWER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

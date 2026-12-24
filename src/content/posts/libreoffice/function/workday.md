@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WORKDAY｜開始日からの就業日数【LibreOffice,OpenOffice】'
   keywords: 'WORKDAY,指定した稼働日数後の日付,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

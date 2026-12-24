@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RANK.AVG｜データの中の順位【Excel】'
   keywords: 'RANK.AVG,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

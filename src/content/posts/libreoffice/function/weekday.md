@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKDAY｜指定した日付に対応する曜日【LibreOffice,OpenOffice】'
   keywords: 'WEEKDAY,日付から曜日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

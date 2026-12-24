@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPLACE｜指定された文字数の文字を置換する【LibreOffice,OpenOffice】'
   keywords: 'REPLACE,文字を置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

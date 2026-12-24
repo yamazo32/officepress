@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMIN｜データベースから指定した条件を満たす最小値【EXCEL】'
   keywords: 'DMIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

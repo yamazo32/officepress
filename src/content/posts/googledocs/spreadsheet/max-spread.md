@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MAX｜数値のデータセットにおける最大値【スプレッドシート,GoogleDocs】'
   keywords: 'MAX,最大値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

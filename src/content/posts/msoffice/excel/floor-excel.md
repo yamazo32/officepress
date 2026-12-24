@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FLOOR.MATH｜数値を最も近い整数の倍数に切り捨てます【EXCEL】'
   keywords: 'FLOOR.MATH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

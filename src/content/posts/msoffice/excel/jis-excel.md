@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'JIS｜半角の文字列を全角の文字に変換【EXCEL】'
   keywords: 'JIS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TIME｜時・分・秒を時刻に変換する【LibreOffice,OpenOffice】'
   keywords: 'TIME,時刻,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

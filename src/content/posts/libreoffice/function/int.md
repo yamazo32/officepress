@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INT｜最も近い整数に数値を切り捨てます【LibreOffice,OpenOffice】'
   keywords: 'INT,小数点以下を切り捨て整数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

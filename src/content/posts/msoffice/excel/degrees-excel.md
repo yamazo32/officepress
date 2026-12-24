@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DEGREES｜ラジアンを度（°）に変換する【EXCEL】'
   keywords: 'DEGREES,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

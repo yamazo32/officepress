@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SMALL｜指定されたデータの中でK番目に小さい要素【LibreOffice,OpenOffice】'
   keywords: 'SMALL,データの中でn番目に小さなデータ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PI（）｜円周率の値を返す【LibreOffice,OpenOffice】'
   keywords: 'PI(),3.14,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

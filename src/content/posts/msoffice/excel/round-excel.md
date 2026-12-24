@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUND｜数値を四捨五入する【Excel】'
   keywords: 'ROUND,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

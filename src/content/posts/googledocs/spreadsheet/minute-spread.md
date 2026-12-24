@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MINUTE｜指定された時刻の分【スプレッドシート,GoogleDocs】'
   keywords: 'MINUTE,時刻,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

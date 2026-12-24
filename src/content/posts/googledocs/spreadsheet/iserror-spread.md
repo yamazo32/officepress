@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISERROR｜値がエラーであるかを検証します【スプレッドシート,GoogleDocs】'
   keywords: 'ISERROR,値がエラー,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

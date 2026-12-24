@@ -15,8 +15,9 @@ tags:
   - name: '文字列操作｜excel'
     slug: 'string-excel'
 seo:
-  title: "\tCLEAN｜印刷できない文字を文字列からすべて削除します【EXCEL】"
+  title: 'CLEAN｜印刷できない文字を文字列からすべて削除します【EXCEL】'
   keywords: 'CLEAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

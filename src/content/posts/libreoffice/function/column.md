@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COLUMN｜指定したセルの列番号を取り出す【LibreOffice,OpenOffice】'
   keywords: 'COLUMN,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

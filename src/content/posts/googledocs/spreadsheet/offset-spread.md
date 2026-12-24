@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【スプレッドシート,GoogleDocs】'
   keywords: 'OFFSET,範囲参照のオフセット,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

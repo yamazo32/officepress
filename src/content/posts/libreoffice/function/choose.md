@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CHOOSE｜リストの中から特定の値を取り出す【LibreOffice,OpenOffice】'
   keywords: 'CHOOSE,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

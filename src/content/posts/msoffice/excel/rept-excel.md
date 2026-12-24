@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPT｜指定した回数だけテキストを繰り返します【Excel】'
   keywords: 'REPT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

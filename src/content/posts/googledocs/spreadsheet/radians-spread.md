@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RADIANS｜度（°）をラジアンに変換する【スプレッドシート,GoogleDocs】'
   keywords: 'RADIANS,角度,ラジアン,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

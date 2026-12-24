@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DAY｜指定された日付に対応する「日」【LibreOffice,OpenOffice】'
   keywords: 'DAY,シリアル値,日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

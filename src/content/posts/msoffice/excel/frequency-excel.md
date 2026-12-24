@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FREQUENCY｜配列の度数分布【EXCEL】'
   keywords: 'FREQUENCY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

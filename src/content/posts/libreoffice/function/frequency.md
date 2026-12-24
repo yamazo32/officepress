@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FREQUENCY｜度数分布【LibreOffice,OpenOffice】'
   keywords: 'FREQUENCY,度数分布,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

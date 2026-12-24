@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SIN｜ラジアンで指定した角度の正弦値【スプレッドシート,GoogleDocs】'
   keywords: 'SIN,ラジアン,サイン,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

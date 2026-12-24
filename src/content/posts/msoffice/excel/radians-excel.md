@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RADIANS｜度（°）をラジアンに変換する【Excel】'
   keywords: 'RADIANS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

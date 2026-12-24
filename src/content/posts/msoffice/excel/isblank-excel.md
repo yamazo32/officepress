@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISBLANK｜参照セルが空白であるかを検証【EXCEL】'
   keywords: 'ISBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

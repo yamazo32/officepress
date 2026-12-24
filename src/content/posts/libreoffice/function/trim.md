@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRIM｜スペースを削除（半角のみ）【LibreOffice,OpenOffice】'
   keywords: 'TRIM,空白文字を削除,半角スペース,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

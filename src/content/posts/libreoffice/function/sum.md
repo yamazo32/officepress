@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUM｜数値の合計値【LibreOffice,OpenOffice】'
   keywords: 'SUM,合計値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

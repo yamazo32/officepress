@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める【LibreOffice,OpenOffice】'
   keywords: 'NETWORKDAYS,営業日数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

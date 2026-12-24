@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MATCH｜値と一致する範囲内のアイテムの位置【スプレッドシート,GoogleDocs】'
   keywords: 'MATCH,一致,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

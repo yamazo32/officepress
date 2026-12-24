@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOWER｜アルファベット文字を小文字に【LibreOffice,OpenOffice】'
   keywords: 'LOWER,アルファベット文字,小文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

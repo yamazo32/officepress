@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FIND｜検索文字が何番目にあるか【LibreOffice,OpenOffice】'
   keywords: 'FIND,検索文字,何番目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

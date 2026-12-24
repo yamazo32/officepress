@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CELL｜セルに関する情報を取得【スプレッドシート,GoogleDocs】'
   keywords: 'CELL,セル情報,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

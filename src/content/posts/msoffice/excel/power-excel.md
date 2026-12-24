@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'POWER｜指数でべき乗した数値【Excel】'
   keywords: 'POWER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

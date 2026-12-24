@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'UPPER｜英字を大文字に変換 【Excel】'
   keywords: 'UPPER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MONTH｜シリアル値に対する月【LibreOffice,OpenOffice】'
   keywords: 'MONTH,シリアル値に対する月,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

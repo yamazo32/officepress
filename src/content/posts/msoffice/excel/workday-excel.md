@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WORKDAY｜開始日からの就業日数【Excel】'
   keywords: 'WORKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

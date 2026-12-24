@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOOKUP｜値を検索します【スプレッドシート,GoogleDocs】'
   keywords: 'LOOKUP,検索,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RANK｜データの中の順位【スプレッドシート,GoogleDocs】'
   keywords: 'RANK,順位,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

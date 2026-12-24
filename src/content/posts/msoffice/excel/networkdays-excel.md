@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める【Excel】'
   keywords: 'NETWORKDAYS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

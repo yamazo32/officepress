@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACTDOUBLE｜数値の2重階乗【LibreOffice,OpenOffice】'
   keywords: 'FACTDOUBLE,二重階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMAX｜データベースから指定した条件を満たす最大値【EXCEL】'
   keywords: 'DMAX,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

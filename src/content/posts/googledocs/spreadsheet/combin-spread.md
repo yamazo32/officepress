@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COMBIN｜組合せの数を求める【スプレッドシート,GoogleDocs】'
   keywords: 'COMBIN,組み合わせ,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

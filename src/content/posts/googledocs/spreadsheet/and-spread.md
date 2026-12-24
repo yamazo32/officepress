@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'AND｜ANDの論理演算子【スプレッドシート,GoogleDocs】'
   keywords: 'AND,論理演算子,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NOW()｜現在の時刻を表示【Excel】'
   keywords: 'NOW,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACTDOUBLE｜数値の2重階乗【EXCEL】'
   keywords: 'FACTDOUBLE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

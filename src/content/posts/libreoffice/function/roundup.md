@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUNDUP｜数値を切り上げる【LibreOffice,OpenOffice】'
   keywords: 'ROUNDUP,切り上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

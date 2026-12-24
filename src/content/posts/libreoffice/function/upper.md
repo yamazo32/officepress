@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'UPPER｜英字を大文字に変換 【LibreOffice,OpenOffice】'
   keywords: 'UPPER,アルファベット文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

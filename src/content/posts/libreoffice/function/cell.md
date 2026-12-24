@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CELL｜セルに関する情報を取得【LibreOffice,OpenOffice】'
   keywords: 'CELL,セル情報,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

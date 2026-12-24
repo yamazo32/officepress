@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DEGREES｜ラジアンを度（°）に変換する【LibreOffice,OpenOffice】'
   keywords: 'DEGREES,ラジアン,度に変換する,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

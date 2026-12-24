@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EXACT｜２つの文字列が同一であるか検証【スプレッドシート,GoogleDocs】'
   keywords: 'EXACT,同一,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

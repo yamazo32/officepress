@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EDATE｜起算日から数ヶ月前または後ろの日付【EXCEL】'
   keywords: 'EDATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

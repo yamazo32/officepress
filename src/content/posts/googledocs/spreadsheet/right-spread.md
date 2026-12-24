@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RIGHT｜文字列の右端から指定した文字数だけ取り出す【スプレッドシート,GoogleDocs】'
   keywords: 'RIGHT,末尾,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

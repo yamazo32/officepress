@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRUNC｜任意の桁数で数値を切り捨てる【LibreOffice,OpenOffice】'
   keywords: 'TRUNC,任意の桁数を切り捨て,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

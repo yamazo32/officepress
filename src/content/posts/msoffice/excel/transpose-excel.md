@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRANSPOSE｜配列の行と列を入替えます【Excel】'
   keywords: 'TRANSPOSE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

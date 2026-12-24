@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTBLANK｜指定した範囲内の空白セルの個数【LibreOffice,OpenOffice】'
   keywords: 'COUNTBLANK,空白セル,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

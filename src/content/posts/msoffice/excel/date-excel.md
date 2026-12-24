@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DATE｜年月日に対応するシリアル値【EXCEL】'
   keywords: 'DATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

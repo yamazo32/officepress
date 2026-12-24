@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SIN｜ラジアンで指定した角度の正弦値【Excel】'
   keywords: 'SIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

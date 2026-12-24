@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'YEAR｜指定された日付に対応する「年」 【Excel】'
   keywords: 'YEAR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

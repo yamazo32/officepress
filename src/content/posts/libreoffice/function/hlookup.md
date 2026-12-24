@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【LibreOffice,OpenOffice】'
   keywords: 'HLOOKUP,検索条件,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

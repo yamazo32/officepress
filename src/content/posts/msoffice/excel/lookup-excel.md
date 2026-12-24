@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOOKUP｜範囲から値を検索します【Excel】'
   keywords: 'LOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

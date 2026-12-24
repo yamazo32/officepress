@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRANSPOSE｜指定された範囲のデータの行列を入替え【LibreOffice,OpenOffice】'
   keywords: 'TRANSPOSE,行列,入替え,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

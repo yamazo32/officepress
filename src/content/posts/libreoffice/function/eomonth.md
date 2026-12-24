@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EOMONTH｜起算日の前または後の月の最終日【LibreOffice,OpenOffice】'
   keywords: 'EOMONTH,数ヵ月後の月末の日付,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

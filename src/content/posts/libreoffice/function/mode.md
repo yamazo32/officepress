@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MODE｜データ中の最頻値【LibreOffice,OpenOffice】'
   keywords: 'MODE,最頻値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

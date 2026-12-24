@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SIN｜ラジアンで指定した角度の正弦値【LibreOffice,OpenOffice】'
   keywords: 'SIN,指定した角度の正弦値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

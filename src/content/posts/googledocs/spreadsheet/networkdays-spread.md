@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める【スプレッドシート,GoogleDocs】'
   keywords: 'NETWORKDAYS,就業日数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

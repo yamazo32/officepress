@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MIN｜数値のデータセットにおける最小値【スプレッドシート,GoogleDocs】'
   keywords: 'MIN,最小値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

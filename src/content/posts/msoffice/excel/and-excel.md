@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'AND｜ANDの論理演算子【EXCEL】'
   keywords: 'AND,論理演算子,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

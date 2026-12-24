@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MEDIAN｜データの中央値【LibreOffice,OpenOffice】'
   keywords: 'MEDIAN,中央値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

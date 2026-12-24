@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'VALUE｜文字列を数値に変換する【Excel】'
   keywords: 'VALUE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

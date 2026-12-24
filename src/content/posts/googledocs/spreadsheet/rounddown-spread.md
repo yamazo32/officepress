@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUNDDOWN｜数値を切り捨てます【スプレッドシート,GoogleDocs】'
   keywords: 'ROUNDDOWN,切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

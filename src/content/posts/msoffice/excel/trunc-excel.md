@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRUNC｜任意の桁数で数値を切り捨てる【Excel】'
   keywords: 'TRUNC,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

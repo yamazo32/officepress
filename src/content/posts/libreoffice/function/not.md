@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NOT｜指定した論理値の逆を返します【LibreOffice,OpenOffice】'
   keywords: 'NOT,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

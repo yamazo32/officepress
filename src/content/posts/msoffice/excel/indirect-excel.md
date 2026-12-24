@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INDIRECT｜文字列で指定したセル参照【EXCEL】'
   keywords: 'INDIRECT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

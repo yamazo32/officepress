@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUND｜数値を四捨五入する【LibreOffice,OpenOffice】'
   keywords: 'ROUND,数値を四捨五入,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

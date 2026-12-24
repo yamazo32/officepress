@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COLUMN｜指定したセルの列番号を取り出す【スプレッドシート,GoogleDocs】'
   keywords: 'COLUMN,セルの列番号,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

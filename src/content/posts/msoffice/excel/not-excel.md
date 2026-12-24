@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NOT｜指定した論理値の逆を返します【Excel】'
   keywords: 'NOT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

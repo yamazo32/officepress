@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMIN｜データベースから指定した条件を満たす最小値【LibreOffice,OpenOffice】'
   keywords: 'DMIN,データベース,指定した条件を満たす最小値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

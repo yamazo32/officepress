@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COS｜ラジアンで指定した角度の余弦値【EXCEL】'
   keywords: 'COS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

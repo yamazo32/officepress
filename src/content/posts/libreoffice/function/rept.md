@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPT｜文字列を指定数だけ繰り返す【LibreOffice,OpenOffice】'
   keywords: 'REPT,繰り返す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

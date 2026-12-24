@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'AVERAGEA｜空白セル以外の平均値【LibreOffice,OpenOffice】'
   keywords: 'AVERAGEA,平均値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

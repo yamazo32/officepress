@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COMBIN｜組合せの数を求める【EXCEL】'
   keywords: 'COMBIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

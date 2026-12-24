@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISNUMBER｜値が数値であるかを検証【EXCEL】'
   keywords: 'ISNUMBER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

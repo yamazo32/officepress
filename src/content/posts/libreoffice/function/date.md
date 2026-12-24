@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DATE｜年月日に対応するシリアル値【LibreOffice,OpenOffice】'
   keywords: 'DATE,年月日,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

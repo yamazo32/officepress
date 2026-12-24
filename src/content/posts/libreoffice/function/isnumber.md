@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISNUMBER｜値が数値であるかを検証【LibreOffice,OpenOffice】'
   keywords: 'ISNUMBER,数値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

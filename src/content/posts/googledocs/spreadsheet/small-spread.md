@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SMALL｜指定されたデータの中でK番目に小さい要素【スプレッドシート,GoogleDocs】'
   keywords: 'SMALL,小さい要素,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISEVEN｜指定した値が偶数であるか検証【EXCEL】'
   keywords: 'ISEVEN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

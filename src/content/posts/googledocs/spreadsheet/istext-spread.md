@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISTEXT｜値がテキストであるかを検証【スプレッドシート,GoogleDocs】'
   keywords: 'ISTEXT,値がテキスト,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

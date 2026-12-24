@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROW｜指定したセルの行番号を取り出す 【LibreOffice,OpenOffice】'
   keywords: 'ROW,行番号を取り出す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

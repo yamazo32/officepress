@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【スプレッドシート,GoogleDocs】'
   keywords: 'DCOUNTA,カウント,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

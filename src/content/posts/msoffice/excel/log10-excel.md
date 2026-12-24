@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG10｜10を底とする数値の常用対数を求める【Excel】'
   keywords: 'LOG10,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COLUMN｜指定したセルの列番号を取り出す【EXCEL】'
   keywords: 'COLUMN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

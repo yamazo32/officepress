@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MIN｜値の最小値【LibreOffice,OpenOffice】'
   keywords: 'MIN,最小値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUM｜数値の合計値【Excel】'
   keywords: 'SUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

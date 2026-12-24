@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'QUOTIENT｜除算の商の整数部【LibreOffice,OpenOffice】'
   keywords: 'QUOTIENT,除算の商の整数部,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

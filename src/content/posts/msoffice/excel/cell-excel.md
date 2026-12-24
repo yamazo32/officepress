@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CELL｜セルに関する情報を取得【EXCEL】'
   keywords: 'CELL,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

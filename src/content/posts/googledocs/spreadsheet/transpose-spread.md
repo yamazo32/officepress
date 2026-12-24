@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRANSPOSE｜配列の行と列を入替えます【スプレッドシート,GoogleDocs】'
   keywords: 'TRANSPOSE,配列の行と列を入替え,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

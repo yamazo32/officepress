@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISODD｜指定した値が奇数であるか検証【スプレッドシート,GoogleDocs】'
   keywords: 'ISODD,指定した値が奇数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

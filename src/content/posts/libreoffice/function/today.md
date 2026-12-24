@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TODAY()｜現在の日付の表示【LibreOffice,OpenOffice】'
   keywords: 'TODAY(),現在の日付の表示,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

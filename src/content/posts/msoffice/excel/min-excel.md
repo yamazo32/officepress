@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MIN｜データ範囲における数値の最小値【Excel】'
   keywords: 'MIN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

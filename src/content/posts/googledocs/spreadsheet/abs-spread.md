@@ -18,6 +18,7 @@ seo:
   title: 'ABS｜数値の絶対値です【スプレッドシート,GoogleDocs】'
   description: '【スプレットシート関数：abs(値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。'
   keywords: 'ABS,絶対値,スプレッドシート,spreadsheet,googledocs,グーグルドック'
+recommend: false
 ---
 
 ## 構文

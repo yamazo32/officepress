@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DGET｜データベースから指定した条件を満たす1つの値【LibreOffice,OpenOffice】'
   keywords: 'DGET,データベース,条件を満たす値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

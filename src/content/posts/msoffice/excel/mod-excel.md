@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MOD｜数値を除数で割った余り（剰余演算子）【Excel】'
   keywords: 'MOD,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

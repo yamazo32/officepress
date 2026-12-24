@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EDATE｜起算日から数ヶ月前または後ろの日付【スプレッドシート,GoogleDocs】'
   keywords: 'EDATE,,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

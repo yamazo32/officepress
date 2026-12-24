@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
   keywords: 'LEFT,左端,文字数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

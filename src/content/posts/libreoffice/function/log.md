@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG｜指定した数値を底とする対数を求める【LibreOffice,OpenOffice】'
   keywords: 'LOG,数値を底,対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

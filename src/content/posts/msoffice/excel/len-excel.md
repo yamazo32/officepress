@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LEN｜文字列の長さを求める【Excel】'
   keywords: 'LEN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

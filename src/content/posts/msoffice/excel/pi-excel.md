@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PI（）｜円周率の値を返す【Excel】'
   keywords: 'PI,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

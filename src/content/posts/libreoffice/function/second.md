@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SECOND｜指定された時刻に対する「秒」 【LibreOffice,OpenOffice】'
   keywords: 'SECOND,シリアル値に対する秒,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

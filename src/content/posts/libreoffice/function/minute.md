@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MINUTE｜シリアル値に対する分【LibreOffice,OpenOffice】'
   keywords: 'MINUTE,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

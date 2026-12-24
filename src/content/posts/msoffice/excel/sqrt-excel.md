@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SQRT｜正の平方根を求める【Excel】'
   keywords: 'SQRT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INT｜最も近い整数に数値を切り捨てます【スプレッドシート,GoogleDocs】'
   keywords: 'INT,整数に切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

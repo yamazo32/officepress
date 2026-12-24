@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NOW()｜現在の時刻を表示【LibreOffice,OpenOffice】'
   keywords: 'NOW,現在の時刻,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

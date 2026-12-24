@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACT｜数値の階乗【スプレッドシート,GoogleDocs】'
   keywords: 'FACT,数値の階乗,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

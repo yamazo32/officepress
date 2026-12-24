@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKNUM｜日付がその年の第何週目に当たるか【Excel】'
   keywords: 'WEEKNUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUBSTITUTE｜文字を検索し置換する【LibreOffice,OpenOffice】'
   keywords: 'SUBSTITUTE,文字,置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

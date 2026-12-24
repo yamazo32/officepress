@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【LibreOffice,OpenOffice】'
   keywords: 'DCOUNTA,データベース,空白でない,セルの個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

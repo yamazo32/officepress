@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TAN｜ラジアンで指定した角度の正接値【Excel】'
   keywords: 'TAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

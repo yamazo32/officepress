@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DGET｜データベースから指定した条件を満たす1つの値【スプレッドシート,GoogleDocs】'
   keywords: 'DGET,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

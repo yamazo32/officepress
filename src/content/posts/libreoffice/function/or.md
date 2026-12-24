@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'OR｜ORの論理演算子【LibreOffice,OpenOffice】'
   keywords: 'OR,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EOMONTH｜起算日の前または後の月の最終日【EXCEL】'
   keywords: 'EOMONTH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

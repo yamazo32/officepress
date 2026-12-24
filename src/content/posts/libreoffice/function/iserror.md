@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISERROR｜セルがエラーかどうか検査【LibreOffice,OpenOffice】'
   keywords: 'ISERROR,エラー,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

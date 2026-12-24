@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PRODUCT｜指定した数値の積【Excel】'
   keywords: 'PRODUCT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

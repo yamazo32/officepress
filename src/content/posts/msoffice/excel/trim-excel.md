@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRIM｜スペースを削除【Excel】'
   keywords: 'TRIM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MONTHS｜経過月数を求める【LibreOffice,OpenOffice】'
   keywords: 'MONTHS,経過月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNT｜範囲内の数値の個数【LibreOffice,OpenOffice】'
   keywords: 'COUNT,数値,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィスープンオフィス'
+recommend: false
 ---
 
 ## 構文

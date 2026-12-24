@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MOD｜数値を除数で割った余り【LibreOffice,OpenOffice】'
   keywords: 'MOD,数値を除数で割った余り,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

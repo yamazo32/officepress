@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'OR｜ORの論理演算子【Excel】'
   keywords: 'OR,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

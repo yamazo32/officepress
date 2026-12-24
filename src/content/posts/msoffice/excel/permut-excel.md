@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PERMUT｜順列の組合せの数を求める【Excel】'
   keywords: 'PERMUT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

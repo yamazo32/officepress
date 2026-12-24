@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROW｜指定したセルの行番号を取り出す 【Excel】'
   keywords: 'ROW,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

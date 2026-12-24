@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MID｜文字列のセグメント【スプレッドシート,GoogleDocs】'
   keywords: 'MID,文字列,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

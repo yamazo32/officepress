@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'RANK.EQ｜データの中の順位【Excel】'
   keywords: 'RANK.EQ,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

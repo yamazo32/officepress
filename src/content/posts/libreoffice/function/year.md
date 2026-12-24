@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'YEAR｜指定された日付に対応する「年」 【LibreOffice,OpenOffice】'
   keywords: 'YEAR,シリアル値に対する年,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

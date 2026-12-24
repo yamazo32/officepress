@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HOUR｜指定された時刻に対する「時」【LibreOffice,OpenOffice】'
   keywords: 'HOUR,シリアル値,時,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

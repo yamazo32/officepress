@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PROPER｜アルファベットの先頭文字を大文字に【LibreOffice,OpenOffice】'
   keywords: 'PROPER,アルファベットの先頭文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

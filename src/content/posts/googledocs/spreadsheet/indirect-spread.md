@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INDIRECT｜文字列で指定したセル参照【スプレッドシート,GoogleDocs】'
   keywords: 'INDIRECT,セル参照,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

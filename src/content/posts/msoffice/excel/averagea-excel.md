@@ -15,8 +15,9 @@ tags:
   - name: '統計｜excel'
     slug: 'statistics-excel'
 seo:
-  title: "\tAVERAGEA｜空白セル以外の平均値【EXCEL】"
+  title: 'AVERAGEA｜空白セル以外の平均値【EXCEL】'
   keywords: 'AVERAGEA,平均値,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

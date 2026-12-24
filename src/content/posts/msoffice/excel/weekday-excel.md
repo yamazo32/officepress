@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKDAY｜指定した日付に対応する曜日【Excel】'
   keywords: 'WEEKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

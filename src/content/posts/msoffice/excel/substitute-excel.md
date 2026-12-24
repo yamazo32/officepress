@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUBSTITUTE｜文字を検索し置換する【Excel】'
   keywords: 'SUBSTITUTE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

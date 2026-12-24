@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACTDOUBLE｜数値の2重階乗【スプレッドシート,GoogleDocs】'
   keywords: 'FACTDOUBLE,2重階乗,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

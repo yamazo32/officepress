@@ -15,8 +15,9 @@ tags:
   - name: '文字列｜calc'
     slug: 'string-calc'
 seo:
-  title: "\tTEXT｜数値を文字列に変換する【LibreOffice,OpenOffice】"
+  title: 'TEXT｜数値を文字列に変換する【LibreOffice,OpenOffice】'
   keywords: 'TEXT,数値を文字列に変換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

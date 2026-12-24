@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DAYS｜経過日数を求める【LibreOffice,OpenOffice】'
   keywords: 'DAYS,経過日数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

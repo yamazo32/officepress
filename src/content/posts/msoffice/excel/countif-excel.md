@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTIF｜範囲内の条件に一致する要素の個数【EXCEL】'
   keywords: 'COUNTIF,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

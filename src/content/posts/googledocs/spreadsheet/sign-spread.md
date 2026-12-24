@@ -18,6 +18,7 @@ seo:
   title: 'SIGN｜正負の符号を調べる【スプレッドシート,GoogleDocs】'
   description: '【スプレットシート関数：sign(値)】数値の正負の符号を調べたいときはSIGN関数を使います。SIGN関数では、指定した数値が正の数なら「1」、負の数なら「-1」、0なら「0」を返します。'
   keywords: 'SIGN,正負の符号,スプレッドシート,spreadsheet,googledocs,グーグルドック'
+recommend: false
 ---
 
 ## 構文

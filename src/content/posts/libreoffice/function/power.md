@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'POWER｜数値のべき乗を求める【LibreOffice,OpenOffice】'
   keywords: 'POWER,数値のべき乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

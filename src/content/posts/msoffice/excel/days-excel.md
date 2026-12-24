@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DAYS｜経過日数を求める【EXCEL】'
   keywords: 'DAYS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MAX｜数値の最大値【LibreOffice,OpenOffice】'
   keywords: 'MAX,最大値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

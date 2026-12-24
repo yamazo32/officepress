@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ASC｜全角の文字列を半角の文字に変換【LibreOffice,OpenOffice】'
   keywords: 'ASC,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

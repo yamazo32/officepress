@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMIN｜データベースから指定した条件を満たす最小値【スプレッドシート,GoogleDocs】'
   keywords: 'DMIN,最小値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

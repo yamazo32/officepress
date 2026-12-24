@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【EXCEL】'
   keywords: 'HLOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

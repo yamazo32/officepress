@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SQRT｜正の平方根を求める【LibreOffice,OpenOffice】'
   keywords: 'SQRT,正の平方根,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

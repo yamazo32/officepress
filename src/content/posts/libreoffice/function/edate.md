@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EDATE｜起算日から数ヶ月前または後ろの日付【LibreOffice,OpenOffice】'
   keywords: 'EDATE,日付,月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'QUOTIENT｜除算の商の整数部【Excel】'
   keywords: 'QUOTIENT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

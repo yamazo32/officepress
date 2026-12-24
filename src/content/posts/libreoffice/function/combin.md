@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COMBIN｜組合せの数を求める【LibreOffice,OpenOffice】'
   keywords: 'COMBIN,組合せ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

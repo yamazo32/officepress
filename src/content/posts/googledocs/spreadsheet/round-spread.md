@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUND｜数値を四捨五入する【スプレッドシート,GoogleDocs】'
   keywords: 'ROUND,四捨五入,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

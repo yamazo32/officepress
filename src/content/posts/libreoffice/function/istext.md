@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISTEXT｜値がテキストであるかを検証【LibreOffice,OpenOffice】'
   keywords: 'ISTEXT,文字列,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOOKUP｜検索範囲に対する対応範囲からデータを取り出す【LibreOffice,OpenOffice】'
   keywords: 'LOOKUP,データ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

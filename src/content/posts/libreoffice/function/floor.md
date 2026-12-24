@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FLOOR｜数値を最も近い整数の倍数に切り捨てます【LibreOffice,OpenOffice】'
   keywords: 'FLOOR,倍数で切下げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

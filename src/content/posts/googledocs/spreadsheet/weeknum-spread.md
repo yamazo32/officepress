@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKNUM｜日付がその年の第何週目に当たるか【スプレッドシート,GoogleDocs】'
   keywords: 'WEEKNUM,年間の週番号,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

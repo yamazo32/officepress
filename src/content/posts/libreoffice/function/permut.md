@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PERMUT｜順列の組合せの数を求める【LibreOffice,OpenOffice】'
   keywords: 'PERMUT,順列の組合せの数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

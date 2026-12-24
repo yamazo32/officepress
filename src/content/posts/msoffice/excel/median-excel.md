@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MEDIAN｜データ範囲における数値の中央値【Excel】'
   keywords: 'MEDIAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文

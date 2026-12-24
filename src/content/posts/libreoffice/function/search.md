@@ -15,8 +15,9 @@ tags:
   - name: '文字列｜calc'
     slug: 'string-calc'
 seo:
-  title: "\tSEARCH｜検索文字が何番目にあるか【LibreOffice,OpenOffice】"
+  title: 'SEARCH｜検索文字が何番目にあるか【LibreOffice,OpenOffice】'
   keywords: 'SEARCH,検索文字が何番目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

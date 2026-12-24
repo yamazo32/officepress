@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'JIS｜半角の文字列を全角の文字に変換【LibreOffice,OpenOffice】'
   keywords: 'JIS,半角,全角,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

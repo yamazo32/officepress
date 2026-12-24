@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TAN｜ラジアンで指定した角度の正接値【LibreOffice,OpenOffice】'
   keywords: 'TAN,正接値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

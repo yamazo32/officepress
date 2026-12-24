@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISEVEN｜指定した値が偶数であるか検証【LibreOffice,OpenOffice】'
   keywords: 'ISEVEN,偶,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文

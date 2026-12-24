@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACT｜数値の階乗【EXCEL】'
   keywords: 'FACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
