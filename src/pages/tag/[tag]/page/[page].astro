@@ -65,13 +65,21 @@ export async function getStaticPaths() {
 
   for (const entry of tagMap.values()) {
     const totalPages = Math.max(1, Math.ceil(entry.posts.length / PAGE_SIZE));
+
+    // タグに属する最新記事の親カテゴリを取得
+    const parentCategorySlug = entry.posts[0]?.data.parentCategory?.slug
+      ? stripSlashes(entry.posts[0].data.parentCategory.slug)
+      : undefined;
+
     for (let page = 2; page <= totalPages; page++) {
       const start = (page - 1) * PAGE_SIZE;
+
       paths.push({
         params: { tag: entry.slug, page: String(page) },
         props: {
           tagName: entry.name,
           tagSlug: entry.slug,
+          parentCategorySlug,
           posts: entry.posts.slice(start, start + PAGE_SIZE),
           currentPage: page,
           totalPages,
@@ -83,7 +91,7 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { tagName, tagSlug, posts, currentPage, totalPages } = Astro.props;
+const { tagName, tagSlug, parentCategorySlug, posts, currentPage, totalPages } = Astro.props;
 
 const getPageUrl = (page: number) =>
   page === 1 ? `/tag/${tagSlug}/` : `/tag/${tagSlug}/page/${page}/`;
@@ -104,7 +112,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
   description={`「${tagName}」タグの記事一覧（${currentPage}ページ目）`}
   bodyClass="archive tag paged"
   showRecentPosts={true}
-  carousel={true}
+  parentCategorySlug={parentCategorySlug}
   showRanking={true}
 >
   <h1 class="archive-title">タグ: {tagName}</h1>
