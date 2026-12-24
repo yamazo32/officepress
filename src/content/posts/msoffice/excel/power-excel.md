@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-power-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQThmSXY3OG1uN0U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-baDcrU2cXIdkI0vobyjUiQ&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各数値の、3のべき乗を求める。
 

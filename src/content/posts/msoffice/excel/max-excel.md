@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-max-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTkFhdWI2NXRPNTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-e5L8t97PxiYS-ADxQaefHw&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 テスト結果から各教科の最高点（最大値）を求める。
 

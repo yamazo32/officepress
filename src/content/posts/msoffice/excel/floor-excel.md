@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-floormath-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQ09sTmJTZ0pMVE0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-CwfEtbyK0b6SbBL0tCDqdg&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 勤務の実働終了時間を求める。
 

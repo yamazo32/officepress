@@ -45,7 +45,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-cell-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsak5DS2o5dXFBRDQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0--z3dfnOKKLy7To24OYo4LA&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 セル「E2」の書式・位置・内容などの情報を検査する。
 

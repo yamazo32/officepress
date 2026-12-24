@@ -34,7 +34,7 @@ recommend: true
 
 ![](/images/uploads/excel/excel-ceilingmath-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYlBPNURKSy03V0k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-B7amoqBo18g3LSpISxxkow&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 勤務の実働開始時間を求める。
 

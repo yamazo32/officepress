@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-and-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsWkk2c1FvWklHX1k/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-dqNjS4rIUiXVJgPGo0xdXQ&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 ANDによる値1と値2の判定結果を調べる。
 

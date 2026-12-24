@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-find-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVUVxR2twX0hYLTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-HtMzWVpELiHvo678iRiCaQ&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 "客"は何番目に出現するか調べる。
 

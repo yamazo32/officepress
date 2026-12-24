@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-median-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS2RwRnFoQmhqTDg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-WXqV4D2bQntCUX8qgy6csQ&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各教科の点数の中央値を求める。
 

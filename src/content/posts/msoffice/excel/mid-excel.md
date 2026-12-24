@@ -34,7 +34,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-mid-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsOUhaSThhbXM3b1U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-kOCJr4PZauD6H4CYQ6fPlQ&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 文字列の4番目から、3文字を取り出す。
 

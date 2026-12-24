@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-modesingle-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsT25aX0hUWURyM3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7OJ20fajIc1x2S70-WIdoA&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 最頻値を求める。
 

@@ -33,7 +33,7 @@ recommend: false
 
 ![](/images/uploads/excel/excel-concatenate-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSXBkeEVJeVhaUmM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-FJvJYhHIjp0GsAsoDz5gYQ&rtpof=true&sd=true)】</span>
-<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各文字列を結合し1つにまとめる。
 
