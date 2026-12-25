@@ -54,4 +54,4 @@ recommend: false
 ## 結果
 
 ![](/images/uploads/calc/calc-find-rlt.jpg)
-<span class="text-danger">※大文字小文字を区別せずに検索するには、[SEARCH](/msoffice/function-calc/search/) 関数を使用してください。</span>
+<span class="text-danger">※大文字小文字を区別せずに検索するには、[SEARCH](/libreoffice/function/search/) 関数を使用してください。</span>

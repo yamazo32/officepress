@@ -53,4 +53,4 @@ recommend: false
 
 ![](/images/uploads/excel/excel-search-rlt.jpg)
 
-<span class="text-danger">※大文字小文字を区別して検索するには、[FIND](/msoffice/function-excel/find-excel.html) 関数を使用してください。</span>
+<span class="text-danger">※大文字小文字を区別して検索するには、[FIND](/msoffice/function-excel/find-excel/) 関数を使用してください。</span>
