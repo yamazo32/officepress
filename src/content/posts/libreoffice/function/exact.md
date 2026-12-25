@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EXACT｜２つの文字列が同一であるか検証【LibreOffice,OpenOffice】'
   keywords: 'EXACT,文字列を比較,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-exact-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS1EcE45RU5GNlE/view?usp=sharing&resourcekey=0-fE7BO23rzL8oEBb0ALjwdw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 2つの文字列を比較する。
 

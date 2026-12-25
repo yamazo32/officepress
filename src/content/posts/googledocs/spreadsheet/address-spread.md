@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ADDRESS｜セル参照の文字列【スプレッドシート,GoogleDocs】'
   keywords: 'ADDRESS,セル参照,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

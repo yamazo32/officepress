@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PI（）｜円周率の値を返す【スプレッドシート,GoogleDocs】'
   keywords: 'PI,円周率,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

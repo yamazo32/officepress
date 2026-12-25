@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNT｜範囲内の数値の個数【LibreOffice,OpenOffice】'
   keywords: 'COUNT,数値,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィスープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-count-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZ3RXcUxJS1BETlU/view?usp=sharing&resourcekey=0-nyb_L3TCNXCI2YTnAqGE8w)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品を仕入れた業者の数を求める。
 

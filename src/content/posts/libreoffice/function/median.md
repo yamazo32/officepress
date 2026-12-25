@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MEDIAN｜データの中央値【LibreOffice,OpenOffice】'
   keywords: 'MEDIAN,中央値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-median-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMndGSk1fdkoxSjg/view?usp=sharing&resourcekey=0-sktmyTObtLf4sGmceutxPQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各教科の中央値を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INDIRECT｜他のセルの参照文字列を介し間接的にセルを指定【LibreOffice,OpenOffice】'
   keywords: 'INDIRECT,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-indirect-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMUpWTEF1b1JMVDA/view?usp=sharing&resourcekey=0-wSKlId3Yrt5u5HkyvCTSmw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 セルC9からC11にある文字列を参照し、そのセルのデータを引き出す。
 

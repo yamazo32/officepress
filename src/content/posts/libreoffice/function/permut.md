@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PERMUT｜順列の組合せの数を求める【LibreOffice,OpenOffice】'
   keywords: 'PERMUT,順列の組合せの数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-permut-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsLS1UWWpEUmlRTTA/view?usp=sharing&resourcekey=0-oM3qLULGg1bPCs2R4M4I8A)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各総数から抜取数分とるときの組合せの数を求める。
 

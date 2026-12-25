@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DAY｜指定された日付に対応する「日」【スプレッドシート,GoogleDocs】'
   keywords: 'DAY,日付,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

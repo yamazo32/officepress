@@ -1,0 +1,382 @@
+// ========================================
+// layout
+// ========================================
+// 変数
+$sidebar-width-lg: 300px;
+$layout-gap: 30px;
+
+// 外側のcontainerだけガターを変更
+.site-container {
+  --bs-gutter-x: 2rem;
+
+  @include media-breakpoint-up(lg) {
+    --bs-gutter-x: 1.5rem;
+  }
+}
+
+.site-middle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $layout-gap;
+  padding-block: 1rem;
+
+  @include media-breakpoint-up(lg) {
+    grid-template-columns: minmax(0, 1fr) $sidebar-width-lg;
+    align-items: start;
+    padding-block: 3rem 2rem;
+  }
+
+  svg {
+    color: #cfcfcf;
+  }
+}
+
+#content-area,
+#side-area {
+  min-width: 0;
+
+  .function-list {
+    padding-top: 0;
+    font-size: rem(15);
+
+    dt {
+      margin-top: 1rem;
+    }
+
+    dd {
+      margin-bottom: 0;
+    }
+
+    a {
+      display: block;
+
+      @extend .text-truncate;
+    }
+  }
+}
+
+// ========================================
+// content
+// ========================================
+.archive-title,
+.page-title {
+  margin-bottom: 1rem;
+  font-weight: normal;
+
+  @include media-breakpoint-up(lg) {
+    margin-bottom: 2rem;
+  }
+}
+
+// ========================================
+// widget
+// ========================================
+.widget {
+  margin-bottom: 3rem;
+
+  dl {
+    padding-block: 1rem;
+    margin-bottom: 0;
+
+    &:not(:last-child) {
+      border-bottom: 1px solid #dfdfdf;
+    }
+  }
+
+  dd {
+    margin-bottom: 0;
+  }
+
+  &-title {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+
+    &::before {
+      display: block;
+      height: 3px;
+      margin-bottom: 1rem;
+      content: '';
+      background: linear-gradient(270deg, #cfcfcf 0% 80%, #dc3545 80% 100%);
+    }
+  }
+
+  .entry-date {
+    margin-bottom: 0;
+    font-size: rem(13);
+
+    #content-area & {
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  #content-area {
+    .entry-date-post,
+    .entry-date-updated {
+      display: inline-block;
+    }
+
+    .entry-date-updated {
+      margin-left: 0.5rem;
+    }
+  }
+
+  .entry-title {
+    margin-bottom: 1rem;
+    font-size: rem(15);
+  }
+
+  .entry-summary {
+    display: none;
+
+    #content-area & {
+      display: block;
+      font-size: rem(14);
+      line-height: 1.5;
+    }
+  }
+
+  .entry-meta {
+    font-size: rem(13);
+
+    &-cat,
+    &-tag,
+    &-views {
+      display: block;
+
+      #content-area & {
+        display: inline-block;
+      }
+    }
+
+    &-tag {
+      #content-area & {
+        margin-left: 0.5rem;
+      }
+    }
+
+    &-views {
+      &::before {
+        content: '[';
+      }
+
+      &::after {
+        content: ']';
+      }
+    }
+  }
+}
+
+// ========================================
+// catch
+// ========================================
+.catch-bg {
+  &.libreoffice {
+    background-color: #00a500;
+  }
+
+  &.googledocs {
+    background-color: #4285f4;
+  }
+
+  &.msoffice {
+    background-color: #ea3e23;
+  }
+}
+
+.catch {
+  display: flex;
+  align-items: center;
+  height: 100px;
+
+  @include media-breakpoint-up(md) {
+    height: 200px;
+  }
+
+  @include media-breakpoint-up(lg) {
+    height: 300px;
+  }
+
+  &-body {
+    flex: 1;
+    color: #fff;
+  }
+
+  h1 {
+    display: none;
+
+    @include media-breakpoint-up(md) {
+      display: block;
+      margin-bottom: 0;
+      font-family: 'Suez One', serif;
+      font-size: 2.25rem;
+      text-shadow: 1px 1px 3px #00000080;
+    }
+
+    @include media-breakpoint-up(lg) {
+      font-size: 2.5rem;
+    }
+  }
+
+  h2 {
+    display: none;
+
+    @include media-breakpoint-up(md) {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-family: 'Mplus 1p';
+      font-size: 1.375rem;
+      text-shadow: 1px 1px 3px #00000080;
+
+      span {
+        font-size: 1.125rem;
+      }
+    }
+  }
+
+  h3 {
+    display: none;
+
+    @include media-breakpoint-up(lg) {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-size: 1rem;
+      font-weight: 600;
+      text-shadow: 1px 1px 3px #00000080;
+    }
+  }
+
+  p {
+    display: none;
+
+    @include media-breakpoint-up(lg) {
+      display: block;
+      margin-bottom: 0;
+      font-size: 0.75rem;
+      line-height: 1.4;
+    }
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+
+    @include media-breakpoint-up(lg) {
+      margin-bottom: 2rem;
+    }
+  }
+}
+
+// ========================================
+// components
+// ========================================
+// breadcrumb
+.breadcrumb {
+  flex-wrap: nowrap;
+  padding-block: 0.1rem 0.2rem;
+
+  &-bg {
+    background-color: #f7f7f7;
+    transition: background-color 0.2s ease-in-out;
+  }
+
+  &-item {
+    white-space: nowrap;
+
+    &:last-child {
+      @extend .text-truncate;
+
+      min-width: 0;
+    }
+  }
+}
+
+.breadcrumb-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  &.is-sticky {
+    background-color: transparent;
+
+    &.breadcrumb-bg {
+      color: #fff;
+      background-color: rgb(63 63 61 / 80%);
+    }
+
+    & a {
+      color: #fff;
+    }
+
+    & a:hover {
+      color: #ff6823;
+    }
+
+    & .breadcrumb-item + .breadcrumb-item::before {
+      color: #fff;
+    }
+  }
+
+  @at-root .sticky-sentinel {
+    height: 1px;
+    margin-bottom: -1px;
+  }
+}
+
+// media
+.media {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+
+  &-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  img {
+    flex-shrink: 0;
+    width: 100px;
+    height: auto;
+    border-radius: 0;
+  }
+
+  #content-area & {
+    gap: 1rem;
+
+    img {
+      width: 120px;
+    }
+  }
+}
+
+// pagination
+.pagination {
+  --bs-pagination-focus-box-shadow: none;
+
+  display: flex;
+  justify-content: center;
+  margin-block: 3rem;
+
+  .page-link {
+    span {
+      display: none;
+
+      @include media-breakpoint-up(md) {
+        display: inline-block;
+      }
+    }
+  }
+}
+
+// ========================================
+// others
+// ========================================
+:focus-visible {
+  outline: 2px solid var(--bs-primary);
+  outline-offset: 2px;
+}
+
+.text-danger {
+  font-size: rem(14);
+  color: #dc3545;
+}

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTIF｜範囲内の条件に一致する要素の個数【EXCEL】'
   keywords: 'COUNTIF,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -35,7 +36,7 @@ seo:
 
 ![](/images/uploads/excel/excel-countif-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTTdOeVJiRXZGY3M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-lDkRIN_l_CgfPO2ouXYxGA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 仕入額が10000円以上の業者の数を求める。
 

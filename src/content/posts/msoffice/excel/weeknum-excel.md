@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKNUM｜日付がその年の第何週目に当たるか【Excel】'
   keywords: 'WEEKNUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-weeknum-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsd1NTVGNfa3lYTlE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-_RzWYpy_kIl9jlWjJ7yzsA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各日付が2014年の何週目になるのか？
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DSUM｜複数の条件を満たすセルの合計【LibreOffice,OpenOffice】'
   keywords: 'DSUM,複数の条件を満たす,セルの合計,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-dsum-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVDRwYlh4UlBfUW8/view?usp=sharing&resourcekey=0-QrioY4HZPDKTZrvsPhqlEQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 表の中から「ジーンズ」と「ステテコ」の合計金額を求める。
 

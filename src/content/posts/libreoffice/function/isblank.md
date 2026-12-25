@@ -34,7 +34,7 @@ recommend: 5
 
 ![](/images/uploads/calc/calc-isblank-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsOEpwN3UxUENSTGs/view?usp=sharing&resourcekey=0-eOM2cgnppEqoH1Y9_uVVcg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルに、値があるかどうかを調べる。(空白の場合、Trueを返す)
 

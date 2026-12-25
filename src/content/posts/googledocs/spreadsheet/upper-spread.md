@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'UPPER｜英字を大文字に変換 【スプレッドシート,GoogleDocs】'
   keywords: 'UPPER,大文字に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

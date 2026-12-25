@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FIND｜文字列がテキスト内で最初に現れる位置【スプレッドシート,GoogleDocs】'
   keywords: 'FIND,位置,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

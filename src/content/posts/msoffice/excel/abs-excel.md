@@ -18,6 +18,7 @@ seo:
   title: 'ABS|数値の絶対値を返す【EXCEL】'
   description: '【エクセル関数：abs(数値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。'
   keywords: 'ABS,絶対値,excel,エクセル,microsoftoffice,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-abs-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbng4dEREY2ZUSE0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-Rub_IIAIw0WwfUUocEItSA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各数値の絶対値を求める。
 

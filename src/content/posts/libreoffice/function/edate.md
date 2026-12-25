@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EDATE｜起算日から数ヶ月前または後ろの日付【LibreOffice,OpenOffice】'
   keywords: 'EDATE,日付,月数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-edate-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseHBPMFlGUWxFTTQ/view?usp=sharing&resourcekey=0-MXSL4SyxUpAkr4vabfF1Yg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 請求日から2ヵ月後の支払日を求める。
 

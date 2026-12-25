@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DSUM｜表形式の範囲に含まれる値の合計【スプレッドシート,GoogleDocs】'
   keywords: 'DSUM,合計,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HOUR｜指定された時刻に対する「時」【LibreOffice,OpenOffice】'
   keywords: 'HOUR,シリアル値,時,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-hour-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0JkLTJ2RUNZeXc/view?usp=sharing&resourcekey=0-4BMfiRBOK0NB6dGxF76P8Q)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 時間から時（hour）を抽出する。
 

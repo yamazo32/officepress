@@ -1,0 +1,49 @@
+// ========================================
+// Google Adsense
+// ========================================
+.ads-side-bottom,
+.ads-post-under,
+.ads-post-inner {
+  margin-block: 3rem;
+}
+
+.ads-post-inner .ads-space,
+.ads-post-under .ads-space {
+  width: 100%;
+  max-width: 336px;
+  height: 280px;
+}
+
+.ads {
+  &-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &-space {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &-label {
+    margin-top: 0.5rem;
+    font-size: rem(14);
+  }
+
+  &-catch {
+    display: none;
+    margin-top: 10px;
+    color: #fff;
+    text-align: center;
+
+    @include media-breakpoint-up(lg) {
+      display: block;
+    }
+
+    &.ads-hidden {
+      display: none;
+    }
+  }
+}

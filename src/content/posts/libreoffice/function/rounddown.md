@@ -35,7 +35,7 @@ recommend: true
 
 ![](/images/uploads/calc/calc-rounddown-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT1M5WGdmUEZoTUU/view?usp=sharing&resourcekey=0-iIxLK7mlx4zxCEECE0yWUQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各商品の消費税を求める。（小数点以下は切り捨て）
 

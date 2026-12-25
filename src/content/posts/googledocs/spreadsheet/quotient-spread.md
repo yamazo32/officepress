@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'QUOTIENT｜除算の商の整数部【スプレッドシート,GoogleDocs】'
   keywords: 'QUOTIENT,除算,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

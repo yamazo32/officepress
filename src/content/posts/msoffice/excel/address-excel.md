@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ADDRESS｜指定した行・列番号に対応するセルのアドレスを取得【Excel】'
   keywords: 'ADDRESS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -43,7 +44,7 @@ seo:
 
 ![](/images/uploads/excel/excel-address-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsbm1TV19ib3VKVTg/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GOXZGGaTNvvgETO8tEGgXw&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 8行2列にあるセル「B8」のアドレスを文字列で表す。
 

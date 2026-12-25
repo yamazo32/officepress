@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOWER｜指定した文字列を小文字に変換します【スプレッドシート,GoogleDocs】'
   keywords: 'LOWER,小文字に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

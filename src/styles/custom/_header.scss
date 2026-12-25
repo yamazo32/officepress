@@ -1,0 +1,245 @@
+// ========================================
+// header
+// ========================================
+// navbar
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+
+  @include media-breakpoint-up(lg) {
+    flex-wrap: nowrap;
+  }
+}
+
+.navbar-brand {
+  display: block;
+  width: 100px;
+  height: 30px;
+  margin-right: 1rem;
+  font: 0/0 a;
+
+  // background-color: #0000;
+  color: #0000;
+  background-image: var(--logo-url);
+  background-repeat: no-repeat;
+  background-position: 0 55%;
+  background-size: contain;
+  border: 0;
+
+  // text-shadow: none;
+  transition: opacity 0.2s ease-in-out;
+
+  @include media-breakpoint-up(lg) {
+    width: 120px;
+    height: 40px;
+  }
+
+  &:hover,
+  &:focus {
+    opacity: 0.7;
+  }
+}
+
+.navbar-collapse {
+  flex-grow: 1;
+  flex-basis: 100%;
+
+  @include media-breakpoint-up(lg) {
+    display: flex !important;
+    justify-content: space-between;
+  }
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+
+  @include media-breakpoint-up(lg) {
+    position: relative;
+    flex-direction: row;
+  }
+
+  a {
+    display: block;
+    height: 30px;
+    padding: 0 1rem;
+    font-size: rem(14);
+    line-height: 30px;
+    color: #fff;
+    background-color: #595956;
+    border-top: 1px solid #73736f;
+
+    @include media-breakpoint-up(lg) {
+      height: 40px;
+      padding: 0 0.5rem;
+      line-height: 40px;
+      color: inherit;
+      background-color: #0000;
+      border: none;
+    }
+  }
+
+  ul {
+    padding-left: 0;
+    list-style: none;
+
+    @include media-breakpoint-up(lg) {
+      position: absolute;
+      visibility: hidden;
+      opacity: 0;
+      transition:
+        opacity 0.2s ease-in-out,
+        visibility 0.2s ease-in-out;
+    }
+  }
+
+  li {
+    position: relative;
+
+    @include media-breakpoint-up(lg) {
+      white-space: nowrap;
+    }
+
+    &:hover > ul,
+    &:focus-within > ul {
+      visibility: visible;
+      min-width: 100%;
+      color: #fff;
+      background-color: #3f3f3d;
+      opacity: 1;
+    }
+  }
+
+  li li {
+    position: relative;
+    z-index: 1000;
+
+    a {
+      padding: 0 1rem;
+      background-color: #666663;
+
+      @include media-breakpoint-up(lg) {
+        background-color: #3f3f3d;
+      }
+
+      &::before {
+        content: '- ';
+
+        @include media-breakpoint-up(lg) {
+          content: '';
+        }
+      }
+
+      &:hover {
+        background-color: #595956;
+      }
+    }
+
+    &:not(:first-child) a {
+      border-top: 1px solid #666663;
+    }
+  }
+}
+
+.navbar-toggler {
+  height: 100%;
+  padding: 0.3125rem 0.5rem;
+  background-color: transparent;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+
+  @include media-breakpoint-up(lg) {
+    display: none;
+  }
+
+  &:hover {
+    background-color: #efefed;
+
+    // outline: none;
+  }
+
+  &:not(:disabled, .disabled) {
+    cursor: pointer;
+  }
+
+  &-icon {
+    display: inline-block;
+    width: calc(30px - 0.625rem);
+    height: calc(30px - 0.625rem);
+    vertical-align: middle;
+
+    // content: '';
+    background: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E")
+      50%/130% 130% no-repeat;
+  }
+}
+
+.fade {
+  opacity: 0;
+  transition: opacity 0.15s linear;
+
+  &.show {
+    opacity: 1;
+  }
+}
+
+.collapse {
+  display: none;
+
+  &.show {
+    display: block;
+  }
+}
+
+.collapsing {
+  position: relative;
+  height: 0;
+  overflow: hidden;
+  transition: height 0.35s;
+}
+
+// ========================================
+// SNS
+// ========================================
+.sns-block {
+  display: flex;
+  align-items: center;
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+
+  li {
+    margin-right: 1rem;
+    font-size: 1.25rem;
+  }
+
+  a {
+    color: #cfcfcd;
+    transition: color 0.2s ease-in-out;
+
+    &:hover {
+      color: #3f3f3d;
+    }
+  }
+
+  span {
+    display: none;
+  }
+}
+
+.fa-twitter:hover {
+  color: #55acee;
+}
+
+.fa-rss:hover {
+  color: #f26522;
+}
+
+.sns-block-feedly a:hover {
+  opacity: 0.8;
+}

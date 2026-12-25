@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISERROR｜セルがエラーかどうか検査【LibreOffice,OpenOffice】'
   keywords: 'ISERROR,エラー,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-iserror-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsT0hVbmNWa3VhVXM/view?usp=sharing&resourcekey=0-UkY2bMW_88xezBaTj_1K7g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各セルの値が、エラーかどうかを調べる。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'OR｜ORの論理演算子【スプレッドシート,GoogleDocs】'
   keywords: 'OR,論理演算子,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

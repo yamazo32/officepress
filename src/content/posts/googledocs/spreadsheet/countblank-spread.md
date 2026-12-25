@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTBLANK｜指定した範囲内の空白セルの個数【スプレッドシート,GoogleDocs】'
   keywords: 'COUNTBLANK,空白セルの個数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LARGE｜データの中でk番目に大きなデータ【LibreOffice,OpenOffice】'
   keywords: 'LARGE,番目,大きなデータ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-large-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaFdJb19TZHdibzA/view?usp=sharing&resourcekey=0-OoWA9LSMzio9T3q-EhovMg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 テスト結果から各教科の（大きい方から）2番目の点数を抜き出す。
 

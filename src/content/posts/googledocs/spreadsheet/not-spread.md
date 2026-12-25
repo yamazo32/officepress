@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NOT｜指定した論理値の逆を返します【スプレッドシート,GoogleDocs】'
   keywords: 'NOT,論理値の逆,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

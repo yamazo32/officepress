@@ -18,6 +18,7 @@ seo:
   title: 'ABS｜数値の絶対値です【LibreOffice,OpenOffice】'
   description: '【カルク関数：abs(数値)】数値から正の符号（＋）や負の符号を（ー）を除いた値を「絶対値」と言います。絶対値を求めるにはABS関数を使います。'
   keywords: 'ABS,絶対値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-abs-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUVFJb0h0UHdVRE0/view?usp=sharing&resourcekey=0-FQnvFtj419xBK38WPCP93Q)】
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span></span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span></span>
 
 各数値の絶対値を求める。
 

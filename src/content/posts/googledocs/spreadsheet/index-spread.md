@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'INDEX｜行・列番号を指定しデータを取り出す【スプレッドシート,GoogleDocs】'
   keywords: 'INDEX,行・列のオフセット,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

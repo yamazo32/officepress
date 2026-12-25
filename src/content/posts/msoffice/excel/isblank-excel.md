@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISBLANK｜参照セルが空白であるかを検証【EXCEL】'
   keywords: 'ISBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/excel/excel-isblank-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsS24yVUtlYk9ySXc/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-RL4d4Kk1lRbRGNxN7BI5OA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各セルに、値があるかどうかを調べる。(空白の場合、Trueを返す)
 

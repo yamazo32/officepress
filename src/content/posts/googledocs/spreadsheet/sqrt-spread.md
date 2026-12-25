@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SQRT｜正の平方根を求める【スプレッドシート,GoogleDocs】'
   keywords: 'SQRT,正の平方根,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

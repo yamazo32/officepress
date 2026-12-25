@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRUNC｜任意の桁数で数値を切り捨てる【スプレッドシート,GoogleDocs】'
   keywords: 'TRUNC,切り捨て,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

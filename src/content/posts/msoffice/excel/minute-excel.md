@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MINUTE｜指定された時刻に対する「分」【Excel】'
   keywords: 'MINUTE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/excel/excel-minute-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYlVYRHpZdXVWOVE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-gfPovJmCJy8UFu-cuD3x8Q&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 時間から分（minute）を抽出する。
 

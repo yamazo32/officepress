@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SQRT｜正の平方根を求める【Excel】'
   keywords: 'SQRT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/excel/excel-sqrt-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTlZRQkhxSko4X1U/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-AtvaXiti4JvoHCXa-3gVSw&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各数値の、正の平方根を求める。
 

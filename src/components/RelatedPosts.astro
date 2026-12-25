@@ -46,7 +46,7 @@ const getSummary = (rel: RelatedItem): string => {
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i> {rel.dateLabel}
+                <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> {rel.dateLabel}
               </p>
               <h3 class="entry-title">
                 <a href={withBase(rel.permalink)}>{rel.title}</a>
@@ -54,8 +54,8 @@ const getSummary = (rel: RelatedItem): string => {
               {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {rel.category && (
-                  <>
-                    <i class="fas fa-folder" aria-hidden="true"></i>{' '}
+                  <span class="entry-meta-cat">
+                    <i class="fa-solid fa-folder" aria-hidden="true"></i>{' '}
                     {rel.category.href ? (
                       <a href={rel.category.href} rel="category tag">
                         {rel.category.name}
@@ -64,15 +64,15 @@ const getSummary = (rel: RelatedItem): string => {
                       <span>{rel.category.name}</span>
                     )}
                     <br />
-                  </>
+                  </span>
                 )}
                 {rel.tag && (
-                  <>
-                    <i class="fas fa-tags" aria-hidden="true"></i>{' '}
+                  <span class="entry-meta-tag">
+                    <i class="fa-solid fa-tags" aria-hidden="true"></i>{' '}
                     <a href={rel.tag.href} rel="tag">
                       {rel.tag.name}
                     </a>
-                  </>
+                  </span>
                 )}
               </div>
             </dd>

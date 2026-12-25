@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPT｜指定した回数だけテキストを繰り返します【スプレッドシート,GoogleDocs】'
   keywords: 'REPT,けテキストを繰り返す,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

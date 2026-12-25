@@ -15,8 +15,9 @@ tags:
   - name: '文字列操作｜excel'
     slug: 'string-excel'
 seo:
-  title: "\tCLEAN｜印刷できない文字を文字列からすべて削除します【EXCEL】"
+  title: 'CLEAN｜印刷できない文字を文字列からすべて削除します【EXCEL】'
   keywords: 'CLEAN,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/excel/excel-clean-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaURYSTVpX3RlNk0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-10K6fRE3ovmMLakpnD4NKg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 改行を削除する。
 

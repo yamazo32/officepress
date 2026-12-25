@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'AND｜ANDの論理演算子【LibreOffice,OpenOffice】'
   keywords: 'AND,複数条件判定,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-and-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbUh4NUZhYmVGNTg/view?usp=sharing&resourcekey=0-ZY0DmSHxpCdXxjV0c494oA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 ANDによる値1と値2の判定結果を調べる。
 

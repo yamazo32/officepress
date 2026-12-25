@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EOMONTH｜起算日の前または後の月の最終日【LibreOffice,OpenOffice】'
   keywords: 'EOMONTH,数ヵ月後の月末の日付,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-eomonth-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNFo4OGZwX243WGM/view?usp=sharing&resourcekey=0-yuMiMn6MghrwDaF2D4xiUw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 請求日から2ヵ月後の月末日付を求める。
 

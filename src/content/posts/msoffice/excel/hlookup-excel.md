@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【EXCEL】'
   keywords: 'HLOOKUP,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/excel/excel-hlookup-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseXBiaU51dFcwQzA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GDLP9zmpIewxBNMBO1VhnA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 成績表から、5行目（阿部友美）の各項目の値を引き出す。
 

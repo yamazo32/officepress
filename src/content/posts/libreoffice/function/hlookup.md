@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【LibreOffice,OpenOffice】'
   keywords: 'HLOOKUP,検索条件,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/calc/calc-hlookup-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVVVVbVdibnhPeUE/view?usp=sharing&resourcekey=0-78ZraHnM-FtMLHH6wGLdww)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 成績表から、阿部友美の各項目の値を引き出す。
 

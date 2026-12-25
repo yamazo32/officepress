@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す【スプレッドシート,GoogleDocs】'
   keywords: 'LEFT,先頭,文字列,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数【スプレッドシート,GoogleDocs】'
   keywords: 'DCOUNT,カウント,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

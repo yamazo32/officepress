@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LARGE｜データセット内でN番目に大きい要素【スプレッドシート,GoogleDocs】'
   keywords: 'LARGE,データセット,大きい要素,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

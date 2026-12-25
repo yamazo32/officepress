@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COLUMN｜指定したセルの列番号を取り出す【LibreOffice,OpenOffice】'
   keywords: 'COLUMN,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-column-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsVXpRR0N2eWZvSkU/view?usp=sharing&resourcekey=0-5TlgdVXdlLXPD2hzA91N7Q)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 セルの列番号を調べる。
 

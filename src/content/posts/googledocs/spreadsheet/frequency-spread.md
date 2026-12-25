@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FREQUENCY｜配列の度数分布【スプレッドシート,GoogleDocs】'
   keywords: 'FREQUENCY,配列の度数分布,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

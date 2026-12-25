@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNT｜範囲内の数値の個数【スプレッドシート,GoogleDocs】'
   keywords: 'COUNT,データセット,個数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

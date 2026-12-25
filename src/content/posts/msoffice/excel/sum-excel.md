@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUM｜数値の合計値【Excel】'
   keywords: 'SUM,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-sum-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsa2lLNGMwbkJlVU0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-GjWgrbvFTdSerU759c3eQA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 売り上げた商品の合計を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG｜指定した数を底とする対数【スプレッドシート,GoogleDocs】'
   keywords: 'LOG,対数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

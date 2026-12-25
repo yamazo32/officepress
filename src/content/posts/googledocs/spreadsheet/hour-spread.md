@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HOUR｜指定された時刻に対する「時」【スプレッドシート,GoogleDocs】'
   keywords: 'HOUR,指定された時刻の時,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CHOOSE｜リストの中から特定の値を取り出す【スプレッドシート,GoogleDocs】'
   keywords: 'CHOOSE,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

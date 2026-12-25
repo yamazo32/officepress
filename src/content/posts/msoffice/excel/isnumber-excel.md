@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISNUMBER｜値が数値であるかを検証【EXCEL】'
   keywords: 'ISNUMBER,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/excel/excel-isnumber-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsQXkwVldvYXlLNm8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zoz__ylBG3EJG-AcPpw6Cg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 値が、数値であるのか調べる。
 

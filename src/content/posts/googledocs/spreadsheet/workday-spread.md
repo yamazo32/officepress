@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WORKDAY｜開始日からの就業日数【スプレッドシート,GoogleDocs】'
   keywords: 'WORKDAY,開始日からの就業日数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

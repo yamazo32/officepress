@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EXACT｜２つの文字列が同一であるか検証【EXCEL】'
   keywords: 'EXACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-exact-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsdXo5YzFRZm5HNUU/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5kISBCB36qXtqce5vXktPQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 2つの文字列を比較する。
 

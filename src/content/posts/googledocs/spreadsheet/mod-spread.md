@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MOD｜剰余演算子【スプレッドシート,GoogleDocs】'
   keywords: 'MOD,剰余演算子'
+recommend: false
 ---
 
 ## 構文

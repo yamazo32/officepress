@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRANSPOSE｜指定された範囲のデータの行列を入替え【LibreOffice,OpenOffice】'
   keywords: 'TRANSPOSE,行列,入替え,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-transpose-qes.jpg)
 <span>【[サンプルファイル](https://dri>ve.google.com/file/d/0B2pV1rgqnqlsXzI5b1YwY2hMSWc/view?usp=sharing&resourcekey=0-cH07hgHPn4awGzDn6GeNEw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 データの行と列を入替える。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'HLOOKUP｜検索条件に対応する値を返す（横方向）【スプレッドシート,GoogleDocs】'
   keywords: 'HLOOKUP,水平方向の検索,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

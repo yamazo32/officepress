@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MID｜文字列の位置を指定し、指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
   keywords: 'MID,文字列,位置,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-mid-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMWNQdFpJUHJJdDg/view?usp=sharing&resourcekey=0-XjC80MYDpGlrKGw7pniLrA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 文字列の4番目から、3文字を取り出す。
 

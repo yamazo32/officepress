@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUND｜数値を四捨五入する【LibreOffice,OpenOffice】'
   keywords: 'ROUND,数値を四捨五入,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/calc/calc-round-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWEZMdGV3WDRpSFk/view?usp=sharing&resourcekey=0-mltKqyZLjqshLaH4G0-D4A)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各商品の消費税を求める。（小数点以下は四捨五入）
 

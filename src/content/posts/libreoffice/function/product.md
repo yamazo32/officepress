@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PRODUCT｜指定した数値の積【LibreOffice,OpenOffice】'
   keywords: 'PRODUCT,積,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-product-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaUQ1cjkzaEJVQjg/view?usp=sharing&resourcekey=0-oirHhchgNL2wbmWkLkntXA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 3つの数値の積を求める。
 

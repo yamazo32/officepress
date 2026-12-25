@@ -32,7 +32,7 @@ recommend: 7
 
 ![](/images/uploads/calc/calc-sumproduct-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQ0J2MUFPSHNJRGs/view?usp=sharing&resourcekey=0-TispUKVlwVV2DeOdsD5NwQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 売り上げた商品の仕入原価の合計を求める。
 

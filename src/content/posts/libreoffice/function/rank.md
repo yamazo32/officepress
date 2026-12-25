@@ -34,7 +34,7 @@ recommend: true
 
 ![](/images/uploads/calc/calc-rank-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQVBVZkZ5dkJkZ3c/view?usp=sharing&resourcekey=0-RD8lRGHvtjuWcOdX_zCc0A)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 鈴木一郎さんの全科目の順位を求める。
 

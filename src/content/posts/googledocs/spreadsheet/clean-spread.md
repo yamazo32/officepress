@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CLEAN｜テキストの一部から印刷不可能な文字を削除します【スプレッドシート,GoogleDocs】'
   keywords: 'CLEAN,印刷不可能,削除,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

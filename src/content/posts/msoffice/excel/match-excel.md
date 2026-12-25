@@ -37,7 +37,7 @@ recommend: 4
 
 ![](/images/uploads/excel/excel-match-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsb2NuNXlkX3dBYkE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-0rSQw0KtGmri8wTeTfgIhg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 商品名「ステテコ」の行番号を求める。
 

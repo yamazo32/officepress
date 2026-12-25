@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPLACE｜指定された文字数の文字を置換する【LibreOffice,OpenOffice】'
   keywords: 'REPLACE,文字を置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/calc/calc-replace-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsX3p6REpMYnA3YUU/view?usp=sharing&resourcekey=0-kVi3BYCe2Dd5WGLQ3bPsWQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各文字列を、文字の位置と文字数を指定して置換する。
 

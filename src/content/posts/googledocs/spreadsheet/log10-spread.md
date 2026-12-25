@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG10｜10を底とする数値の対数【スプレッドシート,GoogleDocs】'
   keywords: 'LOG10,10を底とする対数,常用対数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

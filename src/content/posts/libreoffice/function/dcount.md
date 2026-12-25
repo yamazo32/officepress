@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DCOUNT｜データベースから条件を満たすレコード中でセル内が数値の個数【LibreOffice,OpenOffice】'
   keywords: 'DCOUNT,データベース,個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-dcount-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscGhnZHBGUk9fYVE/view?usp=sharing&resourcekey=0-0Yg6RbteG6mjpFrOTkMg9g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 身長が170cm以上の人数を調べる。
 

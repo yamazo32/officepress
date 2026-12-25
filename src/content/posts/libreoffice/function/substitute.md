@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUBSTITUTE｜文字を検索し置換する【LibreOffice,OpenOffice】'
   keywords: 'SUBSTITUTE,文字,置換,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/calc/calc-substitute-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdFFXZjYxbDl5aXM/view?usp=sharing&resourcekey=0-7EkWni5STfG0LWP9Afhg1g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 旧市町村表示を、新市町村表示に変更する。
 

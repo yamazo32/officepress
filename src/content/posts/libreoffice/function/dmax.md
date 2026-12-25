@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMAX｜データベースから指定した条件を満たす最大値【LibreOffice,OpenOffice】'
   keywords: 'DMAX,データベース,条件を満たす最大値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-dmax-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsaTF4WHV2dE5EMEU/view?usp=sharing&resourcekey=0-UVitqgi6RKW4ris-N0sNhA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 2組の各教科の最高点（最大値）を求める。
 

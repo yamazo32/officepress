@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNTIF｜範囲内の条件に一致する要素の個数【スプレッドシート,GoogleDocs】'
   keywords: 'COUNTIF,要素の個数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG｜指定した数値を底とする対数を求める【LibreOffice,OpenOffice】'
   keywords: 'LOG,数値を底,対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-log-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZkdHTjVtaDBSTzA/view?usp=sharing&resourcekey=0-7SMbjirtXvQPLSmRi8j5vw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の、底を4としたときの対数を求める。
 

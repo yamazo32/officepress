@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TEXT｜数値を文字列に変換する【スプレッドシート,GoogleDocs】'
   keywords: 'TEXT,数値をテキストに変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EOMONTH｜起算日の前または後の月の最終日【EXCEL】'
   keywords: 'EOMONTH,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-eomonth-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsV1NtNm5vTEVWRE0/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-dzmZTLfNGbdpfvsMGx_1Fw&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 請求日から2ヵ月後の月末の日付を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COUNT｜範囲内の数値の個数【EXCEL】'
   keywords: 'COUNT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-count-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVHJiN2l5cWlDMmM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-MMdSeo4x7vRitzhLvXPahg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 商品を仕入れた業者の数を求める。
 

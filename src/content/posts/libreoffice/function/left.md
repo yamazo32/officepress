@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LEFT｜文字列の左端から指定した文字数だけ取り出す【LibreOffice,OpenOffice】'
   keywords: 'LEFT,左端,文字数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-left-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMXQ3Vy16amZ0a2M/view?usp=sharing&resourcekey=0-pM_aT_SvOUTyNgT1mJA4Xg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 文字列の左端から、3文字を取り出す。
 

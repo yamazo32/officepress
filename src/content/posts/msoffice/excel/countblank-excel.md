@@ -15,7 +15,7 @@ tags:
   - name: '統計｜excel'
     slug: 'statistics-excel'
 seo:
-  title: "\tCOUNTBLANK｜指定した範囲内の空白セルの個数【EXCEL】"
+  title: 'COUNTBLANK｜指定した範囲内の空白セルの個数【EXCEL】'
   keywords: 'COUNTBLANK,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
 recommend: true
 ---
@@ -32,7 +32,7 @@ recommend: true
 
 ![](/images/uploads/excel/excel-countblank-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsVTJpUkY5cU5kVEE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-4kx2hLEParenPpaGXqXiBQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 仕入のない業者の数を求める。
 

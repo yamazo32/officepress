@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WORKDAY｜開始日からの就業日数【Excel】'
   keywords: 'WORKDAY,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/excel/excel-workday-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsa0lxOXptRWRxclE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zUzE18jqNJu6hMF9GiT5AQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 2014年8月1日から、14営業日後の日付を求める。
 

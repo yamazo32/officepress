@@ -120,7 +120,6 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       rel="stylesheet"
       href="https://fonts.googleapis.com/css?family=Roboto|Material+Icons|Suez+One"
     />
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
   </head>
   <body id="top" class={bodyClass}>
     <!-- Google Tag Manager (noscript) -->
@@ -146,36 +145,31 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       showBreadcrumb={showBreadcrumb}
     />
 
-    <div id="site-middle">
-      <div class="container">
-        <main id="content-area">
-          <slot />
-        </main>
-        <Sidebar
-          parentCategorySlug={parentCategorySlug}
-          childCategorySlug={childCategorySlug}
-          currentPermalink={currentPermalink}
-          showRecommend={showRecommend}
-          showFunctionList={showFunctionList}
-          showRecentPosts={showRecentPosts}
-          showRanking={showRanking}
-        />
+    <div id="middle" class="middle-bg">
+      <div class="container site-container">
+        <div class="site-middle">
+          <main id="content-area">
+            <slot />
+          </main>
+          <Sidebar
+            parentCategorySlug={parentCategorySlug}
+            childCategorySlug={childCategorySlug}
+            currentPermalink={currentPermalink}
+            showRecommend={showRecommend}
+            showFunctionList={showFunctionList}
+            showRecentPosts={showRecentPosts}
+            showRanking={showRanking}
+          />
+        </div>
       </div>
     </div>
 
     <SiteFooter />
 
-    <!-- Javascript -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js?ver=5.3.3"
-      id="bootstrap-js"
-    ></script>
-    <script
-      type="text/javascript"
-      src="//use.fontawesome.com/releases/v5.15.4/js/all.js?ver=5.15.4"
-      id="fontawesome-js"
-    ></script>
-    <script src={withBase('/js/myscript.js')} is:inline></script>
+    <script>
+      import '../scripts/bootstrap.js';
+      import '../scripts/fontawesome.js';
+      import '../scripts/myscripts.js';
+    </script>
   </body>
 </html>

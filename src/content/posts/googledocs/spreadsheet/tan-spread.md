@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TAN｜ラジアンで指定した角度の正接値【スプレッドシート,GoogleDocs】'
   keywords: 'TAN,角度,タンジェント,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

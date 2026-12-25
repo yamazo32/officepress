@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DMAX｜データベースから指定した条件を満たす最大値【スプレッドシート,GoogleDocs】'
   keywords: 'DMAX,最大値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

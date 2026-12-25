@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DCOUNTA｜データベースから条件を満たすレコード中で空白でないセルの個数【LibreOffice,OpenOffice】'
   keywords: 'DCOUNTA,データベース,空白でない,セルの個数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-dcounta-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUW91dEZHcmxVQU0/view?usp=sharing&resourcekey=0-rVclRdu4AorwsbAsmRpw0A)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 年齢が25歳以下、または、体重が60kg以下の人数を調べる。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROW｜指定したセルの行番号を取り出す 【スプレッドシート,GoogleDocs】'
   keywords: 'ROW,行番号,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

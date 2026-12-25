@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISTEXT｜値がテキストであるかを検証【LibreOffice,OpenOffice】'
   keywords: 'ISTEXT,文字列,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-istext-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsM2tUR0I5TU5FSEU/view?usp=sharing&resourcekey=0-WiwTECaBP2bZelcB4lnclw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 値が、テキストであるのか調べる。
 

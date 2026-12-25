@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACT｜数値の階乗【EXCEL】'
   keywords: 'FACT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/excel/excel-fact-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsMm1OWWFBdW5hX28/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7RlbbHWWAy7KrONEc0TXWg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各数値の階乗を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'OFFSET｜基準セルから指定された行・列数だけシフトしたセルを参照【Excel】'
   keywords: 'OFFSET,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -35,7 +36,7 @@ seo:
 
 ![](/images/uploads/excel/excel-offset-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlseUV0YnJ1d3hwa2M/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-jwkyq-fZxm9evZ4YgdynxA&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 指定されたセル参照から特定の行数と列数だけシフトした位置にあるセルの値を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUNDUP｜数値を切り上げる【スプレッドシート,GoogleDocs】'
   keywords: 'ROUNDUP,切り上げ,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

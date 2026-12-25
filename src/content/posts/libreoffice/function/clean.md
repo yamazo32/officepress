@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CLEAN｜改行を削除する【LibreOffice,OpenOffice】'
   keywords: 'CLEAN,改行削除,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-clean-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsZnFiWFNmanJiOFU/view?usp=sharing&resourcekey=0-_XBPQ9Iwxe7u4ELHLOqOkg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 改行を削除する。
 

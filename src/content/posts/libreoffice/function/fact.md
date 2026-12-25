@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACT｜数値の階乗【LibreOffice,OpenOffice】'
   keywords: 'FACT,数値の階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-fact-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscHdvMzZMWkdOT0k/view?usp=sharing&resourcekey=0-WcClZF_0-OT_AcnCtQnMdA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の階乗を求める。
 

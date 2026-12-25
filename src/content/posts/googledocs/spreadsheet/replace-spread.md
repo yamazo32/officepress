@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPLACE｜指定された文字数の文字を置換する【スプレッドシート,GoogleDocs】'
   keywords: 'REPLACE,置換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WORKDAY｜開始日からの就業日数【LibreOffice,OpenOffice】'
   keywords: 'WORKDAY,指定した稼働日数後の日付,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-workday-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsXzZTLVJhTlY3QkU/view?usp=sharing&resourcekey=0-_yuTmbsUWFzdIL135-WaCQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 2014年7月1日から、5営業日後の日付を求める。
 

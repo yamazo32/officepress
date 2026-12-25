@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'REPT｜文字列を指定数だけ繰り返す【LibreOffice,OpenOffice】'
   keywords: 'REPT,繰り返す,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-rept-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsSUR1VzhiQzVYOFk/view?usp=sharing&resourcekey=0-fmxwnjE3yCrcglTE82eLlQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 洋菓子の評価を★で表す。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MOD｜数値を除数で割った余り【LibreOffice,OpenOffice】'
   keywords: 'MOD,数値を除数で割った余り,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-mod-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsQVVkOXVlRE9zOW8/view?usp=sharing&resourcekey=0-bIqmCwZ_rCBMHc4nq048ng)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 1,500円のビール券で1本336円のビールを購入可能本数購入したときのおつりは？
 

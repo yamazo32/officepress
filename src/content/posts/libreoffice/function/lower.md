@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOWER｜アルファベット文字を小文字に【LibreOffice,OpenOffice】'
   keywords: 'LOWER,アルファベット文字,小文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-lower-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseTJralVzQ3BIekE/view?usp=sharing&resourcekey=0-VqTmRivk61eM7KmHb4vQbg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各アルファベットをすべて小文字表示にする。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DEGREES｜ラジアンを度（°）に変換する【LibreOffice,OpenOffice】'
   keywords: 'DEGREES,ラジアン,度に変換する,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-degrees-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMzdoM0tiMWdUYk0/view?usp=sharing&resourcekey=0-peiUZAqJHuerTjyfisKu-Q)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各ラジアンを度（°）に変換する
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PROPER｜アルファベットの先頭文字を大文字に【LibreOffice,OpenOffice】'
   keywords: 'PROPER,アルファベットの先頭文字,大文字,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-proper-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsUEYxVElUMjNvdms/view?usp=sharing&resourcekey=0-jM6XK-6JpicN_eoNF4dk1w)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各アルファベットの先頭文字をすべて大文字表示にする。
 

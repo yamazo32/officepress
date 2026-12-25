@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COS｜ラジアンで指定した角度の余弦値【スプレッドシート,GoogleDocs】'
   keywords: 'COS,ラジアン,コサイン,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

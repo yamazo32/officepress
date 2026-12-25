@@ -18,6 +18,7 @@ seo:
   title: 'SIGN｜正負の符号を調べる【Excel】'
   description: '【エクセル関数：sign(数値)】数値の正負の符号を調べたいときはSIGN関数を使います。SIGN関数では、指定した数値が正の数なら「1」、負の数なら「-1」、0なら「0」を返します。'
   keywords: 'SIGN,正負の符号,excel,エクセル,microsoftoffice,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-sign-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsSGJxdXJ2MzAxMGM/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-OShVv3JPDkpmWKYv1BGAfQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各数値の符号（正負）を調べる。
 

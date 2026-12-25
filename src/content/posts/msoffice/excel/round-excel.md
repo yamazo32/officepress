@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUND｜数値を四捨五入する【Excel】'
   keywords: 'ROUND,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/excel/excel-round-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsNE9iTWJlVlFPVVk/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-7-iTPwHv3z8J520nqV8Mwg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各商品の消費税を求める。（小数点以下は四捨五入）
 

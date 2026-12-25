@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ASC｜全角の文字列を半角の文字に変換【LibreOffice,OpenOffice】'
   keywords: 'ASC,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-asc-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMlJKOXBSYUtUZDg/view?usp=sharing&resourcekey=0-GaINLLhHoRNKTD8gmc6veQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 全角文字を半角文字に変換する。
 

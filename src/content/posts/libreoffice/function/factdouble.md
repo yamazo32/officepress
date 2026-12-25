@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FACTDOUBLE｜数値の2重階乗【LibreOffice,OpenOffice】'
   keywords: 'FACTDOUBLE,二重階乗,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-factdouble-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdlF2ajNqZjhldlE/view?usp=sharing&resourcekey=0-u61_KEbAmr3YcfvyVGKTSg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の二重階乗を求める。
 

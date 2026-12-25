@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DATE｜年月日に対応するシリアル値【スプレッドシート,GoogleDocs】'
   keywords: 'DATE,日付に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

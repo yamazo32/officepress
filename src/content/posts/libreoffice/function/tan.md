@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TAN｜ラジアンで指定した角度の正接値【LibreOffice,OpenOffice】'
   keywords: 'TAN,正接値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-tan-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdmNYY2JuaXZ1dkU/view?usp=sharing&resourcekey=0-Wgss49HdWZR1CImJrFbK-Q)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 0°/30°/45°/60°の正接値を求める。（角度をラジアンに変換後）
 

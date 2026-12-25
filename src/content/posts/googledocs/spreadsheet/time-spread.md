@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TIME｜時・分・秒を時刻に変換する【スプレッドシート,GoogleDocs】'
   keywords: 'TIME,時刻に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKDAY｜指定した日付に対応する曜日【スプレッドシート,GoogleDocs】'
   keywords: 'WEEKDAY,曜日,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

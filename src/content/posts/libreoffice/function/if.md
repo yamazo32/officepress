@@ -34,7 +34,7 @@ recommend: 2
 
 ![](/images/uploads/calc/calc-if-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseF9YZlZaT0ZocHc/view?usp=sharing&resourcekey=0-34uizCpKkFtauFfElJVR_g)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 合計点が400点以上の場合は「合格」、それ以外は「不合格」の判定をする。
 

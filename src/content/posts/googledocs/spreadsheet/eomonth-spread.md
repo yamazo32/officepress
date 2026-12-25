@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EOMONTH｜起算日の前または後の月の最終日【スプレッドシート,GoogleDocs】'
   keywords: 'EOMONTH,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

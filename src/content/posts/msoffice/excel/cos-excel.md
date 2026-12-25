@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'COS｜ラジアンで指定した角度の余弦値【EXCEL】'
   keywords: 'COS,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/excel/excel-cos-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsYmFpSGE3MXRUdW8/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-5QbdVHuUpcHWA_GUDl1OkQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 0°/30°/45°/60°/90°の余弦値を求める。（角度をラジアンに変換後）
 

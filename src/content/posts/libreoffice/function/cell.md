@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CELL｜セルに関する情報を取得【LibreOffice,OpenOffice】'
   keywords: 'CELL,セル情報,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -46,7 +47,7 @@ seo:
 
 ![](/images/uploads/calc/calc-cell-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsemNaS0I0MmlEQjQ/view?usp=sharing&resourcekey=0-PZIz3vk4_YR0RDharR0GXA)】
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 セル「E2」の書式・位置・内容などの情報を検査する。
 

@@ -55,7 +55,8 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
             </dt>
             <dd class="media-body">
               <p class="entry-date">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i> {formatDate(displayDate)}
+                <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>{' '}
+                {formatDate(displayDate)}
               </p>
               <h3 class="entry-title">
                 <a href={withBase(post.data.permalink)}>{post.data.title}</a>
@@ -63,8 +64,8 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
               {summary && <p class="entry-summary">{summary}</p>}
               <div class="entry-meta">
                 {cat && (
-                  <>
-                    <i class="fas fa-folder" aria-hidden="true"></i>{' '}
+                  <span class="entry-meta-cat">
+                    <i class="fa-solid fa-folder" aria-hidden="true"></i>{' '}
                     {categoryUrl ? (
                       <a href={categoryUrl} rel="category tag">
                         {cat.name}
@@ -73,15 +74,15 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
                       <span>{cat.name}</span>
                     )}
                     <br />
-                  </>
+                  </span>
                 )}
                 {tag && (
-                  <>
-                    <i class="fas fa-tags" aria-hidden="true"></i>&nbsp;
+                  <span class="entry-meta-tag">
+                    <i class="fa-solid fa-tags" aria-hidden="true"></i>&nbsp;
                     <a href={withBase(`/tag/${tag.slug}/`)} rel="tag">
                       {tag.name}
                     </a>
-                  </>
+                  </span>
                 )}
               </div>
             </dd>

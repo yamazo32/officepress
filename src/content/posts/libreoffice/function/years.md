@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'YEARS｜経過年数を求める【LibreOffice,OpenOffice】'
   keywords: 'YEARS,経過年数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-years-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlseGtucnFINVpUbWM/view?usp=sharing&resourcekey=0-0CKKcQmk9KOI1Nj-2rgxzA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 二つの年月日から経過年数を求める。
 

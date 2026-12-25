@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ROUNDUP｜数値を切り上げる【LibreOffice,OpenOffice】'
   keywords: 'ROUNDUP,切り上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -34,7 +35,7 @@ seo:
 
 ![](/images/uploads/calc/calc-roundup-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWEZMdGV3WDRpSFk/view?usp=sharing&resourcekey=0-mltKqyZLjqshLaH4G0-D4A)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各商品の消費税を求める。（小数点以下は切り上げる）
 

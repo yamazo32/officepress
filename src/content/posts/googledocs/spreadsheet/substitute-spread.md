@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUBSTITUTE｜文字を検索し置換する【スプレッドシート,GoogleDocs】'
   keywords: 'SUBSTITUTE,置換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

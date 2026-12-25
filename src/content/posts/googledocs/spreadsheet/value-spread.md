@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'VALUE｜文字列を数値に変換する【スプレッドシート,GoogleDocs】'
   keywords: 'VALUE,文字列を数値に変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKNUM｜日付がその年の第何週目に当たるか【LibreOffice,OpenOffice】'
   keywords: 'WEEKNUM,日付がその年の第何週目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-weeknum-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsRXotY01PbVlqSms/view?usp=sharing&resourcekey=0-TrKLspjE_NjRsUr48_iDfQ)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各日付が2014年の何週目になるのか？
 

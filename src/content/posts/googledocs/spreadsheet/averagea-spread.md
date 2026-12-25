@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'AVERAGEA｜データセット内の値の平均値【スプレッドシート,GoogleDocs】'
   keywords: 'AVERAGEA, 平均値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

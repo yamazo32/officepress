@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUM｜数値の合計値【スプレッドシート,GoogleDocs】'
   keywords: 'SUM,合計,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

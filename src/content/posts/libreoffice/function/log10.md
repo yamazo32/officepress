@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOG10｜10を底とする数値の常用対数を求める【LibreOffice,OpenOffice】'
   keywords: 'LOG10,10を底,常用対数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-log10-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsbC0td2s0OXF0Tm8/view?usp=sharing&resourcekey=0-LXjG-FjX7MUKJ3zedcsIFg)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各数値の、常用対数を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'WEEKDAY｜指定した日付に対応する曜日【LibreOffice,OpenOffice】'
   keywords: 'WEEKDAY,日付から曜日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -35,7 +36,7 @@ seo:
 
 ![](/images/uploads/calc/calc-weekday-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsS0xlTVV3NmVDd28/view?usp=sharing&resourcekey=0-MTHvBaoxNn2WC6z9_7jNIA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 日付から曜日に対応する数値を表示する。
 

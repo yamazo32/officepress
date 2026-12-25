@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NETWORKDAYS｜指定された2つの日付から営業日数を求める【LibreOffice,OpenOffice】'
   keywords: 'NETWORKDAYS,営業日数,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-networkdays-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlscjIzWG9KOU0teGM/view?usp=sharing&resourcekey=0-yypGIk1VtaFMdDJVSTmiXA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 2014年7月の営業日数を求める
 

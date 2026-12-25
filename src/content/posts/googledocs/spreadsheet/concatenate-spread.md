@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CONCATENATE｜文字列を結合し1つにまとめる【スプレッドシート,GoogleDocs】'
   keywords: 'CONCATENATE,文字列を連結,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'NOW｜現在の日付と時刻に対するシリアル値【スプレッドシート,GoogleDocs】'
   keywords: 'NOW,日付と時刻,シリアル値,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

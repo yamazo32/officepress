@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'QUOTIENT｜除算の商の整数部【LibreOffice,OpenOffice】'
   keywords: 'QUOTIENT,除算の商の整数部,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-quotient-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR0dDWlVib3VKckE/view?usp=sharing&resourcekey=0-UkNDiq7FNxWORQbpOFWlbA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 1,500円分のビール券で、336円のビールを何本買える？
 

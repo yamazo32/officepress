@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'TRIM｜先頭と末尾のスペースを削除【スプレッドシート,GoogleDocs】'
   keywords: 'TRIM,先頭と末尾のスペースを削除,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'EDATE｜起算日から数ヶ月前または後ろの日付【EXCEL】'
   keywords: 'EDATE,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-edate-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsV3hSYm9PeUlIMTA/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-hDze1t45sX9rsRoPgfFSMQ&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 請求日から2ヵ月後の支払日を求める。
 

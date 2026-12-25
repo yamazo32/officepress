@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LEN｜文字列の長さを求める【LibreOffice,OpenOffice】'
   keywords: 'LEN,文字列の長さ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-len-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdDF1Qk1WNUhhWGM/view?usp=sharing&resourcekey=0-ukn1ZZNM04aNPV4Is5MPxw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各文字列の文字数を求める。
 

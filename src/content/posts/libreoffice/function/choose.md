@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CHOOSE｜リストの中から特定の値を取り出す【LibreOffice,OpenOffice】'
   keywords: 'CHOOSE,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/calc/calc-choose-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsNEtTUFJxNXVTQkU/view?usp=sharing&resourcekey=0-qGS-rF6zoLSExtOkmmKSzA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品リストの4行目に対応する商品名を取り出す。
 

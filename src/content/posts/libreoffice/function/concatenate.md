@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CONCATENATE｜文字列を結合し1つにまとめる【LibreOffice,OpenOffice】'
   keywords: 'CONCATENATE,文字列,結合,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-concatenate-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsN0ltNTRxUk5HVW8/view?usp=sharing&resourcekey=0-ISjO9RV2yQftlCgDai_LvA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 各文字列を結合し1つにまとめる。
 

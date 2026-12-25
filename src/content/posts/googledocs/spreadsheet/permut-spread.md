@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PERMUT｜特定の個数の標本からの順列の数【スプレッドシート,GoogleDocs】'
   keywords: 'PERMUT,順列,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

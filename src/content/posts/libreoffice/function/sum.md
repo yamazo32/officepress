@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SUM｜数値の合計値【LibreOffice,OpenOffice】'
   keywords: 'SUM,合計値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-sum-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsYlFoQ1prMGJPanc/view?usp=sharing&resourcekey=0-izV2OlLw1J0_Z0A2vH_L-A)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 売り上げた商品の合計を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'ISEVEN｜指定した値が偶数であるか検証【スプレッドシート,GoogleDocs】'
   keywords: 'ISEVEN,指定した値が偶数,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

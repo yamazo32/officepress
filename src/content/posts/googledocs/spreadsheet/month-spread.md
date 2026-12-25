@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'MONTH｜その月の指定された日付に対応する月【スプレッドシート,GoogleDocs】'
   keywords: 'MONTH,月,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

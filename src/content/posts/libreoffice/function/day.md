@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DAY｜指定された日付に対応する「日」【LibreOffice,OpenOffice】'
   keywords: 'DAY,シリアル値,日,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-day-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsc3FtOHY5c0FhTFU/view?usp=sharing&resourcekey=0-joqkEJNqYg1LEYjf0BbqGw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 生年月日から日（day）を抽出する。
 

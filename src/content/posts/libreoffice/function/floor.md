@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FLOOR｜数値を最も近い整数の倍数に切り捨てます【LibreOffice,OpenOffice】'
   keywords: 'FLOOR,倍数で切下げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-floor-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsR043aXQ2Yi1ZZUU/view?usp=sharing&resourcekey=0-8RivKmO8PLvFujHb63Gp9w)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 勤務の実働終了時間を求める。
 

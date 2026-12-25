@@ -33,7 +33,7 @@ recommend: true
 
 ![](/images/uploads/excel/excel-average-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsTWVDS3d5VTdEazQ/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-v0TgT8rMB2LpbWLUHfGJOg&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各科目の平均値を求める。
 

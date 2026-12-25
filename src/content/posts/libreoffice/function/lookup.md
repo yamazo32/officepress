@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'LOOKUP｜検索範囲に対する対応範囲からデータを取り出す【LibreOffice,OpenOffice】'
   keywords: 'LOOKUP,データ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -35,7 +36,7 @@ seo:
 
 ![](/images/uploads/calc/calc-lookup-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsdHdoS0NiQjhJMDA/view?usp=sharing&resourcekey=0-h1b49vPi_rlUipfWQr-8Nw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 商品管理表のIDに対する商品名と価格を求める。
 

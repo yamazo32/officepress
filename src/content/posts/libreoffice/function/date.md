@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DATE｜年月日に対応するシリアル値【LibreOffice,OpenOffice】'
   keywords: 'DATE,年月日,シリアル値,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-date-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsV0J6cVBoQTNYWlE/view?usp=sharing&resourcekey=0-1DEZQ6qkiA0L28DTF5TR7Q)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 年・月・日データから年月日（date）を表示する。
 

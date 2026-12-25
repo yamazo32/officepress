@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'PERMUT｜順列の組合せの数を求める【Excel】'
   keywords: 'PERMUT,excel,microsoftoffice,エクセル,マイクロソフトオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -32,7 +33,7 @@ seo:
 
 ![](/images/uploads/excel/excel-permut-qes.jpg)
 <span>【[サンプルファイル](https://docs.google.com/spreadsheets/d/0B2pV1rgqnqlsaTNGNU9Rb0hKTFE/edit?usp=sharing&ouid=118216647618141366178&resourcekey=0-zMrxrh27dvA1cFSxkQ9Igw&rtpof=true&sd=true)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Excelで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。</span>
 
 各総数から選択した数抜き取るときの組合せの数を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'SECOND｜指定された時刻に対する「秒」 【LibreOffice,OpenOffice】'
   keywords: 'SECOND,シリアル値に対する秒,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -31,7 +32,7 @@ seo:
 
 ![](/images/uploads/calc/calc-second-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsWWpPRTBlM2ZOb1U/view?usp=sharing&resourcekey=0-sXeseJUSMF1OA32w88CVCA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 時間から秒（second）を抽出する。
 

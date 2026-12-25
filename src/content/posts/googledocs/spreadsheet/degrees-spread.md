@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'DEGREES｜角度の値をラジアンから度数に変換します【スプレッドシート,GoogleDocs】'
   keywords: 'DEGREES,ラジアン,変換,spreadsheet,googledocs,スプレッドシート,グーグルドック'
+recommend: false
 ---
 
 ## 構文

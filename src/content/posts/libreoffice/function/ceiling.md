@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'CEILING｜数値を最も近い基準値の倍数に切り上げ【LibreOffice,OpenOffice】'
   keywords: 'CEILING,切上げ,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-ceiling-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsODhQVndqbnpOYkU/view?usp=sharing&resourcekey=0-Qj3ihUVsUwnaF6xzRMBghw)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 勤務の実働開始時間を求める。
 

@@ -17,6 +17,7 @@ tags:
 seo:
   title: 'FIND｜検索文字が何番目にあるか【LibreOffice,OpenOffice】'
   keywords: 'FIND,検索文字,何番目,calc,カルク,libreoffice,リブレオフィス,openoffice,オープンオフィス'
+recommend: false
 ---
 
 ## 構文
@@ -33,7 +34,7 @@ seo:
 
 ![](/images/uploads/calc/calc-find-qes.jpg)
 <span>【[サンプルファイル](https://drive.google.com/file/d/0B2pV1rgqnqlsMS12SEFBOFVkNHM/view?usp=sharing&resourcekey=0-cJsm2J4yTbM9x2bCOPkXwA)】</span>
-<span class="text-danger" style="font-size: 8pt;">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
+<span class="text-danger">GoogleDreiveで表示されます。ダウンロードし、Calcで開いてください。</span>
 
 "客"は何番目に出現するか調べる。
 
@@ -53,4 +54,4 @@ seo:
 ## 結果
 
 ![](/images/uploads/calc/calc-find-rlt.jpg)
-<span class="text-danger">※大文字小文字を区別せずに検索するには、[SEARCH](/msoffice/function-calc/search/) 関数を使用してください。</span>
+<span class="text-danger">※大文字小文字を区別せずに検索するには、[SEARCH](/libreoffice/function/search/) 関数を使用してください。</span>
