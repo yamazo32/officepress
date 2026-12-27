@@ -1,21 +1,11 @@
 ---
-// 参照　CatchHero.astro,[…permalink].astro,[…category].astro,index.astro
+// 参照 CatchHero.astro,[…permalink].astro,[…category].astro,index.astro
 
 export type AdPreset = 'catch' | 'post-inner' | 'post-under' | 'related';
-
-// そのまま使う場合：
-// <AdSlot preset="catch"/>
-// <AdSlot preset="post-inner"/>
-// <AdSlot preset="post-under"/>
-// <AdSlot preset="related"/>
-
-// スロットやサイズだけ変えたい場合
-// <AdSlot adSlot="1234567890" height="{280}" preset="catch" width="{336}"/>
-
-// 開発・確認時に一時的に消したい場合
-// <AdSlot enabled="{false}" preset="catch"/>
+export type AdProvider = 'adsense' | 'a8';
 
 interface AdConfig {
+  provider?: AdProvider;
   adSlot: string;
   width?: number;
   height?: number;
@@ -28,6 +18,7 @@ interface AdConfig {
 }
 
 interface Props {
+  provider?: AdProvider;
   preset?: AdPreset;
   adSlot?: string;
   width?: number;
@@ -41,8 +32,18 @@ interface Props {
 
 const AD_CLIENT = 'ca-pub-1440703139824086';
 
+const A8_CATCH_CONFIG = {
+  href: 'https://px.a8.net/svt/ejp?a8mat=459EBU+HV2GY+CO4+6Q74X',
+  imgSrc:
+    'https://www27.a8.net/svt/bgt?aid=250701258030&wid=003&eno=01&mid=s00000001642001130000&mc=1',
+  pixelSrc: 'https://www10.a8.net/0.gif?a8mat=459EBU+HV2GY+CO4+6Q74X',
+  width: 300,
+  height: 250,
+};
+
 const PRESETS: Record<AdPreset, AdConfig> = {
   catch: {
+    provider: 'adsense',
     adSlot: '9112664208',
     width: 300,
     height: 250,
@@ -50,6 +51,7 @@ const PRESETS: Record<AdPreset, AdConfig> = {
     label: '- スポンサーリンク -',
   },
   'post-inner': {
+    provider: 'adsense',
     adSlot: '5027861808',
     width: 336,
     height: 280,
@@ -57,6 +59,7 @@ const PRESETS: Record<AdPreset, AdConfig> = {
     label: '- スポンサーリンク -',
   },
   'post-under': {
+    provider: 'adsense',
     adSlot: '6504595007',
     width: 336,
     height: 280,
@@ -64,6 +67,7 @@ const PRESETS: Record<AdPreset, AdConfig> = {
     label: '- スポンサーリンク -',
   },
   related: {
+    provider: 'adsense',
     adSlot: '6888752617',
     adFormat: 'autorelaxed',
     wrapClass: 'ads-related',
@@ -74,6 +78,7 @@ const PRESETS: Record<AdPreset, AdConfig> = {
 };
 
 const {
+  provider,
   preset = 'catch',
   adSlot,
   width,
@@ -86,6 +91,7 @@ const {
 } = Astro.props;
 
 const base = PRESETS[preset];
+const resolvedProvider = provider ?? base.provider ?? 'adsense';
 const resolvedSlot = adSlot ?? base.adSlot;
 const resolvedWidth = width ?? base.width;
 const resolvedHeight = height ?? base.height;
@@ -100,7 +106,23 @@ const insStyle = base.isRelated
 ---
 
 {enabled &&
-  (base.isRelated ? (
+  (resolvedProvider === 'a8' ? (
+    <div class={combinedWrapClass}>
+      <div class="ads-space">
+        <a href={A8_CATCH_CONFIG.href} rel="nofollow">
+          <img
+            src={A8_CATCH_CONFIG.imgSrc}
+            width={resolvedWidth ?? A8_CATCH_CONFIG.width}
+            height={resolvedHeight ?? A8_CATCH_CONFIG.height}
+            alt=""
+            style="border:0;"
+          />
+        </a>
+        <img src={A8_CATCH_CONFIG.pixelSrc} width="1" height="1" alt="" style="border:0;" />
+      </div>
+      {resolvedLabel && <span class="ads-label">{resolvedLabel}</span>}
+    </div>
+  ) : base.isRelated ? (
     <aside class={combinedWrapClass}>
       {resolvedHeading && <h2 class="ads-related-title">{resolvedHeading}</h2>}
       <ins
