@@ -3,34 +3,13 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { withBase } from '../utils/url';
-
-const stripSlashes = (value: string) => {
-  let result = value.trim();
-  while (result.startsWith('/')) {
-    result = result.slice(1);
-  }
-  while (result.endsWith('/')) {
-    result = result.slice(0, -1);
-  }
-  return result;
-};
+import { normalizeSlug } from '../utils/routes';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('posts');
   const sortedPosts = [...allPosts].sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
-
-  const normalizeSlug = (value: string) => {
-    let result = value.trim();
-    while (result.startsWith('/')) {
-      result = result.slice(1);
-    }
-    while (result.endsWith('/')) {
-      result = result.slice(0, -1);
-    }
-    return result;
-  };
 
   interface ChildCategoryGroup {
     routePath: string;
@@ -45,9 +24,9 @@ export async function getStaticPaths() {
 
   for (const post of sortedPosts) {
     const parentCat = post.data.parentCategory;
-    const parentSlug = parentCat?.slug ? normalizeSlug(parentCat.slug) : undefined;
+    const parentSlug = normalizeSlug(parentCat?.slug);
     const childCat = post.data.childCategory;
-    const childSlug = childCat?.slug ? normalizeSlug(childCat.slug) : undefined;
+    const childSlug = normalizeSlug(childCat?.slug);
 
     if (childSlug && childCat) {
       const routePath = parentSlug ? `${parentSlug}/${childSlug}` : childSlug;
@@ -61,7 +40,8 @@ export async function getStaticPaths() {
           routePath,
           slug: childSlug,
           name: childCat.name,
-          parentCategory: parentCat ? { name: parentCat.name, slug: parentSlug! } : undefined,
+          parentCategory:
+            parentCat && parentSlug ? { name: parentCat.name, slug: parentSlug } : undefined,
           parentCategorySlug: parentSlug,
           posts: [post],
         });
@@ -69,20 +49,7 @@ export async function getStaticPaths() {
     }
   }
 
-  const paths: Array<{
-    params: { category: string };
-    props: {
-      slug: string;
-      name: string;
-      routePath: string;
-      parentCategory?: { name: string; slug: string };
-      parentCategorySlug?: string;
-      posts: typeof sortedPosts;
-      isFunctionList: boolean;
-    };
-  }> = [];
-
-  for (const entry of categoryMap.values()) {
+  return Array.from(categoryMap.values()).map((entry) => {
     const isFunctionList = entry.slug.includes('function');
 
     const orderedPosts = isFunctionList
@@ -93,17 +60,15 @@ export async function getStaticPaths() {
           return dateB - dateA;
         });
 
-    paths.push({
+    return {
       params: { category: entry.routePath },
       props: {
         ...entry,
         posts: orderedPosts,
         isFunctionList,
       },
-    });
-  }
-
-  return paths;
+    };
+  });
 }
 
 const { slug, name, parentCategory, parentCategorySlug, posts, isFunctionList } = Astro.props;

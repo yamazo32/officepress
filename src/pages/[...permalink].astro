@@ -4,35 +4,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { withBase } from '../utils/url';
-import { getCategoryUrl } from '../utils/routes';
-
-const stripSlashes = (value: string) => {
-  let result = value.trim();
-  while (result.startsWith('/')) {
-    result = result.slice(1);
-  }
-  while (result.endsWith('/')) {
-    result = result.slice(0, -1);
-  }
-  return result;
-};
+import { getCategoryUrl, normalizeSlug } from '../utils/routes';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('posts');
   const sortedPosts = [...allPosts].sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
-
-  const normalizeSlug = (value: string) => {
-    let result = value.trim();
-    while (result.startsWith('/')) {
-      result = result.slice(1);
-    }
-    while (result.endsWith('/')) {
-      result = result.slice(0, -1);
-    }
-    return result;
-  };
 
   return sortedPosts.map((post) => {
     const cleanSlug = normalizeSlug(post.data.permalink);
@@ -81,8 +59,8 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
   const relDate = rel.data.updatedDate ?? rel.data.pubDate;
   const relCat = rel.data.childCategory;
   const relParentCat = rel.data.parentCategory;
-  const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
   const relTag = rel.data.tags?.[0];
+  const relTagSlug = relTag ? normalizeSlug(relTag.slug) : undefined;
 
   return {
     title: rel.data.title,
@@ -90,26 +68,28 @@ const toRelatedItem = (rel: (typeof relatedPosts)[number]) => {
     thumbnail: rel.data.firstImage ?? '/images/no-image.svg',
     dateLabel: formatDateDot(relDate),
     description: rel.data.seo?.description ?? '',
-    body: rel.body, // ← 追加
+    body: rel.body,
     category: relCat
       ? {
           name: relCat.name,
           href: getCategoryUrl(relParentCat, relCat) ?? '',
         }
       : undefined,
-    tag: relTag
-      ? {
-          name: relTag.name,
-          href: withBase(`/tag/${stripSlashes(relTag.slug)}/`),
-        }
-      : undefined,
+    tag:
+      relTag && relTagSlug
+        ? {
+            name: relTag.name,
+            href: withBase(`/tag/${relTagSlug}/`),
+          }
+        : undefined,
   };
 };
 
 const parentCat = post.data.parentCategory;
-const parentCatSlug = parentCat?.slug ? stripSlashes(parentCat.slug) : undefined;
+const parentCatSlug = normalizeSlug(parentCat?.slug);
 const cat = post.data.childCategory;
-const catSlug = cat?.slug ? stripSlashes(cat.slug) : undefined;
+const catSlug = normalizeSlug(cat?.slug);
+const categoryHref = getCategoryUrl(parentCat, cat);
 const tags = post.data.tags ?? [];
 
 const bodyClass = catSlug ? `single single-${catSlug}` : '';
@@ -166,15 +146,10 @@ const contentClass = [
     </div>
 
     <div class="entry-meta">
-      {cat && (
+      {cat && categoryHref && (
         <span>
           <i class="fa-solid fa-folder" aria-hidden="true"></i>{' '}
-          <a
-            href={withBase(
-              `/${parentCat ? `${stripSlashes(parentCat.slug)}/` : ''}${stripSlashes(cat.slug)}/`,
-            )}
-            rel="category tag"
-          >
+          <a href={categoryHref} rel="category tag">
             {cat.name}
           </a>
         </span>
@@ -182,14 +157,19 @@ const contentClass = [
       {tags.length > 0 && (
         <span>
           <i class="fa-solid fa-tags" aria-hidden="true"></i>{' '}
-          {tags.map((tag, i) => (
-            <>
-              {i > 0 && ', '}
-              <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
-                {tag.name}
-              </a>
-            </>
-          ))}
+          {tags.map((tag, i) => {
+            const tagSlug = normalizeSlug(tag.slug);
+            return (
+              <>
+                {i > 0 && ', '}
+                {tagSlug && (
+                  <a href={withBase(`/tag/${tagSlug}/`)} rel="tag">
+                    {tag.name}
+                  </a>
+                )}
+              </>
+            );
+          })}
         </span>
       )}
     </div>

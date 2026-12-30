@@ -1,11 +1,10 @@
-// src/utils/routes.ts
 import { withBase } from './url';
 
 export interface CategorySlug {
   slug: string;
 }
 
-function normalizeSlug(slug?: string): string | undefined {
+export function normalizeSlug(slug?: string): string | undefined {
   const normalized = slug?.trim().replace(/^\/+|\/+$/g, '');
   return normalized ? normalized : undefined;
 }
