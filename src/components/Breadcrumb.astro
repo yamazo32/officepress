@@ -1,7 +1,8 @@
 ---
 import { withBase } from '../utils/url';
+import { getCategoryUrl, normalizeSlug } from '../utils/routes';
 
-// 参照　BaseLayout.astro
+// 参照 BaseLayout.astro
 
 interface CategoryInfo {
   name: string;
@@ -26,20 +27,9 @@ const {
 
 const hasBreadcrumb = showBreadcrumb && Boolean(parentCategory || childCategory || currentTitle);
 
-const stripSlashes = (value: string) => {
-  let result = value.trim();
-  while (result.startsWith('/')) {
-    result = result.slice(1);
-  }
-  while (result.endsWith('/')) {
-    result = result.slice(0, -1);
-  }
-  return result;
-};
-
-const parentSlug = parentCategory?.slug ? stripSlashes(parentCategory.slug) : undefined;
-const childSlug = childCategory?.slug ? stripSlashes(childCategory.slug) : undefined;
-const childHref = childSlug ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug}/` : undefined;
+const parentSlug = normalizeSlug(parentCategory?.slug);
+const childSlug = normalizeSlug(childCategory?.slug);
+const childHref = getCategoryUrl(parentCategory, childCategory);
 ---
 
 {hasBreadcrumb && (
@@ -53,10 +43,10 @@ const childHref = childSlug ? `/${parentSlug ? `${parentSlug}/` : ''}${childSlug
             </a>
           </li>
           {parentCategory && <li class="breadcrumb-item">{parentCategory.name}</li>}
-          {childCategory && childCategory.slug !== parentCategory?.slug && (
+          {childCategory && childSlug !== parentSlug && (
             <li class="breadcrumb-item">
               {linkChildCategory && childHref ? (
-                <a href={withBase(childHref)}>{childCategory.name}</a>
+                <a href={childHref}>{childCategory.name}</a>
               ) : (
                 childCategory.name
               )}

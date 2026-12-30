@@ -7,8 +7,6 @@ import { toThumb150Src } from '../../../../utils/thumbnail';
 import { withBase } from '../../../../utils/url';
 import { getCategoryUrl, normalizeSlug } from '../../../../utils/routes';
 
-const PAGE_SIZE = 10;
-
 const safeThumb150Src = (firstImage: unknown): string => {
   if (typeof firstImage === 'string' && firstImage.trim().length > 0) {
     return toThumb150Src(firstImage.trim());

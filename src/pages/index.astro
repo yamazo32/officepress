@@ -5,19 +5,9 @@ import Pagination from '../components/Pagination.astro';
 import { createExcerpt } from '../utils/excerpt';
 import { toThumb150Src } from '../utils/thumbnail';
 import { withBase } from '../utils/url';
+import { getCategoryUrl, normalizeSlug } from '../utils/routes';
 
 const PAGE_SIZE = 10;
-
-const stripSlashes = (value: string) => {
-  let result = value.trim();
-  while (result.startsWith('/')) {
-    result = result.slice(1);
-  }
-  while (result.endsWith('/')) {
-    result = result.slice(0, -1);
-  }
-  return result;
-};
 
 const allPosts = await getCollection('posts');
 const sortedPosts = [...allPosts].sort(
@@ -51,15 +41,10 @@ const getSummary = (post: (typeof posts)[number]): string => {
 >
   <div class="widget entry-list">
     {posts.map((post) => {
-      const thumb = post.data.firstImage ?? '/images/no-image.svg';
       const childCat = post.data.childCategory;
-      const parentCatSlug = post.data.parentCategory?.slug
-        ? stripSlashes(post.data.parentCategory.slug)
-        : undefined;
-      const catHref = childCat?.slug
-        ? `/${parentCatSlug ? `${parentCatSlug}/` : ''}${stripSlashes(childCat.slug)}/`
-        : undefined;
+      const catHref = getCategoryUrl(post.data.parentCategory, childCat);
       const tag = post.data.tags?.[0];
+      const tagSlug = tag ? normalizeSlug(tag.slug) : undefined;
       const summary = getSummary(post);
 
       return (
@@ -93,15 +78,15 @@ const getSummary = (post: (typeof posts)[number]): string => {
               {childCat && catHref && (
                 <span class="entry-meta-cat">
                   <i class="fa-solid fa-folder" aria-hidden="true"></i>{' '}
-                  <a href={withBase(catHref)} rel="category tag">
+                  <a href={catHref} rel="category tag">
                     {childCat.name}
                   </a>
                 </span>
               )}
-              {tag && (
+              {tag && tagSlug && (
                 <span class="entry-meta-tag">
                   &nbsp;<i class="fa-solid fa-tags" aria-hidden="true"></i>&nbsp;
-                  <a href={withBase(`/tag/${stripSlashes(tag.slug)}/`)} rel="tag">
+                  <a href={withBase(`/tag/${tagSlug}/`)} rel="tag">
                     {tag.name}
                   </a>
                 </span>

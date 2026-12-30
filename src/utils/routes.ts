@@ -17,12 +17,13 @@ export function getCategoryUrl(
   parentCategory?: CategorySlug,
   childCategory?: CategorySlug,
 ): string | undefined {
-  const parentSlug = normalizeSlug(parentCategory?.aslug);
+  const parentSlug = normalizeSlug(parentCategory?.slug);
   const childSlug = normalizeSlug(childCategory?.slug);
 
-  if (!parentSlug || !childSlug) {
+  if (!childSlug) {
     return undefined;
   }
 
-  return withBase(`/${parentSlug}/${childSlug}/`);
+  const path = parentSlug ? `/${parentSlug}/${childSlug}/` : `/${childSlug}/`;
+  return withBase(path);
 }
