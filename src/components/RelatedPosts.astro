@@ -2,8 +2,8 @@
 // 呼び出し側（[…permalink].astro）
 
 import { toThumb150Src } from '../utils/thumbnail';
-import { createExcerpt } from '../utils/excerpt';
 import { withBase } from '../utils/url';
+import { getSummary } from '../utils/summary';
 
 interface RelatedItem {
   title: string;
@@ -22,13 +22,6 @@ interface Props {
 }
 
 const { posts, heading = 'あわせてお読みください' } = Astro.props;
-
-const getSummary = (rel: RelatedItem): string => {
-  if (rel.description && rel.description.trim().length > 0) {
-    return rel.description.trim();
-  }
-  return createExcerpt(rel.body, 78);
-};
 ---
 
 {posts.length > 0 && (
@@ -36,7 +29,7 @@ const getSummary = (rel: RelatedItem): string => {
     <h2 class="widget-title">{heading}</h2>
     <div class="widget-body">
       {posts.map((rel) => {
-        const summary = getSummary(rel);
+        const summary = getSummary(rel, 78);
         return (
           <dl class="media">
             <dt>

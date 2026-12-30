@@ -3,9 +3,9 @@
 
 import { getCollection } from 'astro:content';
 import { toThumb150Src } from '../utils/thumbnail';
-import { createExcerpt } from '../utils/excerpt';
 import { withBase } from '../utils/url';
 import { getCategoryUrl } from '../utils/routes';
+import { getSummary } from '../utils/summary';
 
 interface Props {
   heading?: string;
@@ -24,14 +24,6 @@ const recentPosts = [...allPosts]
   .slice(0, limit);
 
 const formatDate = (date: Date) => date.toISOString().slice(0, 10).replace(/-/g, '.');
-
-const getSummary = (post: (typeof recentPosts)[number]): string => {
-  const desc = post.data.seo?.description ?? post.data.description;
-  if (desc && desc.trim().length > 0) {
-    return desc.trim();
-  }
-  return createExcerpt(post.body, 110);
-};
 ---
 
 {recentPosts.length > 0 && (
@@ -45,7 +37,7 @@ const getSummary = (post: (typeof recentPosts)[number]): string => {
         const cat = post.data.childCategory ?? post.data.parentCategory;
         const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
         const tag = post.data.tags?.[0];
-        const summary = getSummary(post);
+        const summary = getSummary(post, 110);
 
         return (
           <dl class="media">

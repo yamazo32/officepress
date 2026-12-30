@@ -2,10 +2,10 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Pagination from '../components/Pagination.astro';
-import { createExcerpt } from '../utils/excerpt';
 import { toThumb150Src } from '../utils/thumbnail';
 import { withBase } from '../utils/url';
 import { getCategoryUrl, normalizeSlug } from '../utils/routes';
+import { getSummary } from '../utils/summary';
 
 const PAGE_SIZE = 10;
 
@@ -21,14 +21,6 @@ const posts = sortedPosts.slice(0, PAGE_SIZE);
 const getPageUrl = (page: number) => (page === 1 ? '/' : `/page/${page}/`);
 
 const formatDate = (date: Date) => date.toISOString().slice(0, 10).split('-').join('.');
-
-const getSummary = (post: (typeof posts)[number]): string => {
-  const desc = post.data.seo?.description ?? post.data.description;
-  if (desc && desc.trim().length > 0) {
-    return desc.trim();
-  }
-  return createExcerpt(post.body, 78);
-};
 ---
 
 <BaseLayout
@@ -45,7 +37,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
       const catHref = getCategoryUrl(post.data.parentCategory, childCat);
       const tag = post.data.tags?.[0];
       const tagSlug = tag ? normalizeSlug(tag.slug) : undefined;
-      const summary = getSummary(post);
+      const summary = getSummary(post, 78);
 
       return (
         <dl class="media">

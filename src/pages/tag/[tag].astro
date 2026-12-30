@@ -2,10 +2,10 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Pagination from '../../components/Pagination.astro';
-import { createExcerpt } from '../../utils/excerpt';
 import { toThumb150Src } from '../../utils/thumbnail';
 import { withBase } from '../../utils/url';
 import { getCategoryUrl, normalizeSlug } from '../../utils/routes';
+import { getSummary } from '../../utils/summary';
 
 const safeThumb150Src = (firstImage: unknown): string => {
   if (typeof firstImage === 'string' && firstImage.trim().length > 0) {
@@ -67,14 +67,6 @@ const getPageUrl = (page: number) =>
   page === 1 ? `/tag/${tagSlug}/` : `/tag/${tagSlug}/page/${page}/`;
 
 const formatDate = (date: Date) => date.toISOString().slice(0, 10).split('-').join('.');
-
-const getSummary = (post: (typeof posts)[number]): string => {
-  const desc = post.data.seo?.description ?? post.data.description;
-  if (desc && desc.trim().length > 0) {
-    return desc.trim();
-  }
-  return createExcerpt(post.body, 120);
-};
 ---
 
 <BaseLayout
@@ -94,7 +86,7 @@ const getSummary = (post: (typeof posts)[number]): string => {
       const catHref = getCategoryUrl(post.data.parentCategory, childCat);
       const tag = post.data.tags?.[0];
       const tagSlugNormalized = tag ? normalizeSlug(tag.slug) : undefined;
-      const summary = getSummary(post);
+      const summary = getSummary(post, 120);
 
       return (
         <dl class="media">

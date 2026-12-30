@@ -4,9 +4,9 @@
 import { getCollection } from 'astro:content';
 import { getRankingItems } from '../utils/rankings';
 import { toThumb150Src } from '../utils/thumbnail';
-import { createExcerpt } from '../utils/excerpt';
 import { withBase } from '../utils/url';
 import { getCategoryUrl } from '../utils/routes';
+import { getSummary } from '../utils/summary';
 import { type RankingPeriod } from '../data/rankings';
 
 interface Props {
@@ -46,14 +46,6 @@ const matched = getRankingItems(candidates, {
 });
 
 const rankedList = typeof limit === 'number' ? matched.slice(0, limit) : matched;
-
-const getSummary = (post: (typeof allPosts)[number]): string => {
-  const desc = post.data.seo?.description ?? post.data.description;
-  if (desc && desc.trim().length > 0) {
-    return desc.trim();
-  }
-  return createExcerpt(post.body, 25);
-};
 ---
 
 {rankedList.length > 0 && (
@@ -68,7 +60,7 @@ const getSummary = (post: (typeof allPosts)[number]): string => {
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
         const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
-        const summary = getSummary(post);
+        const summary = getSummary(post, 25);
         const hasViews = showViews && typeof views === 'number';
 
         return (
