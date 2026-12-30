@@ -5,7 +5,8 @@ import { getCollection } from 'astro:content';
 import { getRankingItems } from '../utils/rankings';
 import { toThumb150Src } from '../utils/thumbnail';
 import { createExcerpt } from '../utils/excerpt';
-import { withBase, getCategoryUrl } from '../utils/url';
+import { withBase } from '../utils/url';
+import { getCategoryUrl } from '../utils/routes';
 import { type RankingPeriod } from '../data/rankings';
 
 interface Props {

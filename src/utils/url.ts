@@ -1,41 +1,26 @@
-interface Category {
-  slug: string;
-}
-
-export function getCategoryUrl(
-  parentCategory?: { slug: string },
-  childCategory?: { slug: string },
-): string | undefined {
-  if (!parentCategory?.slug || !childCategory?.slug) {
-    return undefined;
-  }
-
-  const parentSlug = parentCategory.slug.trim().replace(/^\/+|\/+$/g, '');
-  const childSlug = childCategory.slug.trim().replace(/^\/+|\/+$/g, '');
-
-  if (!parentSlug || !childSlug) return undefined;
-
-  return withBase(`/${parentSlug}/${childSlug}/`);
-}
-
+// src/utils/url.ts
 export function getBasePath(): string {
-  const base = import.meta.env.BASE_URL || '/';
-  return base.endsWith('/') ? base : `${base}/`;
+  const raw = import.meta.env.BASE_URL || '/';
+  const withLeading = raw.startsWith('/') ? raw : `/${raw}`;
+  return withLeading.endsWith('/') ? withLeading : `${withLeading}/`;
 }
 
 export function withBase(urlPath: string): string {
-  if (!urlPath) return getBasePath();
-  if (/^(https?:)?\/\//i.test(urlPath)) return urlPath;
-
   const basePath = getBasePath();
-  const cleanRelative = urlPath.replace(/^\/+/, '');
+  if (!urlPath) return basePath;
+  if (/^(https?:)?\/\//i.test(urlPath)) return urlPath;
+  if (urlPath.startsWith('#') || urlPath.startsWith('?')) {
+    return `${basePath}${urlPath}`;
+  }
 
+  const cleanRelative = urlPath.replace(/^\/+/, '');
   if (cleanRelative === '') return basePath;
-  if (
-    basePath !== '/' &&
-    (cleanRelative === basePath.slice(1) || cleanRelative.startsWith(basePath.slice(1)))
-  ) {
-    return `/${cleanRelative}`;
+
+  if (basePath !== '/') {
+    const prefix = basePath.slice(1, -1); // 例: '/app/' -> 'app'
+    if (cleanRelative === prefix || cleanRelative.startsWith(`${prefix}/`)) {
+      return `/${cleanRelative}`;
+    }
   }
 
   return `${basePath}${cleanRelative}`;

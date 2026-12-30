@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { withBase, getCategoryUrl } from '../utils/url';
+import { withBase } from '../utils/url';
 
 const stripSlashes = (value: string) => {
   let result = value.trim();
