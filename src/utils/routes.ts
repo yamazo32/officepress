@@ -17,7 +17,7 @@ export function getCategoryUrl(
   parentCategory?: CategorySlug,
   childCategory?: CategorySlug,
 ): string | undefined {
-  const parentSlug = normalizeSlug(parentCategory?.slug);
+  const parentSlug = normalizeSlug(parentCategory?.aslug);
   const childSlug = normalizeSlug(childCategory?.slug);
 
   if (!parentSlug || !childSlug) {
