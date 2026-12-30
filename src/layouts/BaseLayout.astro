@@ -1,4 +1,5 @@
 ---
+import type { CollectionEntry } from 'astro:content';
 import SiteHeader from '../components/SiteHeader.astro';
 import Sidebar from '../components/Sidebar.astro';
 import CatchHero from '../components/CatchHero.astro';
@@ -29,6 +30,8 @@ interface Props {
   showRecentPosts?: boolean;
   carousel?: boolean;
   showRanking?: boolean;
+  rankingPosts?: CollectionEntry<'posts'>[];
+  rankingFallbackToSite?: boolean;
   ogpImage?: string;
   isArticle?: boolean; // 任意：記事ページだけ "article" にしたい場合
 }
@@ -49,6 +52,8 @@ const {
   showRecentPosts = false,
   carousel = false,
   showRanking = false,
+  rankingPosts,
+  rankingFallbackToSite,
   ogpImage = '/images/ogp-default.png', // ← 作成した共通 OGP 画像のパスに合わせる
   isArticle = false,
 } = Astro.props;
@@ -159,6 +164,8 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
             showFunctionList={showFunctionList}
             showRecentPosts={showRecentPosts}
             showRanking={showRanking}
+            rankingPosts={rankingPosts}
+            rankingFallbackToSite={rankingFallbackToSite}
           />
         </div>
       </div>

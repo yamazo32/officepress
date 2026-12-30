@@ -59,6 +59,7 @@ export async function getStaticPaths() {
           parentCategorySlug,
           childCategorySlug,
           posts: entry.posts.slice(start, start + PAGE_SIZE),
+          rankingPosts: entry.posts,
           currentPage: page,
           totalPages,
         },
@@ -69,8 +70,16 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { tagName, tagSlug, parentCategorySlug, childCategorySlug, posts, currentPage, totalPages } =
-  Astro.props;
+const {
+  tagName,
+  tagSlug,
+  parentCategorySlug,
+  childCategorySlug,
+  posts,
+  rankingPosts,
+  currentPage,
+  totalPages,
+} = Astro.props;
 
 const getPageUrl = (page: number) =>
   page === 1 ? `/tag/${tagSlug}/` : `/tag/${tagSlug}/page/${page}/`;
@@ -86,6 +95,8 @@ const formatDate = (date: Date) => date.toISOString().slice(0, 10).split('-').jo
   parentCategorySlug={parentCategorySlug}
   childCategorySlug={childCategorySlug}
   showRanking={true}
+  rankingPosts={rankingPosts}
+  rankingFallbackToSite={false}
 >
   <h1 class="archive-title">タグ: {tagName}</h1>
 

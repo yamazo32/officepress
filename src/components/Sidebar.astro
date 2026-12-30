@@ -1,6 +1,7 @@
 ---
 // 呼び出し側（BaseLayout.astro)
 
+import type { CollectionEntry } from 'astro:content';
 import RecentPosts from './RecentPosts.astro';
 import RecommendPosts from './RecommendPosts.astro';
 import FunctionList from './FunctionList.astro';
@@ -14,6 +15,8 @@ interface Props {
   showFunctionList?: boolean;
   showRecentPosts?: boolean;
   showRanking?: boolean;
+  rankingPosts?: CollectionEntry<'posts'>[];
+  rankingFallbackToSite?: boolean;
 }
 
 const {
@@ -24,6 +27,8 @@ const {
   showFunctionList = false,
   showRecentPosts = false,
   showRanking = false,
+  rankingPosts,
+  rankingFallbackToSite,
 } = Astro.props;
 ---
 
@@ -36,7 +41,12 @@ const {
     />
   )}
   {showRanking && (
-    <RankingPosts parentCategorySlug={parentCategorySlug} childCategorySlug={childCategorySlug} />
+    <RankingPosts
+      parentCategorySlug={parentCategorySlug}
+      childCategorySlug={childCategorySlug}
+      posts={rankingPosts}
+      fallbackToSite={rankingFallbackToSite}
+    />
   )}
   {showRecommend && (
     <RecommendPosts parentCategorySlug={parentCategorySlug} childCategorySlug={childCategorySlug} />
