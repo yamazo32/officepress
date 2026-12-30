@@ -4,7 +4,7 @@
 import { getCollection } from 'astro:content';
 import { toThumb150Src } from '../utils/thumbnail';
 import { withBase } from '../utils/url';
-import { getSummary } from '../utils/summary';
+// import { getSummary } from '../utils/summary';
 import { getCategoryUrl, normalizeSlug } from '../utils/routes';
 
 interface Props {
@@ -70,7 +70,7 @@ const formatDate = (date: Date) => date.toISOString().slice(0, 10).replace(/-/g,
         const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
         const tag = post.data.tags?.[0];
         const tagSlug = tag ? normalizeSlug(tag.slug) : undefined;
-        const summary = getSummary(post, 110);
+        // const summary = getSummary(post, 110);
 
         return (
           <dl class="media">
@@ -87,7 +87,7 @@ const formatDate = (date: Date) => date.toISOString().slice(0, 10).replace(/-/g,
               <h3 class="entry-title">
                 <a href={withBase(post.data.permalink)}>{post.data.title}</a>
               </h3>
-              {summary && <p class="entry-summary">{summary}</p>}
+              {/* {summary && <p class="entry-summary">{summary}</p>} */}
               <div class="entry-meta">
                 {cat && (
                   <span class="entry-meta-cat">

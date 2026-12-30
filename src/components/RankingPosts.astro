@@ -6,7 +6,7 @@ import { getRankingItems } from '../utils/rankings';
 import { toThumb150Src } from '../utils/thumbnail';
 import { withBase } from '../utils/url';
 import { getCategoryUrl } from '../utils/routes';
-import { getSummary } from '../utils/summary';
+// import { getSummary } from '../utils/summary';
 import { type RankingPeriod } from '../data/rankings';
 
 interface Props {
@@ -60,7 +60,7 @@ const rankedList = typeof limit === 'number' ? matched.slice(0, limit) : matched
         const thumb = toThumb150Src(rawThumb);
         const cat = post.data.childCategory ?? post.data.parentCategory;
         const categoryUrl = getCategoryUrl(post.data.parentCategory, post.data.childCategory);
-        const summary = getSummary(post, 25);
+        // const summary = getSummary(post, 25);
         const hasViews = showViews && typeof views === 'number';
 
         return (
@@ -74,7 +74,7 @@ const rankedList = typeof limit === 'number' ? matched.slice(0, limit) : matched
               <h3 class="entry-title">
                 <a href={withBase(item.url)}>{post.data.title}</a>
               </h3>
-              {summary && <p class="entry-summary">{summary}</p>}
+              {/* {summary && <p class="entry-summary">{summary}</p>} */}
               {(cat || hasViews) && (
                 <div class="entry-meta">
                   {cat && (
