@@ -5,12 +5,11 @@ import RelatedPosts from '../components/RelatedPosts.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { withBase } from '../utils/url';
 import { getCategoryUrl, normalizeSlug } from '../utils/routes';
+import { sortPostsByDateDesc } from '../utils/sort';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('posts');
-  const sortedPosts = [...allPosts].sort(
-    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-  );
+  const sortedPosts = sortPostsByDateDesc(allPosts);
 
   return sortedPosts.map((post) => {
     const cleanSlug = normalizeSlug(post.data.permalink);

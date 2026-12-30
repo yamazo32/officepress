@@ -6,13 +6,12 @@ import { toThumb150Src } from '../../utils/thumbnail';
 import { withBase } from '../../utils/url';
 import { getCategoryUrl, normalizeSlug } from '../../utils/routes';
 import { getSummary } from '../../utils/summary';
+import { sortPostsByDateDesc } from '../../utils/sort';
 
 export async function getStaticPaths() {
   const PAGE_SIZE = 10;
   const allPosts = await getCollection('posts');
-  const sortedPosts = [...allPosts].sort(
-    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-  );
+  const sortedPosts = sortPostsByDateDesc(allPosts);
 
   const totalPages = Math.max(1, Math.ceil(sortedPosts.length / PAGE_SIZE));
   const paths = [];

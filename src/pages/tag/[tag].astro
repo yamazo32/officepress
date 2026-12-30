@@ -6,6 +6,7 @@ import { toThumb150Src } from '../../utils/thumbnail';
 import { withBase } from '../../utils/url';
 import { getCategoryUrl, normalizeSlug } from '../../utils/routes';
 import { getSummary } from '../../utils/summary';
+import { sortPostsByDateDesc } from '../../utils/sort';
 
 const safeThumb150Src = (firstImage: unknown): string => {
   if (typeof firstImage === 'string' && firstImage.trim().length > 0) {
@@ -17,9 +18,7 @@ const safeThumb150Src = (firstImage: unknown): string => {
 export async function getStaticPaths() {
   const PAGE_SIZE = 10;
   const allPosts = await getCollection('posts');
-  const sortedPosts = [...allPosts].sort(
-    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-  );
+  const sortedPosts = sortPostsByDateDesc(allPosts);
 
   const tagMap = new Map<string, { name: string; slug: string; posts: typeof sortedPosts }>();
 
