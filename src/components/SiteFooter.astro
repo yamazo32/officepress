@@ -4,7 +4,7 @@
 import { withBase } from '../utils/url';
 ---
 
-<div id="bottom" class="bottom-bg">
+<div id="bottom" class="bottom-bg pt-10 pb-10">
   <div class="container site-container">
     <footer class="site-footer">
       <dl class="manager">
@@ -18,13 +18,13 @@ import { withBase } from '../utils/url';
   </div>
 </div>
 
-<div class="pagetop">
+<div class="pagetop fixed right-4 bottom-8">
   <a href="#site-top" title="lift up！" class="go-top">
     <i class="fa-solid fa-jet-fighter-up" aria-hidden="true"></i>
-    <span class="visually-hidden">lift up！</span>
+    <span class="sr-only">lift up！</span>
   </a>
   <a href={withBase('/')} title="house!" class="go-home">
     <i class="fa-solid fa-house-chimney" aria-hidden="true"></i>
-    <span class="visually-hidden">house!</span>
+    <span class="sr-only">house!</span>
   </a>
 </div>

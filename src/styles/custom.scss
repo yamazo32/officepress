@@ -1,0 +1,96 @@
+@use 'custom/functions' as fn;
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    'Noto Sans',
+    'Liberation Sans',
+    Arial,
+    sans-serif,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol',
+    'Noto Color Emoji';
+  color: #212529;
+}
+
+// ========================================
+// footer
+// ========================================
+.bottom-bg {
+  color: #afafaf;
+  background-color: #efefef;
+}
+
+.manager {
+  font-size: fn.rem(13);
+}
+
+.copyright {
+  font-size: fn.rem(12);
+}
+
+.pagetop {
+  position: fixed;
+  right: 1rem;
+  bottom: 2rem;
+  z-index: 2000;
+  visibility: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    opacity 0.25s,
+    visibility 0.25s;
+
+  @media (width >= 48rem) {
+    bottom: 5rem;
+  }
+
+  &.is-visible {
+    visibility: visible;
+    pointer-events: auto;
+    opacity: 1;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    color: #fff;
+    opacity: 0.9;
+    transition:
+      opacity 0.2s ease-in-out,
+      background-color 0.2s ease-in-out;
+  }
+
+  .go-top,
+  .go-home {
+    font-size: 1.3rem;
+  }
+
+  .go-top {
+    background-color: #3f3f3d;
+
+    &:hover {
+      background-color: #ff6823;
+    }
+  }
+
+  .go-home {
+    background-color: #73736f;
+
+    &:hover {
+      background-color: #0d6efd;
+    }
+  }
+}
+
+// ========================================
+//
+// ========================================
