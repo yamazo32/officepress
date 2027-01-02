@@ -3,6 +3,8 @@ import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import sitemap from '@astrojs/sitemap';
 
+import tailwindcss from '@tailwindcss/vite';
+
 // const base = '/officepress';// GitHubPages サブパス用
 const base = ''; // 独自ドメインのとき
 
@@ -61,6 +63,8 @@ export default defineConfig({
         },
       },
     },
+
+    plugins: [tailwindcss()]
   },
 
   integrations: [

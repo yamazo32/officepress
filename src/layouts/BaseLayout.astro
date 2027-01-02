@@ -6,7 +6,9 @@ import CatchHero from '../components/CatchHero.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { withBase } from '../utils/url';
-import '../styles/main.scss';
+// import '../styles/main.scss';
+import '../styles/global.css';
+import '../styles/custom.scss';
 
 interface CategoryInfo {
   name: string;
@@ -152,21 +154,23 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
 
     <div id="middle" class="middle-bg">
       <div class="container site-container">
-        <div class="site-middle">
-          <main id="content-area">
+        <div class="site-middle grid grid-cols-1 gap-[30px] py-4 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start lg:pt-12 lg:pb-8">
+          <main id="content-area" class="min-w-0">
             <slot />
           </main>
-          <Sidebar
-            parentCategorySlug={parentCategorySlug}
-            childCategorySlug={childCategorySlug}
-            currentPermalink={currentPermalink}
-            showRecommend={showRecommend}
-            showFunctionList={showFunctionList}
-            showRecentPosts={showRecentPosts}
-            showRanking={showRanking}
-            rankingPosts={rankingPosts}
-            rankingFallbackToSite={rankingFallbackToSite}
-          />
+          <aside id="side-area" class="min-w-0">
+            <Sidebar
+              parentCategorySlug={parentCategorySlug}
+              childCategorySlug={childCategorySlug}
+              currentPermalink={currentPermalink}
+              showRecommend={showRecommend}
+              showFunctionList={showFunctionList}
+              showRecentPosts={showRecentPosts}
+              showRanking={showRanking}
+              rankingPosts={rankingPosts}
+              rankingFallbackToSite={rankingFallbackToSite}
+            />
+          </aside>
         </div>
       </div>
     </div>

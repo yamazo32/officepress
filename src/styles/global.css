@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@theme {
+  --breakpoint-sm: 36rem; /* 576px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 64rem; /* 1024px */
+}
+
+@layer components {
+  .site-container {
+    width: 100%;
+    padding-inline: 2rem; /* 元の --bs-gutter-x: 2rem 相当 */
+    margin-inline: auto;
+  }
+
+  @media (width >= 36rem) {
+    /* 576px */
+    .site-container {
+      max-width: 540px;
+    }
+  }
+
+  @media (width >= 48rem) {
+    /* 768px */
+    .site-container {
+      max-width: 730px;
+    }
+  }
+
+  @media (width >= 64rem) {
+    /* 1024px */
+    .site-container {
+      max-width: 1000px;
+      padding-inline: 1.5rem; /* 元の lg: --bs-gutter-x: 1.5rem 相当 */
+    }
+  }
+}

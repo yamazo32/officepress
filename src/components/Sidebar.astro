@@ -32,24 +32,22 @@ const {
 } = Astro.props;
 ---
 
-<aside id="side-area">
-  {showFunctionList && childCategorySlug && (
-    <FunctionList
-      parentCategorySlug={parentCategorySlug}
-      childCategorySlug={childCategorySlug}
-      currentPermalink={currentPermalink}
-    />
-  )}
-  {showRanking && (
-    <RankingPosts
-      parentCategorySlug={parentCategorySlug}
-      childCategorySlug={childCategorySlug}
-      posts={rankingPosts}
-      fallbackToSite={rankingFallbackToSite}
-    />
-  )}
-  {showRecommend && (
-    <RecommendPosts parentCategorySlug={parentCategorySlug} childCategorySlug={childCategorySlug} />
-  )}
-  {showRecentPosts && <RecentPosts />}
-</aside>
+{showFunctionList && childCategorySlug && (
+  <FunctionList
+    parentCategorySlug={parentCategorySlug}
+    childCategorySlug={childCategorySlug}
+    currentPermalink={currentPermalink}
+  />
+)}
+{showRanking && (
+  <RankingPosts
+    parentCategorySlug={parentCategorySlug}
+    childCategorySlug={childCategorySlug}
+    posts={rankingPosts}
+    fallbackToSite={rankingFallbackToSite}
+  />
+)}
+{showRecommend && (
+  <RecommendPosts parentCategorySlug={parentCategorySlug} childCategorySlug={childCategorySlug} />
+)}
+{showRecentPosts && <RecentPosts />}
